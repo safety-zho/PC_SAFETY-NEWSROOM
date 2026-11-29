@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T16:54+09:00",
+ "updatedAt": "2026-11-29T17:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,16 @@
    "source": "경북도민일보",
    "cat": "law",
    "day": "2026-11-29",
-   "count": 9
+   "count": 10
+  },
+  {
+   "id": "7263098c53da",
+   "title": "부산앞바다서 해양사고 잇따라…1명 사망·2명 구조",
+   "url": "https://n.news.naver.com/mnews/article/003/0014351717?sid=102",
+   "source": "뉴시스",
+   "cat": "sev",
+   "day": "2026-11-29",
+   "count": 8
   },
   {
    "id": "27d482c89860",
@@ -43,10 +52,10 @@
    "count": 5
   },
   {
-   "id": "7263098c53da",
-   "title": "부산앞바다서 해양사고 잇따라…1명 사망·2명 구조",
-   "url": "https://n.news.naver.com/mnews/article/003/0014351717?sid=102",
-   "source": "뉴시스",
+   "id": "83b0af55e3bb",
+   "title": "부산 앞바다서 표류하다 구조된 70대 남성 숨져",
+   "url": "https://n.news.naver.com/mnews/article/001/0016469801?sid=102",
+   "source": "연합뉴스",
    "cat": "sev",
    "day": "2026-11-29",
    "count": 4
@@ -58,19 +67,114 @@
    "source": "연합뉴스",
    "cat": "law",
    "day": "2026-11-29",
-   "count": 3
-  },
-  {
-   "id": "4994e1703cbb",
-   "title": "업무상 질병 처리 203→146일…근로복지공단 조직혁신대상",
-   "url": "https://n.news.naver.com/mnews/article/003/0014351388?sid=102",
-   "source": "뉴시스",
-   "cat": "hlt",
-   "day": "2026-11-29",
-   "count": 3
+   "count": 4
   }
  ],
  "articles": [
+  {
+   "title": "경남도, '제15회 경상남도 나눔대회' 개최",
+   "summary": "보건복지부 장관 표창은 사회복지법인 희연 김해중 자원봉사자와 한국전력공사 경남본부, 한국산업기술시험원 등 개인 1명과 단체 2곳이 받았다. 도지사 표창은 거창군삶의쉼터 정현숙 자원봉사자 등 12명의 유공자와...",
+   "url": "http://www.gndomin.com/news/articleView.html?idxno=498759",
+   "orig": "http://www.gndomin.com/news/articleView.html?idxno=498759",
+   "source": "경남도민신문",
+   "published": "2026-11-29T17:50+09:00",
+   "cat": "acc",
+   "id": "f664edc6cfec",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "제천 리조트 직원, 목공 작업 중 손가락 절단 부상",
+   "summary": "29일 소방당국과 포레스트 리솜에 따르면 지난 28일 제천시 백운면 평동리에 있는 이 리조트의 목공실에서 건축 업무를 맡은 정규직 직원이 테이블쏘로 나무 제작 작업을 하던 중 사고를 당했다. 구급 출동 지령은 이날...",
+   "url": "https://www.jbnews.com/news/articleView.html?idxno=1517173",
+   "orig": "https://www.jbnews.com/news/articleView.html?idxno=1517173",
+   "source": "중부매일",
+   "published": "2026-11-29T17:40+09:00",
+   "cat": "acc",
+   "id": "b5eaa174ee1d",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "'새벽배송' 빠진 정부 야간노동 보호 권고…연속 3일 야간근무 금지·추...",
+   "summary": "고용노동부는 29일 노사정 논의를 담아 '노동자의 건강보호와 기업의 지속가능한 운영을 위한 야간노동... 산업안전보건법을 적용받는 사업장으로 한정돼 개인사업자 신분인 새벽배송 기사 등은 빠졌다. 노동부는...",
+   "url": "https://n.news.naver.com/mnews/article/002/0002468083?sid=102",
+   "orig": "https://www.pressian.com/pages/articles/2026112914220938666?utm_source=naver&utm_medium=search",
+   "source": "프레시안",
+   "published": "2026-11-29T17:31+09:00",
+   "cat": "law",
+   "id": "8cc2476e8c89",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "HD현대삼호, 하청노동자 사망 유족과 합의…26일 만에 장례",
+   "summary": "원청이 자체 밀폐공간 안전관리 절차에 따라 신씨에게 출입카드를 발급하고 작업을 허가했음에도 사고 발생 이후 해당 장소가 밀폐공간이 아니라는 입장을 내놨기 때문이다. 노조가 공개한 당시 작업허가서를 보면...",
+   "url": "https://n.news.naver.com/mnews/article/138/0002250257?sid=101",
+   "orig": "https://www.ddaily.co.kr/page/view/2026112916515122936",
+   "source": "디지털데일리",
+   "published": "2026-11-29T17:27+09:00",
+   "cat": "sev",
+   "id": "8f13c8b4bf78",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "탄 냄새에 멈춰 선 경찰관, 차량 화재 조기 발견…대형사고 막았다",
+   "summary": "쉬는 날 외출길에 나선 경찰관이 차량 화재를 조기에 발견하고 신속하게 대응해 자칫 대형사고로 이어질 수... 이 차량은 인테리어 공사업체 차량으로 추정되며, 내부에는 작업 장비와 제품 등이 실려 있었던 것으로...",
+   "url": "https://www.kbmaeil.com/article/20261129500641",
+   "orig": "https://www.kbmaeil.com/article/20261129500641",
+   "source": "경북매일",
+   "published": "2026-11-29T17:26+09:00",
+   "cat": "acc",
+   "id": "3a504f629d77",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "반복되는 노후 아파트 화재… 대치동서 70대 노부부 사망",
+   "summary": "서울 강남 지역의 노후 아파트 화재 사고는 최근 들어 반복되고 있다. 특히 노후 아파트는 전선 합선·누전... 당시 아파트 리모델링 작업을 거치면서 전기 배선 공사가 화재에 영향을 미쳤을 가능성을 추정하는 보고서가...",
+   "url": "https://n.news.naver.com/mnews/article/009/0005770551?sid=102",
+   "orig": "https://www.mk.co.kr/article/12221138",
+   "source": "매일경제",
+   "published": "2026-11-29T17:26+09:00",
+   "cat": "sev",
+   "id": "8b343f1dde11",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "[기획 특집] '노후 여수산단', 디지털로 위험 잡는다…'안전관리 체계 ...",
+   "summary": "여수국가산업단지의 안전관리 방식이 사람의 점검 중심에서 이젠 데이터와 디지털 기술을 활용한 예방... 3차년도 사업이 마무리 단계에 접어들면서 센서 확대와 배관 안전진단, 3D DB 정확도 개선, 스마트 안전장비 실증 등...",
+   "url": "https://www.namdonews.com/news/articleView.html?idxno=930761",
+   "orig": "https://www.namdonews.com/news/articleView.html?idxno=930761",
+   "source": "남도일보",
+   "published": "2026-11-29T17:26+09:00",
+   "cat": "tech",
+   "id": "fe4e127f17e6",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "전남광주 산림조합, 안전한 작업환경 조성 회의",
+   "summary": "산림조합 전남광주본부(본부장 임재영)는 최근 지역본부에서 전남광주 산림조합 상무 및 경영과장을 대상으로 ‘중대재해 예방 및 안전사고 저감 대책회의’를 개최했다. 회의에서 참석자들은 벌목·집재 등 산림작업...",
+   "url": "http://www.jndn.com/article.php?aid=1795940026443947004",
+   "orig": "http://www.jndn.com/article.php?aid=1795940026443947004",
+   "source": "jndn.com",
+   "published": "2026-11-29T17:16+09:00",
+   "cat": "tech",
+   "id": "572d1f4910be",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
   {
    "title": "\"청년·직장인·은퇴자…더 배워 다시 뛰어야죠\"",
    "summary": "산업안전보건학과에서는 산업재해 예방과 근로자 건강 보호에 필요한 실무를 가르치고 산업안전기사... 서울대는 고용노동부의 ‘K-디지털 트레이닝’ 사업을 통해 기업 경영진과 핀테크 분야 진출을 준비하는 예비...",
@@ -151,6 +255,18 @@
      "url": "https://n.news.naver.com/mnews/article/057/0001980352?sid=102",
      "orig": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5233536",
      "title": "부산 앞바다서 표류하던 70대 남성 숨져…의식 없는 상태로 구조"
+    },
+    {
+     "source": "강원도민일보",
+     "url": "https://n.news.naver.com/mnews/article/654/0000214024?sid=102",
+     "orig": "https://www.kado.net/news/articleView.html?idxno=2087969",
+     "title": "부산 앞바다서 표류하던 70대 남성 숨져…해경, 사고 경위 조사"
+    },
+    {
+     "source": "KBS",
+     "url": "https://n.news.naver.com/mnews/article/056/0012303325?sid=102",
+     "orig": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725393&ref=A",
+     "title": "부산 앞바다서 표류하다 구조된 70대 남성 숨져"
     }
    ],
    "day": "2026-11-29",
@@ -183,6 +299,30 @@
      "url": "https://www.lawissue.co.kr/view.php?ud=202611291627559369a8c8bf58f_12",
      "orig": "https://www.lawissue.co.kr/view.php?ud=202611291627559369a8c8bf58f_12",
      "title": "부산해경, 29일 해양사고 3건 잇따라 발생…1명 사망, 2명 구조"
+    },
+    {
+     "source": "문화일보",
+     "url": "https://n.news.naver.com/mnews/article/021/0002836281?sid=102",
+     "orig": "https://www.munhwa.com/article/11634885?ref=naver",
+     "title": "부산 앞바다서 주말 해양사고 잇따라…1명 숨지고 2명 구조"
+    },
+    {
+     "source": "부산일보",
+     "url": "https://n.news.naver.com/mnews/article/082/0001409474?sid=102",
+     "orig": "https://www.busan.com/view/busan/view.php?code=2026112917201122438",
+     "title": "주말 사이 부산 앞바다서 해양 사고 잇따라… 1명 숨지고 2명 구조"
+    },
+    {
+     "source": "국제뉴스",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3766575",
+     "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3766575",
+     "title": "부산해경, 주말 해양사고 3건 대응…1명 사망·2명 구조"
+    },
+    {
+     "source": "세계일보",
+     "url": "https://n.news.naver.com/mnews/article/022/0004179003?sid=102",
+     "orig": "https://www.segye.com/newsView/20261129509494?OutUrl=naver",
+     "title": "주말 부산 앞바다서 잇단 해양사고…1명 사망·2명 구조"
     }
    ],
    "day": "2026-11-29",
@@ -652,6 +792,12 @@
      "url": "https://n.news.naver.com/mnews/article/052/0002439663?sid=102",
      "orig": "https://www.ytn.co.kr/_ln/0103_202611291610015723",
      "title": "\"초심야 노동자 추가 휴식\"...새벽 배송은 제외"
+    },
+    {
+     "source": "goodnews1.com",
+     "url": "https://www.goodnews1.com/news/articleView.html?idxno=466782",
+     "orig": "https://www.goodnews1.com/news/articleView.html?idxno=466782",
+     "title": "초심야 근로자 '추가 휴식' 권고…새벽배송 규제 신호탄 되나"
     }
    ],
    "day": "2026-11-29",
@@ -921,6 +1067,12 @@
      "url": "https://n.news.naver.com/mnews/article/002/0002468066?sid=102",
      "orig": "https://www.pressian.com/pages/articles/2026112914043184186?utm_source=naver&utm_medium=search",
      "title": "대구 엑스코, 위험성평가 우수사업장 2회 연속 인정...“안전은 현장에..."
+    },
+    {
+     "source": "이데일리",
+     "url": "https://n.news.naver.com/mnews/article/018/0006417163?sid=100",
+     "orig": "https://www.edaily.co.kr/News/Read?newsId=01948326645650640&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "title": "대구 엑스코, 위험성평가 우수사업장 2회 연속 인정"
     }
    ],
    "day": "2026-11-29",
@@ -1007,7 +1159,14 @@
    "published": "2026-11-29T09:25+09:00",
    "cat": "law",
    "id": "626601280733",
-   "related": [],
+   "related": [
+    {
+     "source": "매일경제",
+     "url": "https://n.news.naver.com/mnews/article/009/0005770519?sid=101",
+     "orig": "https://www.mk.co.kr/article/12221101",
+     "title": "정부 \"연속 야간 근로는 3일 이하로만\" 권고"
+    }
+   ],
    "day": "2026-11-29",
    "watch": []
   },
