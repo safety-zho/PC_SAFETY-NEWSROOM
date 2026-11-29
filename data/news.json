@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T14:52+09:00",
+ "updatedAt": "2026-11-29T15:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "경북도민일보",
    "cat": "law",
    "day": "2026-11-29",
-   "count": 7
+   "count": 9
   },
   {
    "id": "27d482c89860",
@@ -61,16 +61,140 @@
    "count": 3
   },
   {
-   "id": "7393c812ac34",
-   "title": "초심야 근로자 '추가 휴식' 권고…새벽배송 규제 신호탄 되나",
-   "url": "https://n.news.naver.com/mnews/article/001/0016469415?sid=101",
-   "source": "연합뉴스",
-   "cat": "law",
+   "id": "df1dd98a48ab",
+   "title": "오산 건설현장서 근로자 2명 사망…원·하청 안전책임자 집행유예",
+   "url": "https://www.delighti.co.kr/news/articleView.html?idxno=125859",
+   "source": "delighti.co.kr",
+   "cat": "sev",
    "day": "2026-11-29",
    "count": 2
   }
  ],
  "articles": [
+  {
+   "title": "부산앞바다서 해양사고 잇따라…1명 사망·2명 구조",
+   "summary": "부산앞바다에서 해양사고가 잇따라 발생해 1명이 숨지고 2명이 구조됐다. 29일 부산해양경찰서에 따르면... 앞서 같은날 오전 10시59분께 두도 남동쪽 약 9㎞ 해상에서 작업중이던 파나마 선적 예인선 A호(967t)에서...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014351717?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261129_0003887710",
+   "source": "뉴시스",
+   "published": "2026-11-29T15:49+09:00",
+   "cat": "sev",
+   "id": "7263098c53da",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "[박남춘號 인천공항의 과제①] '안전 최우선' 외쳤지만…택시기사 사망...",
+   "summary": "AI 미래공항 외친 박남춘…기초적인 안전·복지시설 투자 규모는 박 사장은 지난 23일 취임식에서 \"어떤 성과도 사람의 생명과 안전보다 우선시될 수 없다\"며 안전을 경영의 최우선 가치로 제시했다. 인천공항은 4단계...",
+   "url": "https://www.greened.kr/news/articleView.html?idxno=355862",
+   "orig": "https://www.greened.kr/news/articleView.html?idxno=355862",
+   "source": "greened.kr",
+   "published": "2026-11-29T15:43+09:00",
+   "cat": "sev",
+   "id": "217f91c074f2",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "[서학개미 레이더] 앤트로픽 상장 첫날 시총 2,390조…안전파 일부 등 돌...",
+   "summary": "경영진이 AI 안전을 충분히 챙기지 않고, 강력한 기술을 맡길 만큼 믿음직하지도 않다고 봤다는 것이다.초기 직원 대부분은 AI 안전 커뮤니티 출신이었다. 증거와 이성으로 최대한 많은 선을 행하자는 운동인 효과적...",
+   "url": "http://coinreaders.com/274321",
+   "orig": "http://coinreaders.com/274321",
+   "source": "coinreaders.com",
+   "published": "2026-11-29T15:28+09:00",
+   "cat": "tech",
+   "id": "5b65924433f6",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "청도군, 중대산업재해 예방 안전보건 교육 실시",
+   "summary": "이날 교육은 고용노동부 지정 안전관리 전문기관의 전문 강사를 초빙해 진행했으며, △중대재해처벌법 및 산업안전보건법의 주요 내용 △중대재해처벌법 제5조에 따른 도급인 등의 안전보건 확보의무 이행사항 △형법...",
+   "url": "https://www.hidomin.com/news/articleView.html?idxno=731524",
+   "orig": "https://www.hidomin.com/news/articleView.html?idxno=731524",
+   "source": "경북도민일보",
+   "published": "2026-11-29T15:22+09:00",
+   "cat": "tech",
+   "id": "6ac4bd3b8b86",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "오산 건설현장서 근로자 2명 사망…원·하청 안전책임자 집행유예",
+   "summary": "30대 근로자 B씨는 2021년 8월 물류센터 7층에서 크레인으로 무게 8.8t의 콘크리트 구조물을 설치하던 중 10ｍ 아래로 추락해 숨졌다. 당시 B씨는 구조물 위에서 크레인과 연결된 와이어를 분리하고 있었다. 와이어 1개가...",
+   "url": "https://www.delighti.co.kr/news/articleView.html?idxno=125859",
+   "orig": "https://www.delighti.co.kr/news/articleView.html?idxno=125859",
+   "source": "delighti.co.kr",
+   "published": "2026-11-29T15:16+09:00",
+   "cat": "sev",
+   "id": "df1dd98a48ab",
+   "related": [
+    {
+     "source": "kyeonggi.com",
+     "url": "https://n.news.naver.com/mnews/article/666/0000134243?sid=102",
+     "orig": "https://www.kyeonggi.com/article/20261129580229",
+     "title": "오산 건설현장서 잇단 근로자 사망…원·하청 현장소장 집행유예"
+    }
+   ],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "피해 어가 802곳에 155억 지원…부산선 선박 안전 점검",
+   "summary": "황종우 해수부 장관은 피해 어가의 경영 안정을 돕고 기후변화에 따른 수산재해 예방과 복구 체계를 강화하겠다고 밝혔다. 한편 해수부는 오는 30일 부산에서 선박 보안 강화와 해적 피해 예방을 위한 연수회를 연다....",
+   "url": "https://www.mhns.co.kr/news/articleView.html?idxno=771022",
+   "orig": "https://www.mhns.co.kr/news/articleView.html?idxno=771022",
+   "source": "더쎈뉴스",
+   "published": "2026-11-29T15:02+09:00",
+   "cat": "tech",
+   "id": "f5159dba4417",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "현대엔지니어링, 44일 새 노동자 2명 사망…사고 이후에도 안전조치 위...",
+   "summary": "현행 중대재해처벌법은 사업주 또는 경영책임자가 안전·보건 확보 의무를 위반해 사망에 이르는 중대산업재해를 발생시킨 경우 1년 이상의 징역 또는 10억원 이하의 벌금에 처하도록 규정하고 있다. 징역과 벌금의...",
+   "url": "https://www.geconomy.co.kr/news/article.html?no=326237",
+   "orig": "https://www.geconomy.co.kr/news/article.html?no=326237",
+   "source": "geconomy.co.kr",
+   "published": "2026-11-29T14:54+09:00",
+   "cat": "sev",
+   "id": "cdfca8bb776f",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "오산 공사장 근로자 2명 사망…현대엔지니어링 전 현장소장 집행유예",
+   "summary": "않아 근로자 2명을 숨지게 한 혐의로 재판에 넘겨졌다. 숨진 30대 B씨와 50대 C씨는 서로 다른 하청업체 소속이었다. B씨는 물류센터 7층에서 8.8t짜리 콘크리트 구조물을 설치하다 추락했다. 크레인과 구조물을 연결한...",
+   "url": "https://www.seoultimes.news/news/article.html?no=2000102849",
+   "orig": "https://www.seoultimes.news/news/article.html?no=2000102849",
+   "source": "seoultimes.news",
+   "published": "2026-11-29T14:53+09:00",
+   "cat": "sev",
+   "id": "581144c231da",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "안전보건공단 '2026년 감사인 · 준감사인 합동 워크숍' 개최",
+   "summary": "한국산업안전보건공단(KOSHA)이 지난 26일부터 27일까지 이틀 간 경주에서 '청렴의 시작, 안전의 완성!'이라는 주제로 '2026년도 감사인·준감사인 합동 워크숍'을 개최했다고 밝혔다. 정혜선 상임감사 주관으로 진행된 이번...",
+   "url": "https://www.todayenergy.kr/news/articleView.html?idxno=306222",
+   "orig": "https://www.todayenergy.kr/news/articleView.html?idxno=306222",
+   "source": "투데이에너지",
+   "published": "2026-11-29T14:52+09:00",
+   "cat": "tech",
+   "id": "683a3f653da2",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
   {
    "title": "정부, 야간노동자 건강 보호 강화",
    "summary": "사업주는 야간노동시간과 연속근무 횟수를 적정 수준으로 관리하고 근무 중 휴게시간과 근무 종료 후 충분한... 보상휴가제를 활용할 경우 야간근로에 상응하는 휴가 외에 추가 휴가를 부여하고 사고 위험이 높은 작업은...",
@@ -668,6 +792,18 @@
      "url": "https://n.news.naver.com/mnews/article/003/0014351533?sid=102",
      "orig": "https://www.newsis.com/view/NISX20261129_0003887610",
      "title": "대구 엑스코, 위험성평가 '우수사업장' 인증"
+    },
+    {
+     "source": "경북매일",
+     "url": "https://www.kbmaeil.com/article/20261129500064",
+     "orig": "https://www.kbmaeil.com/article/20261129500064",
+     "title": "엑스코, 위험성평가 우수사업장 2회 연속 인정"
+    },
+    {
+     "source": "프레시안",
+     "url": "https://n.news.naver.com/mnews/article/002/0002468066?sid=102",
+     "orig": "https://www.pressian.com/pages/articles/2026112914043184186?utm_source=naver&utm_medium=search",
+     "title": "대구 엑스코, 위험성평가 우수사업장 2회 연속 인정...“안전은 현장에..."
     }
    ],
    "day": "2026-11-29",
