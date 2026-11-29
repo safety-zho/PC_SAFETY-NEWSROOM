@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T13:52+09:00",
+ "updatedAt": "2026-11-29T14:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "경북도민일보",
    "cat": "law",
    "day": "2026-11-29",
-   "count": 6
+   "count": 7
   },
   {
    "id": "27d482c89860",
@@ -40,7 +40,16 @@
    "source": "연합뉴스",
    "cat": "acc",
    "day": "2026-11-29",
-   "count": 4
+   "count": 5
+  },
+  {
+   "id": "4994e1703cbb",
+   "title": "업무상 질병 처리 203→146일…근로복지공단 조직혁신대상",
+   "url": "https://n.news.naver.com/mnews/article/003/0014351388?sid=102",
+   "source": "뉴시스",
+   "cat": "hlt",
+   "day": "2026-11-29",
+   "count": 3
   },
   {
    "id": "1af8e7f7f1aa",
@@ -52,25 +61,159 @@
    "count": 3
   },
   {
-   "id": "4994e1703cbb",
-   "title": "업무상 질병 처리 203→146일…근로복지공단 조직혁신대상",
-   "url": "https://n.news.naver.com/mnews/article/003/0014351388?sid=102",
-   "source": "뉴시스",
-   "cat": "hlt",
-   "day": "2026-11-29",
-   "count": 2
-  },
-  {
-   "id": "2e64e2ba56c8",
-   "title": "오산 공사장서 44일새 근로자 2명 사망…현장소장 3명 징역형 집유",
-   "url": "https://n.news.naver.com/mnews/article/421/0009315715?sid=102",
-   "source": "뉴스1",
-   "cat": "sev",
+   "id": "7393c812ac34",
+   "title": "초심야 근로자 '추가 휴식' 권고…새벽배송 규제 신호탄 되나",
+   "url": "https://n.news.naver.com/mnews/article/001/0016469415?sid=101",
+   "source": "연합뉴스",
+   "cat": "law",
    "day": "2026-11-29",
    "count": 2
   }
  ],
  "articles": [
+  {
+   "title": "정부, 야간노동자 건강 보호 강화",
+   "summary": "사업주는 야간노동시간과 연속근무 횟수를 적정 수준으로 관리하고 근무 중 휴게시간과 근무 종료 후 충분한... 보상휴가제를 활용할 경우 야간근로에 상응하는 휴가 외에 추가 휴가를 부여하고 사고 위험이 높은 작업은...",
+   "url": "https://www.viva100.com/article/20261129500465",
+   "orig": "https://www.viva100.com/article/20261129500465",
+   "source": "브릿지경제",
+   "published": "2026-11-29T14:44+09:00",
+   "cat": "law",
+   "id": "3c4dd818120d",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "방사광가속기 사업단, 겨울철 현장 안전 점검",
+   "summary": "근로자들은 미끄러짐·빙판길, 화재, 한랭질환, 중장비·추락 가운데 겨울철 가장 위험하다고 생각하는 요인에 스티커를 붙여 안전 경각심을 높였다. 현장 입구에서는 한랭질환 예방을 위한 방한용품도 배부했다. 또...",
+   "url": "https://www.ggilbo.com/news/articleView.html?idxno=1196173",
+   "orig": "https://www.ggilbo.com/news/articleView.html?idxno=1196173",
+   "source": "금강일보",
+   "published": "2026-11-29T14:36+09:00",
+   "cat": "hlt",
+   "id": "c27525693b7b",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "화성특례시, 하수도 밀폐공간 질식사고 대비 현장 구조훈련 실시",
+   "summary": "밀폐공간 작업 중 발생할 수 있는 질식·중독 사고에 대비해 현장 중심의 긴급구조훈련을 실시했다. 시는 지난 27일 정남수질복원센터 밀폐공간 훈련장에서 4개 구청의 오수·우수관로 유지관리 업체를 대상으로 ‘2026년...",
+   "url": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160258069809169",
+   "orig": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160258069809169",
+   "source": "siminilbo.co.kr",
+   "published": "2026-11-29T14:34+09:00",
+   "cat": "tech",
+   "id": "d0503984320b",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "'초심야 보호' 첫발 뗐지만…강제력 없고 새벽배송 빠진 '반쪽' 권고",
+   "summary": "못하고 산업안전보건공단·보건복지부 지침을 참고 사례로 인용하는 데 그쳤다. 야간노동이 집중된 중소... 노동부는 보호가 시급한 택배·돌봄 업종은 별도 논의를 추진하겠다고 밝혔지만 새벽배송을 떠받치는...",
+   "url": "https://n.news.naver.com/mnews/article/008/0005447898?sid=101",
+   "orig": "https://www.mt.co.kr/economy/2026/11/29/2026112914222258894",
+   "source": "머니투데이",
+   "published": "2026-11-29T14:30+09:00",
+   "cat": "law",
+   "id": "d81467051dc1",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "정부, 야간노동 권고안 마련…밤 12시~4시 ‘사이 잠’ 보장",
+   "summary": "고용노동부, 야간노동 건강보호 권고안 발표 0~4시 근무 '사이 잠'과 추가 휴식 권장 야간노동자의 연속... 이를 위해 산업안전보건공단 지침 등을 참고해 연속 야간작업을 3일 이하로 관리하도록 했습니다. 야간근무 후...",
+   "url": "https://n.news.naver.com/mnews/article/449/0000369038?sid=101",
+   "orig": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000562133",
+   "source": "채널A",
+   "published": "2026-11-29T14:29+09:00",
+   "cat": "law",
+   "id": "2caf799673d2",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "이해욱 DL 회장 심야 '400명 소집' 왜..플랜트 원가 부담 영향 미쳤나",
+   "summary": "직접 연관성은 확인되지 않았으나 지난 5월 샤힌 프로젝트 현장 안전관리자 사망과 이달 20일 전북 김제시 국립새만금수목원 현장 근로자 추락사 등 잇단 중대재해 역시 경영진의 내부 점검 수위를 높인 간접...",
+   "url": "https://kpenews.com/View.aspx?No=4334382",
+   "orig": "https://kpenews.com/View.aspx?No=4334382",
+   "source": "kpenews.com",
+   "published": "2026-11-29T14:20+09:00",
+   "cat": "tech",
+   "id": "4f46fd0ec44f",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "충남도 농업 안전·농촌 자원 활용 성과 빛났다",
+   "summary": "(가족경영협약 우수사례)이 최우수상을 받았고 공주 공주식품은 농촌융복합 상품화 모델 부문에서 우수상을... 농업인안전 실천경진에서 우수상을 받는 등 시군과 농업인 단체의 성과도 이어졌다. 농업인 안전365 캠페인...",
+   "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1114050",
+   "orig": "https://www.ccdn.co.kr/news/articleView.html?idxno=1114050",
+   "source": "ccdn.co.kr",
+   "published": "2026-11-29T14:16+09:00",
+   "cat": "tech",
+   "id": "4859d382716a",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "군산시, 공장·창고시설 2898개 동 화재안전 실태조사",
+   "summary": "이번 조사는 최근 잇따른 공장 화재로 대규모 인명피해가 발생함에 따라 국토교통부가 관계부처와... 협력해 화재 위험요인을 면밀히 살피고, 이번 조사를 계기로 시민과 근로자 모두가 안심할 수 있는 안전한...",
+   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089038",
+   "orig": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089038",
+   "source": "shinailbo.co.kr",
+   "published": "2026-11-29T14:04+09:00",
+   "cat": "acc",
+   "id": "979d27e51731",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "뮤지컬 '브로큰 넘버스', 비극의 숫자가 지운 이름들 다시 부르다 [스테...",
+   "summary": "이주노동자의 높은 산재·임금체불 현실과 손해배상·가압류 압박 속 절규가 넘버 '언 페어' 타워크레인... 생존자 '408'은 1999년 4월 20일 미국 콜럼바인 고교 총격 사건(13명 사망·21명 부상)의 기억을 품고 있다. 동시에...",
+   "url": "https://www.newdaily.co.kr/site/data/html/2026/11/29/2026112950076.html",
+   "orig": "https://www.newdaily.co.kr/site/data/html/2026/11/29/2026112950076.html",
+   "source": "뉴데일리",
+   "published": "2026-11-29T13:56+09:00",
+   "cat": "law",
+   "id": "6aee021da4e0",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "1년 만에 나온 야간노동 보호대책…새벽배송은 추후 논의",
+   "summary": "한국산업안전보건공단에 따르면 오후 10시~오전 6시 발생한 산재사고 사상자는 2017년 4782명에서 2024년 9433명으로 7년 새 두 배 가까이 늘었다. 특히 2024년 오전 2~4시 사고재해자 중 사망자 비율은 0.97%로 전체 시간대 평균(0....",
+   "url": "https://n.news.naver.com/mnews/article/032/0003485680?sid=102",
+   "orig": "https://www.khan.co.kr/article/202611291353001",
+   "source": "경향신문",
+   "published": "2026-11-29T13:53+09:00",
+   "cat": "law",
+   "id": "cabb397b1dbb",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "엑스코, 2회 연속 ‘위험성평가 우수사업장’ 인정…안전경영 역량 입증",
+   "summary": "㈜엑스코(대표이사 이동원)는 한국산업안전보건공단 대구광역본부로부터 ‘위험성평가 우수사업장’ 인정을 획득했다고 29일 밝혔다. 지난 2023년 첫 인정에 이은 두 번째 성과다. 위험성평가 우수사업장 인정 제도는...",
+   "url": "https://n.news.naver.com/mnews/article/031/0001079347?sid=102",
+   "orig": "http://www.inews24.com/view/2031548",
+   "source": "아이뉴스24",
+   "published": "2026-11-29T13:51+09:00",
+   "cat": "tech",
+   "id": "26915c68623e",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
   {
    "title": "[주안부평 통합관제센터 구축사업] 밤길 밝히고 재난 잡고…산단 안전망...",
    "summary": "안내와 근로자 편의 정보까지 두루 송출한다. 주안부평 통합관제센터 구축사업 일환으로 산단 내 설치된 실외 유해화학물질 감지기. /사진제공=인천스마트시티 ▲길목에선 유해가스, 공장 안에선 전기화재 불씨 조기...",
@@ -262,7 +405,14 @@
    "published": "2026-11-29T12:00+09:00",
    "cat": "law",
    "id": "7393c812ac34",
-   "related": [],
+   "related": [
+    {
+     "source": "SBS",
+     "url": "https://n.news.naver.com/mnews/article/374/0000546488?sid=101",
+     "orig": "https://biz.sbs.co.kr/article_hub/20000349541?division=NAVER",
+     "title": "초심야 근로자 '추가 휴식' 권고…새벽배송 물류센터도 적용"
+    }
+   ],
    "day": "2026-11-29",
    "watch": []
   },
@@ -294,6 +444,12 @@
      "url": "https://n.news.naver.com/mnews/article/016/0002729942?sid=101",
      "orig": "https://biz.heraldcorp.com/article/10952534?ref=naver",
      "title": "근로복지공단, 업무상 질병 처리기간 57.5일 단축…조직혁신대상 ‘대상..."
+    },
+    {
+     "source": "metroseoul.co.kr",
+     "url": "http://www.metroseoul.co.kr/article/20261129500159",
+     "orig": "http://www.metroseoul.co.kr/article/20261129500159",
+     "title": "근로복지공단, '조직혁신대상' 수상...업무상 질병처리 획기적 단축"
     }
    ],
    "day": "2026-11-29",
@@ -378,6 +534,12 @@
      "url": "https://n.news.naver.com/mnews/article/079/0004214909?sid=100",
      "orig": "https://www.nocutnews.co.kr/news/6614115?utm_source=naver&utm_medium=article&utm_campaign=20261129115401",
      "title": "韓총리, 인천해역 선박 충돌사고에 \"인명구조 최우선\" 지시"
+    },
+    {
+     "source": "KBS",
+     "url": "https://n.news.naver.com/mnews/article/056/0012303305?sid=100",
+     "orig": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725365&ref=A",
+     "title": "한 총리, 인천해역 선박 충돌사고에 “인명구조 최우선” 긴급지시"
     }
    ],
    "day": "2026-11-29",
@@ -500,6 +662,12 @@
      "url": "https://tk.newdaily.co.kr/site/data/html/2026/11/29/2026112950083.html",
      "orig": "https://tk.newdaily.co.kr/site/data/html/2026/11/29/2026112950083.html",
      "title": "엑스코, 위험성평가 우수사업장 ‘2회 연속’ 재인정"
+    },
+    {
+     "source": "뉴시스",
+     "url": "https://n.news.naver.com/mnews/article/003/0014351533?sid=102",
+     "orig": "https://www.newsis.com/view/NISX20261129_0003887610",
+     "title": "대구 엑스코, 위험성평가 '우수사업장' 인증"
     }
    ],
    "day": "2026-11-29",
@@ -716,7 +884,14 @@
    "published": "2026-11-28T23:32+09:00",
    "cat": "tech",
    "id": "601d0510d525",
-   "related": [],
+   "related": [
+    {
+     "source": "metroseoul.co.kr",
+     "url": "http://www.metroseoul.co.kr/article/20261129500165",
+     "orig": "http://www.metroseoul.co.kr/article/20261129500165",
+     "title": "건국대 학교법인, 산하 10개 기관 통합 안전관리 시스템 'KU SAFE ON' 구축"
+    }
+   ],
    "day": "2026-11-28",
    "watch": []
   },
