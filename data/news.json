@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T11:52+09:00",
+ "updatedAt": "2026-11-29T12:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "연합뉴스",
    "cat": "acc",
    "day": "2026-11-29",
-   "count": 3
+   "count": 4
   },
   {
    "id": "1af8e7f7f1aa",
@@ -40,7 +40,7 @@
    "source": "머니투데이",
    "cat": "acc",
    "day": "2026-11-29",
-   "count": 2
+   "count": 3
   },
   {
    "id": "5a155b757d6c",
@@ -48,6 +48,15 @@
    "url": "https://www.hidomin.com/news/articleView.html?idxno=731426",
    "source": "경북도민일보",
    "cat": "law",
+   "day": "2026-11-29",
+   "count": 3
+  },
+  {
+   "id": "4994e1703cbb",
+   "title": "업무상 질병 처리 203→146일…근로복지공단 조직혁신대상",
+   "url": "https://n.news.naver.com/mnews/article/003/0014351388?sid=102",
+   "source": "뉴시스",
+   "cat": "hlt",
    "day": "2026-11-29",
    "count": 2
   },
@@ -62,6 +71,182 @@
   }
  ],
  "articles": [
+  {
+   "title": "'전북에서 올해만 12명 숨졌다'…도내 산업현장 중대재해 여전",
+   "summary": "29일 고용노동부의 '2026년 3분기 산업재해 현황'에 따르면 올해 9월까지 전북 지역 재해조사 대상 사고 사망자... 해당 사업장은 중대재해처벌법 적용 대상으로, 노동당국은 정확한 사고 경위와 안전조치 의무 위반 여부...",
+   "url": "http://www.jeollailbo.com/news/articleView.html?idxno=818150",
+   "orig": "http://www.jeollailbo.com/news/articleView.html?idxno=818150",
+   "source": "jeollailbo.com",
+   "published": "2026-11-29T12:46+09:00",
+   "cat": "sev",
+   "id": "910b378a9cdf",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "재정난에 예산 절감 외치는 세종시, 행정 내부 혈세 관리는 '뒷전'",
+   "summary": "감사 결과에 따르면 산업안전보건관리비와 환경관리비, 안전관리비, 보험료, 부가가치세 등을 부적정하게... 책임자의 감독은 제대로 이뤄졌는지 규명해야 한다\"고 말했다. 이어 \"재정난을 말하기에 앞서 예산 집행의...",
+   "url": "http://www.cctimes.kr/news/articleView.html?idxno=939495",
+   "orig": "http://www.cctimes.kr/news/articleView.html?idxno=939495",
+   "source": "cctimes.kr",
+   "published": "2026-11-29T12:42+09:00",
+   "cat": "law",
+   "id": "37e7dcbd0ea9",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "김기현 의원, \"무분별한 '명예산업안전감독관' 위촉 제도 개선해야\"",
+   "summary": "국회 기후에너지환경노동위원회 소속인 국민의힘 김기현 국회의원(울산 남구을)이 명예산업안전감독관의 위촉 인원 기준을 명확히 하는 '산업안전보건법 일부개정법률안'을 대표 발의했다. 29일 김기현 의원실에 따르면...",
+   "url": "https://n.news.naver.com/mnews/article/088/0001042875?sid=102",
+   "orig": "https://www.imaeil.com/page/view/2026112911402765197",
+   "source": "매일신문",
+   "published": "2026-11-29T12:20+09:00",
+   "cat": "law",
+   "id": "8346df77d096",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "\"밤샘 근무, 연속 3일만\"…정부, 첫 야간노동자 가이드라인 발표",
+   "summary": "자정부터 오전 4시까지 초심야시간대에 이뤄지는 작업은 사고 위험이 더 큰 만큼 더 쉬어야 한다는 내용도... 특히 야간시간대 작업도 근로기준법에 따라 근로시간 중 휴게시간을 부여해야 한다. 법적 휴게시간에 따라...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006417044?sid=102",
+   "orig": "https://www.edaily.co.kr/News/Read?newsId=01554726645650640&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "source": "이데일리",
+   "published": "2026-11-29T12:02+09:00",
+   "cat": "hlt",
+   "id": "fa47aa021312",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "야간노동 건강보호 첫 가이드…연속 야간근무 '3일 이내'",
+   "summary": "뉴스토마토 = 윤금주 기자 | 고용노동부가 야간노동자의 건강을 보호하기 위한 첫 가이드라인을... 다만 이는 산업안전보건공단의 기존 교대작업자 보건관리 지침 등을 참고한 권고로, 새로운 법적 의무나 규제는 아닙니다....",
+   "url": "http://www.newstomato.com/ReadNews.aspx?no=1322224&inflow=N",
+   "orig": "http://www.newstomato.com/ReadNews.aspx?no=1322224&inflow=N",
+   "source": "뉴스토마토",
+   "published": "2026-11-29T12:02+09:00",
+   "cat": "law",
+   "id": "54dccd2d7b8c",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "정부, 자정~새벽 4시 ‘초심야시간대’ 설정…추가 휴게시간 권고",
+   "summary": "고용노동부는 29일 이런 내용을 담은 ‘야간노동 자율적 관리체계 구축 권고’안을 발표했다. 지난해 12월... 노동부는 연속 야간근무를 ‘3일 이하’로 제한한 산업안전보건공단의 ‘교대작업자 보건관리 지침’과...",
+   "url": "https://n.news.naver.com/mnews/article/028/0002834423?sid=102",
+   "orig": "https://www.hani.co.kr/arti/society/labor/1289573.html",
+   "source": "한겨레",
+   "published": "2026-11-29T12:02+09:00",
+   "cat": "law",
+   "id": "f945b1806ecc",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "[단독] “로봇, 1만번 작업하면 몇 번 실패하나”…구현모의 피지컬 AI ...",
+   "summary": "산업안전보건법과 중대재해처벌법에 따른 기업의 안전관리 책임도 고려해야 한다. 구 대표가 피지컬 AI 확산의 핵심 조건으로 안전성(Safety)과 신뢰성(Reliability)을 꼽은 이유다. 제조 현장과 투자시장의 온도 차도...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006417036?sid=105",
+   "orig": "https://www.edaily.co.kr/News/Read?newsId=01528486645650640&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "source": "이데일리",
+   "published": "2026-11-29T12:01+09:00",
+   "cat": "tech",
+   "id": "e0af139176f5",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "산재 질병 처리기간 57.5일 단축…AI 도입으로 보상 심사 속도 개선",
+   "summary": "산업재해를 신청한 노동자의 업무상 질병 평균 처리기간이 203.2일에서 145.7일로 57.5일 단축됐다. 특히 근골격계 질병은 처리건수가 44.4% 증가했는데도 처리기간이 34.7% 줄어 산재보상 절차의 신속성이 개선된 것으로...",
+   "url": "https://n.news.naver.com/mnews/article/119/0003160615?sid=102",
+   "orig": "https://www.dailian.co.kr/news/view/1720842/?sc=Naver",
+   "source": "데일리안",
+   "published": "2026-11-29T12:01+09:00",
+   "cat": "hlt",
+   "id": "260bdeee8285",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "'자정~새벽 4시' 일하면 사이잠·추가휴식…노사정, 첫 야간노동 권고안",
+   "summary": "산업안전보건법상 특수건강진단 대상(6개월간 0~5시 포함 8시간 작업 월평균 4회 이상 또는 22~6시 월평균 60시간 이상)에 해당하는 주기적·반복적 야간작업자는 상용·일용 등 고용형태와 무관하게 집중 보호 대상에 올랐다...",
+   "url": "https://n.news.naver.com/mnews/article/008/0005447862?sid=101",
+   "orig": "https://www.mt.co.kr/economy/2026/11/29/2026112910485912714",
+   "source": "머니투데이",
+   "published": "2026-11-29T12:00+09:00",
+   "cat": "hlt",
+   "id": "14b1fcca7cb6",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "초심야 근로자 '추가 휴식' 권고…새벽배송 규제 신호탄 되나",
+   "summary": "고용노동부는 29일 이 같은 내용의 '노동자의 건강보호와 기업의 지속가능한 운영을 위한 야간노동 자율적... 교대 작업자의 야간작업은 3일을 넘기지 않게 한다는 산업안전보건공단 '교대작업자의 보건관리 지침'과...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016469415?sid=101",
+   "orig": "https://www.yna.co.kr/view/AKR20261128037900530?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-11-29T12:00+09:00",
+   "cat": "law",
+   "id": "7393c812ac34",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "'0~4시 근무시' 사이잠ㆍ휴가 권고⋯야간노동 줄이면 20만원 추가 지원",
+   "summary": "이 밖에 단축 컨설팅을 강화하고 특수건강진단 유소견자에게는 심층 진단비의 80%를 지원한다. 노동부는 야간노동자 정의와 노동시간 상한 등은 사회적대화로 논의를 이어가고, 돌봄·택배 등 고강도 업종은 별도 보호...",
+   "url": "https://www.etoday.co.kr/news/view/2654303",
+   "orig": "https://www.etoday.co.kr/news/view/2654303",
+   "source": "이투데이",
+   "published": "2026-11-29T12:00+09:00",
+   "cat": "hlt",
+   "id": "dee4a0d237ee",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "업무상 질병 처리 203→146일…근로복지공단 조직혁신대상",
+   "summary": "근로복지공단이 인공지능(AI) 기술 도입과 업무처리 절차 개선 등을 통해 업무상 질병 평균 처리기간을 57.5일 단축한 성과를 인정받아 조직혁신대상을 받았다. 공단은 지난 27일 한국조직학회가 주관하는 '2026년...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014351388?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261127_0003886616",
+   "source": "뉴시스",
+   "published": "2026-11-29T12:00+09:00",
+   "cat": "hlt",
+   "id": "4994e1703cbb",
+   "related": [
+    {
+     "source": "헤럴드경제",
+     "url": "https://n.news.naver.com/mnews/article/016/0002729942?sid=101",
+     "orig": "https://biz.heraldcorp.com/article/10952534?ref=naver",
+     "title": "근로복지공단, 업무상 질병 처리기간 57.5일 단축…조직혁신대상 ‘대상..."
+    }
+   ],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "창원레포츠파크, 재난 대응·안전보건 분야 인증 확보",
+   "summary": "산업재해 예방을 위해서 정기적인 안전점검도 진행했다. 안전보건 경영방침을 개정하고, 전체 사업장과 다중이용시설을 점검했다. 예상원 창원레포츠파크 이사장은 \"이번 3대 재난·안전 인증 획득은 시민과 노동자...",
+   "url": "https://www.idomin.com/news/articleView.html?idxno=2020811",
+   "orig": "https://www.idomin.com/news/articleView.html?idxno=2020811",
+   "source": "경남도민일보",
+   "published": "2026-11-29T11:56+09:00",
+   "cat": "tech",
+   "id": "b05fbebe50cb",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
   {
    "title": "전주페이퍼, 노사 상생 모범사례 고용노동부장관상",
    "summary": "인정받아 고용노동부장관상을 받았다. 전주페이퍼(대표이사 심철식)는 지난 24일 서울 여의도 T-아트홀에서... 노사는 △소통과 교류 활성화 △차별 예방과 상호 존중 문화 조성 △산업안전 공동 대응 △인력 운영제도...",
@@ -122,6 +307,12 @@
      "url": "https://n.news.naver.com/mnews/article/214/0001538725?sid=100",
      "orig": "https://imnews.imbc.com/news/2026/politics/article/6869403_36911.html",
      "title": "한 총리, 인천 선박 충돌사고에 긴급지시‥\"인명구조 최우선\""
+    },
+    {
+     "source": "노컷뉴스",
+     "url": "https://n.news.naver.com/mnews/article/079/0004214909?sid=100",
+     "orig": "https://www.nocutnews.co.kr/news/6614115?utm_source=naver&utm_medium=article&utm_campaign=20261129115401",
+     "title": "韓총리, 인천해역 선박 충돌사고에 \"인명구조 최우선\" 지시"
     }
    ],
    "day": "2026-11-29",
@@ -194,6 +385,12 @@
      "url": "https://www.etoday.co.kr/news/view/2654302",
      "orig": "https://www.etoday.co.kr/news/view/2654302",
      "title": "韓총리, 인천해역 선박사고에 \"인명구조 최우선\" 긴급지시"
+    },
+    {
+     "source": "tf.co.kr",
+     "url": "https://n.news.naver.com/mnews/article/629/0000556528?sid=100",
+     "orig": "https://news.tf.co.kr/read/ptoday/2394630.htm",
+     "title": "韓 총리, 인천 옹진 어선 침몰 사고에 \"인명구조 최우선\""
     }
    ],
    "day": "2026-11-29",
@@ -214,6 +411,12 @@
      "url": "https://www.kbsm.net/news/view.php?idx=543752",
      "orig": "https://www.kbsm.net/news/view.php?idx=543752",
      "title": "대구 엑스코, 위험성평가 우수사업장 2회 연속 인정"
+    },
+    {
+     "source": "shinailbo.co.kr",
+     "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088974",
+     "orig": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5088974",
+     "title": "엑스코, 위험성평가 우수사업장 2회 연속 인정"
     }
    ],
    "day": "2026-11-29",
@@ -829,6 +1032,19 @@
    "published": "2026-11-28T12:50+09:00",
    "cat": "acc",
    "id": "0869b95e9071",
+   "related": [],
+   "day": "2026-11-28",
+   "watch": []
+  },
+  {
+   "title": "정부, 야간근무 '연속 3일 이하' 권고···새벽배송은 별도 논의",
+   "summary": "권고안 적용 대상은 근로기준법과 산업안전보건법을 적용받는 사업장이지만, 새벽 배송은 생활물류서비스산업발전법을 적용받으므로 이번 대상에서는 제외됐다. 노동부는 이번 지침에 대해 \"기존 '교대작업자의 보건관리...",
+   "url": "https://www.todaykorea.co.kr/news/articleView.html?idxno=409403",
+   "orig": "https://www.todaykorea.co.kr/news/articleView.html?idxno=409403",
+   "source": "todaykorea.co.kr",
+   "published": "2026-11-28T12:04+09:00",
+   "cat": "law",
+   "id": "4e5539682daf",
    "related": [],
    "day": "2026-11-28",
    "watch": []
