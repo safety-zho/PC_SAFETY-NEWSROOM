@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T09:52+09:00",
+ "updatedAt": "2026-11-29T10:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,11 +25,38 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
-   "id": "626601280733",
-   "title": "연속 야간근로 3일 이하 권고…자정~오전 4시 특별관리",
-   "url": "https://n.news.naver.com/mnews/article/022/0004178908?sid=102",
-   "source": "세계일보",
+   "id": "f614d88a5070",
+   "title": "오산 건설현장서 숨진 노동자들…원·하청 현장소장에 집유 선고",
+   "url": "https://n.news.naver.com/mnews/article/055/0001406635?sid=102",
+   "source": "SBS",
+   "cat": "sev",
+   "day": "2026-11-29",
+   "count": 1
+  },
+  {
+   "id": "0ed81eaff041",
+   "title": "삼척시, 수산정책보험 지원 어업인 안전망 강화",
+   "url": "https://n.news.naver.com/mnews/article/087/0001234071?sid=102",
+   "source": "강원일보",
    "cat": "law",
+   "day": "2026-11-29",
+   "count": 1
+  },
+  {
+   "id": "1883eb0e8bca",
+   "title": "울주병원, 중소기업 근로자·가족 건강검진 지원 나선다",
+   "url": "https://n.news.naver.com/mnews/article/296/0000107955?sid=102",
+   "source": "코메디닷컴",
+   "cat": "hlt",
+   "day": "2026-11-29",
+   "count": 1
+  },
+  {
+   "id": "74b8e3251ba6",
+   "title": "행안부 장관, 인천 옹진군 선박 충돌사고에 가용 인력·장비 총동원 긴...",
+   "url": "https://www.public25.com/news/articleView.html?idxno=59278",
+   "source": "public25.com",
+   "cat": "acc",
    "day": "2026-11-29",
    "count": 1
   },
@@ -41,27 +68,152 @@
    "cat": "tech",
    "day": "2026-11-29",
    "count": 1
-  },
-  {
-   "id": "92393c060b51",
-   "title": "추락 걱정 없이…교량 밑 망치 소리로 콘크리트 낙하 위험 찾아낸다",
-   "url": "https://n.news.naver.com/mnews/article/016/0002729867?sid=102",
-   "source": "헤럴드경제",
-   "cat": "acc",
-   "day": "2026-11-29",
-   "count": 1
-  },
-  {
-   "id": "b1df942005af",
-   "title": "시한폭탄, 라디오 위장 '항공기 테러'…탑승객 115명 사망 [뉴스속오늘...",
-   "url": "https://n.news.naver.com/mnews/article/008/0005447771?sid=102",
-   "source": "머니투데이",
-   "cat": "sev",
-   "day": "2026-11-29",
-   "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "오산 건설현장서 숨진 노동자들…원·하청 현장소장에 집유 선고",
+   "summary": "아래로 추락했습니다. C 씨는 같은 건물 3층 외벽에 외장재를 설치하던 중에 옥상에서 떨어진 무게 30㎏짜리... 2명의 노동자가 사망하는 결과를 초래했다\"고 설명했습니다. 다만, 재판부는 \"피해자들의 유족이...",
+   "url": "https://n.news.naver.com/mnews/article/055/0001406635?sid=102",
+   "orig": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008868490&plink=ORI&cooper=NAVER",
+   "source": "SBS",
+   "published": "2026-11-29T10:48+09:00",
+   "cat": "sev",
+   "id": "f614d88a5070",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "삼척시, 수산정책보험 지원 어업인 안전망 강화",
+   "summary": "삼척시가 어업인이 조업 중 발생할 수 있는 사고와 재해에 대비하는 등 어업경영 안정화를 도모하기 위해... 어업인 안전보험이 있다. 올해는 어선 재해보상보험료 지원 사업비 9,000만원, 어선원 재해보상보험료 지원...",
+   "url": "https://n.news.naver.com/mnews/article/087/0001234071?sid=102",
+   "orig": "https://www.kwnews.co.kr/article/20261127500122",
+   "source": "강원일보",
+   "published": "2026-11-29T10:48+09:00",
+   "cat": "law",
+   "id": "0ed81eaff041",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "울주병원, 중소기업 근로자·가족 건강검진 지원 나선다",
+   "summary": "보건소 연계해 통합 건강관리 이번 협약은 지자체와 공공의료기관, 산업계가 협력해 질환 예방부터 조기 발견, 사후 치료까지 이어지는 관리 체계를 확립하는 민·관·의료 협업 모델. 울주군은 사업 추진에 필요한 행정...",
+   "url": "https://n.news.naver.com/mnews/article/296/0000107955?sid=102",
+   "orig": "https://kormedi.com/?p=2914880",
+   "source": "코메디닷컴",
+   "published": "2026-11-29T10:46+09:00",
+   "cat": "hlt",
+   "id": "1883eb0e8bca",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "행안부 장관, 인천 옹진군 선박 충돌사고에 가용 인력·장비 총동원 긴...",
+   "summary": "충돌 사고와 관련, 해양수산부, 해양경찰청, 인천광역시 등 관계기관은 가용한 모든 장비, 인력 등 자원을... 항공대를 현장에 급파해 구조작업을 진행 중이다. 인명피해 여부는 아직 파악되지 않았다. 김성곤 선임기자",
+   "url": "https://www.public25.com/news/articleView.html?idxno=59278",
+   "orig": "https://www.public25.com/news/articleView.html?idxno=59278",
+   "source": "public25.com",
+   "published": "2026-11-29T10:40+09:00",
+   "cat": "acc",
+   "id": "74b8e3251ba6",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "한성숙 총리, 인천 옹진군 어선 침몰사고에 \"인명구조 지원\" 긴급지시",
+   "summary": "활동과 협조체계를 구축해 육상으로 이송되는 환자들에 대해 응급 구호 조치를 지원해달라\"고 밝혔다. 한 총리는 \"해상 수색 작업 진행 중 2차 사고의 위험성이 큰 만큼 현장 구조대원들의 안전에도 만전을 기대할라\"고 했다.",
+   "url": "https://n.news.naver.com/mnews/article/008/0005447835?sid=100",
+   "orig": "https://www.mt.co.kr/politics/2026/11/29/2026112910254633699",
+   "source": "머니투데이",
+   "published": "2026-11-29T10:37+09:00",
+   "cat": "acc",
+   "id": "1af8e7f7f1aa",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "대구 엑스코, '위험성평가 우수사업장' 인정 획득...현장 중심 안전관리...",
+   "summary": "대구 엑스코는 29일 한국산업안전보건공단 대구광역본부로부터 '위험성평가 우수사업장' 인정을... 2013년 도입된 이 제도를 통해 우수사업장으로 선정되면 유효기간(3년) 산재보험료 20% 감면, 정부의 안전보건감독 유예...",
+   "url": "https://www.hidomin.com/news/articleView.html?idxno=731426",
+   "orig": "https://www.hidomin.com/news/articleView.html?idxno=731426",
+   "source": "경북도민일보",
+   "published": "2026-11-29T10:26+09:00",
+   "cat": "law",
+   "id": "5a155b757d6c",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "‘근로자 2명 사망’ 오산 지식산업센터 현장소장 등 집유",
+   "summary": "당시 현장 물류센터 7층에서 PC슬라브 설치 작업을 하던 하청업체 근로자 C씨가 10m 아래로 추락해 숨진 것이다. 이어 같은해 10월9일에는 차량크레인(고소작업차)에 올라 외벽 작업을 하던 D씨가 30kg짜리 인양 장비에...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014351221?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261128_0003887298",
+   "source": "뉴시스",
+   "published": "2026-11-29T10:08+09:00",
+   "cat": "sev",
+   "id": "bdf725df0386",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "오산 공사장서 44일새 근로자 2명 사망…현장소장 3명 징역형 집유",
+   "summary": "지난 2021년 8월 26일 오산시의 한 지식산업센터·물류 복합시설 신축공사 현장에서 콘크리트 구조물 설치 작업을 하던 30대 근로자가 10m 아래로 추락해 숨지는 일이 벌어졌다. 또 같은 해 10월 9일에는 외장재 설치...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009315715?sid=102",
+   "orig": "https://www.news1.kr/local/gyeonggi/6368113",
+   "source": "뉴스1",
+   "published": "2026-11-29T10:00+09:00",
+   "cat": "sev",
+   "id": "2e64e2ba56c8",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "오산 건설현장서 한 달여 새 2명 숨져…원·하청 현장소장 집유",
+   "summary": "간격으로 근로자 2명이 숨진 사고와 관련해 안전조치 의무를 소홀히 한 혐의로 기소된 원·하청업체 안전... 아래로 추락했다. C씨는 같은 건물 3층 외벽에 외장재를 설치하던 중 옥상에서 떨어진 무게 30㎏짜리 인양...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016469266?sid=102",
+   "orig": "https://www.yna.co.kr/view/AKR20261127085500061?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-11-29T10:00+09:00",
+   "cat": "sev",
+   "id": "40477def9db4",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "사고 나기 전부터 출동…보험이 달라진다[내일을 지키는 안전망⑤]",
+   "summary": "낮아지고 경영이 안정될 수 있으며, 소비자 입장에서는 보험료 부담이 낮아지는 효과를 기대할 수 있다\"며 \"사회적으로도 재난 복구 등에 들어가는 비용이 줄어 보다 안전하고 안정적인 사회를 만드는 기반이 될 수 있다...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014351205?sid=101",
+   "orig": "https://www.newsis.com/view/NISX20261127_0003886896",
+   "source": "뉴시스",
+   "published": "2026-11-29T10:00+09:00",
+   "cat": "acc",
+   "id": "a79d00f974e5",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "청도군, 도급·용역·위탁사업 담당 공무원 안전보건 교육 실시",
+   "summary": "이날 교육은 고용노동부가 지정한 안전관리 전문기관의 강사가 맡아 진행했다. 주요 내용은 중대재해처벌법과 산업안전보건법의 핵심 사항, 중대재해처벌법 제5조에 따른 도급인 등의 안전보건 확보의무 이행, 형법...",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3765420",
+   "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3765420",
+   "source": "국제뉴스",
+   "published": "2026-11-29T09:52+09:00",
+   "cat": "law",
+   "id": "d8ea942e6e6b",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
   {
    "title": "연속 야간근로 3일 이하 권고…자정~오전 4시 특별관리",
    "summary": "권고안 적용 대상은 근로기준법과 산업안전보건법을 적용받는 사업장이다. 다만 새벽배송은 생활물류서비스산업발전법을 적용받는 만큼 이번 권고안에서는 제외된다. 노동부는 새벽배송을 포함한 야간 배송 노동자의...",
@@ -743,6 +895,19 @@
    "published": "2026-11-28T05:02+09:00",
    "cat": "law",
    "id": "4b468de59ba0",
+   "related": [],
+   "day": "2026-11-28",
+   "watch": []
+  },
+  {
+   "title": "정부 “연속 야간근무 3일 이하로”… ‘초심야’ 별도 관리",
+   "summary": "산업안전보건공단과 보건복지부 가이드라인 등을 근거로 ‘3일 이하’를 기준으로 제시했다. 야간 근로 이후에는 일정 시간 이상 연속 휴식 등 사업장 여건에 맞는 휴식 조치를 하나 이상 마련하도록 했다. 건강상의...",
+   "url": "https://n.news.naver.com/mnews/article/020/0003765866?sid=102",
+   "orig": "https://www.donga.com/news/Society/article/all/20261127/135106268/2",
+   "source": "동아일보",
+   "published": "2026-11-28T01:45+09:00",
+   "cat": "tech",
+   "id": "b404be337c3a",
    "related": [],
    "day": "2026-11-28",
    "watch": []
