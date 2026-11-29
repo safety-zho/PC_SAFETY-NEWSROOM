@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T08:52+09:00",
+ "updatedAt": "2026-11-29T09:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,10 +25,19 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
-   "id": "c8fc99456cd9",
-   "title": "중국농업과학원 연구원 \"한·중 농산물 안전관리 협력해야\"",
-   "url": "https://www.dongponews.net/news/articleView.html?idxno=61962",
-   "source": "dongponews.net",
+   "id": "626601280733",
+   "title": "연속 야간근로 3일 이하 권고…자정~오전 4시 특별관리",
+   "url": "https://n.news.naver.com/mnews/article/022/0004178908?sid=102",
+   "source": "세계일보",
+   "cat": "law",
+   "day": "2026-11-29",
+   "count": 1
+  },
+  {
+   "id": "2f67026566f6",
+   "title": "[사계절 스키장] ① 체험·안전교육으로 유소년 스키 저변 넓힌다",
+   "url": "https://www.yna.co.kr/view/AKR20261127113300062?input=1195m",
+   "source": "연합뉴스",
    "cat": "tech",
    "day": "2026-11-29",
    "count": 1
@@ -53,6 +62,32 @@
   }
  ],
  "articles": [
+  {
+   "title": "연속 야간근로 3일 이하 권고…자정~오전 4시 특별관리",
+   "summary": "권고안 적용 대상은 근로기준법과 산업안전보건법을 적용받는 사업장이다. 다만 새벽배송은 생활물류서비스산업발전법을 적용받는 만큼 이번 권고안에서는 제외된다. 노동부는 새벽배송을 포함한 야간 배송 노동자의...",
+   "url": "https://n.news.naver.com/mnews/article/022/0004178908?sid=102",
+   "orig": "https://www.segye.com/newsView/20261129503180?OutUrl=naver",
+   "source": "세계일보",
+   "published": "2026-11-29T09:25+09:00",
+   "cat": "law",
+   "id": "626601280733",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "[사계절 스키장] ① 체험·안전교육으로 유소년 스키 저변 넓힌다",
+   "summary": "한국스키장경영협회, 학교·지역사회 연계 프로그램 강화 맞춤형 강습·초청 캠프 운영…안전교육부터 꿈나무 육성까지 ※ 편집자 주 = 기후변화와 인구구조 변화, 새로운 여가 문화의 확산으로 국내 스키 산업이 전환기를...",
+   "url": "https://www.yna.co.kr/view/AKR20261127113300062?input=1195m",
+   "orig": "https://www.yna.co.kr/view/AKR20261127113300062?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-11-29T09:10+09:00",
+   "cat": "tech",
+   "id": "2f67026566f6",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
   {
    "title": "중국농업과학원 연구원 \"한·중 농산물 안전관리 협력해야\"",
    "summary": "한·중 농산물 교역의 안전성을 높이기 위해 양국의 품질안전 검사기준을 조화시키고 위해정보 공유와... 구체적인 협력 방안으로는 위해정보 공유와 조기경보체계 강화, 첨단 검사기술 및 스마트 이력추적 기술 공동...",
