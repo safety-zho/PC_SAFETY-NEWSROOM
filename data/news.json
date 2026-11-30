@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T14:52+09:00",
+ "updatedAt": "2026-11-30T15:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "thetracker.co.kr",
    "cat": "tech",
    "day": "2026-11-30",
-   "count": 15
+   "count": 18
   },
   {
    "id": "791b7085a67e",
@@ -40,7 +40,7 @@
    "source": "아시아경제",
    "cat": "tech",
    "day": "2026-11-30",
-   "count": 11
+   "count": 14
   },
   {
    "id": "c17dd752ae26",
@@ -61,16 +61,251 @@
    "count": 5
   },
   {
-   "id": "8848e7864330",
-   "title": "해수부, 항만 하역장 겨울철 안전사고 예방 강화…352곳 점검",
-   "url": "https://n.news.naver.com/mnews/article/421/0009317235?sid=101",
-   "source": "뉴스1",
+   "id": "6ef9b21ae8aa",
+   "title": "SH·기계설비건설協 서울시회, 시공 품질·안전관리 협력",
+   "url": "https://www.bizwork.co.kr/news/articleView.html?idxno=421311",
+   "source": "bizwork.co.kr",
    "cat": "tech",
    "day": "2026-11-30",
    "count": 4
   }
  ],
  "articles": [
+  {
+   "title": "셀렉트스타, 한국 특화 성능·안전 벤치마크 'AI 리더보드' 공개",
+   "summary": "안전성 평가 벤치마크 K-SAFER는 19개 유형별 위험한 한국어 요청에 모델이 실제로 어떻게 답했는지 확인할 수 있다. FinRED는 셀렉트스타가 금융보안원과 공동 연구한 금융 분야 특화 프레임워크다. 금융 규제·감독...",
+   "url": "https://n.news.naver.com/mnews/article/030/0003491476?sid=105",
+   "orig": "https://www.etnews.com/20261130000424",
+   "source": "전자신문",
+   "published": "2026-11-30T15:49+09:00",
+   "cat": "law",
+   "id": "dd3cec7565c1",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "TS, AI 기반 교통안전 혁신…사후 대응서 위험 예측·예방으로",
+   "summary": "정 이사장은 '국민 안전에 중심을 둔 책임 있는 혁신'을 경영철학으로 내세우며 기술·제도 변화가 국민 안전과 삶의 질 향상으로 이어져야 한다고 강조했다. TS는 페달오조작 사고 예방 이중안전망 구축과 대중교통비...",
+   "url": "https://www.bizwork.co.kr/news/articleView.html?idxno=421322",
+   "orig": "https://www.bizwork.co.kr/news/articleView.html?idxno=421322",
+   "source": "bizwork.co.kr",
+   "published": "2026-11-30T15:46+09:00",
+   "cat": "tech",
+   "id": "35e9d0318fb0",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "건설기업 노조 \"DL그룹 회장이 직접 사과하고 대책 마련하라\"",
+   "summary": "이날 이 회장은 올해 플랜트 부문의 사망사고와 일부 프로젝트 적자를 질책한 것으로 전해졌다. 이 과정에서... 노조는 이날 이 회장의 전 직원 대상 직접 사과, 고용노동부의 DL이앤씨 특별근로감독, 반복되는 중대재해에...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014353988?sid=101",
+   "orig": "https://www.newsis.com/view/NISX20261130_0003889087",
+   "source": "뉴시스",
+   "published": "2026-11-30T15:33+09:00",
+   "cat": "law",
+   "id": "d3430661859c",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "경기 안산 공사현장서 매몰된 근로자 숨져‥\"흙막이벽 설치 안돼\"",
+   "summary": "팔 때 안전에 문제가 없는 경우가 아니면 흙막이벽을 설치하도록 규정하고 있습니다. 사망자가 발생하면서 사건을 넘겨받게 된 경기남부경찰청 중대재해수사팀은 공사 관계자들이 법을 위반했는지 등을 수사할 계획입니다.",
+   "url": "https://n.news.naver.com/mnews/article/214/0001538952?sid=102",
+   "orig": "https://imnews.imbc.com/news/2026/society/article/6869710_36918.html",
+   "source": "MBC",
+   "published": "2026-11-30T15:18+09:00",
+   "cat": "sev",
+   "id": "37ff2c6d9e5f",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "신안군, 농기계 안전교육 110명 참여…지게차·굴착기 등 4종 실습",
+   "summary": "전남 신안군이 농업기계 조작 미숙으로 인한 안전사고를 줄이기 위해 농업인 110명을 대상으로 현장... 농업인들은 기계의 작동 원리를 이해한 뒤 직접 운전과 조작을 경험하며 작업 중 주의사항, 기초 정비 방법 등을...",
+   "url": "https://www.thepowernews.co.kr/view.php?ud=202611301452432208caa2b7671d_7",
+   "orig": "https://www.thepowernews.co.kr/view.php?ud=202611301452432208caa2b7671d_7",
+   "source": "thepowernews.co.kr",
+   "published": "2026-11-30T15:18+09:00",
+   "cat": "tech",
+   "id": "5e9d245658b1",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "DL이앤씨, 연말 총체적 난국…근로자 사망에 회장 갑질 논란·부실시공...",
+   "summary": "DL이앤씨는 지난 23일 중대재해 발생 공시를 통해 국립새만금수목원 조성사업 현장에서 근로자 1명이 사망했다고 밝혔다. 지난 20일 기계설비 설치를 위한 천공 작업 과정에서 근로자가 개구부로 추락하면서 발생한...",
+   "url": "http://www.dailypop.kr/news/articleView.html?idxno=105190",
+   "orig": "http://www.dailypop.kr/news/articleView.html?idxno=105190",
+   "source": "dailypop.kr",
+   "published": "2026-11-30T15:16+09:00",
+   "cat": "sev",
+   "id": "e76f3f780861",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "기업 AI, 기술 혁신 넘어 사회공헌으로...교육·일자리·안전까지 확대",
+   "summary": "가격표를 스마트폰 카메라로 비추면 △상품명 △가격 △행사 정보 등을 음성으로 안내한다. 로드킬 예방·화재 진압부터 펜싱 전력 분석까지 교통·재난 현장에서는 기업들이 사고 예방과 현장 안전을 위한 기술...",
+   "url": "https://www.banronbodo.com/news/articleView.html?idxno=33462",
+   "orig": "https://www.banronbodo.com/news/articleView.html?idxno=33462",
+   "source": "banronbodo.com",
+   "published": "2026-11-30T15:16+09:00",
+   "cat": "tech",
+   "id": "dec6f401f83c",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "서울시설공단, AI 교량 안전점검 장비 개발",
+   "summary": "이 과정에서 차로 통제에 따른 교통 혼잡과 작업자의 추락 위험, 숙련도에 따른 판정 편차 등이 문제로 지적됐다. 공단이 개발한 장비는 고소점검차 없이 지상에서 교량 바닥판 하부를 두드린 뒤 발생한 소리를 AI...",
+   "url": "http://www.engdaily.com/news/articleView.html?idxno=24015",
+   "orig": "http://www.engdaily.com/news/articleView.html?idxno=24015",
+   "source": "engdaily.com",
+   "published": "2026-11-30T15:08+09:00",
+   "cat": "tech",
+   "id": "5ea71031ab31",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "이해욱 DL그룹 회장 ‘심야 직원 소집’ 결국 노동부 조사…특별근로감...",
+   "summary": "◇ 금요일 밤 10시 출근 지시…노동당국, 사실관계 파악 착수 30일 고용노동부에 따르면... 특히 산업재해 예방과 경영실적 개선이라는 명분이 직원에 대한 과도한 통제나 일방적인 권한 행사를 정당화할 수 있는지는...",
+   "url": "https://www.geconomy.co.kr/news/article.html?no=326287",
+   "orig": "https://www.geconomy.co.kr/news/article.html?no=326287",
+   "source": "geconomy.co.kr",
+   "published": "2026-11-30T15:06+09:00",
+   "cat": "law",
+   "id": "adfcceab773f",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "4·16 생명안전공원 조성 현장 매몰 사고 노동자 결국 사망… \"사고 책임...",
+   "summary": "없었는지, 사고 책임의 규명과 후속 대응까지 엄중히 살펴보겠다\"고 밝혔다. 30일 당국 등에 따르면 지난 25일 경기 안산시 단원구 초지동 화랑유원지 일대 4·16 생명안전공원 조성 공사 현장서 우수관 매설 작업 중...",
+   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=251864",
+   "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=251864",
+   "source": "안전신문",
+   "published": "2026-11-30T15:04+09:00",
+   "cat": "sev",
+   "id": "df0a168ae941",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "근골격 질환 부산 장기요양요원 산재 처리는 4.8%뿐…“지원센터 설치 ...",
+   "summary": "설문조사에서 응답자 69.2%는 업무 중 근골격계 질환을 경험했다. 하지만 산재보험으로 처리한 비율은 4.8%에 그쳤다. 63.3%는 전액 개인 비용으로 치료받았으며, 30.2%는 병원에 가지 않고 참았다고 응답했다. 또 수급자나...",
+   "url": "https://n.news.naver.com/mnews/article/081/0003704512?sid=102",
+   "orig": "https://www.seoul.co.kr/news/society/2026/11/30/20261130500207?wlog_tag3=naver",
+   "source": "서울신문",
+   "published": "2026-11-30T14:59+09:00",
+   "cat": "hlt",
+   "id": "9c35aa1fab60",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "충남도농기원, 치유농업·농작업 안전 전국 1위…농촌지도사업 성과 두...",
+   "summary": "농업인 안전관리 역량을 인정받았다. 충남도농업기술원(원장 한상미)은 올해 농업 관련 15개 분야 경진에서... 가족경영협약 우수사례 부문에서 각각 최우수상을 받았다. 공주식품은 농촌융복합 상품화 모델 부문에서...",
+   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=332736",
+   "orig": "https://www.aflnews.co.kr/news/articleView.html?idxno=332736",
+   "source": "aflnews.co.kr",
+   "published": "2026-11-30T14:58+09:00",
+   "cat": "tech",
+   "id": "adc7ad4c7d7f",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "4·16 생명안전공원 공사 중 매몰 50대 끝내 사망…경찰 조사",
+   "summary": "경기 안산시 단원구 한 공사장에서 토사에 매몰됐던 50대 작업자가 결국 사망했다. 30일 경찰 등에 따르면... 경찰은 공사장 내 위법 사항 등 자세한 사고 경위를 조사 중이다. 4·16 생명안전공원은 세월호 참사...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014353746?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261130_0003889028",
+   "source": "뉴시스",
+   "published": "2026-11-30T14:57+09:00",
+   "cat": "sev",
+   "id": "f7142237356f",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "신안군, '농업기계 안전 및 현장실무 교육' 마무리…농업인 110명 수료",
+   "summary": "신안군이 영농 현장의 농기계 안전사고를 예방하고 농업인의 장비 조작 역량을 높이기 위해 마련한 현장... 조작법, 작업 중 주의사항, 기초 정비 요령 등을 실습했다. 특히 트랙터 과정에서는 자율주행 기술을 시연해...",
+   "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96031",
+   "orig": "https://www.thefairnews.co.kr/news/articleView.html?idxno=96031",
+   "source": "더페어",
+   "published": "2026-11-30T14:54+09:00",
+   "cat": "tech",
+   "id": "823bf2380afc",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "박인서 IPA 사장, 인천신항 1-2단계 현장 점검",
+   "summary": "건설장비 작업 시 작업자와 장비 간 충돌 사고 예방을 위한 작업반경 관리, 신호수 배치 등 안전조치 이행 상황을 확인했다. 아울러 현장 관계자에게 안전사고 위험이 있을 경우 즉시 작업을 멈추고, 충분한 안전조치...",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3767500",
+   "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3767500",
+   "source": "국제뉴스",
+   "published": "2026-11-30T14:54+09:00",
+   "cat": "tech",
+   "id": "4134f7e4a78c",
+   "related": [
+    {
+     "source": "부산일보",
+     "url": "https://n.news.naver.com/mnews/article/082/0001409643?sid=101",
+     "orig": "https://www.busan.com/view/busan/view.php?code=2026113015133370764",
+     "title": "박인서 IPA 사장, 인천신항 1-2단계 ‘컨’부두 상부기능시설공사 현장..."
+    }
+   ],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "동대문구, 건축공사 관계자 안전·품질교육 실시…공사장 사고 예방 강...",
+   "summary": "첫 번째 강의에서는 한국산업안전보건공단이 위험성평가의 개념과 실시 절차, 건설기계 및 장비 사용 과정에서 준수해야 할 안전관리 사항 등을 설명했다. 이어 조성열 건설안전기술사가 실제 건설 현장에서 발생한 사고...",
+   "url": "https://www.job-post.co.kr/news/articleView.html?idxno=241900",
+   "orig": "https://www.job-post.co.kr/news/articleView.html?idxno=241900",
+   "source": "job-post.co.kr",
+   "published": "2026-11-30T14:54+09:00",
+   "cat": "tech",
+   "id": "f36371d9002c",
+   "related": [
+    {
+     "source": "국제뉴스",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3767546",
+     "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3767546",
+     "title": "동대문구, 건축공사장 사고·부실시공 예방 위한 안전·품질교육"
+    }
+   ],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "역사의 어둠을 걸었던 소녀",
+   "summary": "■ 21이 찜한 새 책 일은 당신에게 위험하다 김현주 지음, 마름모 펴냄, 1만9800원 산업안전보건의 기준은 오랫동안 남성 노동자의 몸을 기준으로 만들어졌다. 반면 여성이 하는 일은 위험하지 않다는 편견 속에 임신과...",
+   "url": "https://n.news.naver.com/mnews/article/036/0000054524?sid=103",
+   "orig": "https://h21.hani.co.kr/arti/culture/culture_general/60218.html",
+   "source": "한겨레",
+   "published": "2026-11-30T14:52+09:00",
+   "cat": "hlt",
+   "id": "a73b206de0d8",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
   {
    "title": "[건설 한눈에] 한화·중흥 친환경·안전관리 강화...현대건설, 힐스테이...",
    "summary": "김윤해 한화 건설부문 안전환경경영실장은 “앞으로도 우수한 환경 기술을 다양한 건설현장에 확대 적용해... 앞서 잔지바르 마이스 단지와 도도마 스마트시티 조성사업 등을 현지 정부와 직접 협상해 수주한 바 있다....",
@@ -93,7 +328,14 @@
    "published": "2026-11-30T14:42+09:00",
    "cat": "law",
    "id": "ab28eb907882",
-   "related": [],
+   "related": [
+    {
+     "source": "아이뉴스24",
+     "url": "https://n.news.naver.com/mnews/article/031/0001079620?sid=101",
+     "orig": "http://www.inews24.com/view/2031925",
+     "title": "이해욱 DL 회장 '갑질 논란' 일파만파…노동부 경위 파악 착수"
+    }
+   ],
    "day": "2026-11-30",
    "watch": []
   },
@@ -119,7 +361,14 @@
    "published": "2026-11-30T14:38+09:00",
    "cat": "law",
    "id": "66e445b6ecaf",
-   "related": [],
+   "related": [
+    {
+     "source": "직썰",
+     "url": "https://www.ziksir.com/news/articleView.html?idxno=155190",
+     "orig": "https://www.ziksir.com/news/articleView.html?idxno=155190",
+     "title": "대한안전보건교육원, 관리감독자 화상교육 분할수강 도입"
+    }
+   ],
    "day": "2026-11-30",
    "watch": []
   },
@@ -249,7 +498,14 @@
    "published": "2026-11-30T14:21+09:00",
    "cat": "law",
    "id": "dd913309f0f3",
-   "related": [],
+   "related": [
+    {
+     "source": "뉴데일리",
+     "url": "https://biz.newdaily.co.kr/site/data/html/2026/11/30/2026113050300.html",
+     "orig": "https://biz.newdaily.co.kr/site/data/html/2026/11/30/2026113050300.html",
+     "title": "DL 이해욱, '직원 400명 심야 소집' 논란 확산 … 건설 노조 \"직접 사과..."
+    }
+   ],
    "day": "2026-11-30",
    "watch": []
   },
@@ -268,6 +524,12 @@
      "url": "https://n.news.naver.com/mnews/article/421/0009318006?sid=102",
      "orig": "https://www.news1.kr/local/gyeonggi/6370622",
      "title": "안산 4·16 생명안전공원 공사 현장서 토사 매몰 50대 나흘 만에 사망"
+    },
+    {
+     "source": "OBS",
+     "url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545416",
+     "orig": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545416",
+     "title": "안산 4·16 생명안전공원 매몰 노동자 나흘 만에 숨져"
     }
    ],
    "day": "2026-11-30",
@@ -327,6 +589,18 @@
      "url": "http://www.e2news.com/news/articleView.html?idxno=336627",
      "orig": "http://www.e2news.com/news/articleView.html?idxno=336627",
      "title": "SH-기계설비건설협회 서울시회, 시공품질·안전관리 강화 맞손"
+    },
+    {
+     "source": "헤럴드경제",
+     "url": "https://n.news.naver.com/mnews/article/016/0002730493?sid=101",
+     "orig": "https://biz.heraldcorp.com/article/10954149?ref=naver",
+     "title": "SH, 대한기계설비건설협회 서울시회 업무협약 체결…품질·안전관리 강..."
+    },
+    {
+     "source": "kmecnews.co.kr",
+     "url": "https://www.kmecnews.co.kr/news/articleView.html?idxno=53043",
+     "orig": "https://www.kmecnews.co.kr/news/articleView.html?idxno=53043",
+     "title": "기계설비건설협회·SH 서울시회, 시공 품질·안전 강화 맞손"
     }
    ],
    "day": "2026-11-30",
@@ -757,6 +1031,12 @@
      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089368",
      "orig": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089368",
      "title": "성남 황새울국민체육센터, 체육시설 안전경영 재인증 획득"
+    },
+    {
+     "source": "브릿지경제",
+     "url": "https://www.viva100.com/article/20261130501045",
+     "orig": "https://www.viva100.com/article/20261130501045",
+     "title": "성남 황새울국민체육센터, 체육시설 안전경영 인증 재획득"
     }
    ],
    "day": "2026-11-30",
@@ -972,6 +1252,12 @@
      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509522",
      "orig": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509522",
      "title": "중흥그룹, 전국 현장 안전관리자 체험교육 실시"
+    },
+    {
+     "source": "100ssd.co.kr",
+     "url": "https://www.100ssd.co.kr/news/articleView.html?idxno=214928",
+     "orig": "https://www.100ssd.co.kr/news/articleView.html?idxno=214928",
+     "title": "중흥그룹, 공사현장 안전관리자 '안전체험교육'실시 …공사현장서 '안전..."
     }
    ],
    "day": "2026-11-30",
@@ -1394,6 +1680,24 @@
      "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55328",
      "orig": "https://www.koreareport.co.kr/news/articleView.html?idxno=55328",
      "title": "중흥건설·중흥토건, 현장 안전관리자 체험교육"
+    },
+    {
+     "source": "한스경제",
+     "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888574",
+     "orig": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888574",
+     "title": "중흥건설·중흥토건, 현장 안전관리자 체험교육 실시"
+    },
+    {
+     "source": "1conomynews.co.kr",
+     "url": "https://www.1conomynews.co.kr/news/articleView.html?idxno=51707",
+     "orig": "https://www.1conomynews.co.kr/news/articleView.html?idxno=51707",
+     "title": "중흥건설·중흥토건, 안전관리자 사고 대응 체험교육"
+    },
+    {
+     "source": "컨슈머타임스",
+     "url": "https://www.cstimes.com/news/articleView.html?idxno=729963",
+     "orig": "https://www.cstimes.com/news/articleView.html?idxno=729963",
+     "title": "중흥건설·중흥토건, 산업재해 예방 체험교육 실시"
     }
    ],
    "day": "2026-11-30",
@@ -1479,7 +1783,14 @@
    "published": "2026-11-30T09:53+09:00",
    "cat": "tech",
    "id": "414db5cd6d00",
-   "related": [],
+   "related": [
+    {
+     "source": "whitepaper.co.kr",
+     "url": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269316",
+     "orig": "http://www.whitepaper.co.kr/news/articleView.html?idxno=269316",
+     "title": "현대차그룹 로봇 플랫폼 '모베드' 실천 배치···방사성폐기물 안전관..."
+    }
+   ],
    "day": "2026-11-30",
    "watch": []
   },
@@ -1655,6 +1966,24 @@
      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=631872",
      "orig": "https://www.cbci.co.kr/news/articleView.html?idxno=631872",
      "title": "현대차·기아 모베드 양산 1호 인도…방사성폐기물 시설 안전 점검"
+    },
+    {
+     "source": "cnbizm.com",
+     "url": "https://www.cnbizm.com/news/articleView.html?idxno=323120",
+     "orig": "https://www.cnbizm.com/news/articleView.html?idxno=323120",
+     "title": "현대차·기아 '모베드' 양산 1호, 방사성폐기물 시설 안전 점검 투입"
+    },
+    {
+     "source": "megaeconomy.co.kr",
+     "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065593996722803",
+     "orig": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065593996722803",
+     "title": "현대차·기아, 산업용 로봇 '모베드' 양산 1호 출고…방사성폐기물 안전..."
+    },
+    {
+     "source": "매일경제",
+     "url": "https://n.news.naver.com/mnews/article/057/0001980486?sid=101",
+     "orig": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00003&news_seq_no=5233693",
+     "title": "현대차·기아, '모베드 1호' 고객 인도…방사성폐기물 시설 안전점검 나..."
     }
    ],
    "day": "2026-11-30",
@@ -1995,7 +2324,14 @@
    "published": "2026-11-30T07:10+09:00",
    "cat": "tech",
    "id": "24c50e17ee7c",
-   "related": [],
+   "related": [
+    {
+     "source": "안전신문",
+     "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=251865",
+     "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=251865",
+     "title": "근로복지공단, 업무상 질병 처리기간 단축으로 조직혁신대상"
+    }
+   ],
    "day": "2026-11-30",
    "watch": []
   },
@@ -2235,6 +2571,12 @@
      "url": "https://www.tjb.co.kr/news05/bodo/view/id/106667",
      "orig": "https://www.tjb.co.kr/news05/bodo/view/id/106667",
      "title": "내년 상반기 세종 이전기관 입지 윤곽..원안위만 반곡동으로"
+    },
+    {
+     "source": "chungnamilbo.co.kr",
+     "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=923843",
+     "orig": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=923843",
+     "title": "내년 상반기 세종 이전기관 5곳 입지 윤곽…원안위는 반곡동행"
     }
    ],
    "day": "2026-11-30",
@@ -2662,6 +3004,12 @@
      "url": "https://newscham.net/130234/",
      "orig": "https://newscham.net/130234/",
      "title": "HD현대삼호 하청노동자 사망 26일 만에 장례…원·하청 사과, 재발방지..."
+    },
+    {
+     "source": "천지일보",
+     "url": "https://www.newscj.com/news/articleView.html?idxno=3453401",
+     "orig": "https://www.newscj.com/news/articleView.html?idxno=3453401",
+     "title": "HD현대삼호 청년 하청노동자 26일 만에 장례… 진상규명은 아직"
     }
    ],
    "day": "2026-11-29",
@@ -3526,6 +3874,19 @@
    "published": "2026-11-29T12:00+09:00",
    "cat": "hlt",
    "id": "44ae04fe32f6",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "자정~새벽 4시 더 쉬고, 야간근무는 3일 이하로…정부 가이드 마련",
+   "summary": "특히 산업안전보건법상 특수건강진단 대상인 주기적·반복적 야간작업자는 야간노동시간과 연속근무 횟수를 적정하게 관리하고, 야간노동 중 휴게와 종료 이후 휴식을 보장받도록 했다. 해당 대상은 6개월간 0~5시를...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009315897?sid=101",
+   "orig": "https://www.news1.kr/economy/employment-labor/6369047",
+   "source": "뉴스1",
+   "published": "2026-11-29T12:00+09:00",
+   "cat": "hlt",
+   "id": "4fc3b1edd59d",
    "related": [],
    "day": "2026-11-29",
    "watch": []
