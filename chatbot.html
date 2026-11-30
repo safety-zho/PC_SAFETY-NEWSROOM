@@ -11,7 +11,7 @@
 <style>
 /* 안전보건표지 색: 안내(녹색)=답변, 지시(파랑)=법령 근거, 경고(노랑·검정)=재해사례.
    대화 칼럼 하나 + 아래 고정 입력부(재해유형 아이콘 한 줄 + 질문창). */
-:root{color-scheme:light dark;--mark-w:url("data:image/png;base64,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");
+:root{color-scheme:light dark;--col:880px;--gut:16px;--mark-w:url("data:image/png;base64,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");
 --bg:light-dark(#ffffff,#111413);--panel:light-dark(#f4f5f2,#1a1e1c);--ink:light-dark(#141614,#eceeea);--mute:light-dark(#5b615c,#a4aba5);--line:light-dark(#dfe2dc,#2c322e);
 --green:light-dark(#00704a,#3fbf8a);--greenH:light-dark(#00704a,#17603f);--blueH:light-dark(#0055a5,#1f4f86);--redH:light-dark(#c8102e,#8f1d2c);--greenbg:light-dark(#e6f3ec,#16291f);--blue:light-dark(#0055a5,#6aa9ec);--bluebg:light-dark(#e8f0fa,#152234);
 --yellow:#f5c400;--black:#141414;--red:light-dark(#c8102e,#ff6b7d);--hl:light-dark(#fff1a8,#4a3f00)}
@@ -23,7 +23,7 @@ button,input{font:inherit;color:inherit}
 /* 머리 영역: 안전보건 뉴스룸·재해현황과 같은 검은 띠 + 흰 로고 + 이동 메뉴 */
 .mast{background:#0b0b0b;color:#fff;padding-top:env(safe-area-inset-top,0px);position:relative;overflow:hidden;font-family:"IBM Plex Sans KR",sans-serif}
 .mast::after{content:"";position:absolute;right:-60px;top:-70px;width:340px;height:390px;background:var(--mark-w) center/contain no-repeat;opacity:.06;pointer-events:none}
-.mast-in{position:relative;z-index:1;max-width:1240px;margin:0 auto;padding:12px 16px 16px;display:flex;flex-direction:column;gap:10px}
+.mast-in{position:relative;z-index:1;max-width:calc(var(--col) + 2*var(--gut));margin:0 auto;padding:12px var(--gut) 16px;display:flex;flex-direction:column;gap:10px}
 .mast-top{display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap;padding-bottom:10px;border-bottom:1px solid #2c2c2a}
 .mast .logo{height:24px;width:auto;display:block}
 .mast .team{font-size:12px;letter-spacing:.14em;color:#a3a29c;font-weight:600;margin-right:auto;padding-left:14px;border-left:1px solid #3a3a38}
@@ -41,7 +41,7 @@ button,input{font:inherit;color:inherit}
 @media (prefers-color-scheme:dark){.mast{background:#000}.mast .team,.mast .eyebrow-en{color:#8d8c86}}
 @media (max-width:560px){.mast .nav{width:100%;order:3;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.mast .nav::-webkit-scrollbar{display:none}.mast .nav a{font-size:12px;padding:5px 10px}}
 .tb{border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:6px 12px;cursor:pointer;min-height:40px;font-size:14px;text-decoration:none;display:inline-flex;align-items:center;color:var(--ink);white-space:nowrap}
-main{max-width:920px;margin:auto;padding:14px max(4vw,14px) 210px}
+main{max-width:calc(var(--col) + 2*var(--gut));margin:auto;padding:14px var(--gut) 210px}
 #log{display:flex;flex-direction:column;gap:18px}
 .qa{display:flex;flex-direction:column;gap:12px;scroll-margin-top:12px}
 .me{align-self:flex-end;background:var(--black);color:#fff;border-radius:14px 14px 2px 14px;padding:9px 14px;max-width:80%}
@@ -85,7 +85,7 @@ details.more li{break-inside:avoid;margin:2px 0}
 .lk button:hover{background:var(--bluebg)}
 .lk .n{font-weight:700;color:var(--blue);white-space:nowrap}.lk .p{font-size:12px;color:var(--mute);display:block}
 .note{font-size:13px;color:var(--mute);margin:8px 0 0}
-.strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:12px 14px 14px}
+.strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:14px;padding:12px 14px 14px}
 .thumb{flex:none;scroll-snap-align:start;width:150px;border:1px solid var(--line);border-radius:8px;background:var(--panel);cursor:pointer;padding:0;text-align:left;overflow:hidden}
 .case .thumb{width:168px}
 .thumb span{display:block;font-size:12px;padding:6px 8px;line-height:1.4}
@@ -109,13 +109,12 @@ details.more li{break-inside:avoid;margin:2px 0}
 .src{font-size:12px;color:var(--mute);padding:0 14px 12px}
 /* 아래 고정 입력부 */
 .dock{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--bg);border-top:1px solid var(--line);padding:6px 0 calc(10px + env(safe-area-inset-bottom))}
-.dock .w{max-width:920px;margin:auto;padding:0 max(4vw,14px)}
+.dock .w{max-width:calc(var(--col) + 2*var(--gut));margin:auto;padding:0 var(--gut)}
 .hz{display:flex;gap:1px;overflow-x:auto;padding:2px 0 8px;scrollbar-width:thin}
-.hz button{flex:none;width:57px;display:flex;flex-direction:column;align-items:center;gap:2px;border:1px solid transparent;background:none;border-radius:8px;padding:4px 1px;cursor:pointer;font-size:11.5px;line-height:1.2;word-break:keep-all;text-align:center;color:var(--ink)}
+.hz button{flex:1 0 57px;width:57px;display:flex;flex-direction:column;align-items:center;gap:2px;border:1px solid transparent;background:none;border-radius:8px;padding:4px 1px;cursor:pointer;font-size:11.5px;line-height:1.2;word-break:keep-all;text-align:center;color:var(--ink)}
 .hz button:hover,.hz button:focus-visible{border-color:var(--line);background:var(--panel)}
 .hz .ic{width:36px;height:34px;display:flex;align-items:center;justify-content:center}
 .hz .ic img,.hz .ic svg{width:36px;height:34px;object-fit:contain}
-@media(min-width:900px){.dock .w{max-width:960px}}
 form.ask{display:flex;gap:8px}
 form.ask input{flex:1;border:2px solid var(--ink);border-radius:10px;padding:10px 14px;font-size:16px;background:var(--bg);min-height:48px}
 form.ask button{border:0;background:var(--greenH);color:#fff;border-radius:10px;padding:0 20px;font-weight:700;cursor:pointer;min-height:48px}
@@ -157,10 +156,6 @@ input:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid
 .vimg{flex:1;overflow:auto;padding:0 10px 16px}
 .vstack{margin:0 auto;display:flex;flex-direction:column;width:calc(min(100vw - 20px,980px) * var(--z,1))}
 .vcap{color:#d8dcd8;font-size:12.5px;padding:0 14px 10px;text-align:center}
-.panel{position:fixed;inset:0;background:rgba(0,0,0,.45);display:none;z-index:30;align-items:flex-start;justify-content:center;padding:6vh 16px;overflow:auto}
-.panel.on{display:flex}
-.panel .card{background:var(--bg);border-radius:12px;max-width:640px;width:100%;padding:20px 22px;font-size:15px}
-.panel h2{margin:0 0 8px;font-size:20px}.panel table{width:100%;border-collapse:collapse;font-size:14px}.panel td{border-top:1px solid var(--line);padding:6px 4px;vertical-align:top}
 .loading{color:var(--mute);font-size:14px}
 @media(max-width:600px){.me{max-width:92%}.thumb{width:128px}.case .thumb{width:140px}main{padding-bottom:200px}.hero .clip{max-height:420px}}
 @media (prefers-reduced-motion:no-preference){.bot{animation:in .25s ease-out}@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1}}}
