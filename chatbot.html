@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>안전보건 챗봇 | 안전경영실</title>
+<link rel="icon" href="data:,">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 현장 안전보건 상담 창구 — 짧고 단정, 근거는 항상 원문 그대로.
+   IDEA: 안전보건표지판 — 안내(녹색)=답변, 지시(파랑)=법령, 경고(노랑·검정)=재해사례.
+   PICTURE: 대화창 자체 + 재해유형을 경고표지 모양 버튼으로.
+   COLOUR/TYPE: 흰 바탕, 표지 녹색·파랑·노랑. 제목 Black Han Sans, 본문 IBM Plex Sans KR.
+   LAYOUT: 880px 한 줄 대화 칼럼, 아래 고정 입력창, 이미지 뷰어는 겹쳐 띄움. */
+:root{color-scheme:light dark;
+--bg:light-dark(#ffffff,#111413);--panel:light-dark(#f4f5f2,#1a1e1c);--ink:light-dark(#141614,#eceeea);--mute:light-dark(#5b615c,#a4aba5);--line:light-dark(#dfe2dc,#2c322e);
+--green:light-dark(#00704a,#3fbf8a);--greenH:light-dark(#00704a,#17603f);--blueH:light-dark(#0055a5,#1f4f86);--redH:light-dark(#c8102e,#8f1d2c);--greenbg:light-dark(#e6f3ec,#16291f);--blue:light-dark(#0055a5,#6aa9ec);--bluebg:light-dark(#e8f0fa,#152234);
+--yellow:#f5c400;--black:#141414;--red:light-dark(#c8102e,#ff6b7d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans KR",system-ui,sans-serif;overflow-x:clip}
+button,input{font:inherit;color:inherit}
+.stripe{height:12px;background:repeating-linear-gradient(-45deg,var(--yellow) 0 14px,var(--black) 14px 28px)}
+header{padding:22px max(4vw,16px) 6px;max-width:920px;margin:auto;display:flex;gap:16px;align-items:flex-end;justify-content:space-between;flex-wrap:wrap}
+h1{font:400 clamp(30px,5vw,42px)/1.05 "Black Han Sans",sans-serif;margin:0;letter-spacing:.5px}
+h1 small{display:block;font:500 14px/1.4 "IBM Plex Sans KR",sans-serif;color:var(--mute);margin-top:6px;letter-spacing:0}
+.about-btn{border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:8px 14px;cursor:pointer;min-height:44px}
+main{max-width:920px;margin:auto;padding:0 max(4vw,16px) 150px}
+.notice{font-size:13px;color:var(--mute);border-left:4px solid var(--yellow);padding:6px 10px;margin:10px 0 18px;background:var(--panel)}
+.chips h2{font-size:14px;font-weight:700;margin:16px 0 8px;color:var(--mute)}
+.signs{display:grid;grid-template-columns:repeat(auto-fill,minmax(112px,1fr));gap:8px}
+.sign{display:flex;flex-direction:column;align-items:center;gap:4px;padding:10px 6px;border:1px solid var(--line);border-radius:10px;background:var(--bg);cursor:pointer;min-height:44px;font-size:14px;font-weight:500}
+.sign:hover,.sign:focus-visible{border-color:var(--ink);outline:none}
+.sign svg{width:40px;height:36px}
+.qs{display:flex;flex-wrap:wrap;gap:8px}
+.q{border:1px solid var(--blue);color:var(--blue);background:var(--bluebg);border-radius:20px;padding:8px 14px;cursor:pointer;font-size:14px;min-height:40px}
+.q:hover{filter:brightness(.96)}
+#log{display:flex;flex-direction:column;gap:18px;margin-top:22px}
+.me{align-self:flex-end;background:var(--black);color:#fff;border-radius:14px 14px 2px 14px;padding:10px 14px;max-width:80%}
+:root[data-theme=dark] .me{background:#2b3330}
+@media (prefers-color-scheme:dark){:root:not([data-theme]) .me{background:#2b3330}}
+.bot{display:flex;flex-direction:column;gap:14px}
+.lead{font-weight:500}
+.box{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg)}
+.box>h3{margin:0;font-size:15px;padding:10px 14px;display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.box>.in{padding:12px 14px}
+.ans>h3{background:var(--greenH);color:#fff}
+.law>h3{background:var(--blueH);color:#fff}
+.case>h3{background:var(--yellow);color:var(--black)}
+.comic>h3{background:var(--black);color:#fff;border-bottom:4px solid var(--yellow)}
+.none>h3{background:var(--redH);color:#fff}
+.tag{font-size:12px;font-weight:500;padding:2px 8px;border-radius:10px;background:rgba(255,255,255,.22)}
+.case .tag{background:rgba(0,0,0,.12)}
+.blk{margin:0 0 14px}.blk:last-of-type{margin-bottom:6px}.bh{font-weight:700;color:var(--green);font-size:14.5px;margin:0 0 4px}
+.ln{margin:3px 0;font-size:15px}.ln.l1{padding-left:1.3em}.ln.l2{padding-left:2.6em}.ln.l3{padding-left:3.9em}
+.basis{display:flex;flex-wrap:wrap;gap:6px;margin-top:10px}
+.basis button{border:1px solid var(--blue);background:var(--bluebg);color:var(--blue);border-radius:6px;padding:4px 10px;font-size:13px;cursor:pointer;min-height:32px}
+details.art{border-top:1px solid var(--line)}details.art:first-child{border-top:0}
+details.art summary{cursor:pointer;padding:10px 14px;list-style:none;display:flex;gap:8px;flex-wrap:wrap;align-items:baseline}
+details.art summary::-webkit-details-marker{display:none}
+details.art summary::before{content:"+";font-weight:700;color:var(--blue);width:14px}
+details.art[open] summary::before{content:"−"}
+.an{font-weight:700;color:var(--blue)}.at{font-weight:500}.ap{font-size:12px;color:var(--mute);width:100%;padding-left:22px}
+.atext{padding:0 14px 12px 36px;white-space:pre-wrap;font-size:15px}
+.atext pre{white-space:pre;overflow-x:auto;font-size:12.5px;line-height:1.45;background:var(--panel);padding:10px;border-radius:6px}
+.meta{font-size:12px;color:var(--mute);margin-top:8px}
+.meta a{color:var(--blue)}
+.fut{margin-top:8px;padding:8px 10px;border:1px dashed var(--blue);border-radius:6px;font-size:14px}
+mark{background:light-dark(#fff1a8,#5a4b00);color:inherit;padding:0 1px}
+.strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding:12px 14px 14px}
+.thumb{flex:none;scroll-snap-align:start;width:150px;border:1px solid var(--line);border-radius:8px;background:var(--panel);cursor:pointer;padding:0;text-align:left;overflow:hidden}
+.crop{display:block;overflow:hidden;width:100%;background:#fff}
+.crop{position:relative}.crop img{display:block;width:100%;height:auto;max-width:none;transform-origin:0 0}
+.crop.miss{display:flex;align-items:center;justify-content:center;background:var(--panel)}.crop.miss img{display:none}.crop.miss::after{content:attr(data-miss);font-size:13px;color:var(--mute);padding:10px;text-align:center;font-style:normal}
+.case .thumb{width:170px}
+.thumb span{display:block;font-size:12px;padding:6px 8px;line-height:1.35}
+.thumb b{font-weight:700}
+.filters{display:flex;gap:6px;flex-wrap:wrap;padding:10px 14px 0}
+.filters button{border:1px solid var(--line);background:var(--bg);border-radius:16px;padding:4px 12px;font-size:13px;cursor:pointer;min-height:32px}
+.filters button[aria-pressed=true]{background:var(--black);color:#fff;border-color:var(--black)}
+.more{margin:0 14px 14px;border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:8px 14px;cursor:pointer}
+.src{font-size:12px;color:var(--mute);padding:0 14px 12px}
+form.ask{position:fixed;left:0;right:0;bottom:0;background:var(--bg);border-top:1px solid var(--line);padding:12px max(4vw,16px) calc(12px + env(safe-area-inset-bottom))}
+form.ask .w{max-width:880px;margin:auto;display:flex;gap:8px}
+form.ask input{flex:1;border:2px solid var(--ink);border-radius:10px;padding:10px 14px;font-size:16px;background:var(--bg);min-height:48px}
+form.ask button{border:0;background:var(--greenH);color:#fff;border-radius:10px;padding:0 20px;font-weight:700;cursor:pointer;min-height:48px}
+input:focus-visible,button:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+.viewer{position:fixed;inset:0;background:rgba(10,12,11,.9);display:none;z-index:20;flex-direction:column}
+.viewer.on{display:flex}
+.vbar{display:flex;gap:8px;align-items:center;justify-content:space-between;padding:10px 14px;color:#fff;font-size:14px}
+.vbar button{background:#fff;color:#111;border:0;border-radius:8px;min-width:44px;min-height:44px;font-size:18px;cursor:pointer}
+.vimg{flex:1;overflow:auto;display:flex;justify-content:center;align-items:flex-start;padding:0 10px 16px}
+.vimg .crop{width:min(100%,900px,calc((100vh - 140px) * var(--ar)))}
+.vcap{color:#d8dcd8;font-size:13px;padding:0 14px 12px;text-align:center}
+.panel{position:fixed;inset:0;background:rgba(0,0,0,.45);display:none;z-index:30;align-items:flex-start;justify-content:center;padding:6vh 16px;overflow:auto}
+.panel.on{display:flex}
+.panel .card{background:var(--bg);border-radius:12px;max-width:640px;width:100%;padding:20px 22px;font-size:15px}
+.panel h2{margin:0 0 8px;font-size:20px}.panel table{width:100%;border-collapse:collapse;font-size:14px}.panel td{border-top:1px solid var(--line);padding:6px 4px;vertical-align:top}
+.loading{color:var(--mute);font-size:14px}
+@media(max-width:600px){.me{max-width:92%}.atext{padding-left:14px}.thumb{width:128px}.case .thumb{width:140px}}
+@media (prefers-reduced-motion:no-preference){.bot{animation:in .25s ease-out}@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1}}}
+</style>
+</head>
+<body>
+<div class="stripe" aria-hidden="true"></div>
+<header>
+  <h1>안전보건 챗봇<small>재해사례(만화·중대재해 사이렌)와 산업안전보건 법령을 함께 찾아드려요</small></h1>
+  <span style="display:flex;gap:8px;flex-wrap:wrap"><a class="about-btn" href="./" style="text-decoration:none;display:inline-flex;align-items:center">안전보건 뉴스룸</a><button class="about-btn" id="aboutBtn" type="button">자료 출처·기준일</button></span>
+</header>
+<main>
+  <p class="notice">초록색 답변은 법령 문장을 그대로 옮긴 것입니다. 각 답변 아래에 조문 전체와 국가법령정보센터 원문 링크가 있습니다.</p>
+  <section class="chips" id="chips">
+    <h2>재해유형으로 찾기</h2>
+    <div class="signs" id="signs"></div>
+    <h2>법령 질문 예시</h2>
+    <div class="qs" id="qs"></div>
+  </section>
+  <div id="log" aria-live="polite"><p class="loading" id="loading">자료를 불러오는 중…</p></div>
+</main>
+<form class="ask" id="ask" autocomplete="off">
+  <div class="w"><label for="qin" class="sr" style="position:absolute;left:-9999px">질문</label>
+  <input id="qin" placeholder="예: 끼임 사례, 이동식 사다리 기준, 정기교육 몇 시간?" enterkeyhint="send">
+  <button type="submit">묻기</button></div>
+</form>
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="자료 크게 보기">
+  <div class="vbar"><button type="button" id="vprev" aria-label="이전">‹</button><span id="vtitle"></span><span style="display:flex;gap:8px"><button type="button" id="vnext" aria-label="다음">›</button><button type="button" id="vclose" aria-label="닫기">✕</button></span></div>
+  <div class="vimg"><span class="crop" id="vbox" data-miss="이미지를 불러오지 못했어요. 원본 책자에서 확인해 주세요."><img id="vimg" alt=""></span></div>
+  <div class="vcap" id="vcap"></div>
+</div>
+<div class="panel" id="about" role="dialog" aria-modal="true" aria-label="자료 출처"><div class="card" id="aboutCard"></div></div>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const norm=s=>String(s||'').toLowerCase().replace(/[\s·ㆍ.,()「」“”"'?!~:;\[\]<>\/\-]/g,'');
+let LAW,COMIC,SIREN,KB,ART=[],AMAP={},APPX={},DOCS=[],QRAW='';
+const DEMOTE=/궤도|항만|벌목|잠함|선박|방사선|이상기압|터널|교량|채석|발파|석면|허가대상|금지유해물질|양중기|건설기계|거푸집|흙막이|궤도|입환|해체작업|중량물 취급 시/;
+const LAWURL={act:'산업안전보건법',decree:'산업안전보건법시행령',rule_enf:'산업안전보건법시행규칙',rule_std:'산업안전보건기준에관한규칙'};
+const SHORT={act:'산업안전보건법',decree:'시행령',rule_enf:'시행규칙',rule_std:'안전보건규칙'};
+const JOSA=['에서는','으로는','에서','으로','에게','까지','부터','이랑','하고','이나','에는','은','는','이','가','을','를','에','의','도','만','과','와','로','요'];
+const STOP=new Set(['몇','어떻게','뭐','무엇','무슨','관련','대해','대한','좀','알려줘','알려주세요','보여줘','보여주세요','기준','기준은','법','법적','규정','해야','하나요','있나요','되나요','인가요','얼마','언제','어디','누가','사례','사례들','경우','때','등','설치','해야하나요','하면','하려면','방법','뭔가요','건가요','우리','매장','점포','알고','싶어','싶어요','관련법','조항','해줘','어떤','어느']);
+const HAZ_SVG='<svg viewBox="0 0 40 36" aria-hidden="true"><path d="M20 2 L38 34 H2 Z" fill="#f5c400" stroke="#141414" stroke-width="3" stroke-linejoin="round"/><path d="M20 12 v11" stroke="#141414" stroke-width="3.4" stroke-linecap="round"/><circle cx="20" cy="28" r="2" fill="#141414"/></svg>';
+const QUICK=['근로자 정기교육 몇 시간?','채용 시 교육 시간','안전난간 높이','이동식 사다리 기준','보호구 지급 기준','산업재해 보고 기한','중대재해 발생 시 조치','휴게시설 기준','가맹본부 의무','반죽기 안전기준','고객 폭언 보호조치','기준규칙 제13조'];
+
+function tokens(q){
+  const raw=q.split(/[\s,.?!~·ㆍ()\/]+/).filter(Boolean);const out=[];
+  for(let t of raw){let x=t.toLowerCase();
+    for(const j of JOSA){if(x.length>j.length+1&&x.endsWith(j)){x=x.slice(0,-j.length);break}}
+    x=x.replace(/(해줘|알려줘|보여줘|인가요|하나요|되나요|있나요|해야|합니까|입니까)$/,'');
+    if(!x||STOP.has(x))continue;if(x.length<2&&!/\d/.test(x))continue;out.push(x)}
+  return [...new Set(out)];
+}
+function expand(toks){
+  const w=new Map();toks.forEach(t=>w.set(norm(t),1));
+  for(let i=0;i<toks.length-1;i++)w.set(norm(toks[i]+toks[i+1]),1.2);
+  for(const g of KB.syn){const ng=g.map(norm);if(ng.some(s=>[...w.keys()].some(k=>k.includes(s)||(k.length>=2&&s.includes(k)))))ng.forEach(s=>{if(!w.has(s))w.set(s,.6)})}
+  return w;
+}
+function hazards(q){const nq=norm(q);return KB.types.filter(t=>t.trig.some(w=>nq.includes(norm(w))))}
+function count(h,n){let c=0,i=0;while((i=h.indexOf(n,i))!==-1){c++;i+=n.length;if(c>3)break}return c}
+const DF=new Map();
+function df(t){if(!DF.has(t))DF.set(t,DOCS.filter(d=>d.nx.includes(t)||d.nt.includes(t)).length);return DF.get(t)}
+function searchLaw(w,haz){
+  const N=DOCS.length,boost=new Set(haz.flatMap(h=>h.arts));const res=[];
+  for(const d of DOCS){let s=0;
+    for(const [t,wt] of w){if(t.length<2)continue;const inT=d.nt.includes(t),c=count(d.nx,t);if(!inT&&!c)continue;
+      s+=wt*Math.log(1+N/(1+df(t)))*((inT?5:0)+Math.min(3,c))}
+    if(s>0&&boost.has(d.id))s+=4;
+    if(s>0&&DEMOTE.test(d.path||'')&&!DEMOTE.test(QRAW))s*=.35;
+    if(s>0)res.push([s,d])}
+  res.sort((a,b)=>b[0]-a[0]);if(!res.length)return [];
+  const top=res[0][0];return res.filter(r=>r[0]>=top*.35&&r[0]>2).slice(0,5).map(r=>r[1]);
+}
+function direct(q){
+  const out=[];const L=[['기준규칙','rule_std'],['안전보건규칙','rule_std'],['시행규칙','rule_enf'],['시행령','decree'],['법','act']];
+  const nq=q.replace(/\s+/g,'');
+  const mb=nq.match(/별표(\d+(?:의\d+)?)/);
+  const ma=[...nq.matchAll(/제?(\d+)조(?:의(\d+))?/g)];
+  let law=null;for(const [k,v] of L){if(nq.includes(k)){law=v;break}}
+  if(mb){const laws=law?[law]:['rule_enf','decree','rule_std'];for(const l of laws){const a=APPX[l+'-별표'+mb[1]];if(a){out.push(a);if(law)break}}}
+  for(const m of ma){const no=m[1]+(m[2]?'의'+m[2]:'');const laws=law?[law]:['rule_std','act','decree','rule_enf'];
+    for(const l of laws){const a=AMAP[l+'-'+no];if(a){out.push(a);if(!law)break}}}
+  return out;
+}
+function cardRefs(c){return [...new Set([...c.blocks.map(b=>b.ref),...(c.also||[])])]}
+function lvl(l,base){if(/^[①-⑳]/.test(l))return 0;if(/^\d+(의\d+)?\.\s/.test(l))return base;if(/^[가-하]\.\s/.test(l))return base+1;if(/^\d+\)\s/.test(l))return base+2;if(/^[가-하]\)\s/.test(l))return base+3;return 0}
+function blkHTML(b){const base=b.lines.some(l=>/^[①-⑳]/.test(l))?1:0;return `<div class="blk"><p class="bh">${esc(b.head)}</p>${b.lines.map(l=>`<p class="ln l${Math.min(3,lvl(l,base))}">${esc(l)}</p>`).join('')}</div>`}
+function cardScore(q){const nq=norm(q);return KB.cards.map(c=>[c.keys.reduce((s,[k,w])=>s+(nq.includes(norm(k))?w:0),0),c]).sort((a,b)=>b[0]-a[0])}
+function hi(text,w){let t=esc(text);const ks=[...w.keys()].filter(k=>k.length>=2).sort((a,b)=>b.length-a.length).slice(0,8);
+  for(const k of ks){const re=new RegExp(k.split('').map(c=>c.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')).join('\\s?'),'g');t=t.replace(re,m=>'<mark>'+m+'</mark>')}return t}
+function lawLink(d){const base='https://www.law.go.kr/법령/'+LAWURL[d.law];return encodeURI(d.kind==='appx'?base:base+'/제'+d.no.replace(/의(\d+)$/,'조의$1').replace(/^(\d+)$/,'$1조'))}
+function lawMeta(l){const m=LAW.laws.find(x=>x.key===l);return m?`시행 ${m.effective} · ${m.promulgation}`:''}
+function artHTML(d,w,open){
+  const name=d.kind==='appx'?`${SHORT[d.law]} 별표 ${d.no}`:`${SHORT[d.law]} 제${d.no.replace(/의/,'조의').replace(/^(\d+)$/,'$1조')}`;
+  const fut=d.futureVer?`<div class="fut"><b>시행 예정 개정(${esc(d.futureVer.future)} 시행)</b><br>${hi(d.futureVer.text,w)}</div>`:'';
+  const body=d.kind==='appx'?`<pre>${esc(d.text)}</pre><div class="meta">표는 PDF에서 글자만 뽑은 것이라 칸이 어긋날 수 있습니다. 표 모양은 원문으로 확인하세요.</div>`:hi(d.text,w);
+  return `<details class="art"${open?' open':''}><summary><span class="an">${esc(name)}</span><span class="at">${esc(d.title)}</span>${d.path?`<span class="ap">${esc(d.path)}</span>`:''}</summary><div class="atext">${body}${fut}<div class="meta">${esc(lawMeta(d.law))} · <a href="${lawLink(d)}" target="_blank" rel="noopener">국가법령정보센터 원문</a> · 줄바꿈을 이어 붙이며 띄어쓰기가 원문과 다를 수 있음</div></div></details>`;
+}
+function comicFor(arts,haz,w){
+  const rank=new Map();let r=12;
+  for(const a of arts)if(a.law==='rule_std'&&a.kind!=='appx'&&!rank.has(a.no)){rank.set(a.no,r);r=Math.max(4,r-2)}
+  haz.forEach(h=>h.arts.forEach(a=>{const no=a.slice(9);if(a.startsWith('rule_std-')&&!rank.has(no))rank.set(no,5)}));
+  const P=COMIC.pages.length,rare=[...w].filter(([t])=>t.length>=2&&COMIC.pages.filter(p=>p.nx.includes(t)).length<P*.08);
+  const sc=[];for(const p of COMIC.pages){let s=0;
+    if(p.kind==='rule'){const rs=p.arts.filter(a=>rank.has(a)).map(a=>rank.get(a)).sort((x,y)=>y-x);if(rs.length)s+=(rs[0]+rs.slice(1).reduce((x,y)=>x+y*.15,0))*(p.cont?.5:1);
+      for(const [t,wt] of rare)if(p.nx.includes(t))s+=wt*2}
+    if(p.kind==='cover'&&haz.some(h=>h.cover.includes(p.p)))s+=9;
+    if(s>=4)sc.push([s,p])}
+  return sc.sort((a,b)=>b[0]-a[0]||a[1].p-b[1].p).slice(0,10).map(x=>x[1]);
+}
+function sirenFor(haz,w,strict){
+  const types=new Set(haz.flatMap(h=>h.siren));const trig=new Set(haz.flatMap(h=>h.trig.map(norm)));
+  const terms=[...w].filter(([t])=>t.length>=2&&!(strict&&trig.has(t)));
+  const out=[];for(const c of SIREN.cases){let s=0,ts=0;const m=types.size&&types.has(c.type);
+    for(const [t,wt] of terms){if(c.nx.includes(t))ts+=wt*2}
+    s=ts;if(strict&&ts<2)continue;
+    if(m)s+=3; else if(s<4)continue;
+    if(s>=2)out.push([s,c])}
+  out.sort((a,b)=>b[0]-a[0]||String(b[1].date).localeCompare(String(a[1].date)));return out.map(x=>x[1]);
+}
+function sirenPagesFor(w){const terms=[...w].filter(([t,wt])=>t.length>=2&&wt>=1);const out=[];
+  for(const p of SIREN.pages){let s=0;for(const [t] of terms)if(p.nx.includes(t))s++;if(s>=1&&terms.length&&s>=Math.min(2,terms.length))out.push([s,p])}
+  return out.sort((a,b)=>b[0]-a[0]).slice(0,6).map(x=>x[1]);}
+let VSET=[],VI=0;
+function openViewer(set,i){VSET=set;VI=i;showV();$('#viewer').classList.add('on');$('#vclose').focus()}
+function showV(){const v=VSET[VI];const b=$('#vbox');b.classList.remove('miss');b.style.aspectRatio=v.ar;b.style.setProperty('--ar',v.ar.split('/').reduce((a,c)=>a/c));$('#vimg').setAttribute('style',spStyle(v));$('#vimg').onerror=()=>b.classList.add('miss');$('#vimg').src=v.src;$('#vimg').alt=v.title;$('#vtitle').textContent=`${v.title} (${VI+1}/${VSET.length})`;$('#vcap').textContent=v.cap}
+function closeV(){$('#viewer').classList.remove('on')}
+$('#vclose').onclick=closeV;$('#vprev').onclick=()=>{VI=(VI-1+VSET.length)%VSET.length;showV()};$('#vnext').onclick=()=>{VI=(VI+1)%VSET.length;showV()};
+document.addEventListener('keydown',e=>{if(!$('#viewer').classList.contains('on'))return;if(e.key==='Escape')closeV();if(e.key==='ArrowLeft')$('#vprev').click();if(e.key==='ArrowRight')$('#vnext').click()});
+$('#viewer').addEventListener('click',e=>{if(e.target.classList.contains('vimg'))closeV()});
+const COMIC_CAP='출처: 한국산업안전보건공단 「2027 만화로 보는 산업안전보건기준에 관한 규칙」(2026.11. 발행) — 원본 페이지 그대로 표시';
+const SIREN_CAP='출처: 고용노동부 「2025 중대재해 사이렌」 — 공공누리 출처표시·상업적 이용금지·변경금지. 발생 알림은 통계로 활용 불가';
+const spStyle=v=>`width:${v.sp[1]*100}%;transform:translate(-${v.sp[3]*100/v.sp[1]}%,-${v.sp[4]*100/v.sp[2]}%)`;
+function comicItems(ps){return ps.map(p=>({src:'chatbot/'+p.sp[0],sp:p.sp,ar:'737/1012',miss:`만화규칙 ${p.printed}쪽 — 책자에서 확인`,title:p.kind==='cover'?`만화규칙 ${p.printed}쪽 · ${p.head.split(' ').slice(0,4).join(' ')}`:`만화규칙 ${p.printed}쪽 · 제${p.arts.join('·')}조`,cap:COMIC_CAP}))}
+function caseItems(cs){return cs.map(c=>({src:'chatbot/'+c.sp[0],sp:c.sp,ar:'440/623',miss:`사이렌 책자 ${c.printed}쪽`,title:`${c.sector} · ${c.type_raw}${c.sido?' · '+c.sido:''}`,cap:`${SIREN_CAP} (책자 ${c.printed}쪽, ${c.sub})`}))}
+function pageItems(ps){return ps.map(p=>({src:'chatbot/'+p.sp[0],sp:p.sp,ar:'900/636',miss:`사이렌 책자 ${p.printed}쪽`,title:`사이렌 ${p.printed}쪽 · ${p.section}`,cap:`${SIREN_CAP} (책자 ${p.printed}쪽)`}))}
+function strip(items,labels,cls){return `<div class="strip">${items.map((it,i)=>`<button type="button" class="thumb" data-i="${i}"><i class="crop" style="aspect-ratio:${it.ar}" data-miss="${esc(it.miss)}"><img loading="lazy" style="${spStyle(it)}" src="${esc(it.src)}" alt="${esc(it.title)}"></i><span>${labels[i]}</span></button>`).join('')}</div>`}
+function bindStrip(el,items){el.querySelectorAll('.thumb').forEach(b=>{b.onclick=()=>openViewer(items,+b.dataset.i);const im=b.querySelector('img');const mark=()=>b.querySelector('.crop').classList.add('miss');im.addEventListener('error',mark);if(im.complete&&im.naturalWidth===0&&im.getAttribute('src'))mark()})}
+function renderCases(box,all,haz){
+  const sectors=['전체','기타업종','제조업','건설업'];let cur='전체',shown=12;
+  const draw=()=>{const list=cur==='전체'?all:all.filter(c=>c.sector===cur);const vis=list.slice(0,shown);const items=caseItems(vis);
+    box.querySelector('.body').innerHTML=strip(items,vis.map(c=>`<b>${esc(c.type_raw)}</b> · ${esc(c.sector)}<br>${esc(c.sido||'')} 책자 ${c.printed}쪽`))+(list.length>shown?`<button type="button" class="more">더 보기 (${list.length-shown}건 남음)</button>`:'');
+    bindStrip(box,items);const mb=box.querySelector('.more');if(mb)mb.onclick=()=>{shown+=12;draw()};
+    box.querySelectorAll('.filters button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.s===cur))};
+  box.querySelector('.filters').innerHTML=sectors.map(s=>{const n=s==='전체'?all.length:all.filter(c=>c.sector===s).length;return `<button type="button" data-s="${s}" ${n?'':'disabled'}>${s} ${n}</button>`}).join('');
+  box.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{cur=b.dataset.s;shown=12;draw()});draw();
+}
+function answer(q){
+  const log=$('#log');const me=document.createElement('div');me.className='me';me.textContent=q;log.appendChild(me);
+  const bot=document.createElement('div');bot.className='bot';log.appendChild(bot);
+  QRAW=q;
+  const toks=tokens(q),w=expand(toks),haz=hazards(q),dir=direct(q);
+  const cs=cardScore(q);const cards=cs.filter(([s],i)=>s>=5&&(i===0||s>=cs[0][0]*.8)).slice(0,2).map(x=>x[1]);
+  let arts=[...dir];const add=a=>{if(a&&!arts.includes(a))arts.push(a)};
+  if(!dir.length&&cards.length)cards.flatMap(cardRefs).forEach(id=>add(AMAP[id]||APPX[id]));
+  if(!dir.length&&!cards.length)haz.forEach(h=>h.arts.slice(0,4).forEach(id=>add(AMAP[id])));
+  const found=searchLaw(w,haz);const extra=haz.length&&!cards.length&&toks.every(t=>haz.some(h=>h.trig.some(x=>norm(x)===norm(t))))?1:3;
+  const okExtra=a=>a.kind!=='appx'||/별표/.test(q);
+  (cards.length?found.filter(okExtra).slice(0,2):found.slice(0,extra+(dir.length||haz.length?0:2))).forEach(add);
+  arts=arts.slice(0,7);
+  const lawQ=/교육|시간|몇|cm|센티|미터|기준|의무|보고|설치|해야|과태료|선임|조\b|별표|법/.test(q);
+  const showMedia=haz.length>0||/사례|만화|그림|재해|사고/.test(q)||!lawQ;
+  const grounded=cards.length||arts.length||haz.length;
+  const comics=grounded&&(showMedia||cards.length)?comicFor(arts,haz,w):[];
+  const cases=grounded&&showMedia?sirenFor(haz,w,cards.length>0):[];const spages=grounded&&showMedia?sirenPagesFor(w):[];
+  let h='';
+  const parts=[];if(cards.length)parts.push('법령 원문 답변');if(arts.length)parts.push(`관련 조문 ${arts.length}개`);if(comics.length)parts.push(`만화 ${comics.length}쪽`);if(cases.length)parts.push(`사이렌 사례 ${cases.length}건`);
+  if(haz.length)h+=`<p class="lead">‘${esc(haz.map(x=>x.label).join(', '))}’ 관련 자료를 모았어요: ${esc(parts.join(' · '))}</p>`;
+  else if(parts.length)h+=`<p class="lead">찾은 자료: ${esc(parts.join(' · '))}</p>`;
+  for(const c of cards){h+=`<section class="box ans"><h3>${esc(c.q)}<span class="tag">법령 원문</span></h3><div class="in">${c.blocks.map(blkHTML).join('')}<div class="basis">조문 전체 보기: ${cardRefs(c).map(id=>{const d=AMAP[id]||APPX[id];if(!d)return '';const n=d.kind==='appx'?`${SHORT[d.law]} 별표 ${d.no}`:`${SHORT[d.law]} 제${d.no.replace(/의/,'조의').replace(/^(\d+)$/,'$1조')}`;return `<button type="button" data-id="${esc(id)}">${esc(n)}</button>`}).join('')}</div></div></section>`}
+  if(arts.length)h+=`<section class="box law"><h3>관련 조문 원문<span class="tag">조문을 눌러 펼치기</span></h3>${arts.map((a,i)=>artHTML(a,w,i===0&&!cards.length)).join('')}</section>`;
+  if(comics.length)h+=`<section class="box comic" data-k="comic"><h3>만화로 보기<span class="tag">만화규칙 ${comics.length}쪽</span></h3><div class="body"></div><div class="src">${esc(COMIC_CAP)}</div></section>`;
+  if(cases.length)h+=`<section class="box case" data-k="case"><h3>중대재해 사이렌 사례<span class="tag">2025년 발생 알림 ${cases.length}건</span></h3><div class="filters"></div><div class="body"></div><div class="src">${esc(SIREN_CAP)}</div></section>`;
+  if(spages.length)h+=`<section class="box case" data-k="spage"><h3>사이렌 예방자료<span class="tag">계절·시기별 등 ${spages.length}쪽</span></h3><div class="body"></div></section>`;
+  if(!cards.length&&!arts.length&&!comics.length&&!cases.length)h+=`<section class="box none"><h3>등록된 근거를 찾지 못했어요</h3><div class="in">이 챗봇은 법령 4종(법·시행령·시행규칙·안전보건규칙), 만화규칙, 2025 중대재해 사이렌 안에서만 답합니다. 근거가 없는 질문에는 답하지 않아요. 다른 표현(예: ‘추락’, ‘사다리’, ‘교육 시간’)으로 다시 물어보시거나 안전보건팀에 문의해 주세요.</div></section>`;
+  bot.innerHTML=h;
+  bot.querySelectorAll('.basis button').forEach(b=>b.onclick=()=>{const d=[...bot.querySelectorAll('details.art')].find(x=>x.dataset.id===b.dataset.id);if(d){d.open=true;d.scrollIntoView({behavior:'smooth',block:'center'})}});
+  bot.querySelectorAll('details.art').forEach((d,i)=>d.dataset.id=arts[i].id);
+  const cb=bot.querySelector('[data-k=comic]');if(cb){const it=comicItems(comics);cb.querySelector('.body').innerHTML=strip(it,comics.map(p=>p.kind==='cover'?`<b>${p.printed}쪽</b> 장 표지 그림`:`<b>${p.printed}쪽</b> 제${esc(p.arts.join('·'))}조`));bindStrip(cb,it)}
+  const kb=bot.querySelector('[data-k=case]');if(kb)renderCases(kb,cases,haz);
+  const sp=bot.querySelector('[data-k=spage]');if(sp){const it=pageItems(spages);sp.querySelector('.body').innerHTML=strip(it,spages.map(p=>`<b>${p.printed}쪽</b> ${esc(p.section)}`));bindStrip(sp,it)}
+  me.scrollIntoView({behavior:'smooth',block:'start'});
+}
+function about(){
+  const rows=LAW.laws.map(l=>`<tr><td>${esc(l.name)}</td><td>시행 ${esc(l.effective)}<br>${esc(l.promulgation)}</td></tr>`).join('');
+  $('#aboutCard').innerHTML=`<h2>자료 출처·기준일</h2><table>${rows}
+  <tr><td>만화규칙</td><td>${esc(COMIC.source.publisher)} 「${esc(COMIC.source.title)}」, ${esc(COMIC.source.edition)}</td></tr>
+  <tr><td>중대재해 사이렌</td><td>${esc(SIREN.source.publisher)} 「${esc(SIREN.source.title)}」 · ${esc(SIREN.source.license)}<br>${esc(SIREN.source.note)}</td></tr></table>
+  <p style="font-size:14px;color:var(--mute)">법령은 국가법령정보센터에서 받은 PDF를 조문 단위로 나눈 것입니다. 시행 예정 개정이 있는 조문은 함께 표시합니다. 위험성평가 고시 등 고시·지침은 아직 들어 있지 않습니다. 사이렌 사례의 재해유형은 카드에 적힌 표기를 따랐고, 날짜·지역은 이미지에서 글자를 읽어 낸 것이라 일부가 비어 있습니다.</p>
+  <button type="button" class="about-btn" id="aboutClose">닫기</button>`;
+  $('#about').classList.add('on');$('#aboutClose').onclick=()=>$('#about').classList.remove('on');$('#aboutClose').focus();
+}
+$('#about').addEventListener('click',e=>{if(e.target.id==='about')$('#about').classList.remove('on')});
+$('#aboutBtn').onclick=()=>{if(LAW)about()};
+$('#ask').addEventListener('submit',e=>{e.preventDefault();const q=$('#qin').value.trim();if(!q||!LAW)return;$('#qin').value='';answer(q)});
+Promise.all(['laws','comic','siren','kb'].map(n=>fetch(`chatbot/d/${n}.json`).then(r=>{if(!r.ok)throw new Error(n);return r.json()}))).then(([l,c,s,k])=>{
+  LAW=l;COMIC=c;SIREN=s;KB=k;
+  const cur={};for(const a of LAW.articles){if(a.ver==='current'){a.kind='art';cur[a.law+'-'+a.no]=a;AMAP[a.id]=a;DOCS.push(a)}}
+  for(const a of LAW.articles){if(a.ver==='future'){const base=cur[a.law+'-'+a.no];if(base)base.futureVer=a;else{a.kind='art';a.title=a.title+' (시행 예정)';AMAP[a.law+'-'+a.no]=a;DOCS.push(a)}}}
+  for(const b of LAW.appendix){const d={id:b.law+'-별표'+b.no,law:b.law,no:b.no,title:b.title,text:b.text,kind:'appx',path:''};APPX[d.id]=d;DOCS.push(d)}
+  for(const d of DOCS){d.nt=norm(d.title);d.nx=norm(d.text)}
+  for(const p of COMIC.pages)p.nx=norm(p.text);
+  const SIDO=['서울','부산','대구','인천','광주','대전','울산','세종','경기','강원','충북','충남','전북','전남','경북','경남','제주'];
+  for(const c of SIREN.cases){c.nx=norm(c.desc+' '+c.prev+' '+c.ocr+' '+c.sub);const f=(c.region||'').split(' ')[0];c.sido=SIDO.includes(f)?f:''}
+  for(const p of SIREN.pages)p.nx=norm(p.ocr);
+  $('#signs').innerHTML=KB.types.map(t=>`<button type="button" class="sign" data-q="${esc(t.label.replace(/\(.*\)/,''))} 사례">${t.key==='verbal'?HAZ_SVG.replace('#f5c400','#ffd9a8'):HAZ_SVG}<span>${esc(t.label)}</span></button>`).join('');
+  $('#qs').innerHTML=QUICK.map(q=>`<button type="button" class="q">${esc(q)}</button>`).join('');
+  document.querySelectorAll('.sign').forEach(b=>b.onclick=()=>answer(b.dataset.q));
+  document.querySelectorAll('.q').forEach(b=>b.onclick=()=>answer(b.textContent));
+  $('#loading').remove();
+}).catch(err=>{$('#loading').textContent='자료를 불러오지 못했어요. 새로고침해 주세요. ('+err.message+')'});
+}
+</script>
+</body>
+</html>
