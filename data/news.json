@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T12:52+09:00",
+ "updatedAt": "2026-11-30T13:09+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "아시아경제",
    "cat": "tech",
    "day": "2026-11-30",
-   "count": 10
+   "count": 11
   },
   {
    "id": "d61d8d8ca690",
@@ -40,13 +40,22 @@
    "source": "thetracker.co.kr",
    "cat": "tech",
    "day": "2026-11-30",
-   "count": 9
+   "count": 10
   },
   {
    "id": "8848e7864330",
    "title": "해수부, 항만 하역장 겨울철 안전사고 예방 강화…352곳 점검",
    "url": "https://n.news.naver.com/mnews/article/421/0009317235?sid=101",
    "source": "뉴스1",
+   "cat": "tech",
+   "day": "2026-11-30",
+   "count": 4
+  },
+  {
+   "id": "c6641b3ce95e",
+   "title": "서부발전, 사장 직속 '제3차 안전경영자문단 회의' 개최",
+   "url": "https://n.news.naver.com/mnews/article/119/0003160831?sid=101",
+   "source": "데일리안",
    "cat": "tech",
    "day": "2026-11-30",
    "count": 4
@@ -59,18 +68,48 @@
    "cat": "tech",
    "day": "2026-11-30",
    "count": 4
-  },
-  {
-   "id": "f54b00b43efa",
-   "title": "현대차·기아 로봇 '모베드' 1호, 원자력시설 안전점검 투입",
-   "url": "https://n.news.naver.com/mnews/article/001/0016470508?sid=101",
-   "source": "연합뉴스",
-   "cat": "tech",
-   "day": "2026-11-30",
-   "count": 4
   }
  ],
  "articles": [
+  {
+   "title": "야간노동 연속근무 줄이고 초심야간대엔 추가 휴식 권고",
+   "summary": "고용노동부는 29일 ‘야간노동 자율적 관리체계 구축 권고’를 포함한 ‘야간노동자 건강보호 방안’을... 고용형태와 관계없이 보호 대상에 포함된다. 연속 야간근무는 가급적 줄이도록 했다. 한국산업안전보건공단의...",
+   "url": "https://www.naeil.com/news/read/610553?ref=naver",
+   "orig": "https://www.naeil.com/news/read/610553?ref=naver",
+   "source": "naeil.com",
+   "published": "2026-11-30T13:06+09:00",
+   "cat": "law",
+   "id": "aaba6c413a89",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "군산시, 도시통합센터 화재 밤샘 복구…주요 시스템 정상화",
+   "summary": "김소영 군산시 스마트도시과장은 \"예기치 못한 화재로 시민 여러분께 불편을 끼쳐드린 점 송구스럽게 생각한다\"며 \"시민의 안전과 일상에 직결되는 시스템인 만큼 직원들과 기술인력이 밤새 복구 작업에 힘을 모았으며...",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3767210",
+   "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3767210",
+   "source": "국제뉴스",
+   "published": "2026-11-30T13:02+09:00",
+   "cat": "acc",
+   "id": "a0703421cad0",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "핫투식스, 발열조끼 신규 블루 컬러 출시…넥워머 발열·4단 온도조절 적...",
+   "summary": "발열조끼는 고용노동부가 안내한 산업안전보건관리비 사용 가능 품목에 포함돼 있으며, 관련 적용 기준에 따라 근로자의 한랭질환 예방을 위한 구입·지급에 활용할 수 있다. 목 주변 발열과 4단계 온도조절 기능은 추운...",
+   "url": "https://www.woodkorea.co.kr/news/articleView.html?idxno=92900",
+   "orig": "https://www.woodkorea.co.kr/news/articleView.html?idxno=92900",
+   "source": "woodkorea.co.kr",
+   "published": "2026-11-30T12:52+09:00",
+   "cat": "law",
+   "id": "344751328a2d",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
   {
    "title": "[천안 24시] 천안시, 학대피해아동쉼터 새 단장…안전한 돌봄 환경 조성",
    "summary": "쉼터에서는 보육사와 임상심리치료사 등 전문 인력이 입소 아동에게 숙식과 안전한 양육 돌봄, 심리치료 및... 김주덕 스마트도시추진과장은 \"해커톤에서 도출된 우수 아이디어를 실제 제조 현장에 시범 적용해 효과를...",
@@ -184,7 +223,14 @@
    "published": "2026-11-30T11:26+09:00",
    "cat": "tech",
    "id": "96970b19db1b",
-   "related": [],
+   "related": [
+    {
+     "source": "m-i.kr",
+     "url": "https://www.m-i.kr/news/articleView.html?idxno=2024973",
+     "orig": "https://www.m-i.kr/news/articleView.html?idxno=2024973",
+     "title": "성남도시개발공사 황새울국민체육센터, 안전경영 2회 연속 인증"
+    }
+   ],
    "day": "2026-11-30",
    "watch": []
   },
@@ -555,6 +601,12 @@
      "url": "https://www.thebigdata.co.kr/view.php?ud=20261130105437892df3c2a17b7_23",
      "orig": "https://www.thebigdata.co.kr/view.php?ud=20261130105437892df3c2a17b7_23",
      "title": "서부발전, 이정복 사장 직속 '제3차 안전경영자문단 회의‘ 개최...관심..."
+    },
+    {
+     "source": "jeonmae.co.kr",
+     "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1317090",
+     "orig": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1317090",
+     "title": "한국서부발전, 사장 직속 '제3차 안전경영자문단 회의' 개최"
     }
    ],
    "day": "2026-11-30",
@@ -753,6 +805,12 @@
      "url": "https://www.updownnews.co.kr/news/articleView.html?idxno=319795",
      "orig": "https://www.updownnews.co.kr/news/articleView.html?idxno=319795",
      "title": "중흥건설·중흥토건, 현장 안전관리자 대상 체험교육…산업재해 예방 강..."
+    },
+    {
+     "source": "gokorea.kr",
+     "url": "https://www.gokorea.kr/news/articleView.html?idxno=887636",
+     "orig": "https://www.gokorea.kr/news/articleView.html?idxno=887636",
+     "title": "중흥건설·중흥토건, 안전체험교육으로 건설현장 사고 예방 강화"
     }
    ],
    "day": "2026-11-30",
@@ -1002,6 +1060,12 @@
      "url": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51004",
      "orig": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51004",
      "title": "현대차·기아, 모베드 양산 1호 인도…방사성폐기물 안전관리 투입"
+    },
+    {
+     "source": "cbci.co.kr",
+     "url": "https://www.cbci.co.kr/news/articleView.html?idxno=631872",
+     "orig": "https://www.cbci.co.kr/news/articleView.html?idxno=631872",
+     "title": "현대차·기아 모베드 양산 1호 인도…방사성폐기물 시설 안전 점검"
     }
    ],
    "day": "2026-11-30",
