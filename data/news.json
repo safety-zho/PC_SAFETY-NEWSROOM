@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T15:52+09:00",
+ "updatedAt": "2026-11-30T16:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "thetracker.co.kr",
    "cat": "tech",
    "day": "2026-11-30",
-   "count": 18
+   "count": 19
   },
   {
    "id": "791b7085a67e",
@@ -43,6 +43,24 @@
    "count": 14
   },
   {
+   "id": "9d1dc21e92db",
+   "title": "중흥그룹, 전국 공사현장 안전관리자 대상 체험교육…산업재해 예방 강...",
+   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065577904515125",
+   "source": "megaeconomy.co.kr",
+   "cat": "tech",
+   "day": "2026-11-30",
+   "count": 5
+  },
+  {
+   "id": "c6641b3ce95e",
+   "title": "서부발전, 사장 직속 '제3차 안전경영자문단 회의' 개최",
+   "url": "https://n.news.naver.com/mnews/article/119/0003160831?sid=101",
+   "source": "데일리안",
+   "cat": "tech",
+   "day": "2026-11-30",
+   "count": 5
+  },
+  {
    "id": "c17dd752ae26",
    "title": "중흥건설·중흥토건, 현장 안전관리자 대상 체험형 안전교육 가동",
    "url": "https://www.newspim.com/news/view/20261130000358",
@@ -50,27 +68,361 @@
    "cat": "tech",
    "day": "2026-11-30",
    "count": 5
-  },
-  {
-   "id": "e25b7b535673",
-   "title": "서부발전, 안전관리체계 현장 실행력 높인다",
-   "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205615",
-   "source": "energydaily.co.kr",
-   "cat": "tech",
-   "day": "2026-11-30",
-   "count": 5
-  },
-  {
-   "id": "6ef9b21ae8aa",
-   "title": "SH·기계설비건설協 서울시회, 시공 품질·안전관리 협력",
-   "url": "https://www.bizwork.co.kr/news/articleView.html?idxno=421311",
-   "source": "bizwork.co.kr",
-   "cat": "tech",
-   "day": "2026-11-30",
-   "count": 4
   }
  ],
  "articles": [
+  {
+   "title": "승강기 검사현장 한파 대비 노사 합동 안전점검",
+   "summary": "/사진 = 승강기안전공단 제공 겨울철 기온 저하와 결빙 등으로 승강기 검사업무 종사자들의 산업재해 발생... 등 고용노동부가 제시한 한파 안전 5대 기본수칙 준수 여부를 확인했다. 노사 대표는 현장 직원들과 간담회도...",
+   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=251870",
+   "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=251870",
+   "source": "안전신문",
+   "published": "2026-11-30T16:50+09:00",
+   "cat": "law",
+   "id": "331f5368291f",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "한국섬진흥원·한전산업개발·해양교통안전공단, 보훈·에너지복지 상생...",
+   "summary": "기관별 전문성과 사회공헌 역량을 결합해 국가유공자에 대한 예우와 주거 안전 확보, 지역사회 상생을 동시에 실현하는 협력형 ESG 경영을 이어가고 있다는 점에서 의미를 더하고 있다. 한국섬진흥원(KIDI·원장 조성환)은...",
+   "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205644",
+   "orig": "https://www.energydaily.co.kr/news/articleView.html?idxno=205644",
+   "source": "energydaily.co.kr",
+   "published": "2026-11-30T16:50+09:00",
+   "cat": "tech",
+   "id": "f6b2de7c62a9",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "경북도 AI 대피시스템으로 재난 대응 체계 바꿨다",
+   "summary": "폭염 대응에서는 취약 노인, 농어업 종사자, 실외 근로자 등을 대상으로 맞춤형 대책을 운영해... 생활안전사고 예방을 위해 9억원을 들여 다중집합시설에 자동심장충격기(AED) 177대, 추락방지시설 44개소, 독해충...",
+   "url": "https://www.kbmaeil.com/article/20261130500096",
+   "orig": "https://www.kbmaeil.com/article/20261130500096",
+   "source": "경북매일",
+   "published": "2026-11-30T16:48+09:00",
+   "cat": "tech",
+   "id": "c386cf033963",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "창녕군 영산면, 경로당 안전점검·현업근로자 교육으로 동절기 안전관리...",
+   "summary": "작업 현장에서 발생할 수 있는 넘어짐·미끄러짐·부딪힘 등의 사고 예방수칙을 안내하고, 작업 중 이상 상황이 발생하면 즉시 작업을 중단하고 담당자에게 알리도록 당부했다. 특히 작업 전·중·후에 실천할 수 있는...",
+   "url": "https://www.newsgn.com/news/articleView.html?idxno=589049",
+   "orig": "https://www.newsgn.com/news/articleView.html?idxno=589049",
+   "source": "newsgn.com",
+   "published": "2026-11-30T16:48+09:00",
+   "cat": "tech",
+   "id": "065305a01896",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "TS, AI 대전환으로 교통안전 혁신…미래 모빌리티 선도",
+   "summary": "자동차검사소에는 AI와 사물인터넷(IoT)을 결합한 스마트 안전관리체계를 구축하고 AI 기반 민원서비스와... 더욱 안전하고 편리한 교통환경을 제공하기 위한 핵심 동력\"이라며 \"앞으로도 AI와 첨단기술을 활용한 선제적...",
+   "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4121938",
+   "orig": "https://news.bbsi.co.kr/news/articleView.html?idxno=4121938",
+   "source": "bbsi.co.kr",
+   "published": "2026-11-30T16:48+09:00",
+   "cat": "tech",
+   "id": "6088580662e3",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "중흥그룹 중흥건설‧중흥토건, '안전체험교육' 안전수칙 실천 역량 기른...",
+   "summary": "한편, 중흥그룹 중흥건설과 중흥토건은 전국 공사현장에서 무(無)사고 캠페인을 진행하고 있다. 이는 경영자 점검과 안전교육, 사고상황 체험 실습 등을 주기적으로 실시하는 캠페인이다.",
+   "url": "https://www.econovill.com/news/articleView.html?idxno=758929",
+   "orig": "https://www.econovill.com/news/articleView.html?idxno=758929",
+   "source": "이코노믹리뷰",
+   "published": "2026-11-30T16:48+09:00",
+   "cat": "tech",
+   "id": "3e9ca2581b67",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "숙박시설 화재 때마다 인명피해…포항 북부소방, 업주 안전관리 당부",
+   "summary": "포항북부소방서는 30일 숙박업 경영주 집합교육에서 참석자 250명을 대상으로 겨울철 화재 예방과 소방시설... 소화기와 자동화재탐지설비의 정상 작동 여부를 확인하고 방화문을 닫아두는 등 기본적인 안전수칙을 지켜야...",
+   "url": "https://www.hidomin.com/news/articleView.html?idxno=731713",
+   "orig": "https://www.hidomin.com/news/articleView.html?idxno=731713",
+   "source": "경북도민일보",
+   "published": "2026-11-30T16:28+09:00",
+   "cat": "acc",
+   "id": "4190ba858268",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "전기차·데이터센터 화재…관건은 '열폭주 차단'",
+   "summary": "이전 작업 중 화재가 발생해 초기 집계 기준 647개 정부 행정정보시스템에 장애가 발생했다. 데이터센터나 전기차 등에서 배터리 관련 화재 사고가 잇따르면서 '열폭주 전이'를 차단하는 기술의 중요성이 커지고 있다....",
+   "url": "https://www.kbanker.co.kr/news/articleView.html?idxno=226569",
+   "orig": "https://www.kbanker.co.kr/news/articleView.html?idxno=226569",
+   "source": "kbanker.co.kr",
+   "published": "2026-11-30T16:22+09:00",
+   "cat": "acc",
+   "id": "d087b2b7ceb2",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "크레인 제어시스템까지 위협···항만 보안체계 확대 요구",
+   "summary": "해양수산부는 지난 7월 제11회 과학기술관계장관회의에서 'K-피지컬AI를 통한 글로벌 스마트항만 선도'를... 이어 \"보안 가이드라인을 법제화하는 것이 안전성과 보안성을 갖춘 국산 장비의 경쟁력을 높이고 중국산...",
+   "url": "https://www.thereport.co.kr/news/articleView.html?idxno=93859",
+   "orig": "https://www.thereport.co.kr/news/articleView.html?idxno=93859",
+   "source": "thereport.co.kr",
+   "published": "2026-11-30T16:22+09:00",
+   "cat": "tech",
+   "id": "bcf9e89896ac",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "포천 유민골재산업 소속 폐기물 운반차량, 안전관리 부실 논란",
+   "summary": "폐기물 운반은 단순히 폐기물을 목적지까지 이동시키는 작업이 아니다. 운전자와 운반업체는 물론 발주처와 폐기물 배출자 역시 운반 과정에서 발생할 수 있는 안전사고와 환경오염을 예방하기 위해 각자의 책임을 다해야...",
+   "url": "https://www.newstnt.com/news/articleView.html?idxno=731101",
+   "orig": "https://www.newstnt.com/news/articleView.html?idxno=731101",
+   "source": "newstnt.com",
+   "published": "2026-11-30T16:20+09:00",
+   "cat": "tech",
+   "id": "2f609fd8ad25",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "우체국물류지원단 경인지사, VR 활용 산업재해 예방교육 실시",
+   "summary": "교육은 근골격계질환 예방과 사무실 화재 대응, 넘어짐 사고 예방, 화물자동차 상·하차 작업 중 발생하는 재해사례 등 실제 근무환경에서 발생할 수 있는 사고 유형을 중심으로 진행됐다. 근로자들은 가상현실로 구현된...",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028180",
+   "orig": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028180",
+   "source": "nbntv.co.kr",
+   "published": "2026-11-30T16:16+09:00",
+   "cat": "tech",
+   "id": "29bab58f4cb5",
+   "related": [
+    {
+     "source": "지디넷코리아",
+     "url": "https://n.news.naver.com/mnews/article/092/0002447522?sid=105",
+     "orig": "https://zdnet.co.kr/view/?no=20261130161404",
+     "title": "우체국물류지원단 경인지사, VR 활용 안전교육 진행"
+    }
+   ],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "LGU+ 평촌2센터 사망사고 산재 인정…중대재해 공시",
+   "summary": "LG유플러스(032640)의 평촌2센터에서 발생한 사망 사고가 산업재해로 인정됐다. 지난해 사고 발생 이후 유권해석 등이 마무리되면서 LG유플러스가 이번에 고용노동부에 중대재해 발생보고서를 제출한 것이다....",
+   "url": "https://n.news.naver.com/mnews/article/421/0009318368?sid=105",
+   "orig": "https://www.news1.kr/it-science/cc-newmedia/6370779",
+   "source": "뉴스1",
+   "published": "2026-11-30T16:15+09:00",
+   "cat": "sev",
+   "id": "530bba5d8162",
+   "related": [
+    {
+     "source": "포인트데일리",
+     "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328070",
+     "orig": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328070",
+     "title": "LGU+ 평촌2센터 지난해 사망 사고, 산재 인정…중대재해 보고서 제출"
+    },
+    {
+     "source": "조선일보",
+     "url": "https://it.chosun.com/news/articleView.html?idxno=3000000002173",
+     "orig": "https://it.chosun.com/news/articleView.html?idxno=3000000002173",
+     "title": "LG U+, 평촌2센터 사망사고 1년 만에 공시"
+    }
+   ],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "식중독 사고 자체종결·원인규명 제로…성남시 ‘식품안전 행정’ 도마",
+   "summary": "식품안전관리 행정이 도마에 올랐다. 특히 분당 식중독의 경우 피해자가 문제가 있다며 감사 청구까지... 결국 구청이 식품위생법 제86조와 식약처 고시에 따른 합동 원인역학조사반을 꾸리지 않고 검체채취나 보건당국...",
+   "url": "https://www.kyeongin.com/article/1775656",
+   "orig": "https://www.kyeongin.com/article/1775656",
+   "source": "경인일보",
+   "published": "2026-11-30T16:10+09:00",
+   "cat": "acc",
+   "id": "daabb7b23ecc",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "[사이렌] LG유플, 작년 평촌2센터서 근로자 사망…\"업무상 질병\"",
+   "summary": "LG유플러스가 평촌2센터에서 중대재해가 발생했다고 30일 공시했다. LG유플러스 제공 | 서울=한스경제... 이후 출동한 구급대원이 응급조치를 이어받아 병원으로 이송했으나 사망에 이르렀다. 사고 발생 이후 경찰과...",
+   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888702",
+   "orig": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888702",
+   "source": "한스경제",
+   "published": "2026-11-30T16:08+09:00",
+   "cat": "sev",
+   "id": "7e7f8d945d51",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "중구의회, 구정 전반 첫 행정사무감사... \"예산부터 주민 안전까지\"",
+   "summary": "경제문화국, 보건소, 중구문화재단, 시설관리공단 및 동주민센터 등을 대상으로 감사를 진행했다. 주요 개선 의견으로는 ▲신청사 건립 재원 확보와 청사 안전관리 강화를 시작으로 ▲신문 구독사업의 집행내역 관리 및...",
+   "url": "https://www.hg-times.com/news/articleView.html?idxno=307458",
+   "orig": "https://www.hg-times.com/news/articleView.html?idxno=307458",
+   "source": "hg-times.com",
+   "published": "2026-11-30T16:08+09:00",
+   "cat": "tech",
+   "id": "8782d96026e5",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "한국수력원자력, 원전 이상징후 감지해 사고위험 줄여",
+   "summary": "부총리 겸 과기정통부 장관賞 한국수력원자력이 원전 안전관리와 업무 효율화를 위한 인공지능(AI) 기술 도입 성과를 인정받아 제26회 대한민국 디지털AI경영혁신대상 경영혁신 부문에서 부총리 겸 과학기술정보통신부...",
+   "url": "https://n.news.naver.com/mnews/article/009/0005771012?sid=105",
+   "orig": "https://www.mk.co.kr/article/12221796",
+   "source": "매일경제",
+   "published": "2026-11-30T16:08+09:00",
+   "cat": "tech",
+   "id": "1e26d9ec1c7b",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "산업현장 안전, 서류가 아닌 실천으로 지켜야",
+   "summary": "최근 전북지역 건설현장에서 발생한 노동자 추락 사망사고는 형식적인 안전관리의 한계를 다시 드러냈다.... 중대재해처벌법 시행 이후에도 사고가 반복되는 것은 법과 제도만으로 안전을 담보할 수 없다는 의미다....",
+   "url": "http://www.jeollailbo.com/news/articleView.html?idxno=818291",
+   "orig": "http://www.jeollailbo.com/news/articleView.html?idxno=818291",
+   "source": "jeollailbo.com",
+   "published": "2026-11-30T16:06+09:00",
+   "cat": "law",
+   "id": "83663350ff47",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "합천 용주면, 기간제 근로자 산업안전보건교육",
+   "summary": "합천군 용주면(면장 김경희)은 30일 오전 9시 용주면사무소에서 기간제 근로자 21명을 대상으로 2026년 하반기 산업안전보건교육을 실시했다. 이번 교육은 산업안전보건법 제29조에 따른 정기교육으로, 체육공원·황계폭포...",
+   "url": "https://www.newsgn.com/news/articleView.html?idxno=588962",
+   "orig": "https://www.newsgn.com/news/articleView.html?idxno=588962",
+   "source": "newsgn.com",
+   "published": "2026-11-30T16:06+09:00",
+   "cat": "hlt",
+   "id": "d180e9fe3915",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "보훈공단, 경영진 대상 안전보건교육…산업재해 예방 강화",
+   "summary": "주요 교육 내용은 업무 과정에서 발생할 수 있는 질병과 예방법, 최근 산업안전보건 동향과 대응 방안, 직원의 안전과 건강을 지키기 위한 경영진의 역할과 책임 등이다. 박찬호 보훈공단 이사장 직무대행은 \"보훈가족을...",
+   "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=566858",
+   "orig": "https://www.idaegu.co.kr/news/articleView.html?idxno=566858",
+   "source": "idaegu.co.kr",
+   "published": "2026-11-30T16:04+09:00",
+   "cat": "tech",
+   "id": "881d38408ad1",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "LG유플러스 데이터센터서 근로자 사망…산재인정 '중대재해'로 공시",
+   "summary": "업무상 질병에 따른 사망도 중대재해처벌법상 중대산업재해에 해당할 수 있다. 다만 산업재해 인정만으로 경영책임자의 안전보건 확보 의무 위반이나 형사책임이 확정되는 것은 아니다. LG유플러스의 사고 당시 대응과...",
+   "url": "http://www.newskr.kr/news/articleView.html?idxno=108412",
+   "orig": "http://www.newskr.kr/news/articleView.html?idxno=108412",
+   "source": "newskr.kr",
+   "published": "2026-11-30T16:02+09:00",
+   "cat": "sev",
+   "id": "6c6ff8db78f8",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "TS, AI로 위험운전 분석·사고 예측…예방 중심 교통안전 전환",
+   "summary": "정 이사장은 공공기관의 혁신이 기술과 제도의 변화에 그치지 않고 국민의 안전과 삶의 질을 높이는 성과로... TS 자동차검사소에는 AI와 사물인터넷(IoT)을 결합한 스마트 안전관리체계를 구축해 산업재해 예방을...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005611793?sid=101",
+   "orig": "https://www.fnnews.com/news/202611301538506730",
+   "source": "파이낸셜뉴스",
+   "published": "2026-11-30T16:02+09:00",
+   "cat": "tech",
+   "id": "9f23812d75f1",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "[정상민의 '프롭테크 썰'] 23명 목숨 잃어도 징역 4년, 대불산단의 죽음...",
+   "summary": "중대재해처벌법 시행 이후 가장 상징적인 참사의 최종 판결이 경영자들에게 어떤 메시지를 던졌는지... 최근 산업재해 통계에서 일부 감소세가 나타난 것은 평가할 만하다. 하지만 제조업 사망사고와 화재·폭발 사고처럼...",
+   "url": "https://www.g-enews.com/view.php?ud=202611300917111263c3b051da3b_1",
+   "orig": "https://www.g-enews.com/view.php?ud=202611300917111263c3b051da3b_1",
+   "source": "글로벌이코노믹",
+   "published": "2026-11-30T16:00+09:00",
+   "cat": "sev",
+   "id": "1d37c36d957e",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "건설기업노조 \"심야 소집은 갑질\"…노동부 특별근로감독 요구",
+   "summary": "요구 사항은 이 회장의 독단 경영 중단과 전 직원 대상 사과, 반복되는 중대재해에 대한 회장·경영진의... 현장에서 사망사고가 났다고 노조는 밝혔다. 노조는 5월 사고 사망자가 원인을 확인하러 설비 안에 들어간...",
+   "url": "http://www.rightknow.co.kr/news/articleView.html?idxno=35506",
+   "orig": "http://www.rightknow.co.kr/news/articleView.html?idxno=35506",
+   "source": "rightknow.co.kr",
+   "published": "2026-11-30T15:58+09:00",
+   "cat": "law",
+   "id": "8a32ed0fece5",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "LG유플러스, 평촌2센터 근로자 사망…중대재해법상 책임 주목",
+   "summary": "안전·보건 확보 의무 이행 여부와 의무 위반이 근로자의 사망에 영향을 미쳤는지 등이 주요 쟁점이 될 전망이다.지난 2022년 1월 27일 시행된 중대재해처벌법은 산업재해로 사망자가 1명 이상 발생한 경우 등을...",
+   "url": "https://news.mtn.co.kr/article/2026113015534721168",
+   "orig": "https://news.mtn.co.kr/article/2026113015534721168",
+   "source": "mtn.co.kr",
+   "published": "2026-11-30T15:56+09:00",
+   "cat": "sev",
+   "id": "55b44a3f3388",
+   "related": [
+    {
+     "source": "데일리안",
+     "url": "https://n.news.naver.com/mnews/article/119/0003161069?sid=105",
+     "orig": "https://www.dailian.co.kr/news/view/1721448/?sc=Naver",
+     "title": "LG유플러스 평촌2센터서 직원 사망…산업재해 인정"
+    }
+   ],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "셀렉트스타, AI 리더보드 공개…기업 모델 선택·안전성 점검 지원",
+   "summary": "안전성 평가에서는 실제 응답 사례를 함께 공개한다. K-SAFER는 위험한 한국어 요청에 대한 모델의 답변을 19개 위험 유형별로 분류하고 FinRED는 금융 규제와 감독·보안 문서를 바탕으로 26개 금융 위험 유형에 대한 대응...",
+   "url": "https://www.epnc.co.kr/news/articleView.html?idxno=410494",
+   "orig": "https://www.epnc.co.kr/news/articleView.html?idxno=410494",
+   "source": "epnc.co.kr",
+   "published": "2026-11-30T15:54+09:00",
+   "cat": "law",
+   "id": "3bac9d1cd2e5",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
   {
    "title": "셀렉트스타, 한국 특화 성능·안전 벤치마크 'AI 리더보드' 공개",
    "summary": "안전성 평가 벤치마크 K-SAFER는 19개 유형별 위험한 한국어 요청에 모델이 실제로 어떻게 답했는지 확인할 수 있다. FinRED는 셀렉트스타가 금융보안원과 공동 연구한 금융 분야 특화 프레임워크다. 금융 규제·감독...",
@@ -249,7 +601,14 @@
    "published": "2026-11-30T14:54+09:00",
    "cat": "tech",
    "id": "823bf2380afc",
-   "related": [],
+   "related": [
+    {
+     "source": "newsworker.co.kr",
+     "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=516961",
+     "orig": "https://www.newsworker.co.kr/news/articleView.html?idxno=516961",
+     "title": "신안군, '농업기계 안전 및 현장실무 교육 성료'... 110명 참여해 사고 ..."
+    }
+   ],
    "day": "2026-11-30",
    "watch": []
   },
@@ -268,6 +627,12 @@
      "url": "https://n.news.naver.com/mnews/article/082/0001409643?sid=101",
      "orig": "https://www.busan.com/view/busan/view.php?code=2026113015133370764",
      "title": "박인서 IPA 사장, 인천신항 1-2단계 ‘컨’부두 상부기능시설공사 현장..."
+    },
+    {
+     "source": "브릿지경제",
+     "url": "https://www.viva100.com/article/20261130501181",
+     "orig": "https://www.viva100.com/article/20261130501181",
+     "title": "인천신항 1-2단계 1조1527억 투입…박인서 IPA 사장, 개장·안전 현장점..."
     }
    ],
    "day": "2026-11-30",
@@ -530,6 +895,12 @@
      "url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545416",
      "orig": "https://www.obsnews.co.kr/news/articleView.html?idxno=1545416",
      "title": "안산 4·16 생명안전공원 매몰 노동자 나흘 만에 숨져"
+    },
+    {
+     "source": "kyeonggi.com",
+     "url": "https://n.news.naver.com/mnews/article/666/0000134411?sid=102",
+     "orig": "https://www.kyeonggi.com/article/20261130580555",
+     "title": "1m 토사에 깔려… 안산 4·16 생명안전공원 매몰 근로자 나흘 만에 숨져"
     }
    ],
    "day": "2026-11-30",
@@ -765,7 +1136,14 @@
    "published": "2026-11-30T13:28+09:00",
    "cat": "tech",
    "id": "83a77fcedc48",
-   "related": [],
+   "related": [
+    {
+     "source": "동아일보",
+     "url": "https://n.news.naver.com/mnews/article/382/0001307615?sid=102",
+     "orig": "https://sports.donga.com/region/article/all/20261130/135115321/1",
+     "title": "원자력환경공단, 방폐장 안전관리에 ‘모베드’ 양산 1호기 투입"
+    }
+   ],
    "day": "2026-11-30",
    "watch": []
   },
@@ -980,7 +1358,14 @@
    "published": "2026-11-30T11:56+09:00",
    "cat": "tech",
    "id": "09b2c854f057",
-   "related": [],
+   "related": [
+    {
+     "source": "megaeconomy.co.kr",
+     "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065597592371453",
+     "orig": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065597592371453",
+     "title": "KT텔레캅, 복지 사각지대 취약계층 위해 응급안전안심장비 기증"
+    }
+   ],
    "day": "2026-11-30",
    "watch": []
   },
@@ -1258,6 +1643,18 @@
      "url": "https://www.100ssd.co.kr/news/articleView.html?idxno=214928",
      "orig": "https://www.100ssd.co.kr/news/articleView.html?idxno=214928",
      "title": "중흥그룹, 공사현장 안전관리자 '안전체험교육'실시 …공사현장서 '안전..."
+    },
+    {
+     "source": "shinailbo.co.kr",
+     "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089295",
+     "orig": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5089295",
+     "title": "중흥그룹, 전국 공사 현장 관리자 대상 '안전 체험 교육'"
+    },
+    {
+     "source": "안전신문",
+     "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=251868",
+     "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=251868",
+     "title": "중흥그룹, 건설현장 산업재해 예방 강화… 안전관리자 체험교육 실시"
     }
    ],
    "day": "2026-11-30",
@@ -1440,6 +1837,12 @@
      "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1317090",
      "orig": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1317090",
      "title": "한국서부발전, 사장 직속 '제3차 안전경영자문단 회의' 개최"
+    },
+    {
+     "source": "metroseoul.co.kr",
+     "url": "http://www.metroseoul.co.kr/article/20261130500550",
+     "orig": "http://www.metroseoul.co.kr/article/20261130500550",
+     "title": "서부발전, 사장 직속 '제3차 안전경영자문단 회의' 개최"
     }
    ],
    "day": "2026-11-30",
@@ -1698,6 +2101,12 @@
      "url": "https://www.cstimes.com/news/articleView.html?idxno=729963",
      "orig": "https://www.cstimes.com/news/articleView.html?idxno=729963",
      "title": "중흥건설·중흥토건, 산업재해 예방 체험교육 실시"
+    },
+    {
+     "source": "뉴시스",
+     "url": "https://n.news.naver.com/mnews/article/003/0014354139?sid=101",
+     "orig": "https://www.newsis.com/view/NISX20261130_0003889178",
+     "title": "중흥건설·중흥토건, 현장 안전관리자 체험교육 실시"
     }
    ],
    "day": "2026-11-30",
@@ -2011,7 +2420,14 @@
    "published": "2026-11-30T09:37+09:00",
    "cat": "tech",
    "id": "a65fcd1003e6",
-   "related": [],
+   "related": [
+    {
+     "source": "투데이에너지",
+     "url": "https://www.todayenergy.kr/news/articleView.html?idxno=306270",
+     "orig": "https://www.todayenergy.kr/news/articleView.html?idxno=306270",
+     "title": "서부발전 '제3차 안전경영자문단 회의' 개최"
+    }
+   ],
    "day": "2026-11-30",
    "watch": []
   },
