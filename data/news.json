@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T10:54+09:00",
+ "updatedAt": "2026-11-30T11:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "아시아경제",
    "cat": "tech",
    "day": "2026-11-30",
-   "count": 8
+   "count": 10
   },
   {
    "id": "d61d8d8ca690",
@@ -40,16 +40,25 @@
    "source": "thetracker.co.kr",
    "cat": "tech",
    "day": "2026-11-30",
-   "count": 6
+   "count": 9
   },
   {
-   "id": "64e2149c29e9",
-   "title": "내년 상반기 세종 이전기관 입지 윤곽…원안위만 반곡동행",
-   "url": "https://n.news.naver.com/mnews/article/001/0016470052?sid=100",
-   "source": "연합뉴스",
-   "cat": "law",
+   "id": "8848e7864330",
+   "title": "해수부, 항만 하역장 겨울철 안전사고 예방 강화…352곳 점검",
+   "url": "https://n.news.naver.com/mnews/article/421/0009317235?sid=101",
+   "source": "뉴스1",
+   "cat": "tech",
    "day": "2026-11-30",
-   "count": 3
+   "count": 4
+  },
+  {
+   "id": "e25b7b535673",
+   "title": "서부발전, 안전관리체계 현장 실행력 높인다",
+   "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205615",
+   "source": "energydaily.co.kr",
+   "cat": "tech",
+   "day": "2026-11-30",
+   "count": 4
   },
   {
    "id": "c6641b3ce95e",
@@ -58,19 +67,244 @@
    "source": "데일리안",
    "cat": "tech",
    "day": "2026-11-30",
-   "count": 2
-  },
-  {
-   "id": "c17dd752ae26",
-   "title": "중흥건설·중흥토건, 현장 안전관리자 대상 체험형 안전교육 가동",
-   "url": "https://www.newspim.com/news/view/20261130000358",
-   "source": "뉴스핌",
-   "cat": "tech",
-   "day": "2026-11-30",
-   "count": 2
+   "count": 3
   }
  ],
  "articles": [
+  {
+   "title": "금호미쓰이화학, 지속가능성보고서 제조 부문 우수상 수상",
+   "summary": "이번 보고서는 이중 중대성 평가를 통해 유해화학물질 관리, 산업안전보건, 기후변화 대응 등을 주요 지속가능경영 이슈로 다뤘다. 각 이슈에 대한 거버넌스와 대응 전략, 리스크 관리 체계, 성과 지표 및 중장기...",
+   "url": "https://www.handmk.com/news/articleView.html?idxno=45421",
+   "orig": "https://www.handmk.com/news/articleView.html?idxno=45421",
+   "source": "handmk.com",
+   "published": "2026-11-30T11:40+09:00",
+   "cat": "tech",
+   "id": "dab62fb4f836",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "한국조직학회 \"산재 AI 혁신부터 조례 17만건 검색까지\"… 조직혁신대상...",
+   "summary": "대상에는 근로복지공단이, 최우수상에는 한국소비자원과 한국보건복지인재원이 선정됐다. 우수상에는 대구경북첨단의료산업진흥재단·연구개발특구진흥재단·국가평생교육진흥원이, 장려상에는 스포츠윤리센터...",
+   "url": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133342",
+   "orig": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133342",
+   "source": "dailysmart.co.kr",
+   "published": "2026-11-30T11:36+09:00",
+   "cat": "tech",
+   "id": "5853d3468e3d",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "성남 황새울국민체육센터, 안전경영 인증 2회 연속 획득",
+   "summary": "성남도시개발공사 조환준 직원(오른쪽)이 2026년 체육시설 안전경영 인증 수여식에서 국민체육진흥공단 이사장과 인증 현판을 들고 기념촬영을 하고 있다. [사진제공=성남도시개발공사] 성남도시개발공사가 운영하는...",
+   "url": "https://www.discoverynews.kr/news/articleView.html?idxno=1108264",
+   "orig": "https://www.discoverynews.kr/news/articleView.html?idxno=1108264",
+   "source": "discoverynews.kr",
+   "published": "2026-11-30T11:26+09:00",
+   "cat": "tech",
+   "id": "96970b19db1b",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "[인터뷰]이동경 한국중대재해학회 회장",
+   "summary": "근로자 부주의 탓하는 사고 대응 벗어나 경영진 솔선수범과 시스템 개선 강조 형식적 위험성평가 탈피해... 타이어 제조공정에는 기계·설비에 의한 끼임 위험을 비롯해 중량물 취급, 화학약품 사용, 비정형 작업 등 다양한...",
+   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=251859",
+   "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=251859",
+   "source": "안전신문",
+   "published": "2026-11-30T11:24+09:00",
+   "cat": "law",
+   "id": "d297925e23a5",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "[단독] 산재, ‘의학적 증명’ 대신 ‘규범적 판단’으로…개정안 상임...",
+   "summary": "그럼에도 근로복지공단 업무상질병판정위원회는 의학적 인과관계 규명 여부를 중심으로 산재를 판단해왔다. 지난해 공단의 행정소송 대부분(96.6%)은 산재보험 급여 관련 사건이었는데, 패소율은 23%로 최근 5년 새 처음 20...",
+   "url": "https://n.news.naver.com/mnews/article/028/0002834566?sid=102",
+   "orig": "https://www.hani.co.kr/arti/society/labor/1289713.html",
+   "source": "한겨레",
+   "published": "2026-11-30T11:24+09:00",
+   "cat": "law",
+   "id": "bc74e4d92045",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "DL그룹 '심야 갑질' 논란... 노조가 \"놀랍지도 않다\"고 한 까닭",
+   "summary": "▲ 이해욱 DL 그룹회장이 2023년 12월 1일 오전 서울 여의도 국회에서 열린 환경노동위원회의 노동자 사망사고 산업재해 관련 청문회에 증인으로 출석해 중대재해처벌법 시행 이후 8명 사망 사고가 발생한 것에 대해...",
+   "url": "https://n.news.naver.com/mnews/article/047/0002537689?sid=102",
+   "orig": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003289743&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+   "source": "오마이뉴스",
+   "published": "2026-11-30T11:21+09:00",
+   "cat": "law",
+   "id": "36007bfea32e",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "세종시교육청, 학교 산업재해 예방위한 안전관리 강화",
+   "summary": "세종특별자치시교육청(교육감 강미애)은 30일 청사 3층 상황실에서 '32회 세종특별자치시교육청 산업안전보건위원회'를 개최하고 학교와 기관의 산업재해 예방 및 안전한 근로환경 조성을 위한 주요 대책을 논의했다....",
+   "url": "https://www.ccreview.co.kr/news/articleView.html?idxno=363998",
+   "orig": "https://www.ccreview.co.kr/news/articleView.html?idxno=363998",
+   "source": "ccreview.co.kr",
+   "published": "2026-11-30T11:10+09:00",
+   "cat": "tech",
+   "id": "410def1f31ff",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "[패트롤] 경북도-경북교육청-경상북도개발공사",
+   "summary": "예방·대비·대피·복구·생활안전 등 5개 분야의 재난 대응 역량을 높였다고 밝혔다. 우선 기후변화에 따른... 재난 발생 시 전용 앱과 긴급문자로 대피를 알리고, 스마트폰 사용이 어려운 고령층에게는 AI가 직접 전화를...",
+   "url": "https://www.ekn.kr/web/view.php?key=20261130020216401",
+   "orig": "https://www.ekn.kr/web/view.php?key=20261130020216401",
+   "source": "에너지경제",
+   "published": "2026-11-30T11:08+09:00",
+   "cat": "tech",
+   "id": "41bbd69189fc",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "백중앙의료원 노사, '상호존중' 한목소리 \"직원 심리적 안전이 곧 환자...",
+   "summary": "노사 양측은 향후 노사협의회와 산업안전보건위원회 등을 통해 강령의 현장 안착 여부와 이행 실태를 상시 점검할 방침이다. 학교법인 인제학원 백대욱 이사장은 이날 메시지를 통해 백병원이 여러 위기를 딛고 국내...",
+   "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3017672",
+   "orig": "https://www.bosa.co.kr/news/articleView.html?idxno=3017672",
+   "source": "bosa.co.kr",
+   "published": "2026-11-30T11:04+09:00",
+   "cat": "hlt",
+   "id": "dd4c63e098d0",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "기업 사회공헌도 'AI 전환'…교육 넘어 취업·안전까지",
+   "summary": "한국경제인협회(한경협)는 30일 국내 주요 기업의 지속가능경영보고서, 보도자료 등을 분석해 AI... 돌봄·안전 분야에서는 AI 기술이 사고 예방과 재난 대응에 쓰이고 있다. 현대자동차그룹은 AI 기반 시야 개선...",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2024930",
+   "orig": "https://www.m-i.kr/news/articleView.html?idxno=2024930",
+   "source": "m-i.kr",
+   "published": "2026-11-30T11:04+09:00",
+   "cat": "tech",
+   "id": "803eb822aee4",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "서부발전, 안전관리 사각지대 줄인다… 위험성평가·교육체계 점검",
+   "summary": "중대재해처벌법 시행 이후 경영책임자의 안전보건 확보 의무가 강조되는 가운데 정부도 산업재해 예방을 위한 제도적 기반을 강화해 나갔다. 지난 10월 공포된 개정 산업안전보건법에는 작업중지권 확대와 반복 사망사고...",
+   "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=732382",
+   "orig": "http://www.the-biz.co.kr/news/articleView.html?idxno=732382",
+   "source": "the-biz.co.kr",
+   "published": "2026-11-30T11:02+09:00",
+   "cat": "tech",
+   "id": "4fea1d3602cc",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "해수부, 1일부터 항만안전사고 예방 특별 점검…하역사업장 352곳 살핀다",
+   "summary": "추진해 작업 중 안전모 착용, 보행통로 준수 등 기본 안전 수칙 실천 의식을 높이고 항만 내 '아차사고'를 예방해 나갈 계획이다. 김혜정 해수부 해운물류국장은 \"올해도 겨울철 기상 변동성이 클 것으로 예상되는 만큼...",
+   "url": "https://www.ajunews.com/view/20261130105333406",
+   "orig": "https://www.ajunews.com/view/20261130105333406",
+   "source": "아주경제",
+   "published": "2026-11-30T11:02+09:00",
+   "cat": "tech",
+   "id": "a58e0535dadc",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "해수부, 항만 하역장 겨울철 안전사고 예방 강화…352곳 점검",
+   "summary": "겨울철 항만은 강한 바닷바람과 기온 강하로 부두 바닥과 하역 장비가 쉽게 결빙돼 작업자 미끄러짐이나 추락사고 위험이 크게 높아진다. 특히 바다와 맞닿은 야외 작업 특성상 장시간 혹한에 노출되는 하역 근로자들의...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009317235?sid=101",
+   "orig": "https://www.news1.kr/economy/idustry-trade/6370016",
+   "source": "뉴스1",
+   "published": "2026-11-30T11:00+09:00",
+   "cat": "tech",
+   "id": "8848e7864330",
+   "related": [
+    {
+     "source": "뉴시스",
+     "url": "https://n.news.naver.com/mnews/article/003/0014352854?sid=101",
+     "orig": "https://www.newsis.com/view/NISX20261130_0003888324",
+     "title": "해수부, 항만 하역장 352곳 겨울철 안전관리 실태 점검"
+    },
+    {
+     "source": "연합뉴스",
+     "url": "https://n.news.naver.com/mnews/article/001/0016470863?sid=101",
+     "orig": "https://www.yna.co.kr/view/AKR20261130016600051?input=1195m",
+     "title": "해수부, 겨울철 항만 안전사고 예방 특별점검"
+    },
+    {
+     "source": "노컷뉴스",
+     "url": "https://n.news.naver.com/mnews/article/079/0004215146?sid=102",
+     "orig": "https://www.nocutnews.co.kr/news/6614314?utm_source=naver&utm_medium=article&utm_campaign=20261130110014",
+     "title": "전국 항만 하역 사업장 겨울철 안전사고 특별점검"
+    }
+   ],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "해수부, 폭설·한파·강풍 대비 항만 안전관리 고삐 … 하역 사업장 352...",
+   "summary": "작업 중 안전모 착용과 보행통로 준수 등 기본 안전 수칙 실천 의식을 높이고 항만 내 '아차사고(Near Miss)'를 예방해 나갈 계획이다. 아차사고란 인명 피해나 물적 손실로 이어지지는 않았지만, 상황이 조금만 달랐다면...",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/11/30/2026113050065.html",
+   "orig": "https://biz.newdaily.co.kr/site/data/html/2026/11/30/2026113050065.html",
+   "source": "뉴데일리",
+   "published": "2026-11-30T11:00+09:00",
+   "cat": "tech",
+   "id": "d3bb6f117272",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "[건설업계 동향] 중흥그룹ㆍHDC그룹ㆍBS한양(11.30)",
+   "summary": "■ 중흥건설·중흥토건, 현장 안전관리자 안전체험교육 실시 - 익산안전체험교육장서 전국 현장 안전관리자 교육···사고상황 체험·대응 실습 - 경영자 점검·안전교육 주기적 시행···무사고 캠페인 진행 중흥그룹...",
+   "url": "http://www.weeklytoday.com/news/articleView.html?idxno=803964",
+   "orig": "http://www.weeklytoday.com/news/articleView.html?idxno=803964",
+   "source": "weeklytoday.com",
+   "published": "2026-11-30T11:00+09:00",
+   "cat": "tech",
+   "id": "54ea0bc744e4",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "중흥그룹, 전국 공사현장 안전관리자 대상 체험교육…산업재해 예방 강...",
+   "summary": "중흥그룹 계열사인 중흥건설과 중흥토건은 전국 공사현장 안전관리자를 대상으로 산업재해 예방을 위한... 안전보건 관리 실태를 점검했다. ▲ 중흥그룹 공사현장 안전관리자들이 지난 13일 익산안전체험교육장에서...",
+   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065577904515125",
+   "orig": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065577904515125",
+   "source": "megaeconomy.co.kr",
+   "published": "2026-11-30T10:56+09:00",
+   "cat": "tech",
+   "id": "9d1dc21e92db",
+   "related": [
+    {
+     "source": "핀포인트뉴스",
+     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509522",
+     "orig": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=509522",
+     "title": "중흥그룹, 전국 현장 안전관리자 체험교육 실시"
+    }
+   ],
+   "day": "2026-11-30",
+   "watch": []
+  },
   {
    "title": "지미션, 한국건설기술연구원 '패밀리기업' 선정…건설 안전 AI 협력 확대",
    "summary": "한준섭 지미션 대표는 “국토·건설 분야를 대표하는 정부출연연구기관의 패밀리기업으로 선정돼 뜻깊다”며 “한국건설기술연구원과 기술교류를 통해 영상분석 AI를 건설 현장 안전과 시설물 관리에 적용하는...",
@@ -158,7 +392,14 @@
    "published": "2026-11-30T10:46+09:00",
    "cat": "law",
    "id": "ac5127e45e6c",
-   "related": [],
+   "related": [
+    {
+     "source": "newstnt.com",
+     "url": "https://www.newstnt.com/news/articleView.html?idxno=731191",
+     "orig": "https://www.newstnt.com/news/articleView.html?idxno=731191",
+     "title": "강릉시, 제3차 노사민정 실무협의회 개최"
+    }
+   ],
    "day": "2026-11-30",
    "watch": []
   },
@@ -184,7 +425,14 @@
    "published": "2026-11-30T10:42+09:00",
    "cat": "law",
    "id": "8e47ddf5e34e",
-   "related": [],
+   "related": [
+    {
+     "source": "뉴스1",
+     "url": "https://n.news.naver.com/mnews/article/421/0009317462?sid=102",
+     "orig": "https://www.news1.kr/local/kangwon/6370346",
+     "title": "강릉시 노사민정 실무협 개최…일터혁신·산업안전 우수기업 선정 논의"
+    }
+   ],
    "day": "2026-11-30",
    "watch": []
   },
@@ -216,6 +464,12 @@
      "url": "http://www.e-platform.net/news/articleView.html?idxno=107439",
      "orig": "http://www.e-platform.net/news/articleView.html?idxno=107439",
      "title": "서부발전, 사장 직속 안전경영자문단 회의 통해 안전관리체계 고도화"
+    },
+    {
+     "source": "thebigdata.co.kr",
+     "url": "https://www.thebigdata.co.kr/view.php?ud=20261130105437892df3c2a17b7_23",
+     "orig": "https://www.thebigdata.co.kr/view.php?ud=20261130105437892df3c2a17b7_23",
+     "title": "서부발전, 이정복 사장 직속 '제3차 안전경영자문단 회의‘ 개최...관심..."
     }
    ],
    "day": "2026-11-30",
@@ -288,6 +542,12 @@
      "url": "https://www.seoultimes.news/news/article.html?no=2000102869",
      "orig": "https://www.seoultimes.news/news/article.html?no=2000102869",
      "title": "중흥건설·중흥토건, 전국 공사현장 안전관리자 사고 대응 교육"
+    },
+    {
+     "source": "tf.co.kr",
+     "url": "https://n.news.naver.com/mnews/article/629/0000556729?sid=101",
+     "orig": "https://news.tf.co.kr/read/economy/2394842.htm",
+     "title": "중흥건설·중흥토건, 현장 안전관리자 교육…'무사고' 현장 만든다"
     }
    ],
    "day": "2026-11-30",
@@ -384,6 +644,24 @@
      "url": "https://www.ezyeconomy.com/news/articleView.html?idxno=242313",
      "orig": "https://www.ezyeconomy.com/news/articleView.html?idxno=242313",
      "title": "중흥건설·중흥토건, 안전체험교육 실시…건설현장 사고 예방 강화"
+    },
+    {
+     "source": "businessplus.kr",
+     "url": "https://www.businessplus.kr/news/articleView.html?idxno=120702",
+     "orig": "https://www.businessplus.kr/news/articleView.html?idxno=120702",
+     "title": "중흥건설·중흥토건, 전국 현장 안전관리자 대상 안전체험교육 실시"
+    },
+    {
+     "source": "e-science.co.kr",
+     "url": "https://www.e-science.co.kr/news/articleView.html?idxno=141008",
+     "orig": "https://www.e-science.co.kr/news/articleView.html?idxno=141008",
+     "title": "중흥건설·중흥토건, 전국 현장 안전관리자 대상 안전체험교육 실시"
+    },
+    {
+     "source": "updownnews.co.kr",
+     "url": "https://www.updownnews.co.kr/news/articleView.html?idxno=319795",
+     "orig": "https://www.updownnews.co.kr/news/articleView.html?idxno=319795",
+     "title": "중흥건설·중흥토건, 현장 안전관리자 대상 체험교육…산업재해 예방 강..."
     }
    ],
    "day": "2026-11-30",
@@ -424,7 +702,20 @@
    "published": "2026-11-30T10:02+09:00",
    "cat": "tech",
    "id": "f54b00b43efa",
-   "related": [],
+   "related": [
+    {
+     "source": "m-economynews.com",
+     "url": "https://www.m-economynews.com/news/article.html?no=73748",
+     "orig": "https://www.m-economynews.com/news/article.html?no=73748",
+     "title": "현대차·기아 로봇 '모베드' 1호, 원자력시설 안전점검 투입"
+    },
+    {
+     "source": "위키트리",
+     "url": "https://www.wikitree.co.kr/articles/1178925",
+     "orig": "https://www.wikitree.co.kr/articles/1178925",
+     "title": "현대차, 자율주행 로봇 모베드 '첫 인도'… 원자력 시설 안전 점검"
+    }
+   ],
    "day": "2026-11-30",
    "watch": []
   },
@@ -482,6 +773,18 @@
      "url": "https://n.news.naver.com/mnews/article/421/0009317115?sid=102",
      "orig": "https://www.news1.kr/local/daejeon-chungnam/6370173",
      "title": "서부발전, 전사 안전관리체계 개선…현장 실행력 강화"
+    },
+    {
+     "source": "한국아이닷컴",
+     "url": "https://daily.hankooki.com/news/articleView.html?idxno=1430307",
+     "orig": "https://daily.hankooki.com/news/articleView.html?idxno=1430307",
+     "title": "서부발전 안전경영자문단, 안전관리체계 실행력 점검 나서"
+    },
+    {
+     "source": "천지일보",
+     "url": "https://www.newscj.com/news/articleView.html?idxno=3453270",
+     "orig": "https://www.newscj.com/news/articleView.html?idxno=3453270",
+     "title": "서부발전, 안전관리체계 개선과제 현장 실행 논의"
     }
    ],
    "day": "2026-11-30",
@@ -590,6 +893,18 @@
      "url": "https://n.news.naver.com/mnews/article/215/0001274407?sid=101",
      "orig": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202611300035&t=NN",
      "title": "현대차·기아, '모베드' 양산 1호 인도…방폐물 안전 점검"
+    },
+    {
+     "source": "인사이트",
+     "url": "https://www.insight.co.kr/news/584073",
+     "orig": "https://www.insight.co.kr/news/584073",
+     "title": "현대차·기아가 만든 로봇 '모베드', 첫 임무로 방사성폐기물 시설 안전..."
+    },
+    {
+     "source": "smarttimes.co.kr",
+     "url": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51004",
+     "orig": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51004",
+     "title": "현대차·기아, 모베드 양산 1호 인도…방사성폐기물 안전관리 투입"
     }
    ],
    "day": "2026-11-30",
@@ -897,6 +1212,12 @@
      "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1316998",
      "orig": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1316998",
      "title": "원주시, 전 부서 대상 중대산업재해 예방 점검 추진"
+    },
+    {
+     "source": "연합뉴스",
+     "url": "https://n.news.naver.com/mnews/article/001/0016471052?sid=102",
+     "orig": "https://www.yna.co.kr/view/AKR20261130082000062?input=1195m",
+     "title": "원주시, 12월 전 부서 중대산업재해 예방 실태 점검"
     }
    ],
    "day": "2026-11-30",
@@ -1972,7 +2293,14 @@
    "published": "2026-11-29T14:44+09:00",
    "cat": "law",
    "id": "3c4dd818120d",
-   "related": [],
+   "related": [
+    {
+     "source": "안전신문",
+     "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=251858",
+     "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=251858",
+     "title": "야간노동자 건강보호 가이드라인 첫 마련… 초심야 작업 관리 강화"
+    }
+   ],
    "day": "2026-11-29",
    "watch": []
   },
