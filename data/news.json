@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-30T13:52+09:00",
+ "updatedAt": "2026-11-30T14:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "thetracker.co.kr",
    "cat": "tech",
    "day": "2026-11-30",
-   "count": 11
+   "count": 15
   },
   {
    "id": "791b7085a67e",
@@ -43,6 +43,24 @@
    "count": 11
   },
   {
+   "id": "c17dd752ae26",
+   "title": "중흥건설·중흥토건, 현장 안전관리자 대상 체험형 안전교육 가동",
+   "url": "https://www.newspim.com/news/view/20261130000358",
+   "source": "뉴스핌",
+   "cat": "tech",
+   "day": "2026-11-30",
+   "count": 5
+  },
+  {
+   "id": "e25b7b535673",
+   "title": "서부발전, 안전관리체계 현장 실행력 높인다",
+   "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205615",
+   "source": "energydaily.co.kr",
+   "cat": "tech",
+   "day": "2026-11-30",
+   "count": 5
+  },
+  {
    "id": "8848e7864330",
    "title": "해수부, 항만 하역장 겨울철 안전사고 예방 강화…352곳 점검",
    "url": "https://n.news.naver.com/mnews/article/421/0009317235?sid=101",
@@ -50,27 +68,361 @@
    "cat": "tech",
    "day": "2026-11-30",
    "count": 4
-  },
-  {
-   "id": "c6641b3ce95e",
-   "title": "서부발전, 사장 직속 '제3차 안전경영자문단 회의' 개최",
-   "url": "https://n.news.naver.com/mnews/article/119/0003160831?sid=101",
-   "source": "데일리안",
-   "cat": "tech",
-   "day": "2026-11-30",
-   "count": 4
-  },
-  {
-   "id": "c17dd752ae26",
-   "title": "중흥건설·중흥토건, 현장 안전관리자 대상 체험형 안전교육 가동",
-   "url": "https://www.newspim.com/news/view/20261130000358",
-   "source": "뉴스핌",
-   "cat": "tech",
-   "day": "2026-11-30",
-   "count": 4
   }
  ],
  "articles": [
+  {
+   "title": "[건설 한눈에] 한화·중흥 친환경·안전관리 강화...현대건설, 힐스테이...",
+   "summary": "김윤해 한화 건설부문 안전환경경영실장은 “앞으로도 우수한 환경 기술을 다양한 건설현장에 확대 적용해... 앞서 잔지바르 마이스 단지와 도도마 스마트시티 조성사업 등을 현지 정부와 직접 협상해 수주한 바 있다....",
+   "url": "https://www.g-enews.com/view.php?ud=202611301347546377d6c92cbcc5_1",
+   "orig": "https://www.g-enews.com/view.php?ud=202611301347546377d6c92cbcc5_1",
+   "source": "글로벌이코노믹",
+   "published": "2026-11-30T14:46+09:00",
+   "cat": "tech",
+   "id": "47abaf9b00fc",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "이해욱 DL그룹 회장 ‘갑질’ 일파만파…고용노동부 조사 착수",
+   "summary": "앞서 이 회장은 지난 27일 오후 10시쯤 DL이앤씨 플랜트 부문 설계실 보직자 회의를 주재하던 중 사망사고... 노조는 이 회장의 전 직원 대상 직접 사과와 고용노동부의 특별근로감독, 반복되는 중대재해에 대한 경영진의...",
+   "url": "https://n.news.naver.com/mnews/article/138/0002250355?sid=101",
+   "orig": "https://www.ddaily.co.kr/page/view/2026113014414154973",
+   "source": "디지털데일리",
+   "published": "2026-11-30T14:42+09:00",
+   "cat": "law",
+   "id": "ab28eb907882",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "KT는 이사회 손질, 포스코는 2024년 그대로…장인화 연임 공정성 논란",
+   "summary": "지난해 7월 29일 국무회의에서 포스코이앤씨의 연쇄 사망사고를 '미필적 고의에 의한 살인'에 빗대며... 김영훈 고용노동부 장관은 올해 6월 9일 포스코이앤씨의 신안산선 공사 현장에서 하청 노동자가 추락해 숨지자...",
+   "url": "https://www.asiatime.co.kr/article/20261130500319",
+   "orig": "https://www.asiatime.co.kr/article/20261130500319",
+   "source": "asiatime.co.kr",
+   "published": "2026-11-30T14:42+09:00",
+   "cat": "law",
+   "id": "8f84a15c4013",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "대한안전보건교육원, 관리감독자 화상교육 분할수강 도입",
+   "summary": "고용노동부 등록 산업안전보건교육기관 대한안전보건교육원이 사업장의 교육 운영 부담을 줄이고 교육생의 일정 선택권을 확대하기 위해 관리감독자 실시간 비대면 화상교육에 분할수강 방식을 도입했다고 밝혔다....",
+   "url": "https://www.enetnews.co.kr/news/articleView.html?idxno=56968",
+   "orig": "https://www.enetnews.co.kr/news/articleView.html?idxno=56968",
+   "source": "enetnews.co.kr",
+   "published": "2026-11-30T14:38+09:00",
+   "cat": "law",
+   "id": "66e445b6ecaf",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "똑똑한 AI보다 안전한 AI…기업의 모델 선택 기준은",
+   "summary": "기업들의 인공지능(AI) 도입이 확대되는 가운데 AI 모델의 성능과 안전성을 비교할 수 있는 평가 플랫폼이... 금융보안원과 공동 연구한 FinRED는 금융 규제·감독·보안 문서를 기반으로 26개 금융 위험 유형에 대한...",
+   "url": "https://magazine.hankyung.com/job-joy/article/202611309127d",
+   "orig": "https://magazine.hankyung.com/job-joy/article/202611309127d",
+   "source": "한국경제",
+   "published": "2026-11-30T14:38+09:00",
+   "cat": "tech",
+   "id": "e422d67f71f5",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "로이체일렉트로닉, 공정을 이해하는 안전솔루션으로 국내시장 넓힌다",
+   "summary": "60년 이상 축적한 센서기술과 40년 이상의 안전제품 경험을 바탕으로, 센서와 안전제어, 엔지니어링을 결합해... 컨베이어 접근보호를 위한 솔루션으로는 MLC530 SPG의 스마트 프로세스 게이팅(Smart Process Gating)을 제안한다....",
+   "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=90475",
+   "orig": "https://www.industrynews.co.kr/news/articleView.html?idxno=90475",
+   "source": "industrynews.co.kr",
+   "published": "2026-11-30T14:38+09:00",
+   "cat": "tech",
+   "id": "b00b628d76c0",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "동해 신진식품, 국제 식품안전 인증 FSSC 22000 취득",
+   "summary": "FSSC 22000은 식품안전경영시스템 국제표준인 ISO 22000에 제조 현장의 위생관리 기준 등을 더한 식품안전 인증이다. 신진식품은 지난해 12월 ISO 22000 인증을 받은 데 이어 올해 4월에는 HACCP(식품안전관리인증)을...",
+   "url": "https://www.ziksir.com/news/articleView.html?idxno=155162",
+   "orig": "https://www.ziksir.com/news/articleView.html?idxno=155162",
+   "source": "직썰",
+   "published": "2026-11-30T14:36+09:00",
+   "cat": "tech",
+   "id": "c51e088a96ce",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "현대건설, 청소년 진로부터 재난안전까지… -임직원 참여형 사회공헌 활...",
+   "summary": "올해는 8개월간의 멘토링 외에도 창립 79주년 나눔장터, 생물다양성 보호 정원 조성, 재난안전 교육 등... 현대건설은 2026년 지속가능경영보고서에서 2025년까지 경기·강원 지역에 서식지 5곳을 조성했으며, 올해 서울...",
+   "url": "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89439",
+   "orig": "https://www.ekoreanews.co.kr/news/articleView.html?idxno=89439",
+   "source": "ekoreanews.co.kr",
+   "published": "2026-11-30T14:34+09:00",
+   "cat": "tech",
+   "id": "72e125e0df37",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "청송군, IoT 기반 농기계 사고감지 시스템 구축",
+   "summary": "군은 개인정보 보호 기능을 강화한 운영 시스템과 자가통신망을 구축해 안전관리의 효율성을 높일 방침이다.아울러 2027년까지 스마트밴드를 활용한 실종노인 대응 시스템도 도입한다. GPS 기반 위치추적 기술을 통해...",
+   "url": "https://www.kbsm.net/news/view.php?idx=543902",
+   "orig": "https://www.kbsm.net/news/view.php?idx=543902",
+   "source": "kbsm.net",
+   "published": "2026-11-30T14:32+09:00",
+   "cat": "acc",
+   "id": "b5338efe487a",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "경북도, 초대형 산불 딛고 ‘안전 경북’ 재도약…AI 재난대응체계 구축",
+   "summary": "이재민 일상 회복·생활안전 강화…새마을운동 대통령 기관표창 성과 경상북도가 지난해 초대형 산불의... 발송하고, 스마트폰 확인이 어려운 고령층에게는 AI가 직접 전화를 걸어 대피를 안내한다. 주민이 대피소에...",
+   "url": "https://n.news.naver.com/mnews/article/002/0002468191?sid=102",
+   "orig": "https://www.pressian.com/pages/articles/2026113014232973365?utm_source=naver&utm_medium=search",
+   "source": "프레시안",
+   "published": "2026-11-30T14:32+09:00",
+   "cat": "tech",
+   "id": "5531385371c2",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "'침묵의 살인자' 폭염",
+   "summary": "\" 테워드로스 아드하놈 거브러여수스 세계보건기구(WHO) 사무총장이 올여름 유럽 폭염에 대해 경고한... 급기야 많은 인명 피해가 발생하는 것을 필두로 아스팔트와 철로가 녹고, 산업 피해도 눈덩이처럼 불어났다. 이...",
+   "url": "http://www.jeollailbo.com/news/articleView.html?idxno=818281",
+   "orig": "http://www.jeollailbo.com/news/articleView.html?idxno=818281",
+   "source": "jeollailbo.com",
+   "published": "2026-11-30T14:28+09:00",
+   "cat": "hlt",
+   "id": "e167ffc15c99",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "경북도, AI 기반 첨단 재난 대응 체계 구축···안전·행정 혁신 성과 ...",
+   "summary": "행정·안전 인프라를 본격화한다. 이번 경북도의 재난관리 개편에서 가장 주목할 만한 대목은 '초고령화 농산어촌 지역의 디지털 소외 문제'를 역설적으로 최첨단 AI 기술로 풀어냈다는 점이다. 그동안 재난 문자나...",
+   "url": "https://www.cnbnews.com/news/articleView.html?idxno=1025883",
+   "orig": "https://www.cnbnews.com/news/articleView.html?idxno=1025883",
+   "source": "cnbnews.com",
+   "published": "2026-11-30T14:26+09:00",
+   "cat": "tech",
+   "id": "4b09c7cfa7ee",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "반도체 '주 52시간 근무 특례' 논쟁, \"R&D 시간 확보\" vs \"노동자 건강권...",
+   "summary": "때 고용노동부 인가 등을 거쳐 연장근로를 허용하는 특별연장근로 제도도 운영되고 있다. 다만 산업계는... 특례의 적용 범위와 안전장치 마련 논의 필요 이재명 대통령은 반도체 R&D 인력의 근로시간 유연화 필요성을...",
+   "url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=147679",
+   "orig": "http://www.opinionnews.co.kr/news/articleView.html?idxno=147679",
+   "source": "opinionnews.co.kr",
+   "published": "2026-11-30T14:24+09:00",
+   "cat": "law",
+   "id": "e73df14da607",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "'직원 400명 심야 소집' DL 이해욱…건설기업노조 \"직접 사과하라\"",
+   "summary": "이 회장은 올해 플랜트 부문의 사망사고와 일부 프로젝트 적자를 질책한 것으로 전해졌다. 이 과정에서... 노조는 △이 회장의 전 직원 대상 직접 사과 △고용노동부의 DL이앤씨 특별근로감독 △반복되는 중대재해에...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009317890?sid=101",
+   "orig": "https://www.news1.kr/realestate/general/6370534",
+   "source": "뉴스1",
+   "published": "2026-11-30T14:21+09:00",
+   "cat": "law",
+   "id": "dd913309f0f3",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "안산 4·16 생명안전공원 매몰 근로자 나흘 만에 숨져",
+   "summary": "안산단원경찰서는 A씨가 숨짐에 따라 이번 주 중 사건을 경기남부경찰청 중대재해수사팀으로 이관할 예정이다. 경찰은 산업재해로 사망자가 1명 이상 발생하거나 6개월 이상 치료가 필요한 부상자가 2명 이상 발생한...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016471516?sid=102",
+   "orig": "https://www.yna.co.kr/view/AKR20261130105700061?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-11-30T14:20+09:00",
+   "cat": "sev",
+   "id": "cdd1aeac665c",
+   "related": [
+    {
+     "source": "뉴스1",
+     "url": "https://n.news.naver.com/mnews/article/421/0009318006?sid=102",
+     "orig": "https://www.news1.kr/local/gyeonggi/6370622",
+     "title": "안산 4·16 생명안전공원 공사 현장서 토사 매몰 50대 나흘 만에 사망"
+    }
+   ],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "한국교통안전공단, AI 경영시스템 국제표준 인증 획득",
+   "summary": "AI 활용에 따른 위험을 체계적으로 관리하고 안전성과 신뢰성을 확보하기 위한 경영체계를 국제적으로 인정받은 것이다. TS는 사내 AI 플랫폼 'TS-AI Mate'에 대해 AI 경영시스템 국제표준인 'ISO/IEC 42001' 인증을...",
+   "url": "https://n.news.naver.com/mnews/article/629/0000556848?sid=101",
+   "orig": "https://news.tf.co.kr/read/economy/2395006.htm",
+   "source": "tf.co.kr",
+   "published": "2026-11-30T14:19+09:00",
+   "cat": "tech",
+   "id": "7ec24a318ac2",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "새벽배송 직접 규제는 피했지만…초심야 휴식 권고에 유통업계 긴장",
+   "summary": "30일 고용노동부에 따르면 정부는 전날 발표한 '야간노동자 건강보호 방안'에서 자정부터 오전 4시까지를... 기존 산업안전보건 관련 지침에 제시된 연속 야간근무 3일 이하 기준 등을 참고해 근무 일정을 편성하도록 했다....",
+   "url": "https://thetracker.co.kr/View.aspx?No=4335861",
+   "orig": "https://thetracker.co.kr/View.aspx?No=4335861",
+   "source": "thetracker.co.kr",
+   "published": "2026-11-30T14:18+09:00",
+   "cat": "law",
+   "id": "09614a308dc9",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "남원시 전북특별자치도 '2026년 도로정비평가' 2년 연속 우수기관 선정",
+   "summary": "이와 함께 상·하반기 산업안전보건교육 및 폭염 대비 안전교육 등 현장 근로자 안전관리에서도 무사고를 달성했으며, 도로점용료 징수율 96.3%를 기록하는 등 도로행정 전반에서도 우수한 역량을 보여주었다. 남원시...",
+   "url": "http://www.jeonmin.co.kr/news/articleView.html?idxno=451184",
+   "orig": "http://www.jeonmin.co.kr/news/articleView.html?idxno=451184",
+   "source": "jeonmin.co.kr",
+   "published": "2026-11-30T14:18+09:00",
+   "cat": "hlt",
+   "id": "429375a5d507",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "SH·기계설비건설協 서울시회, 시공 품질·안전관리 협력",
+   "summary": "협약에 따라 양측은 AI·스마트 기술을 활용한 시공 품질 및 안전관리 강화 방안을 공동 연구한다. AI 기반 공공주택 유지관리자 교육과 기술 지원을 통해 전문인력도 양성할 계획이다. 기계설비산업의 현안을 발굴하고...",
+   "url": "https://www.bizwork.co.kr/news/articleView.html?idxno=421311",
+   "orig": "https://www.bizwork.co.kr/news/articleView.html?idxno=421311",
+   "source": "bizwork.co.kr",
+   "published": "2026-11-30T14:18+09:00",
+   "cat": "tech",
+   "id": "6ef9b21ae8aa",
+   "related": [
+    {
+     "source": "이투뉴스",
+     "url": "http://www.e2news.com/news/articleView.html?idxno=336627",
+     "orig": "http://www.e2news.com/news/articleView.html?idxno=336627",
+     "title": "SH-기계설비건설협회 서울시회, 시공품질·안전관리 강화 맞손"
+    }
+   ],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "DL 회장 '심야 호출'에 노동부 나섰다...과거 갑질 의혹까지 확산",
+   "summary": "이후 이 회장의 과거 갑질 의혹이 잇따라 제기되면서 논란은 오너 중심의 경영 방식에 대한 비판으로... 이 회장 앞에서 직접 사직서를 작성하고 퇴사한 직원이 다수라는 글과 함께 사고가 발생한 현장의 안전관리자에게...",
+   "url": "https://n.news.naver.com/mnews/article/119/0003160974?sid=102",
+   "orig": "https://www.dailian.co.kr/news/view/1721307/?sc=Naver",
+   "source": "데일리안",
+   "published": "2026-11-30T14:16+09:00",
+   "cat": "law",
+   "id": "2635a263dd35",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "돌봄 노동자 69% 업무 중 근골격계 질환…부산 지원센터는 아직",
+   "summary": "부산에서 어르신을 돌보는 장기요양요원 10명 중 7명가량이 업무 중 근골격계 질환을 겪었지만, 산재보험으로 치료한 경우는 4.8%에 그쳤다는 조사 결과가 나왔다. 재가 돌봄 종사자가 다수인 가운데 부당 대우와 건강...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004687636?sid=102",
+   "orig": "https://www.sedaily.com/article/20120672?ref=naver",
+   "source": "서울경제",
+   "published": "2026-11-30T14:15+09:00",
+   "cat": "hlt",
+   "id": "2a73951412c0",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "방폐물 처분시설 안전관리에 현대차·기아 로봇 투입",
+   "summary": "인적 사고 등 다양한 위험 상황을 감시할 계획이다. 공단은 또 내년까지 무인지게차 로봇, 4족 보행 로봇 등... 무인화와 작업자의 안전을 확보하는 데 활용할 계획이다. 현대차·기아 로보틱스랩은 특정 산업이나 사업장...",
+   "url": "https://n.news.naver.com/mnews/article/658/0000162638?sid=101",
+   "orig": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261130.99099009448",
+   "source": "국제신문",
+   "published": "2026-11-30T14:12+09:00",
+   "cat": "tech",
+   "id": "dcdfee11582f",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "충남도의회, 골목길·생활도로 안전관리 조례안 상임위 통과…보행 안전...",
+   "summary": "또 안전주의 알림시설 설치, 보행 취약계층을 위한 환경개선사업 추진, 스마트 기술을 활용한 안전관리체계 도입 등이 포함됐다. 이와 함께 충남도와 시·군, 경찰청, 교육청 등 관련 기관 및 단체와의 협력체계를 명확히...",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3767409",
+   "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3767409",
+   "source": "국제뉴스",
+   "published": "2026-11-30T14:10+09:00",
+   "cat": "tech",
+   "id": "51659c72c3bb",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "(단독)통합 대한항공 안전·운영 총괄에 조성배 아시아나 부사장 유력",
+   "summary": "뉴스토마토 = 오세은 기자 | 조성배 아시아나항공 안전보건 총괄 겸 운영부문 부사장(사내이사)이 출범을... 안정화하고 경영책임을 강화하려는 차원으로 풀이됩니다. 정병섭 에어부산 대표이사(상무). (사진=에어부산)...",
+   "url": "http://www.newstomato.com/ReadNews.aspx?no=1322347&inflow=N",
+   "orig": "http://www.newstomato.com/ReadNews.aspx?no=1322347&inflow=N",
+   "source": "뉴스토마토",
+   "published": "2026-11-30T14:10+09:00",
+   "cat": "tech",
+   "id": "803046fc789e",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "하청은 원청교섭 확대, 기술직은 전면파업...한화오션·효성重 파업 '해...",
+   "summary": "중앙노동위원회가 웰리브 노동자에 대해 사용자성을 인정한 산업안전·작업환경 관련 의제부터 논의하자는 취지다. 반면 전국금속노동조합 거제통영고성조선하청지회는 임금·고용·복지·노조활동 등 36개 조항을...",
+   "url": "https://www.newspim.com/news/view/20261130000804",
+   "orig": "https://www.newspim.com/news/view/20261130000804",
+   "source": "뉴스핌",
+   "published": "2026-11-30T13:59+09:00",
+   "cat": "tech",
+   "id": "42d8063a5c22",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
+  {
+   "title": "청송군, 농기계 71대 사고감지 장치…‘골든타임’ 지킨다",
+   "summary": "기반 안전관리 시스템 구축사업을 추진한다. 이번 사업은 ‘2026년 스마트빌리지 보급 및 확산사업’으로... 청송군은 이런 상황에 대응하기 위해 CCTV통합관제센터와 농업기술센터를 중심으로 사고 감지부터 관계 기관...",
+   "url": "https://tk.newdaily.co.kr/site/data/html/2026/11/30/2026113050239.html",
+   "orig": "https://tk.newdaily.co.kr/site/data/html/2026/11/30/2026113050239.html",
+   "source": "뉴데일리",
+   "published": "2026-11-30T13:52+09:00",
+   "cat": "tech",
+   "id": "4fd6d29afc4a",
+   "related": [],
+   "day": "2026-11-30",
+   "watch": []
+  },
   {
    "title": "한국통합물류협회 “정부 화재안전 대책에 협력…현장 정착 지원”",
    "summary": "협회는 정부가 일방적인 규제 강화보다 업계의 경영 여건과 현장 의견을 반영해 실효성 있는 대책을 마련했다는 점을 높이 평가했다. 협회 역시 TF 논의 과정에서 물류시설 운영 특성과 현장 애로사항 등을 전달하고 안전관...",
@@ -93,7 +445,14 @@
    "published": "2026-11-30T13:42+09:00",
    "cat": "tech",
    "id": "5fa32e773aac",
-   "related": [],
+   "related": [
+    {
+     "source": "metroseoul.co.kr",
+     "url": "http://www.metroseoul.co.kr/article/20261130500283",
+     "orig": "http://www.metroseoul.co.kr/article/20261130500283",
+     "title": "청송군, 스마트 기술로 군민 생명 지킨다...농기계 사고도 실시간 감지"
+    }
+   ],
    "day": "2026-11-30",
    "watch": []
   },
@@ -457,6 +816,12 @@
      "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=923813",
      "orig": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=923813",
      "title": "세종교육청, 학교·기관 산업재해 예방 강화"
+    },
+    {
+     "source": "ccdn.co.kr",
+     "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1114394",
+     "orig": "https://www.ccdn.co.kr/news/articleView.html?idxno=1114394",
+     "title": "세종시교육청, 학교·기관 산업재해 예방 안전관리 강화"
     }
    ],
    "day": "2026-11-30",
@@ -873,6 +1238,12 @@
      "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2396290",
      "orig": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2396290",
      "title": "중흥건설·중흥토건, 전국 공사현장 안전관리자 체험교육"
+    },
+    {
+     "source": "미디어펜",
+     "url": "https://www.mediapen.com/news/view/1141094",
+     "orig": "https://www.mediapen.com/news/view/1141094",
+     "title": "중흥건설·중흥토건, 전국 현장 안전관리자 익산서 안전체험교육"
     }
    ],
    "day": "2026-11-30",
@@ -999,6 +1370,30 @@
      "url": "https://www.newsmap.co.kr/news/articleView.html?idxno=5984",
      "orig": "https://www.newsmap.co.kr/news/articleView.html?idxno=5984",
      "title": "중흥건설·중흥토건, 전국 현장 안전관리자 대상 안전체험교육 실시"
+    },
+    {
+     "source": "thebigdata.co.kr",
+     "url": "https://www.thebigdata.co.kr/view.php?ud=202611301316108517d0a8833aad_23",
+     "orig": "https://www.thebigdata.co.kr/view.php?ud=202611301316108517d0a8833aad_23",
+     "title": "중흥건설·중흥토건, 안전관리자 체험교육 실시…3분기 '안전' 관심도 1..."
+    },
+    {
+     "source": "한국금융신문",
+     "url": "https://www.fntimes.com/html/view.php?ud=202611301423099703048b718333_18",
+     "orig": "https://www.fntimes.com/html/view.php?ud=202611301423099703048b718333_18",
+     "title": "중흥건설·중흥토건, 안전체험교육으로 현장 사고 예방 강화"
+    },
+    {
+     "source": "moneystorm.kr",
+     "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9004",
+     "orig": "https://www.moneystorm.kr/news/articleView.html?idxno=9004",
+     "title": "중흥건설·중흥토건, 현장 관리자 안전체험교육 실시…무사고 건설현장..."
+    },
+    {
+     "source": "koreareport.co.kr",
+     "url": "https://www.koreareport.co.kr/news/articleView.html?idxno=55328",
+     "orig": "https://www.koreareport.co.kr/news/articleView.html?idxno=55328",
+     "title": "중흥건설·중흥토건, 현장 안전관리자 체험교육"
     }
    ],
    "day": "2026-11-30",
@@ -1128,6 +1523,12 @@
      "url": "https://www.newscj.com/news/articleView.html?idxno=3453270",
      "orig": "https://www.newscj.com/news/articleView.html?idxno=3453270",
      "title": "서부발전, 안전관리체계 개선과제 현장 실행 논의"
+    },
+    {
+     "source": "m-i.kr",
+     "url": "https://www.m-i.kr/news/articleView.html?idxno=2025116",
+     "orig": "https://www.m-i.kr/news/articleView.html?idxno=2025116",
+     "title": "이정복 서부발전 사장, 안전관리 개선과제 점검…현장 실행력 강화"
     }
    ],
    "day": "2026-11-30",
@@ -3112,6 +3513,19 @@
    "published": "2026-11-29T12:00+09:00",
    "cat": "law",
    "id": "81ad519dd860",
+   "related": [],
+   "day": "2026-11-29",
+   "watch": []
+  },
+  {
+   "title": "새벽배송 밤샘 노동에 제동…초심야 근무 줄이면 내년부터 재정지원",
+   "summary": "보호 대상에는 산업안전보건법상 야간작업 특수건강진단 대상 노동자가 포함된다. 구체적으로 6개월 동안 0시부터 오전 5시까지의 시간을 포함하는 연속 8시간 작업을 월평균 4회 이상 수행하거나, 오후 10시부터 다음 날...",
+   "url": "https://n.news.naver.com/mnews/article/119/0003160614?sid=102",
+   "orig": "https://www.dailian.co.kr/news/view/1720840/?sc=Naver",
+   "source": "데일리안",
+   "published": "2026-11-29T12:00+09:00",
+   "cat": "hlt",
+   "id": "44ae04fe32f6",
    "related": [],
    "day": "2026-11-29",
    "watch": []
