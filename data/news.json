@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T06:04+09:00",
+ "updatedAt": "2026-12-01T08:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,52 +25,352 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
-   "id": "3c715861b295",
-   "title": "\"세계 최대 원전기업 붕괴시킨 그 계약\"..26조 체코원전의 치명적 덫",
-   "url": "https://realty.chosun.com/site/data/html_dir/2026/11/30/2026113002516.html",
-   "source": "조선일보",
-   "cat": "acc",
+   "id": "90dc61ebb775",
+   "title": "한화에어로, 대전사업장 생산 재개···작업중지 6개월 만",
+   "url": "https://www.seoulfn.com/news/articleView.html?idxno=644415",
+   "source": "seoulfn.com",
+   "cat": "hlt",
    "day": "2026-12-01",
-   "count": 1
+   "count": 2
   },
   {
-   "id": "5d59cd6be7ac",
-   "title": "\"AI안경, 일괄 제한보다는 위험도·공간별 안전관리 체계를\"",
-   "url": "https://n.news.naver.com/mnews/article/001/0016472594?sid=105",
+   "id": "37b0eb32a8a9",
+   "title": "양주 폐기물처리장에서 남성 근로자 추락해 숨져",
+   "url": "https://n.news.naver.com/mnews/article/001/0016472634?sid=102",
    "source": "연합뉴스",
+   "cat": "sev",
+   "day": "2026-12-01",
+   "count": 2
+  },
+  {
+   "id": "4882b81f0593",
+   "title": "인천신항 건설현장 안전 최우선…IPA, 동절기 점검 강화",
+   "url": "https://n.news.naver.com/mnews/article/119/0003161249?sid=102",
+   "source": "데일리안",
    "cat": "tech",
    "day": "2026-12-01",
    "count": 1
   },
   {
-   "id": "e86dd76211f2",
-   "title": "인건비 아끼려 한국인 외면?…글로벌 선원난 속 '韓 해운 안보' 경고등",
-   "url": "https://www.ajunews.com/view/20261113180009626",
-   "source": "아주경제",
-   "cat": "hlt",
+   "id": "5b6b69368799",
+   "title": "아파트 조명 교체 중 50대 추락사…안전관리 주의 요망",
+   "url": "https://www.hapt.co.kr/news/articleView.html?idxno=170135",
+   "source": "hapt.co.kr",
+   "cat": "acc",
    "day": "2026-12-01",
    "count": 1
   },
   {
-   "id": "8b65c72d498e",
-   "title": "“돈 더 줘서 밤에 일하는데”…생존권 위협하는 야간노동 제한",
-   "url": "https://n.news.naver.com/mnews/article/025/0003569113?sid=101",
-   "source": "중앙일보",
+   "id": "aa1efe2a6246",
+   "title": "[진단] 이해욱 회장 체제 8년차 ··· DL그룹의 빛과 그림자",
+   "url": "https://www.datasom.co.kr/news/articleView.html?idxno=211059",
+   "source": "datasom.co.kr",
    "cat": "law",
-   "day": "2026-12-01",
-   "count": 1
-  },
-  {
-   "id": "5514a571c0b6",
-   "title": "정의당, HD현대삼호 노동자 사망에 재발 방지 촉구",
-   "url": "https://www.cwn.kr/news/articleView.html?idxno=63012",
-   "source": "cwn.kr",
-   "cat": "sev",
    "day": "2026-12-01",
    "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "인천신항 건설현장 안전 최우선…IPA, 동절기 점검 강화",
+   "summary": "특히 중장비 작업 과정에서 작업자와 장비가 충돌하는 사고를 예방하기 위한 작업반경 관리와 신호수 배치 등 기본 안전수칙의 이행 여부를 확인했다. 무엇보다 사고 위험이 발생하거나 안전이 확보되지 않은...",
+   "url": "https://n.news.naver.com/mnews/article/119/0003161249?sid=102",
+   "orig": "https://www.dailian.co.kr/news/view/1721279/?sc=Naver",
+   "source": "데일리안",
+   "published": "2026-12-01T08:46+09:00",
+   "cat": "tech",
+   "id": "4882b81f0593",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "삼성SDS, 임직원 건강관리 앞장…고용부 우수사업장 선정",
+   "summary": "1일 삼성SDS에 따르면 회사는 고용노동부와 한국산업안전보건공단이 주관하는 '근로자 건강증진활동 우수사업장'에 선정됐다. 지난 2024년 보건복지부의 '건강친화기업' 인증 획득과 건강경영 우수기업 장관상 수상에...",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2025373",
+   "orig": "https://www.m-i.kr/news/articleView.html?idxno=2025373",
+   "source": "m-i.kr",
+   "published": "2026-12-01T08:42+09:00",
+   "cat": "tech",
+   "id": "435ab865fbaa",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "직원 사망 산재 인정…홍범식 LG유플러스, 1년간 어떤 조치 했나",
+   "summary": "LG유플러스가 직원 사망 사고 발생 1년여 만에 중대재해 발생 사실을 공시했다. 해당 직원의 사망이 업무상 질병에 따른 산업재해로 인정되면서 홍범식 LG유플러스 사장의 안전보건관리 체계와 사고 이후 회사의 대응에...",
+   "url": "https://www.peoplewatch.co.kr/article/view/ppw202612010001",
+   "orig": "https://www.peoplewatch.co.kr/article/view/ppw202612010001",
+   "source": "peoplewatch.co.kr",
+   "published": "2026-12-01T08:40+09:00",
+   "cat": "sev",
+   "id": "a8560cbef131",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "아파트 조명 교체 중 50대 추락사…안전관리 주의 요망",
+   "summary": "경비·미화·기전직 근로자와 용역·도급업체 작업자를 대상으로 사다리 추락 위험을 반영한 위험성평가와 안전교육을 실시해야 한다. 작업 전 안전점검을 통해 위험 요인을 공유하고 안전수칙 준수 여부를 확인하는...",
+   "url": "https://www.hapt.co.kr/news/articleView.html?idxno=170135",
+   "orig": "https://www.hapt.co.kr/news/articleView.html?idxno=170135",
+   "source": "hapt.co.kr",
+   "published": "2026-12-01T08:38+09:00",
+   "cat": "acc",
+   "id": "5b6b69368799",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "3대 만에… '부자 경영' 경동나비엔, 미국서 '일산화탄소 중독 사망' 소...",
+   "summary": "유족 측이 온수기 배기 시스템의 설계 결함과 안전장치 부재를 사고 원인으로 지목하면서, 현지 제품 안전성 검증과 제조물 책임 법정 공방이 북미 사업의 새로운 리스크 요인으로 부상하고 있다. 미국 캘리포니아주...",
+   "url": "http://www.newswell.co.kr/news/articleView.html?idxno=24097",
+   "orig": "http://www.newswell.co.kr/news/articleView.html?idxno=24097",
+   "source": "newswell.co.kr",
+   "published": "2026-12-01T08:36+09:00",
+   "cat": "sev",
+   "id": "f8d9f06af693",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "한화에어로, 대전사업장 생산 재개···작업중지 6개월 만",
+   "summary": "이번 조치는 지난 6월 1일 산업안전보건법 시행규칙 제3조에 따른 중대재해 발생으로 대전사업장에 부분 작업중지 명령이 내려진 지 6개월 만이다. 한화에어로스페이스 측은 \"승인 사유 항목을 모두 이행한 후 노동청에...",
+   "url": "https://www.seoulfn.com/news/articleView.html?idxno=644415",
+   "orig": "https://www.seoulfn.com/news/articleView.html?idxno=644415",
+   "source": "seoulfn.com",
+   "published": "2026-12-01T08:34+09:00",
+   "cat": "hlt",
+   "id": "90dc61ebb775",
+   "related": [
+    {
+     "source": "한스경제",
+     "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888846",
+     "orig": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888846",
+     "title": "'중대재해' 한화에어로 대전사업장, 6개월 만에 생산 재개"
+    }
+   ],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "[AI for Good | 산업경영공학] 소규모 공장에 보급되는 지능화 기술",
+   "summary": "고용노동부와 안전보건공단에서는 실제 산업재해 사례와 사고 예방에 관한 자료를 상당량 공개하고 있다.... 여기에 생산 활동을 담당하는 작업자와 공장의 운영에 관한 결정을 내리는 경영자가 있다. 이처럼 하나의...",
+   "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=131214",
+   "orig": "https://www.ntoday.co.kr/news/articleView.html?idxno=131214",
+   "source": "시사오늘",
+   "published": "2026-12-01T08:10+09:00",
+   "cat": "tech",
+   "id": "3942a9ab4e52",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "[진단] 이해욱 회장 체제 8년차 ··· DL그룹의 빛과 그림자",
+   "summary": "다만 오너의 국회 청문회 사과와 안전관리 조직 개편, 투자 확대, 중대재해 근절 선언에도 사망사고가 반복되고 있다는 점에서 그룹 차원의 안전관리체계가 현장에서 제대로 작동하고 있는지 점검할 필요가 있다....",
+   "url": "https://www.datasom.co.kr/news/articleView.html?idxno=211059",
+   "orig": "https://www.datasom.co.kr/news/articleView.html?idxno=211059",
+   "source": "datasom.co.kr",
+   "published": "2026-12-01T08:00+09:00",
+   "cat": "law",
+   "id": "aa1efe2a6246",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "인천 계양구 밭에서 덤프트럭에 치여 50대 사망…운전자 입건",
+   "summary": "A 씨는 지난 30일 오전 6시 36분께 인천 계양구 하야동의 한 밭에서 25톤 덤프트럭을 후진하던 중 50대 남성 B... B 씨는 현장에서 신호수 역할을 맡은 작업자로 알려졌다. 경찰은 구체적인 사고 경위 등을 파악 중이다.",
+   "url": "https://n.news.naver.com/mnews/article/421/0009318857?sid=102",
+   "orig": "https://www.news1.kr/local/incheon/6371214",
+   "source": "뉴스1",
+   "published": "2026-12-01T07:58+09:00",
+   "cat": "sev",
+   "id": "e99716287ff4",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "음식물 쓰레기 저류조서 추락 사고…30세 근로자 숨져",
+   "summary": "1일 연합뉴스에 따르면 전날 오후 11시34분께 양주시 소재 폐기물처리 사업장에서 근로자 A씨(30)가 추락하는 사고가 발생했다. A씨는 작업을 하던 중 높이 약 4m의 음식물 쓰레기 저류조 내부로 떨어져 목숨을 잃은...",
+   "url": "https://n.news.naver.com/mnews/article/666/0000134514?sid=102",
+   "orig": "https://www.kyeonggi.com/article/20261201580013",
+   "source": "kyeonggi.com",
+   "published": "2026-12-01T07:56+09:00",
+   "cat": "sev",
+   "id": "7844a3983c8e",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "고용노동부 천안지청, 자동차·반도체·철강업계 화재·폭발 사고 예방...",
+   "summary": "사진=고용노동부 천안지청 제공 고용노동부 천안지청(지청장 전준현)과 안전보건공단 충남지역본부(본부장 오규헌)는 지난달 30일 천안 소노벨 그랜드볼룸에서 충남지역 자동차·반도체·철강 3대 업종 안전관리협의회와...",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1430608",
+   "orig": "https://daily.hankooki.com/news/articleView.html?idxno=1430608",
+   "source": "한국아이닷컴",
+   "published": "2026-12-01T07:56+09:00",
+   "cat": "tech",
+   "id": "cd9fdbbf9959",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "앤스로픽 AI 안전 강화에도 통제 논란…자기개선 속도가 변수",
+   "summary": "마이크로소프트의 무스타파 술레이만 경영진은 지난주 소셜미디어에 올린 글에서 “우리는 임계점을 지나고 있다. 안전성과 정렬 작업만이 중요한 일”이라고 밝혔다. 오픈AI의 야쿠프 파호츠키 수석과학자도 AI 발전...",
+   "url": "https://www.g-enews.com/view.php?ud=2026120107533491939a1f309431_1",
+   "orig": "https://www.g-enews.com/view.php?ud=2026120107533491939a1f309431_1",
+   "source": "글로벌이코노믹",
+   "published": "2026-12-01T07:56+09:00",
+   "cat": "tech",
+   "id": "7d0fd49fe119",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "중대재해 베스트 로이어는 세종 김태승·태평양 최진원·광장 강세영[20...",
+   "summary": "김 변호사는 중대재해처벌법의 법리가 아직 정립되는 과정에 있는 만큼 ‘사건 하나하나가 기준을 만드는 일’이라는 책임감을 느낀다고 말했다. 김태승 변호사는 올해 발전소 건설현장 사망사고와 관련해 대법원...",
+   "url": "https://n.news.naver.com/mnews/article/050/0000113989?sid=101",
+   "orig": "https://magazine.hankyung.com/business/article/202611247095b",
+   "source": "한국경제",
+   "published": "2026-12-01T07:29+09:00",
+   "cat": "hlt",
+   "id": "7c9976d7e8a1",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "박병훈 충남도의원, '충청남도 골목길 및 생활도로 안전관리에 관한 조...",
+   "summary": "추진 ▲ 스마트 기술 접목 안전관리체계 구축 등이 명시됐다. 또한 충남도(도지사 박수현)와 시군·충남경찰청(청장 이서영)·충남교육청(교육감 이병도) 및 관련 기관·단체 등과 협력체계를 조례에 규정함으로써...",
+   "url": "https://www.newstnt.com/news/articleView.html?idxno=731457",
+   "orig": "https://www.newstnt.com/news/articleView.html?idxno=731457",
+   "source": "newstnt.com",
+   "published": "2026-12-01T07:26+09:00",
+   "cat": "tech",
+   "id": "1f5cacf514b5",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "사고 못 끊은 안전 전문가…송치영 대표 연임 '빨간불'",
+   "summary": "포스코이앤씨가 시공하는 신안산선 공사 현장에서만 세 번째 사망사고였다. 고용노동부에 따르면 중대재해처벌법 시행 이후 포스코이앤씨에서는 10명이 목숨을 잃었다. 전임 체제에서 발생한 사고의 '청구서'도 남아...",
+   "url": "https://dealsite.co.kr/articles/173683",
+   "orig": "https://dealsite.co.kr/articles/173683",
+   "source": "dealsite.co.kr",
+   "published": "2026-12-01T07:04+09:00",
+   "cat": "acc",
+   "id": "fa194b452997",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "12월 1일 개장 전 주요 공시",
+   "summary": "사고는 지난해 11월 11일 일어났으며, 고용노동부 중부지방고용노동청 안양지청이 업무상 질병에 대한 산업재해를 승인하면서 회사에 보고서 제출을 요청했다. 회사는 30일 보고서를 냈다. 모회사 LG도 같은...",
+   "url": "https://www.seoulfn.com/news/articleView.html?idxno=644404",
+   "orig": "https://www.seoulfn.com/news/articleView.html?idxno=644404",
+   "source": "seoulfn.com",
+   "published": "2026-12-01T07:00+09:00",
+   "cat": "hlt",
+   "id": "9e79b602afd0",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "오픈AI, 초지능 공통 안전 기준 마련 촉구…“인간 추월 제한해야”",
+   "summary": "충분한 안전장치를 확보한 경우 단계적으로 성능을 높이자는 제안이다. AI 기술 패권 경쟁이 인간 통제력 상실로 이어져서는 안된다는 취지다. 샘 올트먼 오픈AI 최고경영자(CEO)와 그레그 브록먼 오픈AI 사장은 30일...",
+   "url": "https://n.news.naver.com/mnews/article/030/0003491595?sid=105",
+   "orig": "https://www.etnews.com/20261201000003",
+   "source": "전자신문",
+   "published": "2026-12-01T06:57+09:00",
+   "cat": "tech",
+   "id": "34c4e161e43c",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "차기 회장 선임 준비하는 포스코…장인화 '적수' 있을까",
+   "summary": "취임 이후 안전경영을 강조해왔지만 잇딴 중대재해 발생으로 경영진 책임론이 불거지기도 했다. 이에 장 회장은 개별 사업장 차원에서 이뤄지던 안전관리를 그룹 차원에서 챙기는 등 강도높은 쇄신에 나섰다. 가장 큰...",
+   "url": "https://n.news.naver.com/mnews/article/648/0000053132?sid=101",
+   "orig": "https://news.bizwatch.co.kr/article/industry/2026/11/30/0031",
+   "source": "비즈워치",
+   "published": "2026-12-01T06:50+09:00",
+   "cat": "tech",
+   "id": "0926bbcd9b3b",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "'업무상 질병 규범적 판단' 산재보험법 첫 관문 넘어",
+   "summary": "관점에서 산재를 판단해야 한다는 취지의 산업재해보상보험법(산재보험법) 개정안이 소관 상임위원회를... 입거나 사망한 경우 업무상 재해로 추정한다는 조항을 넣는 것이 뼈대다. 37조의2(업무상의 재해의 인정 특례)를...",
+   "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238011",
+   "orig": "https://www.labortoday.co.kr/news/articleView.html?idxno=238011",
+   "source": "매일노동뉴스",
+   "published": "2026-12-01T06:34+09:00",
+   "cat": "hlt",
+   "id": "7dabddab54b2",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "[모범사용자 어디로?] 지자체 \"원청 사용자 아냐\" 잇따라 행정소송 제기",
+   "summary": "개선, 안전시설 및 작업환경 개선 의제 관련 '산업안전 근로조건'에 대한 경상남도와 창원시의 사용자성을... 23일 고용노동부에 부당노동행위 고소장을 냈다. 부평구는 25일에서야 공공연대노조(부원산업지회)의 교섭요구...",
+   "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238000",
+   "orig": "https://www.labortoday.co.kr/news/articleView.html?idxno=238000",
+   "source": "매일노동뉴스",
+   "published": "2026-12-01T06:34+09:00",
+   "cat": "law",
+   "id": "2f4fc7700744",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "양주 폐기물처리장에서 남성 근로자 추락해 숨져",
+   "summary": "지난달 30일 오후 11시 34분께 경기 양주시의 한 폐기물처리 사업장에서 근로자 A(30)씨가 추락해 숨지는 사고가 발생했다. A씨는 작업 중에 높이 약 4ｍ인 음식물 쓰레기 저류조 안으로 떨어져 변을 당한 것으로...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016472634?sid=102",
+   "orig": "https://www.yna.co.kr/view/AKR20261201011700060?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-01T06:32+09:00",
+   "cat": "sev",
+   "id": "37b0eb32a8a9",
+   "related": [
+    {
+     "source": "뉴시스",
+     "url": "https://n.news.naver.com/mnews/article/003/0014354761?sid=102",
+     "orig": "https://www.newsis.com/view/NISX20261201_0003889761",
+     "title": "양주 폐기물처리장서 30대 근로자 4m 아래로 추락해 숨져"
+    }
+   ],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "[2026 건설협력증진대상] 엠에스월드㈜ - 공정거래위원회 협력부문",
+   "summary": "(안전보건경영) 국제인증을 기반으로 품질ㆍ환경ㆍ안전관리 체계를 고도화하고 있다. 아울러 연구개발을... 뿐만 아니라 전 임직원의 품질의식 제고와 직무교육, 지속적인 안전투자를 통해 산업재해와 중대재해...",
+   "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611301639287190297",
+   "orig": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611301639287190297",
+   "source": "대한경제",
+   "published": "2026-12-01T06:22+09:00",
+   "cat": "tech",
+   "id": "614157b91546",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
   {
    "title": "\"세계 최대 원전기업 붕괴시킨 그 계약\"..26조 체코원전의 치명적 덫",
    "summary": "다니엘 베네시 체코전력공사 최고 경영자는 최근 현지 언론 인터뷰에서 “(한국 한수원과 맺은)신규 원전... ◇ 건설 경험 없는 신규 노형…까다로운 유럽 안전 규제 2005년 착공한 올킬루오토 3호기는 아레바가 개발한...",
@@ -574,7 +874,14 @@
    "published": "2026-11-30T17:46+09:00",
    "cat": "tech",
    "id": "cdc0da6e084c",
-   "related": [],
+   "related": [
+    {
+     "source": "이데일리",
+     "url": "https://n.news.naver.com/mnews/article/018/0006417933?sid=105",
+     "orig": "https://www.edaily.co.kr/News/Read?newsId=01869606645674256&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "title": "삼성SDS, 고용부 '근로자 건강증진활동 우수사업장' 선정"
+    }
+   ],
    "day": "2026-11-30",
    "watch": []
   },
@@ -2629,6 +2936,12 @@
      "url": "http://www.consumernews.co.kr/news/articleView.html?idxno=769422",
      "orig": "http://www.consumernews.co.kr/news/articleView.html?idxno=769422",
      "title": "KT텔레캅, 돌봄·안전 취약계층 위한 응급호출기 3000대 기증"
+    },
+    {
+     "source": "m-i.kr",
+     "url": "https://www.m-i.kr/news/articleView.html?idxno=2025234",
+     "orig": "https://www.m-i.kr/news/articleView.html?idxno=2025234",
+     "title": "KT텔레캅, 취약계층 안전망 강화…응급호출기 3000여대 기증"
     }
    ],
    "day": "2026-11-30",
@@ -3337,6 +3650,12 @@
      "url": "https://www.sentv.co.kr/article/view/sentv202611300175",
      "orig": "https://www.sentv.co.kr/article/view/sentv202611300175",
      "title": "현대차·기아 로봇 ‘모베드’ 1호, 방폐물 시설 안전지킨다"
+    },
+    {
+     "source": "더퍼블릭",
+     "url": "https://www.thepublic.kr/news/articleView.html?idxno=329191",
+     "orig": "https://www.thepublic.kr/news/articleView.html?idxno=329191",
+     "title": "현대차·기아 '모베드', 첫 고객 인도…방사성폐기장 안전관리 나선다"
     }
    ],
    "day": "2026-11-30",
