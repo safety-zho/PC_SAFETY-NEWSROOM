@@ -6,31 +6,44 @@
 <title>안전보건 챗봇 | 안전경영실</title>
 <link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=IBM+Plex+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gothic+A1:wght@700;800&family=IBM+Plex+Sans+KR:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
 /* 안전보건표지 색: 안내(녹색)=답변, 지시(파랑)=법령 근거, 경고(노랑·검정)=재해사례.
    대화 칼럼 하나 + 아래 고정 입력부(재해유형 아이콘 한 줄 + 질문창). */
-:root{color-scheme:light dark;
+:root{color-scheme:light dark;--mark-w:url("data:image/png;base64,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");
 --bg:light-dark(#ffffff,#111413);--panel:light-dark(#f4f5f2,#1a1e1c);--ink:light-dark(#141614,#eceeea);--mute:light-dark(#5b615c,#a4aba5);--line:light-dark(#dfe2dc,#2c322e);
 --green:light-dark(#00704a,#3fbf8a);--greenH:light-dark(#00704a,#17603f);--blueH:light-dark(#0055a5,#1f4f86);--redH:light-dark(#c8102e,#8f1d2c);--greenbg:light-dark(#e6f3ec,#16291f);--blue:light-dark(#0055a5,#6aa9ec);--bluebg:light-dark(#e8f0fa,#152234);
 --yellow:#f5c400;--black:#141414;--red:light-dark(#c8102e,#ff6b7d);--hl:light-dark(#fff1a8,#4a3f00)}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:70px}
+html{scroll-padding-top:12px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans KR",system-ui,sans-serif;overflow-x:clip}
 button,input{font:inherit;color:inherit}
 .sr{position:absolute;left:-9999px}
-.stripe{height:8px;background:repeating-linear-gradient(-45deg,var(--yellow) 0 12px,var(--black) 12px 24px)}
-header.top{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line)}
-header.top .w{max-width:920px;margin:auto;padding:8px max(4vw,14px);display:flex;gap:10px;align-items:center;justify-content:space-between}
-h1{font:400 24px/1.1 "Black Han Sans",sans-serif;margin:0;letter-spacing:.3px;white-space:nowrap}
-nav{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+/* 머리 영역: 안전보건 뉴스룸·재해현황과 같은 검은 띠 + 흰 로고 + 이동 메뉴 */
+.mast{background:#0b0b0b;color:#fff;padding-top:env(safe-area-inset-top,0px);position:relative;overflow:hidden;font-family:"IBM Plex Sans KR",sans-serif}
+.mast::after{content:"";position:absolute;right:-60px;top:-70px;width:340px;height:390px;background:var(--mark-w) center/contain no-repeat;opacity:.06;pointer-events:none}
+.mast-in{position:relative;z-index:1;max-width:1240px;margin:0 auto;padding:12px 16px 16px;display:flex;flex-direction:column;gap:10px}
+.mast-top{display:flex;align-items:center;gap:12px;justify-content:space-between;flex-wrap:wrap;padding-bottom:10px;border-bottom:1px solid #2c2c2a}
+.mast .logo{height:24px;width:auto;display:block}
+.mast .team{font-size:12px;letter-spacing:.14em;color:#a3a29c;font-weight:600;margin-right:auto;padding-left:14px;border-left:1px solid #3a3a38}
+.mast .nav{display:flex;gap:4px;align-items:center;flex-wrap:wrap}
+.mast .nav a{font-size:13px;font-weight:500;text-decoration:none;color:#fff;padding:6px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.06);white-space:nowrap}
+.mast .nav a:hover{background:rgba(255,255,255,.16)}
+.mast-main{display:flex;align-items:flex-end;justify-content:space-between;gap:16px 32px;flex-wrap:wrap}
+.mast .ttl{display:flex;flex-direction:column;gap:4px;min-width:0}
+.mast .eyebrow-en{font-family:"IBM Plex Mono",ui-monospace,Consolas,monospace;font-size:11.5px;letter-spacing:.32em;color:#a3a29c}
+.mast h1{font-family:"Gothic A1","Apple SD Gothic Neo","Malgun Gothic",sans-serif;font-size:clamp(28px,4.2vw,42px);font-weight:800;letter-spacing:-.015em;line-height:1.05;color:#fff;margin:0}
+.mast .hbtn{font:inherit;font-size:13px;font-weight:500;color:#fff;padding:6px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.06);cursor:pointer;display:inline-flex;align-items:center;gap:8px;min-height:34px}
+.mast .hbtn:hover{background:rgba(255,255,255,.16)}
+.mast .hbtn b{font-family:"IBM Plex Mono",ui-monospace,Consolas,monospace;font-weight:500;background:#fff;color:#111;border-radius:999px;padding:0 7px;font-size:12px;line-height:1.5}
+.mast-rule{height:2px;background:linear-gradient(90deg,transparent 0%,rgba(255,255,255,.18) 18%,rgba(255,255,255,.8) 50%,rgba(255,255,255,.18) 82%,transparent 100%)}
+@media (prefers-color-scheme:dark){.mast{background:#000}.mast .team,.mast .eyebrow-en{color:#8d8c86}}
+@media (max-width:560px){.mast .nav{width:100%;order:3;flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none}.mast .nav::-webkit-scrollbar{display:none}.mast .nav a{font-size:12px;padding:5px 10px}}
 .tb{border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:6px 12px;cursor:pointer;min-height:40px;font-size:14px;text-decoration:none;display:inline-flex;align-items:center;color:var(--ink);white-space:nowrap}
-.tb b{margin-left:6px;background:var(--ink);color:var(--bg);border-radius:10px;padding:0 7px;font-size:12px;font-weight:500}
 main{max-width:920px;margin:auto;padding:14px max(4vw,14px) 210px}
 #log{display:flex;flex-direction:column;gap:18px}
-.hello{background:var(--panel);border-left:4px solid var(--yellow);border-radius:0 10px 10px 0;padding:10px 14px;font-size:14.5px;color:var(--mute);margin:0}
-.hello b{color:var(--ink)}
-.qa{display:flex;flex-direction:column;gap:12px;scroll-margin-top:66px}
+.qa{display:flex;flex-direction:column;gap:12px;scroll-margin-top:12px}
 .me{align-self:flex-end;background:var(--black);color:#fff;border-radius:14px 14px 2px 14px;padding:9px 14px;max-width:80%}
 @media (prefers-color-scheme:dark){.me{background:#2b3330}}
 .qa.flash .me{outline:3px solid var(--yellow);outline-offset:3px}
@@ -149,23 +162,34 @@ input:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid
 .panel .card{background:var(--bg);border-radius:12px;max-width:640px;width:100%;padding:20px 22px;font-size:15px}
 .panel h2{margin:0 0 8px;font-size:20px}.panel table{width:100%;border-collapse:collapse;font-size:14px}.panel td{border-top:1px solid var(--line);padding:6px 4px;vertical-align:top}
 .loading{color:var(--mute);font-size:14px}
-@media(max-width:600px){header.top .w{padding:6px 12px}h1{font-size:19px}nav{flex-wrap:nowrap}.tb{padding:6px 9px;font-size:13px}.tb .x{display:none}.me{max-width:92%}.thumb{width:128px}.case .thumb{width:140px}main{padding-bottom:200px}.hero .clip{max-height:420px}}
+@media(max-width:600px){.me{max-width:92%}.thumb{width:128px}.case .thumb{width:140px}main{padding-bottom:200px}.hero .clip{max-height:420px}}
 @media (prefers-reduced-motion:no-preference){.bot{animation:in .25s ease-out}@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1}}}
 </style>
 </head>
 <body>
-<div class="stripe" aria-hidden="true"></div>
-<header class="top"><div class="w">
-  <h1>안전보건 챗봇</h1>
-  <nav>
-    <button class="tb" id="histBtn" type="button" aria-haspopup="dialog">검색이력<b id="histN">0</b></button>
-    <a class="tb" href="./">뉴스룸</a>
-    <button class="tb" id="aboutBtn" type="button">출처<span class="x">·기준일</span></button>
-  </nav>
-</div></header>
+<header class="mast">
+  <div class="mast-in">
+    <div class="mast-top">
+      <img class="logo" src="data:image/png;base64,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" alt="PARIS CROISSANT">
+      <span class="team">안전경영실</span>
+      <nav class="nav" aria-label="안전경영실 웹앱">
+        <a href="./" target="_top">안전보건 뉴스룸 ↗</a>
+        <a href="./dashboard.html" target="_top">안전보건 재해현황 ↗</a>
+        <a href="./map.html" target="_top">사업장 현황 지도 ↗</a>
+      </nav>
+    </div>
+    <div class="mast-main">
+      <div class="ttl">
+        <span class="eyebrow-en">SAFETY CHATBOT</span>
+        <h1>안전보건 챗봇</h1>
+      </div>
+      <button class="hbtn" id="histBtn" type="button" aria-haspopup="dialog">검색이력<b id="histN">0</b></button>
+    </div>
+  </div>
+  <div class="mast-rule" aria-hidden="true"></div>
+</header>
 <main>
   <div id="log" aria-live="polite">
-    <p class="hello">아래 <b>재해유형 아이콘</b>을 누르면 <b>중대재해 사이렌 사례 → 해야 할 조치 → 만화</b> 순서로 보여드려요. 산안법·중대재해처벌법·소방 법령은 질문창에 편하게 물어보세요. 답변 옆 <b>파란 근거</b>를 누르면 조문이 열립니다.</p>
     <p class="loading" id="loading">자료를 불러오는 중…</p>
   </div>
 </main>
@@ -195,7 +219,6 @@ input:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid
   <div class="vimg" id="vimg"><div class="vstack" id="vstack"></div></div>
   <div class="vcap" id="vcap"></div>
 </div>
-<div class="panel" id="about" role="dialog" aria-modal="true" aria-label="자료 출처"><div class="card" id="aboutCard"></div></div>
 <script>
 {
 const BASE='chatbot/';
@@ -275,7 +298,7 @@ async function openLaw(r){const [id,lab]=r.split('|');let d=docOf(id);if(!d&&REF
     $('#lawm').classList.add('on');$('#lawB').scrollTop=0;const h=$('#lawB .hl');if(h)h.scrollIntoView({block:'center'});$('#lawClose').focus();return}
   const body=d.kind==='appx'?appxHTML(d.text,lab)+`<p class="meta">별표는 PDF에서 글자만 뽑아 칸이 어긋날 수 있어요. 표 모양은 원문 링크에서 확인하세요.</p>`:lineHTML(d.text,lab);
   const fut=d.futureVer?`<div class="fut"><b>시행 예정 개정(${esc(d.futureVer.future)} 시행)</b>\n${esc(d.futureVer.text)}</div>`:'';
-  $('#lawB').innerHTML=`<div class="lines">${body}</div>${fut}<p class="meta">${esc((LAWM[d.law]||{}).name||'')} · ${esc(lawMeta(d.law))} · <a href="${lawLink(d)}" target="_blank" rel="noopener">국가법령정보센터 원문</a> · 줄을 이어 붙여 띄어쓰기가 원문과 조금 다를 수 있음</p>`;
+  $('#lawB').innerHTML=`<div class="lines">${body}</div>${fut}<p class="meta">${esc((LAWM[d.law]||{}).name||'')} · ${esc(lawMeta(d.law))} · <a href="${lawLink(d)}" target="_blank" rel="noopener">국가법령정보센터 원문</a></p>`;
   $('#lawm').classList.add('on');$('#lawB').scrollTop=0;const hl=$('#lawB .hl');if(hl)hl.scrollIntoView({block:'center'});$('#lawClose').focus()}
 $('#lawClose').onclick=()=>$('#lawm').classList.remove('on');
 $('#lawm').addEventListener('click',e=>{if(e.target.id==='lawm')$('#lawm').classList.remove('on')});
@@ -286,8 +309,8 @@ const gridStyle=sp=>`width:${sp[1]*100}%;transform:translate(-${sp[3]*100/sp[1]}
 const bandStyle=sp=>`transform:translateY(-${sp[1]/sp[4]*100}%)`;
 function cropHTML(it){return `<i class="crop" style="aspect-ratio:${it.ar}" data-miss="${esc(it.miss)}"><img loading="lazy" style="${it.band?bandStyle(it.sp):gridStyle(it.sp)}" src="${esc(BASE+it.sp[0])}" alt="${esc(it.title)}"></i>`}
 function bindMiss(root){root.querySelectorAll('.crop img').forEach(im=>{const mark=()=>im.parentElement.classList.add('miss');im.addEventListener('error',mark);if(im.complete&&im.naturalWidth===0)mark()})}
-const COMIC_CAP='출처: 한국산업안전보건공단 「2027 만화로 보는 산업안전보건기준에 관한 규칙」(2026.11. 발행) — 해당 조문 부분만 잘라 표시';
-const sirenCap=y=>`출처: 고용노동부 「${y} 중대재해 사이렌」 — 공공누리 제4유형(출처표시·상업적 이용금지·변경금지). 발생 알림은 통계로 활용 불가`;
+const COMIC_CAP='출처: 한국산업안전보건공단 「2027 만화로 보는 산업안전보건기준에 관한 규칙」(2026.11. 발행)';
+const sirenCap=y=>`출처: 고용노동부 「${y} 중대재해 사이렌」 — 공공누리 제4유형(출처표시·상업적 이용금지·변경금지)`;
 function bandItem(b){const t=b.cover?'장 표지 그림':`제${b.arts.join('·')}조${b.cont?' (이어짐)':''}`;
   return {band:true,sp:b.sp,ar:`${b.sp[3]}/${b.sp[2]}`,p:b.p,miss:`만화규칙 ${b.printed}쪽 — 책자에서 확인`,title:`만화규칙 ${b.printed}쪽 · ${t}`,cap:COMIC_CAP}}
 function caseItem(c){const ar=c.year===2026?'560/792':'440/623';const where=c.year===2026?`${c.date}${c.sido?' · '+c.sido:''}`:`책자 ${c.printed}쪽${c.sido?' · '+c.sido:''}`;
@@ -308,7 +331,7 @@ function closeV(){$('#viewer').classList.remove('on')}
 $('#vclose').onclick=closeV;$('#vprev').onclick=()=>{VI=(VI-1+VSET.length)%VSET.length;VPAGE=false;showV()};$('#vnext').onclick=()=>{VI=(VI+1)%VSET.length;VPAGE=false;showV()};
 $('#vzi').onclick=()=>{VZ=Math.min(3,VZ+.5);$('#vstack').style.setProperty('--z',VZ)};$('#vzo').onclick=()=>{VZ=Math.max(1,VZ-.5);$('#vstack').style.setProperty('--z',VZ)};
 $('#vpage').onclick=()=>{VPAGE=!VPAGE;showV()};
-document.addEventListener('keydown',e=>{if(e.key==='Escape'){if($('#viewer').classList.contains('on'))closeV();else if($('#lawm').classList.contains('on'))$('#lawm').classList.remove('on');else if($('#hist').classList.contains('on'))closeHist();else $('#about').classList.remove('on')}
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){if($('#viewer').classList.contains('on'))closeV();else if($('#lawm').classList.contains('on'))$('#lawm').classList.remove('on');else if($('#hist').classList.contains('on'))closeHist()}
   if(!$('#viewer').classList.contains('on'))return;if(e.key==='ArrowLeft')$('#vprev').click();if(e.key==='ArrowRight')$('#vnext').click()});
 $('#vimg').addEventListener('click',e=>{if(e.target.id==='vimg')closeV()});
 
@@ -334,7 +357,7 @@ function actHTML(t){const cs=t.cards.map(id=>KB.cards.find(c=>c.id===id)).filter
   return `<section class="box act"><h3>해야 할 조치 — ${esc(t.acts.title)}<span class="tag">법령 요약</span></h3><div class="in"><ul class="its">${t.acts.items.map(([x,r])=>`<li class="it">${bold(x)} ${refBtns(r)}</li>`).join('')}</ul>${cs.length?`<div class="rel">자세한 기준 ${cs.map(c=>`<button type="button" data-ask="${esc(c.q)}">${esc(c.q)}</button>`).join('')}</div>`:''}</div></section>`}
 function linksHTML(ds,title,note){return `<section class="box links"><h3>${esc(title)}<span class="tag">눌러서 보기</span></h3><div class="lk">${ds.map(d=>{const c=catOf(d);return `<button type="button" data-law="${esc(d.id)}"><span class="n"><span class="cat ${c}">${CATL[c]}</span>${esc(docName(d))}</span><span>${esc(d.title)}${d.kind==='tech'?`<span class="p">${esc((NFSTD[d.std]||{}).name||'')}</span>`:(d.path?`<span class="p">${esc(d.path)}</span>`:'')}</span></button>`}).join('')}</div>${note?`<p class="note" style="padding:0 14px 12px">${note}</p>`:''}</section>`}
 function artBox(d){return `<section class="box links"><h3>${esc(docName(d))} ${esc(d.title)}<span class="tag">조문 원문</span></h3><div class="in lines">${d.kind==='appx'?`<pre>${esc(d.text)}</pre>`:lineHTML(d.text,'')}${d.futureVer?`<div class="fut"><b>시행 예정 개정(${esc(d.futureVer.future)} 시행)</b>\n${esc(d.futureVer.text)}</div>`:''}<p class="meta">${esc(lawMeta(d.law))} · <a href="${lawLink(d)}" target="_blank" rel="noopener">국가법령정보센터 원문</a></p></div></section>`}
-function caseBox(cases,title){return `<section class="box case" data-k="case"><h3>${esc(title)}<span class="tag">${cases.length}건</span></h3><div class="filters"></div><div class="body"></div><div class="src">출처: 고용노동부 「2025·2026 중대재해 사이렌」 공공누리 제4유형(출처표시·상업적 이용금지·변경금지). 발생 알림은 신속 전파용이라 통계로 활용할 수 없습니다.</div></section>`}
+function caseBox(cases,title){return `<section class="box case" data-k="case"><h3>${esc(title)}<span class="tag">${cases.length}건</span></h3><div class="filters"></div><div class="body"></div><div class="src">출처: 고용노동부 「2025·2026 중대재해 사이렌」 공공누리 제4유형(출처표시·상업적 이용금지·변경금지)</div></section>`}
 function renderCases(box,all){const years=['전체',2026,2025],secs=['전체','기타업종','제조업','건설업'];let Y='전체',S='전체',shown=12;
   const list=()=>all.filter(c=>(Y==='전체'||c.year===Y)&&(S==='전체'||c.sector===S));
   const draw=()=>{const L=list(),vis=L.slice(0,shown),items=vis.map(caseItem);
@@ -345,7 +368,7 @@ function renderCases(box,all){const years=['전체',2026,2025],secs=['전체','�
   box.querySelector('.filters').innerHTML=years.map(y=>`<button type="button" data-y="${y}" ${n(y)?'':'disabled'}>${y==='전체'?'전체 연도':y+'년'} ${n(y)}</button>`).join('')+'<span class="sep"></span>'+secs.map(s=>`<button type="button" data-s="${s}">${s==='전체'?'전체 업종':s}</button>`).join('');
   box.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{if(b.dataset.y)Y=b.dataset.y==='전체'?'전체':+b.dataset.y;else S=b.dataset.s;shown=12;draw()});draw()}
 function comicBox(bands){const first=bands[0];const art=first.cover?null:AMAP['rule_std-'+first.arts[0]];
-  return `<section class="box comic" data-k="comic"><h3>만화로 보기${art?` — 제${esc(first.arts[0])}조 ${esc(art.title)}`:''}<span class="tag">해당 부분만 잘라서 · ${bands.length}컷</span></h3><div class="hbar"><button type="button" class="h-open">크게 보기</button><button type="button" class="h-page">전체 쪽 보기</button><button type="button" class="h-unfold">끝까지 펼치기</button></div><div class="hero"><div class="clip"></div><div class="fade"></div></div>${bands.length>1?'<div class="body"></div>':''}<div class="src">${esc(COMIC_CAP)}</div></section>`}
+  return `<section class="box comic" data-k="comic"><h3>만화로 보기${art?` — 제${esc(first.arts[0])}조 ${esc(art.title)}`:''}<span class="tag">${bands.length}컷</span></h3><div class="hbar"><button type="button" class="h-open">크게 보기</button><button type="button" class="h-page">전체 쪽 보기</button><button type="button" class="h-unfold">끝까지 펼치기</button></div><div class="hero"><div class="clip"></div><div class="fade"></div></div>${bands.length>1?'<div class="body"></div>':''}<div class="src">${esc(COMIC_CAP)}</div></section>`}
 function renderComic(box,bands){const items=bands.map(bandItem);const hero=box.querySelector('.hero');hero.querySelector('.clip').innerHTML=cropHTML(items[0]);bindMiss(hero);
   const unfold=()=>{hero.classList.toggle('open');box.querySelector('.h-unfold').textContent=hero.classList.contains('open')?'접기':'끝까지 펼치기'};
   hero.onclick=()=>openViewer(items,0);box.querySelector('.h-open').onclick=()=>openViewer(items,0);box.querySelector('.h-page').onclick=()=>openViewer(items,0,true);box.querySelector('.h-unfold').onclick=unfold;
@@ -367,7 +390,7 @@ function answer(q,opt={}){
     const cases=t.siren.length?sirenFor(t.siren,opt.haz?new Map():spec,false):[];
     const sk=[...spec.keys()].filter(k=>k.length>=2);const nhit=sk.length?cases.filter(c=>sk.some(k=>c.nx.includes(k))).length:0;
     const bands=bandsFor(t.acts.items.flatMap(x=>x[1]),[t]);
-    h+=`<p class="lead">‘${esc(t.short)}’ — ${cases.length?`중대재해 사이렌 사례 ${cases.length}건 → `:''}해야 할 조치 → 만화 순서로 보여드려요.${others.length?` 함께 찾은 유형: ${others.map(o=>`<button type="button" class="hzc" data-haz="${o.key}">${esc(o.short)}</button>`).join(' ')}`:''}</p>`;
+    if(others.length)h+=`<div class="rel">함께 찾은 유형 ${others.map(o=>`<button type="button" class="hzc" data-haz="${o.key}">${esc(o.short)}</button>`).join(' ')}</div>`;
     if(cases.length){h+=caseBox(cases,`중대재해 사이렌 — ${t.short} 사례${nhit?` (‘${toks.find(x=>sk.includes(norm(x)))||sk[0]}’ 포함 ${nhit}건 먼저)`:''}`);B.push(['case',cases])}
     else h+=`<p class="note">‘${esc(t.short)}’ 유형으로 분류된 사례가 2025·2026 중대재해 사이렌에 없어 조치부터 보여드려요.</p>`;
     h+=actHTML(t);
@@ -417,16 +440,6 @@ function closeHist(){$('#hist').classList.remove('on')}
 $('#histBtn').onclick=openHist;$('#histClose').onclick=closeHist;$('#hist').addEventListener('click',e=>{if(e.target.id==='hist')closeHist()});
 $('#histClear').onclick=()=>{try{localStorage.removeItem(HK)}catch(e){}drawHist()};
 
-/* ---------- 출처 ---------- */
-function about(){const rows=LAW.laws.map(l=>`<tr><td><span class="cat ${l.cat}">${CATL[l.cat]}</span>${esc(l.name)}</td><td>시행 ${esc(l.effective)}<br>${esc(l.promulgation)}</td></tr>`).join('')+(REF?REF.qa_sources.map(q=>`<tr><td><span class="cat qa">${CATL.qa}</span>${esc(q.name)}</td><td>${esc(q.publisher)}, ${esc(q.date)}<br>${esc(q.note)} · ${REF.qa.filter(x=>x.src===q.key).length}건</td></tr>`).join('')+`<tr><td><span class="cat tech">${CATL.tech}</span>${esc(REF.nf_source.title)}</td><td>${esc(REF.nf_source.publisher)} · ${esc(REF.nf_source.note)} · ${REF.nf_standards.length}개 기준</td></tr>`:'');const S2=SIREN.sources;
-  $('#aboutCard').innerHTML=`<h2>자료 출처·기준일</h2><table>${rows}
-  <tr><td>만화규칙</td><td>${esc(COMIC.source.publisher)} 「${esc(COMIC.source.title)}」, ${esc(COMIC.source.edition)}</td></tr>
-  <tr><td>중대재해 사이렌</td><td>${esc(S2['2025'].publisher)} 「${esc(S2['2025'].title)}」, 「${esc(S2['2026'].title)}」(${esc(S2['2026'].range)})<br>${esc(S2['2025'].license)}<br>${esc(S2['2025'].note)}</td></tr></table>
-  <p style="font-size:14px;color:var(--mute)">초록 답변은 법령·고시 문장을 짧게 정리한 것이고, 파란 근거 버튼을 누르면 조문 전체가 열립니다(해당 항·호는 노란색). 점선 버튼은 질의회시(행정해석·참고), 주황 버튼은 화재안전기준입니다. 사이렌 사례의 업종·재해유형·발생일·지역은 카드 표기를 그대로 옮겼습니다(2025년분 일부는 날짜·지역이 비어 있음).</p>
-  <button type="button" class="tb" id="aboutClose">닫기</button>`;
-  $('#about').classList.add('on');$('#aboutClose').onclick=()=>$('#about').classList.remove('on');$('#aboutClose').focus()}
-$('#about').addEventListener('click',e=>{if(e.target.id==='about')$('#about').classList.remove('on')});
-$('#aboutBtn').onclick=()=>{if(LAW)about()};
 $('#ask').addEventListener('submit',e=>{e.preventDefault();const q=$('#qin').value.trim();if(!q||!LAW)return;$('#qin').value='';$('#qin').blur();answer(q)});
 
 Promise.all(['laws','comic','siren','kb'].map(n=>fetch(`${BASE}d/${n}.json`).then(r=>{if(!r.ok)throw new Error(n);return r.json()}))).then(([l,c,s,k])=>{
