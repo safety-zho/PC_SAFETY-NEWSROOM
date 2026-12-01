@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T18:52+09:00",
+ "updatedAt": "2026-12-01T20:44+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "투데이에너지",
    "cat": "law",
    "day": "2026-12-01",
-   "count": 11
+   "count": 13
   },
   {
    "id": "90dc61ebb775",
@@ -49,6 +49,15 @@
    "source": "m-i.kr",
    "cat": "tech",
    "day": "2026-12-01",
+   "count": 7
+  },
+  {
+   "id": "6a760401743b",
+   "title": "여수산단 공장서 20대 작업자 컨베이어벨트에 끼여 심정지",
+   "url": "https://n.news.naver.com/mnews/article/001/0016474660?sid=102",
+   "source": "연합뉴스",
+   "cat": "sev",
+   "day": "2026-12-01",
    "count": 6
   },
   {
@@ -59,18 +68,152 @@
    "cat": "tech",
    "day": "2026-12-01",
    "count": 5
-  },
-  {
-   "id": "e94093e5d8a3",
-   "title": "강민석 IPARK현산 대표, 취임 첫날 순천 현장 방문…품질·안전 점검",
-   "url": "https://www.sentv.co.kr/article/view/sentv202612010065",
-   "source": "서울경제TV",
-   "cat": "tech",
-   "day": "2026-12-01",
-   "count": 5
   }
  ],
  "articles": [
+  {
+   "title": "[안전파수꾼] '작업중지'와 '작업중지권'",
+   "summary": "그러나 중대재해를 줄이려는 정부의 산업안전 정책이 본래의 취지와 맥락이 빠진 채 '위험하면 작업하지... ①근로자의 사망 또는 중상에 대한 우려가 객관적으로 합리적인가? ②근로자가 선의로 작업을 거부했는가?...",
+   "url": "http://www.ujeil.com/news/articleView.html?idxno=396182",
+   "orig": "http://www.ujeil.com/news/articleView.html?idxno=396182",
+   "source": "ujeil.com",
+   "published": "2026-12-01T20:30+09:00",
+   "cat": "law",
+   "id": "c9106ca1cc2d",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "경기노동청, 건설노동자 고용·안전·복지 통합지원 추진",
+   "summary": "안전·보건·근로복지 5개 기관 업무협약…산재 예방부터 건강관리·고용 지원까지 협력 강화 고용노동부 경기지방고용노동청이 건설노동자의 산업재해 예방과 건강관리, 고용·복지 증진을 위한 관계기관...",
+   "url": "https://www.livesnews.com/news/article.html?no=66558",
+   "orig": "https://www.livesnews.com/news/article.html?no=66558",
+   "source": "라이브뉴스",
+   "published": "2026-12-01T20:02+09:00",
+   "cat": "law",
+   "id": "39b71d9e1e0b",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "한국수자원공사, 낙동강 활성탄 비축기지 개소… 먹는 물 안전 강화",
+   "summary": "한국수자원공사가 국제 공급망 불안에 대비한 활성탄 비축기지를 구축하며 먹는 물 안전관리 역량을 높이고 있다. 동시에 지역사회공헌 분야에서도 정부 표창을 받으며 상생경영 성과를 이어갔다. 한국수자원공사는...",
+   "url": "https://www.s-journal.co.kr/news/articleView.html?idxno=45863",
+   "orig": "https://www.s-journal.co.kr/news/articleView.html?idxno=45863",
+   "source": "s-journal.co.kr",
+   "published": "2026-12-01T20:02+09:00",
+   "cat": "tech",
+   "id": "b4ba73ae123a",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "정읍 축사에서 노동자 추락사…경찰 수사",
+   "summary": "정읍에서 노동자 추락 사망사고가 일어나 경찰이 수사에 나섰습니다. 어제(30일) 오후 4시 반쯤 정읍시 이평면 축사에서 지붕 개량 작업을 하던 60대 남성이 6미터 아래로 떨어져 병원으로 옮겨졌지만 숨졌습니다. 경찰은...",
+   "url": "https://n.news.naver.com/mnews/article/056/0012304855?sid=102",
+   "orig": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727399&ref=A",
+   "source": "KBS",
+   "published": "2026-12-01T19:56+09:00",
+   "cat": "acc",
+   "id": "93bf543d619d",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "국토안전관리원, 안전산업 AI 기술 활용 확대…청년창업·지역기업 협력...",
+   "summary": "AI 에이전트를 활용한 스마트 안전관리 기술과 조선·해양 분야의 개발 사례를 공유하고 청년 창업과 지역기업 활성화를 위한 협력방안도 논의했다. 국토안전관리원은 12월 1일 서울 여의도 콘래드호텔에서 ‘2026년...",
+   "url": "https://www.nspna.com/news/?mode=view&newsid=838673",
+   "orig": "https://www.nspna.com/news/?mode=view&newsid=838673",
+   "source": "NSP통신",
+   "published": "2026-12-01T19:48+09:00",
+   "cat": "tech",
+   "id": "1b53a1ec694d",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "산재예방 우수사례 확산…우수 민간재해예방기관 6곳 선정",
+   "summary": "고용노동부와 한국산업안전보건공단(KOSHA)이 민간재해예방기관의 안전관리 역량을 높이고 산업재해 예방 우수사례 확산에 나섰다. 고용노동부와 한국산업안전보건공단은 1일 대전 국가철도공단 대강당에서...",
+   "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230245",
+   "orig": "https://www.energy-news.co.kr/news/articleView.html?idxno=230245",
+   "source": "에너지신문",
+   "published": "2026-12-01T19:40+09:00",
+   "cat": "tech",
+   "id": "f65356eddc9f",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "대구시, 강설 대비 ‘실전 제설장비 종합훈련’ 실시",
+   "summary": "장착 작업을 포함해 실제 운전 및 작동 체험이 이루어졌다. 작업자 안전교육과 재난 단계별 대응 절차 숙지... 안전사고 예방에 만전을 기할 것”이라고 강조했다. 대구시가 이번 제설장비 모의훈련과 통합관제시스템...",
+   "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612011443557560498",
+   "orig": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612011443557560498",
+   "source": "대한경제",
+   "published": "2026-12-01T19:22+09:00",
+   "cat": "tech",
+   "id": "993fd4569e4a",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "[LG유플러스가 일하는 법] 통신 기술로 지키는 현장 안전…사회적 신뢰...",
+   "summary": "통신 기술을 통해 고객의 일상과 안전을 지키겠다는 홍 대표의 경영 방향 역시 기술 자체의 발전에만 머무르지 않고 기술이 고객과 사회에 어떤 가치를 제공하는지를 고려하는 데 초점을 맞추고 있다. 통신망의 안정성과...",
+   "url": "https://www.news2day.co.kr/article/20261201500156",
+   "orig": "https://www.news2day.co.kr/article/20261201500156",
+   "source": "뉴스투데이",
+   "published": "2026-12-01T18:58+09:00",
+   "cat": "tech",
+   "id": "52f9ffadc7c4",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "“발전설비 안전성 강화 ”…남부발전, ‘풍력타워 자율점검 AI로보틱스...",
+   "summary": "출자 SPC 육상풍력과 신규 해상풍력 사업으로 확대하는 방안을 검토할 계획이다. 김준동 남부발전 사장은 “이번 연구개발을 통해 국산 피지컬AI 기술의 발전현장 적용을 선도하고, 안전하고 지속가능한 재생에너지...",
+   "url": "https://n.news.naver.com/mnews/article/009/0005771847?sid=101",
+   "orig": "https://www.mk.co.kr/article/12223171",
+   "source": "매일경제",
+   "published": "2026-12-01T18:57+09:00",
+   "cat": "tech",
+   "id": "10004cd96b1a",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "대구 남구의회, 노인일자리 안전·CCTV 관제 실태 점검",
+   "summary": "참여자의 연령과 건강 상태에 맞게 일자리를 배정하고 작업 중 발생할 수 있는 안전사고를 줄여야 한다고 주문했다. 일자리 수를 늘리는 데 그치지 않고 어르신들이 감당할 수 있는 업무를 발굴해 안정적인 사회참여로...",
+   "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092805",
+   "orig": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092805",
+   "source": "경북일보",
+   "published": "2026-12-01T18:56+09:00",
+   "cat": "tech",
+   "id": "abd4f77953d1",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "안전보건공단, 민간 전문성 높여 산업재해 줄인다",
+   "summary": "고용노동부와 한국산업안전보건공단은 오늘(1일) 안전관리전문기관, 안전보건진단기관, 건설재해예방전문지도기관을 대상으로 '안전혁신 어워즈(Safety Innovation Awards)'를 개최했다. 이번 행사는 효과적이고 혁신적인...",
+   "url": "http://www.ikld.kr/news/articleView.html?idxno=345246",
+   "orig": "http://www.ikld.kr/news/articleView.html?idxno=345246",
+   "source": "국토일보",
+   "published": "2026-12-01T18:52+09:00",
+   "cat": "tech",
+   "id": "3d984bbfeb4a",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
   {
    "title": "안전공업 화재 참사 9개월…박용갑, 대덕산단 재생사업 선정 총력",
    "summary": "사고 직후인 3월 26일에는 공장을 화재안전 성능보강 대상에 포함하는 건축물관리법 개정안을 대표발의했다.... 박 의원은 \"대전의 산업 경쟁력을 높이고 근로자들이 안전한 환경에서 일할 수 있도록 이번 공모에 반드시...",
@@ -470,6 +613,12 @@
      "url": "https://www.todayenergy.kr/news/articleView.html?idxno=306345",
      "orig": "https://www.todayenergy.kr/news/articleView.html?idxno=306345",
      "title": "한전KPS '2026년 하반기 안전경영위원회' 개최"
+    },
+    {
+     "source": "e-platform.net",
+     "url": "http://www.e-platform.net/news/articleView.html?idxno=107508",
+     "orig": "http://www.e-platform.net/news/articleView.html?idxno=107508",
+     "title": "한전KPS, 안전경영위원회 통해 현장 중심 안전관리 실행력 제고"
     }
    ],
    "day": "2026-12-01",
@@ -515,6 +664,18 @@
      "url": "https://kjmbc.co.kr/NewsArticle/1548217",
      "orig": "https://kjmbc.co.kr/NewsArticle/1548217",
      "title": "여수산단서 컨베이어 벨트 끼임 사고…20대 심정지"
+    },
+    {
+     "source": "디지털타임스",
+     "url": "https://n.news.naver.com/mnews/article/029/0003062261?sid=102",
+     "orig": "https://www.dt.co.kr/article/12098371?ref=naver",
+     "title": "[속보] 여수산단 공장서 20대 직원, 컨베이어벨트 끼여 심정지…“홀로..."
+    },
+    {
+     "source": "광주매일신문",
+     "url": "http://www.kjdaily.com/article.php?aid=1796120556694107005",
+     "orig": "http://www.kjdaily.com/article.php?aid=1796120556694107005",
+     "title": "여수 컨베이어 벨트 끼임 사고…20대 심정지"
     }
    ],
    "day": "2026-12-01",
@@ -1094,6 +1255,18 @@
      "url": "https://n.news.naver.com/mnews/article/014/0005612571?sid=101",
      "orig": "https://www.fnnews.com/news/202612011717394890",
      "title": "노사정, 초광역특구 노사관계 발전·기업격차 완화 노력 합의"
+    },
+    {
+     "source": "KBS",
+     "url": "https://n.news.naver.com/mnews/article/056/0012304736?sid=101",
+     "orig": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8727209&ref=A",
+     "title": "노사정, ‘초광역특구’ 첫 합의…노사관계·기업간 격차 완화 협력"
+    },
+    {
+     "source": "세계일보",
+     "url": "https://n.news.naver.com/mnews/article/022/0004179634?sid=102",
+     "orig": "https://www.segye.com/newsView/20261201518812?OutUrl=naver",
+     "title": "‘초광역특구’ 노사정 첫 합의…격차 완화 협력키로"
     }
    ],
    "day": "2026-12-01",
@@ -1897,6 +2070,18 @@
      "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328248",
      "orig": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328248",
      "title": "한국가스공사, 근로자 참여형 위험성평가 경진대회 개최"
+    },
+    {
+     "source": "한스경제",
+     "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889245",
+     "orig": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889245",
+     "title": "가스공사, 전국 16개 사업장 위험성평가…우수사례 6건 선정"
+    },
+    {
+     "source": "경북일보",
+     "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092812",
+     "orig": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092812",
+     "title": "한국가스공사 위험성평가 대회…통영기지 로봇 활용 사례 최우수"
     }
    ],
    "day": "2026-12-01",
@@ -3159,6 +3344,12 @@
      "url": "https://n.news.naver.com/mnews/article/009/0005771680?sid=102",
      "orig": "https://www.mk.co.kr/article/12222913",
      "title": "질환 예방부터 심리상담까지…삼성SDS, 건강관리 우수사업장 선정"
+    },
+    {
+     "source": "세계일보",
+     "url": "https://n.news.naver.com/mnews/article/022/0004179636?sid=101",
+     "orig": "https://www.segye.com/newsView/20261201518932?OutUrl=naver",
+     "title": "삼성SDS, 근로자 건강증진 우수사업장 선정"
     }
    ],
    "day": "2026-12-01",
