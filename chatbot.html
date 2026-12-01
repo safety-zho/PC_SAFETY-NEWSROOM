@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>안전보건 챗봇 | 안전경영실</title>
+<title>안심AI | 안전경영실</title>
 <link rel="icon" href="data:,">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -35,6 +35,9 @@ button,input{font:inherit;color:inherit}
 .hero-main{display:flex;align-items:flex-end;justify-content:space-between;gap:16px 24px;flex-wrap:wrap;padding-top:22px}
 .hero-eye{font-size:12px;letter-spacing:.28em;color:rgba(255,255,255,.6);font-weight:600;margin-bottom:6px}
 .hero h1{margin:0;font-family:inherit;font-size:clamp(28px,4vw,38px);font-weight:800;letter-spacing:-.02em;line-height:1.15;color:#fff}
+.hero h1 .ai{font-weight:600;letter-spacing:0;margin-left:2px;color:#ffd9a8}
+.hero-sub{margin:6px 0 0;font-size:14px;color:rgba(255,255,255,.78);letter-spacing:-.01em}
+@media (max-width:480px){.hero-sub{font-size:13px}}
 @media (max-width:640px){.hero-in{padding:14px 16px 20px}.hero .wm{width:160px;height:24px}.hero .team{font-size:15px;padding-left:12px}.hero-right{margin-left:0;width:100%;justify-content:flex-start;gap:6px}.navpill{font-size:12px;padding:5px 9px}}
 @media (max-width:480px){.navpill .long{display:none}}
 .hero .hbtn{font:inherit;font-size:13px;font-weight:500;color:#fff;padding:7px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.06);cursor:pointer;display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
@@ -185,8 +188,9 @@ input:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid
     </div>
     <div class="hero-main">
       <div>
-        <div class="hero-eye">SAFETY CHATBOT</div>
-        <h1>안전보건 챗봇</h1>
+        <div class="hero-eye">SAFETY &amp; HEALTH AI</div>
+        <h1>안심<span class="ai">AI</span></h1>
+        <p class="hero-sub">임직원의 안전과 건강을 지키는 따뜻한 안전보건 도우미</p>
       </div>
       <button class="hbtn" id="histBtn" type="button" aria-haspopup="dialog">검색이력<b id="histN">0</b></button>
     </div>
@@ -443,7 +447,7 @@ async function answer(q,opt={}){
     if(bands.length){h+=comicBox(bands);B.push(['comic',bands])}
     if(spages.length){h+=`<section class="box case" data-k="spage"><h3>사이렌 예방자료·경보<span class="tag">${spages.length}쪽</span></h3><div class="body"></div></section>`;B.push(['spage',spages])}
     if(haz.length)h+=`<div class="rel">재해유형으로 보기 ${haz.map(t=>`<button type="button" data-haz="${t.key}">${esc(t.short)} 사례·조치</button>`).join('')}</div>`;
-    if(!cards.length&&!arts.length&&!dir.length&&!bands.length&&!cases.length)h+=`<section class="box none"><h3>등록된 근거를 찾지 못했어요</h3><div class="in">이 챗봇은 산업안전보건법령·중대재해처벌법·소방 관계 법령과 고시, 질의회시집, 화재안전기준, 만화규칙, 중대재해 사이렌 안에서만 답합니다. 다른 표현(예: ‘추락’, ‘사다리’, ‘교육 시간’)으로 다시 물어보시거나 안전보건팀에 문의해 주세요.</div></section>`;
+    if(!cards.length&&!arts.length&&!dir.length&&!bands.length&&!cases.length)h+=`<section class="box none"><h3>등록된 근거를 찾지 못했어요</h3><div class="in">안심AI는 산업안전보건법령·중대재해처벌법·소방 관계 법령과 고시, 질의회시집, 화재안전기준, 만화규칙, 중대재해 사이렌 안에서만 답합니다. 다른 표현(예: ‘추락’, ‘사다리’, ‘교육 시간’)으로 다시 물어보시거나 안전보건팀에 문의해 주세요.</div></section>`;
   }
   bot.innerHTML=h;
   for(const [k,v] of B){if(k==='case')renderCases(bot.querySelector('[data-k=case]'),v);if(k==='comic')renderComic(bot.querySelector('[data-k=comic]'),v);
