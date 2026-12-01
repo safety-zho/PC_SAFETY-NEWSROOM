@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-01T09:52+09:00",
+ "updatedAt": "2026-12-01T10:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,6 +31,24 @@
    "source": "m-i.kr",
    "cat": "tech",
    "day": "2026-12-01",
+   "count": 4
+  },
+  {
+   "id": "7792e0ad782c",
+   "title": "양주 폐기물업체 저류조 추락…30대 근로자 사망",
+   "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1338243",
+   "source": "인천일보",
+   "cat": "sev",
+   "day": "2026-12-01",
+   "count": 3
+  },
+  {
+   "id": "90dc61ebb775",
+   "title": "한화에어로, 대전사업장 생산 재개···작업중지 6개월 만",
+   "url": "https://www.seoulfn.com/news/articleView.html?idxno=644415",
+   "source": "seoulfn.com",
+   "cat": "hlt",
+   "day": "2026-12-01",
    "count": 3
   },
   {
@@ -43,25 +61,324 @@
    "count": 3
   },
   {
-   "id": "7fd19b10200c",
-   "title": "인천 객토 작업장서 후진 덤프트럭에 60대 신호수 치여 숨져",
-   "url": "https://news.ifm.kr/news/articleView.html?idxno=485995",
-   "source": "ifm.kr",
-   "cat": "sev",
-   "day": "2026-12-01",
-   "count": 2
-  },
-  {
-   "id": "90dc61ebb775",
-   "title": "한화에어로, 대전사업장 생산 재개···작업중지 6개월 만",
-   "url": "https://www.seoulfn.com/news/articleView.html?idxno=644415",
-   "source": "seoulfn.com",
-   "cat": "hlt",
+   "id": "fb83747ceed2",
+   "title": "고용부, '전 직원 심야 호출' 논란 DL이앤씨 본사 기획감독 착수",
+   "url": "https://www.pointe.co.kr/news/articleView.html?idxno=88684",
+   "source": "pointe.co.kr",
+   "cat": "law",
    "day": "2026-12-01",
    "count": 2
   }
  ],
  "articles": [
+  {
+   "title": "이기형 김포시장, 현장 중심 시정 강조…시민소통·겨울철 안전관리 강...",
+   "summary": "이기형 김포시장이 시민과의 소통을 시정 운영의 핵심 과제로 제시하고 겨울철 안전관리와 지역경제 활성화... 창업 초기 기업들이 겪는 사무공간 확보와 경영·기술 지원, 투자 연계 등의 어려움을 줄이고 지역 내...",
+   "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=722186",
+   "orig": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=722186",
+   "source": "뉴스프리존",
+   "published": "2026-12-01T10:40+09:00",
+   "cat": "tech",
+   "id": "c0f1f59e1eab",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "경주 용강동 섯갓산 숲길 2개 노선 출입 통제…재선충병 고사목 안전사...",
+   "summary": "공재경 경주시 산림경영과장은 “출입 제한 구간을 우회해 개방된 노선을 이용하고, 비나 눈이 오거나 강풍이 부는 날에는 안전을 위해 숲길 이용을 자제해 주시길 바란다”고 당부했다.",
+   "url": "https://www.kbmaeil.com/article/20261201500145",
+   "orig": "https://www.kbmaeil.com/article/20261201500145",
+   "source": "경북매일",
+   "published": "2026-12-01T10:38+09:00",
+   "cat": "tech",
+   "id": "ac723c401503",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "‘SPC’ 떼고 새 출발한 삼립…적자·가동률·유동성 삼중고 넘을까",
+   "summary": "베이커리 전문 공장인 시화생산센터가 지난해 5월 끼임 사망사고로 가동 중단과 라인 철거를 겪은 데 이어 올해 2월엔 화재로 설비·재고 피해를 입었고, 6월에도 정비 중 끼임 부상사고(2명)가 발생했다. 생산...",
+   "url": "https://www.fntimes.com/html/view.php?ud=202612011007364767923defd0cc_18",
+   "orig": "https://www.fntimes.com/html/view.php?ud=202612011007364767923defd0cc_18",
+   "source": "한국금융신문",
+   "published": "2026-12-01T10:36+09:00",
+   "cat": "law",
+   "id": "477f3e5e1e62",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": [
+    "삼립"
+   ]
+  },
+  {
+   "title": "인천 밭 객토 작업 현장서 화물차 치인 60대 사망",
+   "summary": "A 씨는 어제(30일) 새벽 6시 반쯤 인천 하야동에 있는 밭 객토 작업 현장에서 25톤 화물차를 후진하다가 60대 남성을 들이받아 숨지게 한 혐의를 받습니다. 피해자는 신호수로 투입된 것으로 알려졌는데, 사고 후 심정지...",
+   "url": "https://n.news.naver.com/mnews/article/052/0002440485?sid=102",
+   "orig": "https://www.ytn.co.kr/_ln/0103_202612011036522356",
+   "source": "YTN",
+   "published": "2026-12-01T10:36+09:00",
+   "cat": "sev",
+   "id": "6b2e1233d4fa",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "세종도시교통공사, 화재 예방 및 사업장 안전점검 강화",
+   "summary": "'2026년 제2차 노·사 공동 안전점검' 실시(사진=세종도시교통공사) 세종도시교통공사(사장 직무대리 김남식)는 지난 11월 26일 대평동 사업장에서 경영진과 산업안전보건위원회 근로자위원이 함께 참여하는했다고 밝혔다....",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3768429",
+   "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3768429",
+   "source": "국제뉴스",
+   "published": "2026-12-01T10:36+09:00",
+   "cat": "tech",
+   "id": "242a91ac38aa",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "숭실사이버대, 2027학년도 1학기 신·편입생 모집···'산업보건위생공...",
+   "summary": "2027학년도 1학기 신·편입생 모집은 융합서비스학부, 복지학부, 상담학부, 안전학부, 공학부, 교양학부 총 6개 학부, 26개 학과(신설학과: 산업보건위생공학과(신입학 및 3학년 별도편입학만 모집)/자율전공: 신입학만...",
+   "url": "https://www.enetnews.co.kr/news/articleView.html?idxno=56999",
+   "orig": "https://www.enetnews.co.kr/news/articleView.html?idxno=56999",
+   "source": "enetnews.co.kr",
+   "published": "2026-12-01T10:34+09:00",
+   "cat": "hlt",
+   "id": "1f9d83c5a045",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "고용부, '전 직원 심야 호출' 논란 DL이앤씨 본사 기획감독 착수",
+   "summary": "당시 이 회장은 DL이앤씨 플랜트 부문 경영진 회의에서 올해 발생한 사망사고와 일부 프로젝트의 실적 부진을... 이어 이 회장의 전 직원 대상 직접 사과와 고용노동부의 특별근로감독, 반복되는 중대재해에 대한 경영진...",
+   "url": "https://www.pointe.co.kr/news/articleView.html?idxno=88684",
+   "orig": "https://www.pointe.co.kr/news/articleView.html?idxno=88684",
+   "source": "pointe.co.kr",
+   "published": "2026-12-01T10:26+09:00",
+   "cat": "law",
+   "id": "fb83747ceed2",
+   "related": [
+    {
+     "source": "매일노동뉴스",
+     "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238020",
+     "orig": "https://www.labortoday.co.kr/news/articleView.html?idxno=238020",
+     "title": "노동부 '심야 소집 논란' DL이앤씨 기획감독"
+    }
+   ],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "넥센타이어, 복지차량 안전 지원…지역사회공헌 3년 연속 인정",
+   "summary": "/넥센타이어 넥센타이어가 타이어 교체를 통한 복지기관 차량의 안전 지원과 임직원 봉사활동으로 3년 연속... 환경경영과 사회적 책임, 투명경영 등 3개 분야를 심사한다. 넥센타이어는 타이어 제조업의 특성을 살려...",
+   "url": "http://www.metroseoul.co.kr/article/20261201500104",
+   "orig": "http://www.metroseoul.co.kr/article/20261201500104",
+   "source": "metroseoul.co.kr",
+   "published": "2026-12-01T10:24+09:00",
+   "cat": "tech",
+   "id": "6a6de08bd4ed",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "[초점] '오너 4세' GS건설 허윤홍, 연임 앞두고…'성과·사고' 엇갈린 성...",
+   "summary": "먼저 허 대표 체제에서도 사망사고를 비롯한 중대재해가 사업장 내에서 잇따라 발생해 왔다는 지적이 제기된다. 지난해 9월 3일 서울 성동구 용답동 '청계리버뷰자이' 아파트 건설 현장에서 50대 하청업체 노동자가...",
+   "url": "http://www.newswatch.kr/news/articleView.html?idxno=82148",
+   "orig": "http://www.newswatch.kr/news/articleView.html?idxno=82148",
+   "source": "newswatch.kr",
+   "published": "2026-12-01T10:20+09:00",
+   "cat": "acc",
+   "id": "be1fbae1b17a",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "에스텍시스템, 이병화 회장·이충연 대표 체제로 개편… “종합 안전 설...",
+   "summary": "체제로 경영구조를 개편했다. 그룹 차원의 계열사 통합 관리와 개별 기업의 책임경영을 강화하기 위한... “현장의 경험에 AI 기술을 더해 에스텍시스템을 기술 기반의 종합 안전 설루션 기업으로 키우겠다”고 말했다.",
+   "url": "https://n.news.naver.com/mnews/article/016/0002730815?sid=101",
+   "orig": "https://biz.heraldcorp.com/article/10954945?ref=naver",
+   "source": "헤럴드경제",
+   "published": "2026-12-01T10:15+09:00",
+   "cat": "tech",
+   "id": "625f409db37b",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "경기 양주 폐기물처리장서 30대 노동자 추락사",
+   "summary": "이 사고로 홀로 작업 중이던 30대 남성이 숨졌습니다. 소방 당국은 추락 높이는 4m 정도로 보인다며 CCTV를 토대로 남성이 저녁 8시 반쯤 변을 당했다고 밝혔습니다. 경찰은 자세한 사고 경위를 조사하고 있습니다.",
+   "url": "https://n.news.naver.com/mnews/article/052/0002440472?sid=102",
+   "orig": "https://www.ytn.co.kr/_ln/0103_202612011013396123",
+   "source": "YTN",
+   "published": "2026-12-01T10:13+09:00",
+   "cat": "acc",
+   "id": "90099ce56bc4",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "해썹인증원, AI·디지털 식품안전관리 방향 모색…100여 명 참석",
+   "summary": "식품의약품안전처(이하 식약처)는 국내 정책·기술의 흐름을 설명하고 인공지능(AI)을 접목한 식품안전관리 방향을 제안했다. 해썹인증원은 스마트 해썹 사업이 어디까지 추진됐는지 설명하고 구축 사례와 도입에 따른...",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3768350",
+   "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3768350",
+   "source": "국제뉴스",
+   "published": "2026-12-01T10:12+09:00",
+   "cat": "tech",
+   "id": "8c3e4a351bda",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "양주 폐기물업체 저류조 추락…30대 근로자 사망",
+   "summary": "지난달 30일 양주시 은현면 운암리의 한 폐기물처리업체 음식물쓰레기 저류조에서 소방대원들이 추락한 근로자를 구조하고 있다. /사진제공=양주소방서 양주시 은현면의 한 폐기물처리업체에서 30대 근로자가...",
+   "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1338243",
+   "orig": "https://www.incheonilbo.com/news/articleView.html?idxno=1338243",
+   "source": "인천일보",
+   "published": "2026-12-01T10:10+09:00",
+   "cat": "sev",
+   "id": "7792e0ad782c",
+   "related": [
+    {
+     "source": "lghellovision.net",
+     "url": "http://news.lghellovision.net/news/articleView.html?idxno=564321",
+     "orig": "http://news.lghellovision.net/news/articleView.html?idxno=564321",
+     "title": "양주 폐기물업체서 30대 근로자 저류조 추락해 숨져"
+    },
+    {
+     "source": "TV조선",
+     "url": "https://n.news.naver.com/mnews/article/448/0000654459?sid=102",
+     "orig": "https://news.tvchosun.com/site/data/html_dir/2026/12/01/2026120190116.html",
+     "title": "폐기물처리장서 작업하다 4m 추락…30대 근로자 사망"
+    }
+   ],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "세종시설관리공단, 공공체육시설 안전관리 우수성 전국 인정",
+   "summary": "금강 스포츠 공원 전경(사진=세종시시설관리공단) 세종특별자치시시설관리공단(이사장 직무대행 신을재)은 문화체육관광부와 국민체육진흥공단이 공동 주최한 '체육시설 안전·경영 우수사례 공모전' 경영 우수사례...",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3768355",
+   "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3768355",
+   "source": "국제뉴스",
+   "published": "2026-12-01T10:10+09:00",
+   "cat": "tech",
+   "id": "f8bbf5e239fe",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "밤 10시 직원 400명 긴급소집 논란…노동부, DL그룹 기획감독 착수",
+   "summary": "이 회장은 지난달 27일 DL이앤씨 플랜트 부문 경영진과의 회의에서 사망사고 발생과 프로젝트 실적 부진 등을... 사망사고 이후 안전관리 책임을 강화해야 하는 상황에서 직원 전원을 심야에 소집한 것이 적절했는지가...",
+   "url": "https://n.news.naver.com/mnews/article/119/0003161339?sid=102",
+   "orig": "https://www.dailian.co.kr/news/view/1721757/?sc=Naver",
+   "source": "데일리안",
+   "published": "2026-12-01T10:09+09:00",
+   "cat": "law",
+   "id": "9eb9e93174c7",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "새벽 0~4시 노동 빗장 건 정부…물류센터부터 흔들리는 '새벽배송' 판도",
+   "summary": "고용노동부와 노동자·사용자·정부가 참여한 '실노동시간 단축 로드맵 추진단'은 현장 점검과 논의를 거쳐... 악화와 산업재해 위험이 임계치에 달했다는 위기의식이 자리하고 있다. 생체 리듬을 거스르는 연속...",
+   "url": "https://www.mhns.co.kr/news/articleView.html?idxno=771195",
+   "orig": "https://www.mhns.co.kr/news/articleView.html?idxno=771195",
+   "source": "더쎈뉴스",
+   "published": "2026-12-01T10:08+09:00",
+   "cat": "law",
+   "id": "73b737814871",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "[COMPANY+] “숨은 산불 찾아낸다”… 헬멧 부착형 열화상 감지장치 개발...",
+   "summary": "이후 ‘생명을 지키는 기술은 현장에서 신뢰받아야 한다’는 경영 철학을 바탕으로 옥타알앤디를 설립했다. <119플러스>가 “세계 최고의 화재 안전ㆍ산불 전문기업이 되겠다”는 목표를 내건 김동현 대표를 만나...",
+   "url": "http://fpn119.co.kr/260269",
+   "orig": "http://fpn119.co.kr/260269",
+   "source": "fpn119.co.kr",
+   "published": "2026-12-01T10:04+09:00",
+   "cat": "tech",
+   "id": "d686828bad6d",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "[ISSUE] “무거운 장비 내려놓고 편히 쉬소서”… 부천 순직 소방공무원...",
+   "summary": "진압 중 불의의 사고로 순직한 고 김진석 소방위의 영결식이 10월 19일 부천체육관에서 경기도청장으로... 구조 작업을 벌였다. 하지만 공장 안에 인화성 물질이 쌓였던 데다가 연기가 순식간에 퍼지면서 진압에...",
+   "url": "http://fpn119.co.kr/260284",
+   "orig": "http://fpn119.co.kr/260284",
+   "source": "fpn119.co.kr",
+   "published": "2026-12-01T10:02+09:00",
+   "cat": "sev",
+   "id": "a13a945115b2",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "[2026 건설협력증진대상] 종합대상 - 계룡건설산업",
+   "summary": "계룡건설산업은 협력업체를 대상으로 안전교육도 확대하고 있다. 현재 총 132개 현장에서 상시 안전교육을 진행 중인 가운데, 혹서기 안전용품과 근로자 안전보건 교육비용, 안전감시단 운영비용 등도 지원한다. 특히...",
+   "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611261410384760802",
+   "orig": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611261410384760802",
+   "source": "대한경제",
+   "published": "2026-12-01T10:02+09:00",
+   "cat": "tech",
+   "id": "1e926d563f91",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "[2026 건설협력증진대상] 기후에너지환경부 공공부문 - 한국남동발전",
+   "summary": "발전사 산업재해가 하청 근로자에게 몰리는 구조를 발주자가 직접 바로잡겠다는 취지다. 1단계로... 협력기업 30곳 경영진을 본사로 불러 ‘안전동행 간담회’를 열고 위험성평가 기술지도와 안전보건 컨설팅을...",
+   "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611241528131550421",
+   "orig": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202611241528131550421",
+   "source": "대한경제",
+   "published": "2026-12-01T10:02+09:00",
+   "cat": "tech",
+   "id": "b6499882394a",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "0.1초마다 비상계획 짜는 무인 트럭...피지컬 AI 상용화 관건은 ‘안전...",
+   "summary": "물류센터에서 작업자가 일일이 손으로 하던 일을 로봇이 대신하는 모습이었다. 클라우드 기업인 AWS가... 로봇에 의한 인명 사고가 발생하면 피지컬 AI 기술 전반에 대한 신뢰가 타격을 받고, 보급에 제동이 걸릴 수 있다....",
+   "url": "https://n.news.naver.com/mnews/article/023/0004012720?sid=105",
+   "orig": "https://www.chosun.com/economy/tech_it/2026/12/01/373MQXJXNZFPJAIQ3KJMUKCHXE/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "source": "조선일보",
+   "published": "2026-12-01T10:01+09:00",
+   "cat": "tech",
+   "id": "ca139c300cc9",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
+  {
+   "title": "안전예산으로 해외봉사 … 한국환경공단의 '도덕적 해이'",
+   "summary": "국민의 환경안전을 책임져야 할 한국환경공단이 화학시설 검사·진단 사업비까지 해외 사회공헌활동에... 준법경영과 내부통제 시스템마저 도마에 올랐다. 예산 집행의 적정성을 확인하고 문제를 바로잡아야 할 이사장...",
+   "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248097",
+   "orig": "https://www.safetimes.co.kr/news/articleView.html?idxno=248097",
+   "source": "세이프타임즈",
+   "published": "2026-12-01T10:00+09:00",
+   "cat": "tech",
+   "id": "044f2eb97e52",
+   "related": [],
+   "day": "2026-12-01",
+   "watch": []
+  },
   {
    "title": "홍성순 양천구의원, 중대재해 예방·관리 조례안 대표발의",
    "summary": "홍 의원은 최근 건설·생산 현장 등에서 화재와 붕괴, 깔림, 끼임 등으로 인한 인명사고가 잇따르면서 근로자의 생명과 재산을 보호하기 위한 사전 예방책이 중요해졌다고 발의 배경을 설명했다. 사고 발생 이후 사후...",
@@ -311,6 +628,12 @@
      "url": "https://www.widedaily.com/news/articleView.html?idxno=305118",
      "orig": "https://www.widedaily.com/news/articleView.html?idxno=305118",
      "title": "삼성SDS, 고용부 '근로자 건강증진활동 우수사업장' 선정…체계적 임직..."
+    },
+    {
+     "source": "디지털데일리",
+     "url": "https://n.news.naver.com/mnews/article/138/0002250485?sid=105",
+     "orig": "https://www.ddaily.co.kr/page/view/2026120110451243130",
+     "title": "\"임직원 건강 증진\"…삼성SDS, 고용부 우수사업자 선정"
     }
    ],
    "day": "2026-12-01",
@@ -370,6 +693,12 @@
      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888846",
      "orig": "http://www.hansbiz.co.kr/news/articleView.html?idxno=888846",
      "title": "'중대재해' 한화에어로 대전사업장, 6개월 만에 생산 재개"
+    },
+    {
+     "source": "충청투데이",
+     "url": "https://www.cctoday.co.kr/news/articleView.html?idxno=2241247",
+     "orig": "https://www.cctoday.co.kr/news/articleView.html?idxno=2241247",
+     "title": "한화에어로 대전사업장 작업중지 해제…폭발사고 5개월 만"
     }
    ],
    "day": "2026-12-01",
@@ -1130,6 +1459,24 @@
      "url": "https://www.newsway.co.kr/news/view?ud=2026120108451325699",
      "orig": "https://www.newsway.co.kr/news/view?ud=2026120108451325699",
      "title": "삼성SDS, 근로자 건강증진 우수사업장 선정…협력사에 의원 개방"
+    },
+    {
+     "source": "아주경제",
+     "url": "https://www.ajunews.com/view/20261201095429237",
+     "orig": "https://www.ajunews.com/view/20261201095429237",
+     "title": "삼성SDS, 고용노동부 '근로자 건강증진활동 우수사업장' 선정"
+    },
+    {
+     "source": "delighti.co.kr",
+     "url": "https://www.delighti.co.kr/news/articleView.html?idxno=125957",
+     "orig": "https://www.delighti.co.kr/news/articleView.html?idxno=125957",
+     "title": "삼성SDS, 고용노동부 '근로자 건강증진활동 우수사업장' 선정"
+    },
+    {
+     "source": "위키트리",
+     "url": "https://www.wikitree.co.kr/articles/1179263",
+     "orig": "https://www.wikitree.co.kr/articles/1179263",
+     "title": "삼성SDS, 고용노동부 '근로자 건강증진활동 우수사업장' 선정"
     }
    ],
    "day": "2026-11-30",
@@ -1379,7 +1726,14 @@
    "published": "2026-11-30T16:48+09:00",
    "cat": "tech",
    "id": "c386cf033963",
-   "related": [],
+   "related": [
+    {
+     "source": "metroseoul.co.kr",
+     "url": "http://www.metroseoul.co.kr/article/20261130500638",
+     "orig": "http://www.metroseoul.co.kr/article/20261130500638",
+     "title": "경북도, AI 대피시스템 도입…재난관리체계 전반에 안전 혁신"
+    }
+   ],
    "day": "2026-11-30",
    "watch": []
   },
