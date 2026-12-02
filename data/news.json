@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T09:52+09:00",
+ "updatedAt": "2026-12-02T10:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,13 +31,31 @@
    "source": "뉴스1",
    "cat": "tech",
    "day": "2026-12-02",
-   "count": 4
+   "count": 12
   },
   {
    "id": "15d2011e57e2",
    "title": "한전KPS, 재무·안전·노사 현안 비상대응 돌입",
    "url": "https://n.news.naver.com/mnews/article/119/0003161848?sid=101",
    "source": "데일리안",
+   "cat": "tech",
+   "day": "2026-12-02",
+   "count": 10
+  },
+  {
+   "id": "d5485d666bea",
+   "title": "현대엔지니어링 나태준 대표, 취임 첫날 플랜트 현장 찾아…안전경영 본...",
+   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065574787951877",
+   "source": "megaeconomy.co.kr",
+   "cat": "tech",
+   "day": "2026-12-02",
+   "count": 4
+  },
+  {
+   "id": "3f0bb00e2faf",
+   "title": "부산항만공사, 건설현장 화재 대비 비상대응 훈련 실시",
+   "url": "https://n.news.naver.com/mnews/article/082/0001409990?sid=102",
+   "source": "부산일보",
    "cat": "tech",
    "day": "2026-12-02",
    "count": 3
@@ -49,19 +67,322 @@
    "source": "아시아경제",
    "cat": "tech",
    "day": "2026-12-02",
-   "count": 2
-  },
-  {
-   "id": "14235d85c0cb",
-   "title": "부산교통공사, 17개 사업장 국제 안전인증 획득",
-   "url": "https://www.mhns.co.kr/news/articleView.html?idxno=771322",
-   "source": "더쎈뉴스",
-   "cat": "tech",
-   "day": "2026-12-02",
-   "count": 2
+   "count": 3
   }
  ],
  "articles": [
+  {
+   "title": "\"DL건설 내포 아파트건설 현장 사망사건 중대재해 미대상\"",
+   "summary": "건설현장 사망사건이 중대재해 미대상 건으로 결론났다. DL이앤씨에 따르면 DL건설(대표이사 하정민)은 지난 9월 충남 내포 신도시 RH-12BL 아파트 건설공사 5공구 사망한 사건과 관련, 고용노동부 조사 결과 해당 사건은...",
+   "url": "https://sateconomy.co.kr/news/view/1065576128365973",
+   "orig": "https://sateconomy.co.kr/news/view/1065576128365973",
+   "source": "sateconomy.co.kr",
+   "published": "2026-12-02T10:46+09:00",
+   "cat": "sev",
+   "id": "601af0ac553c",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "예산군, 'AI 이륜차 사고 자동신고'... 지방자치콘텐츠대상 대상",
+   "summary": "안전 사각지대를 해소하고 군민의 생명과 안전을 지키기 위해 노력한 결과\"며 앞으로도 디지털 기술을... 연계한 스마트 안전관리 체계 구축 사례로 각각 행정안전부장관상을 수상하며 디지털 안전행정의 우수성을...",
+   "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=517375",
+   "orig": "https://www.newsworker.co.kr/news/articleView.html?idxno=517375",
+   "source": "newsworker.co.kr",
+   "published": "2026-12-02T10:46+09:00",
+   "cat": "tech",
+   "id": "cc9e625b49bb",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "강호동 빠지고 고경표는 '만취 사고'…재편집 끝 오늘(2일) 첫선 보이는...",
+   "summary": "이 사고로 작업 중이던 60대 직원이 경상을 입었다. 고경표는 자신의 계정에 사과문을 올리고 활동 중단을 선언했으며, 23일 마포경찰서에 출석해 \"죄송하다는 말밖에 할 수 있는 것이 없다\"고 고개를 숙였다. 대리운전을...",
+   "url": "https://www.tvreport.co.kr/breaking/article/1095397/",
+   "orig": "https://www.tvreport.co.kr/breaking/article/1095397/",
+   "source": "tvreport.co.kr",
+   "published": "2026-12-02T10:40+09:00",
+   "cat": "acc",
+   "id": "2eb070bda0c9",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "부산항만공사, 건설현장 화재 대비 비상대응 훈련 실시",
+   "summary": "부산항만공사(BPA, 사장 송상근)는 건설현장 화재사고에 대한 대응 역량을 높이기 위해 2일 오전 부산항 신항... 참여자들은 공사 현장 내 용접작업 중 화재 발생 상황을 가정하여 최초 화재 발견 시부터 비상연락망 가동...",
+   "url": "https://n.news.naver.com/mnews/article/082/0001409990?sid=102",
+   "orig": "https://www.busan.com/view/busan/view.php?code=2026120210363074471",
+   "source": "부산일보",
+   "published": "2026-12-02T10:37+09:00",
+   "cat": "tech",
+   "id": "3f0bb00e2faf",
+   "related": [
+    {
+     "source": "국제뉴스",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3769697",
+     "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3769697",
+     "title": "부산항만공사, 건설현장 화재 대비 비상대응 훈련 실시"
+    },
+    {
+     "source": "포인트데일리",
+     "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328356",
+     "orig": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328356",
+     "title": "부산항만공사, 건설현장 화재 대비 비상대응 훈련 실시"
+    }
+   ],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "[단독]'중대재해 다발 악명' 대불산단, 혈세 들인 중대재해 예방시스템...",
+   "summary": "노동당국 통계에 따라서도 지난해 1월부터 올해 9월까지 대불산단에서 발생한 중대재해로 사망한 노동자는 11명으로 매우 높다. 대불산단은 조선 기자재와 선박 블록 제조업체가 밀집한 곳이다. 크레인을 이용한 중량물...",
+   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=251909",
+   "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=251909",
+   "source": "안전신문",
+   "published": "2026-12-02T10:36+09:00",
+   "cat": "tech",
+   "id": "59edb79b4bdb",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "송도 야생너구리 출몰 신고 급증.. '안전·위생 관리 비상'",
+   "summary": "이를 위해 구민 안전사고 예방을 위해 공동주택과 학교, 공원 등을 대상으로 대처 요령을 집중적으로... 주요 출몰 지역에 대한 소독과 공원·녹지대 기피제 살포는 물론, 보건소와 연계한 방역 작업도 병행한다. 아울러...",
+   "url": "http://www.incheonin.com/news/articleView.html?idxno=122742",
+   "orig": "http://www.incheonin.com/news/articleView.html?idxno=122742",
+   "source": "incheonin.com",
+   "published": "2026-12-02T10:36+09:00",
+   "cat": "tech",
+   "id": "176f6499e057",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "\"사고 나기 전에 막는다\"…TS, 교통안전 사업에 AI 확대",
+   "summary": "앞으로는 AI 대전환을 핵심 경영과제로 삼아 교통안전 관리와 대국민 서비스에 적용 범위를 넓힌다. AI미래전략실과 AI혁신처를 신설하고 민관 실무협의체를 운영하면서 26개 세부 과제를 추진 중이다. 교통안전...",
+   "url": "https://www.newspim.com/news/view/20261202000356",
+   "orig": "https://www.newspim.com/news/view/20261202000356",
+   "source": "뉴스핌",
+   "published": "2026-12-02T10:36+09:00",
+   "cat": "tech",
+   "id": "13d893cba521",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "부산교통공사, 국제표준 안전보건경영시스템 'ISO 45001' 인증 획득",
+   "summary": "부산교통공사는 그동안 6개 사업소를 대상으로 한국산업안전보건공단의 안전보건경영시스템(KOSHA-MS) 인증을 취득해 안전보건 관리체계를 운영해 왔습니다. 이어 11월 19일 ISO 45001 인증을 취득하면서 본사를 포함한 17개...",
+   "url": "http://news.lghellovision.net/news/articleView.html?idxno=564496",
+   "orig": "http://news.lghellovision.net/news/articleView.html?idxno=564496",
+   "source": "lghellovision.net",
+   "published": "2026-12-02T10:34+09:00",
+   "cat": "tech",
+   "id": "ffc16117abf9",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "[기획] 100조원 선 내준 K-방산 수주 잔고…내년 반등 열쇠 쥔 수출 카드...",
+   "summary": "한화에어로스페이스 또한 지난 6월 발생한 대전사업장 폭발사고와 관련해 고용노동부 특별감독에서 473건의 산업안전보건법 위반사항이 적발됨에 따라, 향후 방위사업청의 제재 수위 여부가 국내외 사업 추진의...",
+   "url": "https://www.sentv.co.kr/article/view/sentv202612010245",
+   "orig": "https://www.sentv.co.kr/article/view/sentv202612010245",
+   "source": "서울경제TV",
+   "published": "2026-12-02T10:32+09:00",
+   "cat": "law",
+   "id": "a92315623392",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "취임 첫날부터 현장으로…건설사 CEO들, 안전경영 시동",
+   "summary": "현대엔지니어링은 안전과 품질을 경영의 최우선 가치로 두고 경영진의 현장 점검을 이어오고 있다. 지난해 현장 안전점검은 1462회였으며, 올해도 현재까지 1393회를 실시했다. 점검 과정에서 수렴한 임직원 의견을 관련...",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=304482",
+   "orig": "https://www.financialpost.co.kr/news/articleView.html?idxno=304482",
+   "source": "financialpost.co.kr",
+   "published": "2026-12-02T10:32+09:00",
+   "cat": "tech",
+   "id": "648cb4178961",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "스토킹 파면 후 직장 침입해 흉기 보복…애먼 교직원 숨져",
+   "summary": "필수 안전 역량으로 부상했다. ■ 금융권 인사 패러다임, ‘학연·인맥’에서 ‘혁신 역량’으로 전환... 서 후보는 “AI·핀테크가 금융에 훨씬 더 많은 변화를 초래할 것”이라며 혁신 조직화를 경영 방향으로 천명했고...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004688502?sid=101",
+   "orig": "https://www.sedaily.com/article/20121671?ref=naver",
+   "source": "서울경제",
+   "published": "2026-12-02T10:27+09:00",
+   "cat": "sev",
+   "id": "b68372356d6c",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "고제열·서다운 의원 노동자 안전·권익 보호 공로 감사패",
+   "summary": "행정자치위원회 소속인 고 의원은 한화에어로스페이스 폭발사고와 안전공업 화재 등 중대재해가 잇따른... 공무원 사망 사건과 관련해 민원 다발 부서의 업무 부담이 미친 영향을 조사하고 이를 인사에 반영할 것을 요구한...",
+   "url": "https://n.news.naver.com/mnews/article/656/0000194220?sid=100",
+   "orig": "https://www.daejonilbo.com/news/articleView.html?idxno=2317950",
+   "source": "대전일보",
+   "published": "2026-12-02T10:24+09:00",
+   "cat": "law",
+   "id": "76b31077ce12",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "취임 첫날 플랜트 현장 찾은 나태준…속도내는 '안전' 강화 시동",
+   "summary": "나 대표가 첫 공식 일정으로 플랜트 현장을 선택한 것은 '안전'을 최우선에 두면서 현장중심 경영을 통해 회사의 경쟁력을 끌어올리겠다는 의지로 풀이된다. 현대엔지니어링은 나 대표가 지난달 30일 충남 당진...",
+   "url": "https://www.newsinside.kr/news/articleView.html?idxno=5061945",
+   "orig": "https://www.newsinside.kr/news/articleView.html?idxno=5061945",
+   "source": "newsinside.kr",
+   "published": "2026-12-02T10:20+09:00",
+   "cat": "tech",
+   "id": "6d2c02ed04c4",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "나태준 현대엔지니어링 신임 대표, 첫 공식 일정으로 현장 안전점검",
+   "summary": "현대엔지니어링은 안전과 품질을 기업 경영의 최우선 가치로 설정하고 대표이사를 포함한 주요 경영진이 직접 현장을 방문해 위험 요인과 관리 체계를 점검하는 현장 중심 안전 경영을 이어오고 있다. 경영진 현장...",
+   "url": "http://www.srtimes.kr/news/articleView.html?idxno=219236",
+   "orig": "http://www.srtimes.kr/news/articleView.html?idxno=219236",
+   "source": "srtimes.kr",
+   "published": "2026-12-02T10:20+09:00",
+   "cat": "tech",
+   "id": "96c7554d5ea1",
+   "related": [
+    {
+     "source": "paxetv.com",
+     "url": "http://www.paxetv.com/news/articleView.html?idxno=288446",
+     "orig": "http://www.paxetv.com/news/articleView.html?idxno=288446",
+     "title": "나태준 현대엔지니어링 대표, 취임 첫 일정으로 당진 현장 점검…안전·..."
+    }
+   ],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "“순례자 안전 최우선, 주민 불편 최소화”",
+   "summary": "‘순례자 안전 최우선, 주민 불편 최소화’를 기본 원칙으로 필요한 행정적 지원을 준비하겠다”고... 소상공인의 경영 부담을 줄이고 지역 일자리 창출에 힘쓸 계획이다. 민선 9기 종로구의 슬로건은 ‘주민 뜻대로...",
+   "url": "https://news.cpbc.co.kr/article/1177408?division=NAVER",
+   "orig": "https://news.cpbc.co.kr/article/1177408?division=NAVER",
+   "source": "cpbc.co.kr",
+   "published": "2026-12-02T10:16+09:00",
+   "cat": "tech",
+   "id": "8cbf870988f0",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "연대 의대 조직병리실, 안전관리 우수연구실 신규 인증 획득",
+   "summary": "사전유해인자위험분석 분야에서는 연구활동 중 발생할 위험요인 분석의 체계성, 사고 예방 안전대책... 표준작업절차서(SOP)를 마련해 연구 절차를 표준화하고 실험 특성에 맞는 개인보호구 확보, 연구장비·안전시설 점검...",
+   "url": "https://www.rapportian.com/news/articleView.html?idxno=243147",
+   "orig": "https://www.rapportian.com/news/articleView.html?idxno=243147",
+   "source": "rapportian.com",
+   "published": "2026-12-02T10:08+09:00",
+   "cat": "tech",
+   "id": "111f6e7c6df1",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "다음 단계 학습의 관문으로 안전·보안 기준을 내건 앤트로픽",
+   "summary": "학습 작업을 차단할 수 있도록 하는 연방 법안 제정을 촉구했다. 아모데이는 블로그에서 앤트로픽이 차세대... 아모데이는 보안 사고가 계기가 된 것이 아니라 선제적으로 내린 결정이라고 언급했다. 앤트로픽은 1월까지...",
+   "url": "https://www.itworld.co.kr/article/4255467/앤트로픽-프론티어-모델-출시-중단하고-ai-규제-마련-추.html",
+   "orig": "https://www.itworld.co.kr/article/4255467/앤트로픽-프론티어-모델-출시-중단하고-ai-규제-마련-추.html",
+   "source": "itworld.co.kr",
+   "published": "2026-12-02T10:06+09:00",
+   "cat": "law",
+   "id": "a498f508b2ce",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "나태준 현대ENG 신임 대표, 충남 플랜트 현장 방문…안전 관리 강조",
+   "summary": "현대엔지니어링 관계자는 \"경영진은 지속가능한 성장의 출발점이 현장에 있으며, 임직원들의 전문성과 역할이 무엇보다 중요하다는 점을 강조하고 있다\"며 \"안전과 품질을 최우선 가치로 삼고 현장과 소통을 강화해...",
+   "url": "https://n.news.naver.com/mnews/article/374/0000547130?sid=101",
+   "orig": "https://biz.sbs.co.kr/article_hub/20000350246?division=NAVER",
+   "source": "SBS",
+   "published": "2026-12-02T10:06+09:00",
+   "cat": "tech",
+   "id": "a79b6ec1b050",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "현대엔지니어링 나태준 대표, 취임 첫날 플랜트 현장 찾아…안전경영 본...",
+   "summary": "현대엔지니어링은 안전과 품질을 경영의 최우선 가치로 삼고 대표이사를 비롯한 경영진이 직접 사업장을 찾아 위험요인과 안전관리 실태를 점검해 왔다. 지난해 총 1462회, 올해 들어 현재까지 1393회의 현장 안전점검을...",
+   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065574787951877",
+   "orig": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065574787951877",
+   "source": "megaeconomy.co.kr",
+   "published": "2026-12-02T10:06+09:00",
+   "cat": "tech",
+   "id": "d5485d666bea",
+   "related": [
+    {
+     "source": "bbsi.co.kr",
+     "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122380",
+     "orig": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122380",
+     "title": "현대엔지니어링 나태준 신임 대표, 취임 첫날 건설현장 안전 점검"
+    },
+    {
+     "source": "moneystorm.kr",
+     "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9114",
+     "orig": "https://www.moneystorm.kr/news/articleView.html?idxno=9114",
+     "title": "현대엔지니어링 나태준 대표, 취임 첫 현장경영…안전·품질 중심 체질..."
+    },
+    {
+     "source": "seoultimes.news",
+     "url": "https://www.seoultimes.news/news/article.html?no=2000102984",
+     "orig": "https://www.seoultimes.news/news/article.html?no=2000102984",
+     "title": "현대엔지니어링 나태준 대표, 취임 첫 일정으로 당진 플랜트 현장 안전..."
+    }
+   ],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "[공기업 센터] 부산교통공사·부산진해경자청·부산시설공단",
+   "summary": "공사는 이번 인증을 계기로 현장 중심의 위험성평가와 안전보건 관리를 강화하고, 첨단 안전기술 도입과 지속적인 관리체계 개선을 통해 산업재해 예방과 안전한 근무환경 조성에 나설 방침이다....",
+   "url": "http://www.iminju.net/news/articleView.html?idxno=173448",
+   "orig": "http://www.iminju.net/news/articleView.html?idxno=173448",
+   "source": "iminju.net",
+   "published": "2026-12-02T10:02+09:00",
+   "cat": "tech",
+   "id": "004b4d55c210",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "한국안전연구원 등 6개 기관 안전혁신 우수기관 선정",
+   "summary": "/사진 = 안전보건공단 제공 한국안전연구원, 한국안전보건연구소, 강원건설안전지도원이 산업재해 예방에 기여한 혁신적인 안전관리 기법을 인정받아 고용노동부 장관상을 수상했다. 고용노동부와 안전보건공단은 1일...",
+   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=251907",
+   "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=251907",
+   "source": "안전신문",
+   "published": "2026-12-02T09:56+09:00",
+   "cat": "law",
+   "id": "7c487b403137",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
   {
    "title": "산재 예방에 하청 노동자 참여 보장…산업안전보건법 개정 추진",
    "summary": "기존 산보위의 심의·의결 사항도 위험성평가, 안전보건 예산 편성·집행, 중대재해 재발 방지, 직업성 질환... 민주노총에 따르면 2024년 재해조사 대상 사고 사망자 가운데 하청 노동자 비중은 47.7%에 달했다. 최명식...",
@@ -84,7 +405,14 @@
    "published": "2026-12-02T09:50+09:00",
    "cat": "hlt",
    "id": "7fba85ecf41d",
-   "related": [],
+   "related": [
+    {
+     "source": "rapportian.com",
+     "url": "https://www.rapportian.com/news/articleView.html?idxno=243154",
+     "orig": "https://www.rapportian.com/news/articleView.html?idxno=243154",
+     "title": "아주대병원 경기남부직업병안심센터, 협력기관 간담회 열어"
+    }
+   ],
    "day": "2026-12-02",
    "watch": []
   },
@@ -148,6 +476,48 @@
      "url": "https://n.news.naver.com/mnews/article/417/0001166401?sid=102",
      "orig": "https://www.sidae.com/article/2026120209222490851",
      "title": "한전KPS, 재무·안전·노사현안 대응 비상경영체제 돌입"
+    },
+    {
+     "source": "energydaily.co.kr",
+     "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205712",
+     "orig": "https://www.energydaily.co.kr/news/articleView.html?idxno=205712",
+     "title": "한전KPS, 비상경영체제 본격 가동… '재무·안전·노사' 3대 현안 돌파"
+    },
+    {
+     "source": "smartbizn.com",
+     "url": "https://www.smartbizn.com/news/articleView.html?idxno=161239",
+     "orig": "https://www.smartbizn.com/news/articleView.html?idxno=161239",
+     "title": "한전KPS, 사장 직속 비상경영대책반 가동···재무·안전·노사 대응"
+    },
+    {
+     "source": "niceeconomy.co.kr",
+     "url": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92122",
+     "orig": "https://www.niceeconomy.co.kr/news/articleView.html?idxno=92122",
+     "title": "한전KPS, 재무·안전·노사 3개 분과 비상경영대책반 구성"
+    },
+    {
+     "source": "파이낸셜뉴스",
+     "url": "https://n.news.naver.com/mnews/article/014/0005612942?sid=102",
+     "orig": "https://www.fnnews.com/news/202612021006405570",
+     "title": "한전KPS, 비상경영 본격 돌입...재무·안전·노사 현안 적극 대처"
+    },
+    {
+     "source": "discoverynews.kr",
+     "url": "https://www.discoverynews.kr/news/articleView.html?idxno=1108498",
+     "orig": "https://www.discoverynews.kr/news/articleView.html?idxno=1108498",
+     "title": "한전KPS, 재무·안전·노사 비상경영체제 가동"
+    },
+    {
+     "source": "뉴시스",
+     "url": "https://n.news.naver.com/mnews/article/003/0014358165?sid=102",
+     "orig": "https://www.newsis.com/view/NISX20261202_0003892081",
+     "title": "한전KPS, 재무·안전·노사 비상경영…\"CEO 직속 대책반\""
+    },
+    {
+     "source": "asiatime.co.kr",
+     "url": "https://www.asiatime.co.kr/article/20261202500085",
+     "orig": "https://www.asiatime.co.kr/article/20261202500085",
+     "title": "한전KPS, 재무·안전·노사협력 강화 비상경영…CEO 직속 대책반 가동"
     }
    ],
    "day": "2026-12-02",
@@ -181,6 +551,12 @@
      "url": "https://n.news.naver.com/mnews/article/079/0004216024?sid=102",
      "orig": "https://www.nocutnews.co.kr/news/6615699?utm_source=naver&utm_medium=article&utm_campaign=20261202094136",
      "title": "한국주택금융공사, '위험성평가 우수사업장' 인정"
+    },
+    {
+     "source": "포인트데일리",
+     "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328351",
+     "orig": "https://www.pointdaily.co.kr/news/articleView.html?idxno=328351",
+     "title": "주금공, 2개 사업장 '위험성평가 우수사업장' 인정 획득"
     }
    ],
    "day": "2026-12-02",
@@ -226,6 +602,54 @@
      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510303",
      "orig": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510303",
      "title": "현대엔지니어링 나태준 대표, 취임 첫 일정은 현장 안전점검"
+    },
+    {
+     "source": "thetracker.co.kr",
+     "url": "https://thetracker.co.kr/View.aspx?No=4339299",
+     "orig": "https://thetracker.co.kr/View.aspx?No=4339299",
+     "title": "나태준 현대엔지니어링 대표, 취임 첫날 플랜트 현장 찾아 안전점검"
+    },
+    {
+     "source": "포쓰저널",
+     "url": "http://www.4th.kr/news/articleView.html?idxno=2123185",
+     "orig": "http://www.4th.kr/news/articleView.html?idxno=2123185",
+     "title": "현대엔지니어링 나태준, 취임 첫날 발전소 안전점검"
+    },
+    {
+     "source": "한스경제",
+     "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889361",
+     "orig": "http://www.hansbiz.co.kr/news/articleView.html?idxno=889361",
+     "title": "나태준 현대엔지니어링 대표, 취임 첫 행보로 당진 현장 안전 점검"
+    },
+    {
+     "source": "데일리안",
+     "url": "https://n.news.naver.com/mnews/article/119/0003161896?sid=101",
+     "orig": "https://www.dailian.co.kr/news/view/1722311/?sc=Naver",
+     "title": "나태준 현대엔지니어링 대표, 첫 일정으로 현장 안전점검"
+    },
+    {
+     "source": "koreastocknews.com",
+     "url": "http://www.koreastocknews.com/news/articleView.html?idxno=122610",
+     "orig": "http://www.koreastocknews.com/news/articleView.html?idxno=122610",
+     "title": "나태준 현대엔지니어링 대표, 취임 첫날 플랜트 현장 안전점검"
+    },
+    {
+     "source": "e-science.co.kr",
+     "url": "https://www.e-science.co.kr/news/articleView.html?idxno=141247",
+     "orig": "https://www.e-science.co.kr/news/articleView.html?idxno=141247",
+     "title": "현대엔지니어링 나태준 대표, 취임 첫 일정은 당진 LNG 현장 안전점검"
+    },
+    {
+     "source": "한국아이닷컴",
+     "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7196776",
+     "orig": "https://weekly.hankooki.com/news/articleView.html?idxno=7196776",
+     "title": "나태준 현대엔지니어링 대표, 취임 첫 일정 당진 LNG 발전소 안전점검"
+    },
+    {
+     "source": "newslock.co.kr",
+     "url": "http://www.newslock.co.kr/news/articleView.html?idxno=141523",
+     "orig": "http://www.newslock.co.kr/news/articleView.html?idxno=141523",
+     "title": "나태준 현대엔지니어링 대표, 취임 후 첫 현장 방문...안전관리 점검"
     }
    ],
    "day": "2026-12-02",
@@ -1125,7 +1549,14 @@
    "published": "2026-12-01T18:22+09:00",
    "cat": "tech",
    "id": "a9f533134d2e",
-   "related": [],
+   "related": [
+    {
+     "source": "dailypop.kr",
+     "url": "http://www.dailypop.kr/news/articleView.html?idxno=105231",
+     "orig": "http://www.dailypop.kr/news/articleView.html?idxno=105231",
+     "title": "GS건설, 현대건설·현대엔지니어링과 로봇 현장 데이터 공동 실증…안전..."
+    }
+   ],
    "day": "2026-12-01",
    "watch": []
   },
@@ -2950,6 +3381,12 @@
      "url": "https://www.cstimes.com/news/articleView.html?idxno=730241",
      "orig": "https://www.cstimes.com/news/articleView.html?idxno=730241",
      "title": "가스공사, 명예산업안전감독관과 '위험성평가 경진대회' 개최"
+    },
+    {
+     "source": "가스신문",
+     "url": "https://www.gasnews.com/news/articleView.html?idxno=127999",
+     "orig": "https://www.gasnews.com/news/articleView.html?idxno=127999",
+     "title": "가스공사 위험성평가 경진대회 '통영기지본부 최우수상'"
     }
    ],
    "day": "2026-12-01",
