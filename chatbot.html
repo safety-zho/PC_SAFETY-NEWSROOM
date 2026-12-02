@@ -43,6 +43,13 @@ button,input{font:inherit;color:inherit}
 .mhome{flex:none;background:none;border:0;padding:0;cursor:pointer;border-radius:16px;transition:transform .15s}
 .mhome:hover{transform:translateY(-2px) rotate(-3deg)}
 .mhome:focus-visible{outline:2px solid #ffd9a8;outline-offset:3px}
+/* 검색이력: 화면 오른쪽에 떠 있어 스크롤해도 따라옴 */
+.histfab{position:fixed;right:20px;top:50%;transform:translateY(-50%);z-index:15;display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 10px 8px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:18px;box-shadow:0 6px 20px rgba(11,31,58,.18);cursor:pointer;font-size:12.5px;font-weight:700;transition:transform .15s,box-shadow .15s}
+.histfab .hm{width:58px;height:56px;display:block}
+.histfab b{position:absolute;top:-7px;right:-7px;min-width:24px;height:24px;padding:0 6px;border-radius:999px;background:var(--greenH,#0b6b45);color:#fff;font-size:12px;line-height:24px;text-align:center;font-variant-numeric:tabular-nums}
+.histfab:hover{transform:translateY(calc(-50% - 3px));box-shadow:0 10px 24px rgba(11,31,58,.24)}
+.histfab:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+@media (max-width:1180px){.histfab{top:auto;bottom:calc(var(--dockH,160px) + 12px);right:12px;transform:none;padding:6px 7px 5px;border-radius:16px;font-size:11px}.histfab .hm{width:44px;height:43px}.histfab:hover{transform:translateY(-3px)}}
 .homebar{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;background:none;border:0;padding:2px 8px 2px 0;margin-top:-2px;cursor:pointer;color:var(--mute);font-size:13.5px;text-align:left;border-radius:999px;min-height:44px}
 .homebar .hm{width:38px;height:37px;flex:none;transition:transform .15s}
 .homebar:hover{color:var(--ink)}.homebar:hover .hm{transform:translateY(-2px) rotate(-4deg)}
@@ -215,7 +222,6 @@ input:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid
         <p class="hero-sub">임직원의 안전과 건강을 지키는 따뜻한 안전보건 도우미</p>
         </div>
       </div>
-      <button class="hbtn" id="histBtn" type="button" aria-haspopup="dialog">검색이력<b id="histN">0</b></button>
     </div>
   </div>
 </header>
@@ -224,6 +230,7 @@ input:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid
     <p class="loading" id="loading">자료를 불러오는 중…</p>
   </div>
 </main>
+<button class="histfab" id="histBtn" type="button" aria-haspopup="dialog" aria-label="검색이력 열기"><svg class="hm" viewBox="44 76 212 206" aria-hidden="true" focusable="false"><ellipse cx="150" cy="270" rx="84" ry="8" fill="#000000" opacity="0.07"></ellipse><ellipse cx="60" cy="216" rx="11" ry="14" transform="rotate(20 60 216)" fill="#FFF7EC" stroke="#D9C2A6" stroke-width="3"></ellipse><ellipse cx="240" cy="216" rx="11" ry="14" transform="rotate(-20 240 216)" fill="#FFF7EC" stroke="#D9C2A6" stroke-width="3"></ellipse><path d="M62 212 Q62 120 150 114 Q238 120 238 212 Q238 264 150 264 Q62 264 62 212 Z" fill="#FFF7EC" stroke="#D9C2A6" stroke-width="3"></path><ellipse cx="104" cy="156" rx="15" ry="7" transform="rotate(-32 104 156)" fill="#FFFFFF"></ellipse><g transform="rotate(-11 150 126) translate(-4 0)"><path d="M116 126 Q116 90 150 90 Q184 90 184 126 Z" fill="#FFC93C" stroke="#D9A100" stroke-width="3" stroke-linejoin="round"></path><rect x="106" y="121" width="88" height="11" rx="5.5" fill="#FFB703" stroke="#D9A100" stroke-width="3"></rect><circle cx="150" cy="107" r="8.5" fill="#FFFFFF"></circle><rect x="147.5" y="101" width="5" height="12" rx="1.2" fill="#1FA05A"></rect><rect x="144" y="104.5" width="12" height="5" rx="1.2" fill="#1FA05A"></rect></g><ellipse cx="94" cy="220" rx="16" ry="9.5" fill="#FFA7B5" opacity="0.75"></ellipse><ellipse cx="206" cy="220" rx="16" ry="9.5" fill="#FFA7B5" opacity="0.75"></ellipse><ellipse cx="117" cy="192" rx="11" ry="13.5" fill="#3A2E28"></ellipse><circle cx="120.8" cy="186.6" r="4.6" fill="#FFFFFF"></circle><circle cx="113.2" cy="197.1" r="2.2" fill="#FFFFFF"></circle><ellipse cx="183" cy="192" rx="11" ry="13.5" fill="#3A2E28"></ellipse><circle cx="186.8" cy="186.6" r="4.6" fill="#FFFFFF"></circle><circle cx="179.2" cy="197.1" r="2.2" fill="#FFFFFF"></circle><path d="M140 213 Q145 220 150 213 Q155 220 160 213" fill="none" stroke="#3A2E28" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="t">검색이력</span><b id="histN">0</b></button>
 <div class="dock"><div class="w">
   <div class="hz" id="hz" role="toolbar" aria-label="재해유형으로 찾기"></div>
   <form class="ask" id="ask" autocomplete="off">
@@ -297,7 +304,7 @@ function searchLaw(w,haz,only){if(ood())return [];const N=DOCS.length,boost=new 
     if(s>0&&QT.length>=2&&QT.every(ks=>ks.some(k=>T.includes(k)||(!!d.np&&d.np.includes(k)))))s*=1.6;
     if(s>0&&(d.kind==='qa'||d.kind==='tech')&&!tHit&&hits<2)continue;
     if(s>0&&d.nt.length>=3&&NQ.includes(d.nt))s*=w.has(d.nt)?2.2:1.5;
-    if(s>0&&/기관/.test(d.title)&&!/기관/.test(QRAW))s*=.4;/* 'OO기관 지정·평가' 같은 행정 조문은 질문에 '기관'이 없으면 뒤로 */
+    if(s>0&&/기관/.test(d.title)&&!/기관/.test(QRAW))s*=.4;if(s>0&&/건설업|건설공사|건설현장/.test(d.title)&&!/건설|공사|산안비|안전관리비|기초안전/.test(QRAW))s*=.5;/* 점포·공장 질문에 건설업 전용 조문이 앞서지 않게 *//* 'OO기관 지정·평가' 같은 행정 조문은 질문에 '기관'이 없으면 뒤로 */
     if(s>0&&boost.has(d.id))s+=4;if(s>0&&DEMOTE.test(d.path||'')&&!DEMOTE.test(QRAW))s*=.35;
     if(s>0&&d.kind==='qa')s*=.8;if(s>0&&d.kind==='tech')s*=(NF_MAIN.has(d.std)||QRAW.includes((NFSTD[d.std]||{}).name||'@@')?.6:.25);
     if(s>0&&only&&!only(d))continue;if(s>0)res.push([s,d])}
@@ -443,7 +450,7 @@ const HOMEBAR='<button type="button" class="homebar" aria-label="처음 화면�
 /* 처음 화면: 인사말을 다시 띄우고 지난 답변은 지움 (검색이력에는 남아 있음) */
 function showHello(){$('#log').insertAdjacentHTML('afterbegin',HELLO)}
 function goHome(){$('#log').innerHTML='';LIVE.clear();showHello();window.scrollTo({top:0,behavior:'smooth'})}
-const HELLO='<section class="hello" id="hello"><svg class="m" viewBox="44 76 212 206" aria-hidden="true" focusable="false"><ellipse cx="150" cy="270" rx="84" ry="8" fill="#000000" opacity="0.07"></ellipse><ellipse cx="60" cy="216" rx="11" ry="14" transform="rotate(20 60 216)" fill="#FFF7EC" stroke="#D9C2A6" stroke-width="3"></ellipse><ellipse cx="240" cy="216" rx="11" ry="14" transform="rotate(-20 240 216)" fill="#FFF7EC" stroke="#D9C2A6" stroke-width="3"></ellipse><path d="M62 212 Q62 120 150 114 Q238 120 238 212 Q238 264 150 264 Q62 264 62 212 Z" fill="#FFF7EC" stroke="#D9C2A6" stroke-width="3"></path><ellipse cx="104" cy="156" rx="15" ry="7" transform="rotate(-32 104 156)" fill="#FFFFFF"></ellipse><g transform="rotate(-11 150 126) translate(-4 0)"><path d="M116 126 Q116 90 150 90 Q184 90 184 126 Z" fill="#FFC93C" stroke="#D9A100" stroke-width="3" stroke-linejoin="round"></path><rect x="106" y="121" width="88" height="11" rx="5.5" fill="#FFB703" stroke="#D9A100" stroke-width="3"></rect><circle cx="150" cy="107" r="8.5" fill="#FFFFFF"></circle><rect x="147.5" y="101" width="5" height="12" rx="1.2" fill="#1FA05A"></rect><rect x="144" y="104.5" width="12" height="5" rx="1.2" fill="#1FA05A"></rect></g><ellipse cx="94" cy="220" rx="16" ry="9.5" fill="#FFA7B5" opacity="0.75"></ellipse><ellipse cx="206" cy="220" rx="16" ry="9.5" fill="#FFA7B5" opacity="0.75"></ellipse><ellipse cx="117" cy="192" rx="11" ry="13.5" fill="#3A2E28"></ellipse><circle cx="120.8" cy="186.6" r="4.6" fill="#FFFFFF"></circle><circle cx="113.2" cy="197.1" r="2.2" fill="#FFFFFF"></circle><ellipse cx="183" cy="192" rx="11" ry="13.5" fill="#3A2E28"></ellipse><circle cx="186.8" cy="186.6" r="4.6" fill="#FFFFFF"></circle><circle cx="179.2" cy="197.1" r="2.2" fill="#FFFFFF"></circle><path d="M140 213 Q145 220 150 213 Q155 220 160 213" fill="none" stroke="#3A2E28" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg><div class="hb"><b>안녕하세요, 안심이예요!</b><p>안전·보건이 궁금할 때 편하게 물어보세요. 법령과 재해 사례에서 찾아서 쉬운 말로 알려 드릴게요.</p><div class="ex"><button type="button">특별교육 대상</button><button type="button">냉동실 문 잠김</button><button type="button">폭염 휴식시간</button><button type="button">끼임 사례</button></div></div></section>';
+const HELLO='<section class="hello" id="hello"><svg class="m" viewBox="44 76 212 206" aria-hidden="true" focusable="false"><ellipse cx="150" cy="270" rx="84" ry="8" fill="#000000" opacity="0.07"></ellipse><ellipse cx="60" cy="216" rx="11" ry="14" transform="rotate(20 60 216)" fill="#FFF7EC" stroke="#D9C2A6" stroke-width="3"></ellipse><ellipse cx="240" cy="216" rx="11" ry="14" transform="rotate(-20 240 216)" fill="#FFF7EC" stroke="#D9C2A6" stroke-width="3"></ellipse><path d="M62 212 Q62 120 150 114 Q238 120 238 212 Q238 264 150 264 Q62 264 62 212 Z" fill="#FFF7EC" stroke="#D9C2A6" stroke-width="3"></path><ellipse cx="104" cy="156" rx="15" ry="7" transform="rotate(-32 104 156)" fill="#FFFFFF"></ellipse><g transform="rotate(-11 150 126) translate(-4 0)"><path d="M116 126 Q116 90 150 90 Q184 90 184 126 Z" fill="#FFC93C" stroke="#D9A100" stroke-width="3" stroke-linejoin="round"></path><rect x="106" y="121" width="88" height="11" rx="5.5" fill="#FFB703" stroke="#D9A100" stroke-width="3"></rect><circle cx="150" cy="107" r="8.5" fill="#FFFFFF"></circle><rect x="147.5" y="101" width="5" height="12" rx="1.2" fill="#1FA05A"></rect><rect x="144" y="104.5" width="12" height="5" rx="1.2" fill="#1FA05A"></rect></g><ellipse cx="94" cy="220" rx="16" ry="9.5" fill="#FFA7B5" opacity="0.75"></ellipse><ellipse cx="206" cy="220" rx="16" ry="9.5" fill="#FFA7B5" opacity="0.75"></ellipse><ellipse cx="117" cy="192" rx="11" ry="13.5" fill="#3A2E28"></ellipse><circle cx="120.8" cy="186.6" r="4.6" fill="#FFFFFF"></circle><circle cx="113.2" cy="197.1" r="2.2" fill="#FFFFFF"></circle><ellipse cx="183" cy="192" rx="11" ry="13.5" fill="#3A2E28"></ellipse><circle cx="186.8" cy="186.6" r="4.6" fill="#FFFFFF"></circle><circle cx="179.2" cy="197.1" r="2.2" fill="#FFFFFF"></circle><path d="M140 213 Q145 220 150 213 Q155 220 160 213" fill="none" stroke="#3A2E28" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg><div class="hb"><b>안녕하세요, 안심이예요!</b><p>안전·보건이 궁금할 때 편하게 물어보세요. 법령과 재해 사례에서 찾아서 쉬운 말로 알려 드릴게요.</p><div class="ex"><button type="button">교육 시간·내용</button><button type="button">안전난간 설치 기준</button><button type="button">위험성평가 실시</button><button type="button">끼임 사례</button></div></div></section>';
 async function answer(q,opt={}){
   document.getElementById('hello')?.remove();
   const log=$('#log');const wrap=document.createElement('section');wrap.className='qa';wrap.id='qa'+(++QN);
@@ -469,7 +476,7 @@ async function answer(q,opt={}){
     if(cards.length){const used=new Set(cards.flatMap(c=>[...c.items.flatMap(x=>x[1].map(r=>r.split('|')[0])),...(c.also||[]).map(r=>r.split('|')[0])]));dir.forEach(d=>used.add(d.id));
       const GEN=new Set(['대상','기준','시간','방법','의무','여부','설치','사용','가능','항목','해당','책임','관련','교육','중대재해','중대재해처벌법','중처법','산안법','산업안전보건법','경영책임자','사업주','안전보건','안전','보건','실시','시기','절차','내용','범위','조치','이행','관리','방법','산업재해','재해','예방','발생','근로자','작업','사업장','선임','신고','보고','제출']);const key=toks.map(norm).filter(t=>t.length>=2&&!GEN.has(t)),kOK=d=>{const [T,X]=masked(d,maskSig());if(!key.length)return false;/* 질문 핵심어가 하나면 제목에 있어야 하고, 둘 이상이면 모두(동의어 포함) 조문 안에 있어야 '함께 볼 조문'으로 보여 준다 */const alt=k=>(KB.syn.map(g=>g.map(norm)).find(g=>g.includes(k))||[k]);return key.length===1?alt(key[0]).some(a=>T.includes(a)):key.every(k=>alt(k).some(a=>T.includes(a)||X.includes(a)))};
       if(!SUM&&SUMP)await SUMP.catch(()=>{});
-      const ex=key.length?searchLaw(w,[],d=>(d.kind==='art'||d.kind==='appx')&&!used.has(d.id)&&SUM&&SUM[d.id]&&kOK(d)).slice(0,2):[];
+      const ex=key.length?searchLaw(w,[],d=>(d.kind==='art'||d.kind==='appx')&&!used.has(d.id)&&SUM&&SUM[d.id]&&!(DEMOTE.test(d.path||'')&&!DEMOTE.test(QRAW))&&kOK(d)).slice(0,2):[];
       if(ex.length)h+=sumListHTML('함께 볼 조문',ex);
       if(REF){const qs=searchLaw(w,[],d=>d.kind==='qa'&&!used.has(d.id)&&key.some(t=>d.nt.includes(t))).slice(0,3);if(qs.length)h+=linksHTML(qs,'관련 질의회시','고용노동부 질의 회신(행정해석)으로, 법령이 아닌 참고자료입니다.')}}
     if(dir.length&&!SUM&&SUMP)await SUMP.catch(()=>{});
@@ -519,6 +526,8 @@ $('#histClear').onclick=()=>{try{localStorage.removeItem(HK)}catch(e){}drawHist(
 
 $('#log').addEventListener('click',e=>{if(e.target.closest('.homebar')){goHome();return}const b=e.target.closest('#hello .ex button');if(b&&LAW)answer(b.textContent)});
 $('#mhome').onclick=()=>{if(LAW)goHome()};
+/* 아래 질문창 높이에 맞춰 검색이력 버튼 위치 조정 (좁은 화면) */
+const setDockH=()=>document.documentElement.style.setProperty('--dockH',$('.dock').offsetHeight+'px');setDockH();if(window.ResizeObserver)new ResizeObserver(setDockH).observe($('.dock'));else addEventListener('resize',setDockH);
 $('#ask').addEventListener('submit',e=>{e.preventDefault();const q=$('#qin').value.trim();if(!q||!LAW)return;$('#qin').value='';$('#qin').blur();answer(q)});
 
 Promise.all(['laws','comic','siren','kb'].map(n=>fetch(`${BASE}d/${n}.json`).then(r=>{if(!r.ok)throw new Error(n);return r.json()}))).then(([l,c,s,k])=>{
