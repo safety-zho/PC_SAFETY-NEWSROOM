@@ -52,6 +52,9 @@ input:focus-visible,select:focus-visible,button:focus-visible,a:focus-visible{ou
 .hero-in{position:relative;z-index:1;max-width:1240px;margin:0 auto;padding:16px 16px 24px}
 .hero-top{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding-bottom:16px;border-bottom:1px solid rgba(255,255,255,.14)}
 .hero .wm{display:block;width:205px;height:31px;background:var(--wm) left center/contain no-repeat;flex:none}
+.brand{display:flex;align-items:center;gap:16px;text-decoration:none;color:inherit;border-radius:6px;flex:none}
+.brand:hover{opacity:.82}
+.brand:focus-visible{outline:2px solid #fff;outline-offset:4px}
 .hero .team{font-size:18px;font-weight:700;letter-spacing:.14em;color:#fff;padding-left:16px;border-left:1px solid rgba(255,255,255,.35)}
 .hero-right{margin-left:auto;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
 .navpill{font-size:13px;font-weight:500;color:#fff;text-decoration:none;padding:7px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.06);white-space:nowrap}
@@ -273,8 +276,10 @@ mark{background:color-mix(in srgb,var(--c-tech) 35%,transparent);color:inherit;b
   <div class="rule" aria-hidden="true"></div>
   <div class="hero-in">
     <div class="hero-top">
-      <i class="wm" role="img" aria-label="PARIS CROISSANT"></i>
-      <span class="team">안전경영실</span>
+      <a class="brand" href="https://hub.spc.co.kr/ekp/main/home/homGwMain" target="_top" title="그룹웨어 홈으로 이동">
+        <i class="wm" role="img" aria-label="PARIS CROISSANT"></i>
+        <span class="team">안전경영실</span>
+      </a>
       <div class="hero-right">
         <a class="navpill" href="./dashboard.html" target="_top"><span class="long">안전보건 </span>재해현황 ↗</a>
         <a class="navpill" href="./map.html" target="_top">사업장 현황 지도 ↗</a>
