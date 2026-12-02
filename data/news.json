@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-02T13:52+09:00",
+ "updatedAt": "2026-12-02T14:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "뉴스1",
    "cat": "tech",
    "day": "2026-12-02",
-   "count": 17
+   "count": 19
   },
   {
    "id": "15d2011e57e2",
@@ -67,10 +67,316 @@
    "source": "아시아경제",
    "cat": "tech",
    "day": "2026-12-02",
-   "count": 4
+   "count": 5
   }
  ],
  "articles": [
+  {
+   "title": "화학물질 취급 사업장 60곳 점검…개선사항 242건 발굴",
+   "summary": "화학물질관리법 개정에 따른 법적 의무와 취급시설 안전관리 기준도 안내했다. 한강청은 한국환경공단과... 물질안전보건자료(MSDS) 최신화와 취급자 안전교육도 지원했다. 영세사업장이 밀집한 산업단지에서는 현장상담...",
+   "url": "https://n.news.naver.com/mnews/article/029/0003062410?sid=102",
+   "orig": "https://www.dt.co.kr/article/12098513?ref=naver",
+   "source": "디지털타임스",
+   "published": "2026-12-02T14:48+09:00",
+   "cat": "hlt",
+   "id": "0da1751d8957",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "안양시, '지방자치콘텐츠대상 종합대상' 행정안전부장관상 수상",
+   "summary": "직원 대상 인공지능 교육 프로그램인 '스마트안양 인공지능 아카데미'를 운영해 신규자부터 관리자까지 총 3... 신기술 제품의 시장 진입을 지원해 혁신적인 도로안전 인프라 규격을 처음으로 만들고, 공동주택 이전고시...",
+   "url": "https://www.kmaeil.com/news/articleView.html?idxno=660682",
+   "orig": "https://www.kmaeil.com/news/articleView.html?idxno=660682",
+   "source": "경인매일",
+   "published": "2026-12-02T14:48+09:00",
+   "cat": "tech",
+   "id": "b0c29a466e5e",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "한국교통안전공단, 고창드론복합센터 무재해 준공 총력",
+   "summary": "한국교통안전공단은 고창드론복합센터를 비롯한 모든 건설현장에 스마트 안전시스템 도입을 확대하고 경영진이 참여하는 현장 안전점검을 정기적으로 실시할 계획이다. 정용식 이사장은 \"건설현장에서는 안전이 최우선...",
+   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=251919",
+   "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=251919",
+   "source": "안전신문",
+   "published": "2026-12-02T14:46+09:00",
+   "cat": "tech",
+   "id": "b94b6454af74",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "안정 VS 쇄신…포스코그룹 차기 회장 인선 본격화, 장인화 연임에 촉각",
+   "summary": "계열사 포스코이앤씨에서 중대재해 사고가 잇따르면서 그룹 차원에서 안전경영 체계를 재정비해야 했다. 포스코그룹은 지난해 그룹안전특별진단TF를 신설하고 안전 전문 자회사를 설립하는 등 안전관리 조직을...",
+   "url": "https://n.news.naver.com/mnews/article/138/0002250691?sid=101",
+   "orig": "https://www.ddaily.co.kr/page/view/2026120214352408327",
+   "source": "디지털데일리",
+   "published": "2026-12-02T14:44+09:00",
+   "cat": "tech",
+   "id": "4fadd1b8e9dc",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "한전KPS, 비상경영 본격 돌입",
+   "summary": "안전관리 분야에서는 현장 중심의 안전관리체계를 강화하고 경영활동의 최우선 가치로 삼아 중대재해 '0(ZERO)'를 달성한다는 계획이다. 노사협력 분야에서는 회사가 직면한 경영 현안에 대한 공감대를 확대해 상생과...",
+   "url": "https://www.todayenergy.kr/news/articleView.html?idxno=306386",
+   "orig": "https://www.todayenergy.kr/news/articleView.html?idxno=306386",
+   "source": "투데이에너지",
+   "published": "2026-12-02T14:36+09:00",
+   "cat": "tech",
+   "id": "20aea6eb5648",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "천안시, 겨울철 도로공사 현장 안전관리 강화",
+   "summary": "시는 1~2일 자체 점검반을 편성해 한파와 폭설 등 동절기에 발생하기 쉬운 근로자 추락과 질식, 화재, 가설구조물 붕괴 등 주요 위험요소를 집중적으로 점검했다. 주요 점검 사항은 근로자 쉼터 및 방한용품 비치 상태...",
+   "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1115006",
+   "orig": "https://www.ccdn.co.kr/news/articleView.html?idxno=1115006",
+   "source": "ccdn.co.kr",
+   "published": "2026-12-02T14:28+09:00",
+   "cat": "law",
+   "id": "c10aa63aa36a",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "라온피플, 해경과 AI 해양안전 구축…연안사고 사전 예방 나선다",
+   "summary": "향후에는 스마트시티 통합관제와 국가 재난안전 플랫폼으로 발전시키는 방안도 추진할 계획이다. 공공안전 분야에서 AI가 영상과 언어 정보를 함께 분석하는 거대 멀티모달 AI 기술의 활용 가능성을 검증하는 사례가 될...",
+   "url": "https://www.news2day.co.kr/article/20261202500221",
+   "orig": "https://www.news2day.co.kr/article/20261202500221",
+   "source": "뉴스투데이",
+   "published": "2026-12-02T14:28+09:00",
+   "cat": "tech",
+   "id": "98145ad05240",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "우아한청년들, 라이더 겨울철 안전용품 1억 원 규모 지원",
+   "summary": "우아한청년들은 이외에도 전국 배민B마트를 통한 생수 115만 병 배포, 전국 이동노동자쉼터 지도 배포, 업계 최초 라이더 안전·보건 전문가 협의체 '라이더 안전경영위원회', 주유·보험 등 라이더 전용 혜택 프로그램...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009322666?sid=101",
+   "orig": "https://www.news1.kr/industry/distribution/6373460",
+   "source": "뉴스1",
+   "published": "2026-12-02T14:25+09:00",
+   "cat": "tech",
+   "id": "3fb3c1be6334",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "한국수산자원공단, 안전 강조한 ‘지속가능경영 체계’ 구축",
+   "summary": "한국수산자원공단(이사장 김종덕)은 환경(E)·사회(S)·안전(S)·지배구조(G)를 아우르는 ‘2026년 ES²G 경영 실행계획’을 바탕으로, 어업인 등 이해관계자 시선을 반영한 중대성평가와 ‘ES²G 경영위원회’ 체계까지...",
+   "url": "https://n.news.naver.com/mnews/article/082/0001410034?sid=102",
+   "orig": "https://www.busan.com/view/busan/view.php?code=2026120214222614191",
+   "source": "부산일보",
+   "published": "2026-12-02T14:23+09:00",
+   "cat": "tech",
+   "id": "18bfa18a7f83",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "한국수산자원공단, ESG에 ‘안전’ 더한 ES²G 경영 가동",
+   "summary": "공단은 “ES²G는 일반적인 ESG에 ‘안전’(Safety)을 별도 축으로 더한 공단만의 특화된 경영 체계“라고 밝혔다. 수중과 해상 현장 업무가 많은 공단 특성을 반영해 안전을 사회 분야와 구분된 독립 영역으로 중점...",
+   "url": "https://n.news.naver.com/mnews/article/081/0003705335?sid=102",
+   "orig": "https://www.seoul.co.kr/news/society/2026/12/02/20261202500154?wlog_tag3=naver",
+   "source": "서울신문",
+   "published": "2026-12-02T14:20+09:00",
+   "cat": "tech",
+   "id": "b6ed7e9bc54a",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "노무법인 태양 대전충청지사, 오티콘 코리아 청각장애인 어르신 보청기...",
+   "summary": "보건의료빅데이터 개방시스템에 따르면 돌발성 특발성 청력소실(난청) 환자는 2018년 8만 4,049명에서 2024년... 한편, 노무법인 태양 대전충청지사는 산업재해 전문가들로 구성되어 근로자의 산재보상 업무를 전문적으로...",
+   "url": "https://www.welfarenews.net/news/articleView.html?idxno=213228",
+   "orig": "https://www.welfarenews.net/news/articleView.html?idxno=213228",
+   "source": "welfarenews.net",
+   "published": "2026-12-02T14:18+09:00",
+   "cat": "hlt",
+   "id": "bd2d666d5b74",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "'고속도로 톨게이트 요금소' 직원들은 어느 길로 이동하나 했더니... (영...",
+   "summary": "한국산업안전보건공단 산업안전보건연구원 연구진은 2015년 9월 고속도로 요금소 10곳에서 부스 안팎의 공기를 측정했다. 디젤 엔진 배출물질의 지표로 쓰이는 원소탄소 농도는 부스 안에서 1세제곱미터당 1.8~7....",
+   "url": "https://www.wikitree.co.kr/articles/1179457",
+   "orig": "https://www.wikitree.co.kr/articles/1179457",
+   "source": "위키트리",
+   "published": "2026-12-02T14:18+09:00",
+   "cat": "tech",
+   "id": "ea64dbe18d30",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "마산자유무역지역 기업협회, 산업재해·안전사고 예방교육 열어",
+   "summary": "박정우 마산자유무역지역 기업협회장은 \"이번 교육을 통해 입주 기업들이 안전을 최우선 경영가치로 인식하고 자율적인 안전관리 활동을 더욱 강화하는 계기가 되기를 기대한다\"며 \"산업재해는 어느 한 기업 문제를 넘어...",
+   "url": "https://www.idomin.com/news/articleView.html?idxno=2021137",
+   "orig": "https://www.idomin.com/news/articleView.html?idxno=2021137",
+   "source": "경남도민일보",
+   "published": "2026-12-02T14:16+09:00",
+   "cat": "tech",
+   "id": "92f673e03789",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "인천시 노사민정협의회, 내년 상생협력 방향 논의",
+   "summary": "지방노동감독 본격 추진, 노동자 작업복 세탁소 활성화 등이 주요 과제로 다뤄졌다. 소규모 사업장의 방호장치와 휴게시설 개선, 안전보건지킴이 현장점검 등 노동자 권익 보호와 산업재해 예방 사업도 점검했다. 이날...",
+   "url": "https://www.discoverynews.kr/news/articleView.html?idxno=1108552",
+   "orig": "https://www.discoverynews.kr/news/articleView.html?idxno=1108552",
+   "source": "discoverynews.kr",
+   "published": "2026-12-02T14:10+09:00",
+   "cat": "law",
+   "id": "90b0c395d1e0",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "한강환경청, 중소社 화학사고 안전관리 역량 강화 기여",
+   "summary": "한강유역환경청(청장 이승환)은 화학물질관리법 개정에 따른 제도 이해와 유해화학물질 취급시설 개선에... 물질안전보건자료(MSDS) 최신화 및 취급자 안전교육 등 사업장 운영에 필요한 실무사항까지 폭넓게 지원했다. 그...",
+   "url": "https://www.todayenergy.kr/news/articleView.html?idxno=306382",
+   "orig": "https://www.todayenergy.kr/news/articleView.html?idxno=306382",
+   "source": "투데이에너지",
+   "published": "2026-12-02T14:06+09:00",
+   "cat": "acc",
+   "id": "66de4eb5500f",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "구리 갈매멀티스포츠센터, ‘공간안전인증’ 획득",
+   "summary": "한편 구리도시공사는 이번 인증 외에도 ▲안전보건경영시스템(ISO45001) ▲환경경영시스템(ISO14001) ▲재해경감우수기업 ▲시설관리경영시스템(ISO41001) 등 다수의 대외 인증을 유지·확대하며 공공시설 관리 역량을...",
+   "url": "https://www.jasm.co.kr/news/view/327179/?sc=Naver",
+   "orig": "https://www.jasm.co.kr/news/view/327179/?sc=Naver",
+   "source": "jasm.co.kr",
+   "published": "2026-12-02T14:04+09:00",
+   "cat": "tech",
+   "id": "41b8a73a5a92",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "수익성↑ 안전·품질 투자 지속…현대엘리베이터, '재무통' 이상훈호 출...",
+   "summary": "효율성과 안전·미래 기술 투자를 병행한다는 구상이다. 2일 현대엘리베이터에 따르면, 회사는 이날... 또 지난 6월 중대재해처벌법 준수인증 A등급과 7월 충주 스마트캠퍼스 공간안전인증을 잇달아 획득했다....",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=304539",
+   "orig": "https://www.financialpost.co.kr/news/articleView.html?idxno=304539",
+   "source": "financialpost.co.kr",
+   "published": "2026-12-02T14:02+09:00",
+   "cat": "tech",
+   "id": "83a9dd5bc80b",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "안전보건공단 등 9개 공공기관, AI 기반 감사체계 공동 구축",
+   "summary": "한국산업안전보건공단은 2일 충북 음성군 한국가스안전공사 본사에서 한국안전공공기관감사협의회 소속 9개 공공기관과 ‘Safe-9 감사혁신 얼라이언스’ 공동협약을 체결했다고 밝혔다. 협약에는 안전보건공단을 비롯해...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002731606?sid=101",
+   "orig": "https://biz.heraldcorp.com/article/10956635?ref=naver",
+   "source": "헤럴드경제",
+   "published": "2026-12-02T14:01+09:00",
+   "cat": "tech",
+   "id": "2ce28086620e",
+   "related": [
+    {
+     "source": "안전신문",
+     "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=251917",
+     "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=251917",
+     "title": "안전보건공단 등 9개 공공기관, AI 기반 감사체계 구축 공동 대응"
+    }
+   ],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "양대노총 여성위원회 \"ILO 제190호 협약, 더 이상 미룰 수 없다\"",
+   "summary": "올해 국정감사에서 공개된 고용노동부 자료에 따르면 2025년 업무상 정신질환으로 산재를 인정받은 노동자 가운데 여성이 55%를 차지했다. 업무상 정신질환은 여성 재해자가 남성보다 많은 유일한 질병군으로, 이런 현상은...",
+   "url": "http://news.inochong.org/detail.php?number=6714&thread=22r17",
+   "orig": "http://news.inochong.org/detail.php?number=6714&thread=22r17",
+   "source": "inochong.org",
+   "published": "2026-12-02T14:00+09:00",
+   "cat": "law",
+   "id": "276b4110328f",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "산업안전보건공단 등 안전 공공기관, 감사혁신 공동협약",
+   "summary": "한국산업안전보건공단, 국토안전관리원, 한국가스안전공사 등 안전 관련 공공기관 감사 조직들이 인공지능(AI)·데이터 기반 감사 혁신을 위한 공동 협약을 체결했다. 산업안전보건공단은 2일 충북 음성 한국가스안전공사...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016476339?sid=102",
+   "orig": "https://www.yna.co.kr/view/AKR20261202084100530?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-02T14:00+09:00",
+   "cat": "tech",
+   "id": "178552a7654d",
+   "related": [
+    {
+     "source": "데일리안",
+     "url": "https://n.news.naver.com/mnews/article/119/0003162024?sid=102",
+     "orig": "https://www.dailian.co.kr/news/view/1722073/?sc=Naver",
+     "title": "안전보건공단, 9개 공공기관과 감사혁신 협약…AI 감사도구 공동 개발"
+    },
+    {
+     "source": "뉴스핌",
+     "url": "https://www.newspim.com/news/view/20261202000707",
+     "orig": "https://www.newspim.com/news/view/20261202000707",
+     "title": "안전보건공단, 감사혁신 얼라이언스 공동협약 체결"
+    }
+   ],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "배달 업무 새로 시작하려면 꼭 교통안전 교육 받아야",
+   "summary": "이는 ‘생활물류서비스산업발전법’ 개정안의 후속 조치다. 배달 시장에 진입하는 단계부터 교통안전... 한국교통안전공단, 한국산업안전보건공단 홈페이지와 배달플랫폼 사업자의 모바일 앱 내 링크 등을 통해 수강할...",
+   "url": "https://n.news.naver.com/mnews/article/658/0000162872?sid=101",
+   "orig": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261202.99099000583",
+   "source": "국제신문",
+   "published": "2026-12-02T13:56+09:00",
+   "cat": "tech",
+   "id": "944d4b97f249",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "울산교육청, 한랭질환 예방 총력…한파안전 5대 수칙 안내",
+   "summary": "점검단은 명예산업안전감독관과 함께 방한 장구 구비 여부와 휴게시설 난방 상태 등을 확인한다. 손난로와 방한 장갑 등 예방 물품도 전달하고 현장 노동자의 의견을 들을 예정이다. 울산교육청 관계자는 \"한파 특보가...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014358794?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261202_0003892483",
+   "source": "뉴시스",
+   "published": "2026-12-02T13:56+09:00",
+   "cat": "tech",
+   "id": "bb6ae81fcabc",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
   {
    "title": "철강·발전·석유화학 기후 리스크…ESG 관리 강화 필요",
    "summary": "기존 산재다발사업장 지정 여부 외에도 연간 사망재해자 2명 이상 발생, 중대산업사고, 산업재해 은폐 또는 최근 3년간 2회 이상 미보고한 사업장 등을 감점 대상에 포함했다. 사망사고 등 중대한 사건 발생 시 1회당 관련...",
@@ -314,7 +620,14 @@
    "published": "2026-12-02T11:58+09:00",
    "cat": "tech",
    "id": "33b4ddd402dc",
-   "related": [],
+   "related": [
+    {
+     "source": "미디어펜",
+     "url": "https://www.mediapen.com/news/view/1141800",
+     "orig": "https://www.mediapen.com/news/view/1141800",
+     "title": "자이에스앤디, 'KOSHA-MS' 인증 획득…국내외 안전보건 인증 모두 확보"
+    }
+   ],
    "day": "2026-12-02",
    "watch": []
   },
@@ -632,6 +945,12 @@
      "url": "https://n.news.naver.com/mnews/article/277/0005850813?sid=101",
      "orig": "https://view.asiae.co.kr/article/2026120211094581321",
      "title": "내일부터 기존 배달기사도 유상운송보험 의무…신규 기사는 3시간 교육"
+    },
+    {
+     "source": "데일리안",
+     "url": "https://n.news.naver.com/mnews/article/119/0003162036?sid=101",
+     "orig": "https://www.dailian.co.kr/news/view/1722506/?sc=Naver",
+     "title": "신규 배달기사, 안전교육 3시간 받아야 계약…기존 기사도 보험 의무"
     }
    ],
    "day": "2026-12-02",
@@ -1277,6 +1596,12 @@
      "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=924409",
      "orig": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=924409",
      "title": "주금공, 2개 사업장 위험성평가 우수 인정"
+    },
+    {
+     "source": "esgeconomy.com",
+     "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17627",
+     "orig": "https://www.esgeconomy.com/news/articleView.html?idxno=17627",
+     "title": "주택금융공사, 2개 사업장 위험성평가 우수사업장 인정"
     }
    ],
    "day": "2026-12-02",
@@ -1400,6 +1725,18 @@
      "url": "https://n.news.naver.com/mnews/article/138/0002250675?sid=101",
      "orig": "https://www.ddaily.co.kr/page/view/2026120211300037529",
      "title": "나태준 현대엔지니어링 대표, 취임 첫 행보로 당진 LNG 건설현장 방문"
+    },
+    {
+     "source": "글로벌이코노믹",
+     "url": "https://www.g-enews.com/view.php?ud=202612021357428030d6c92cbcc5_1",
+     "orig": "https://www.g-enews.com/view.php?ud=202612021357428030d6c92cbcc5_1",
+     "title": "나태준 현대엔지니어링 대표, 취임 첫 행보는 플랜트 현장…‘안전 경영..."
+    },
+    {
+     "source": "asiaa.co.kr",
+     "url": "https://www.asiaa.co.kr/news/articleView.html?idxno=274008",
+     "orig": "https://www.asiaa.co.kr/news/articleView.html?idxno=274008",
+     "title": "나태준 현대엔지니어링 대표, 당진 발전소서 겨울철 안전관리 실태 점검"
     }
    ],
    "day": "2026-12-02",
