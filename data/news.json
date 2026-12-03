@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T15:52+09:00",
+ "updatedAt": "2026-12-03T16:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "충청일보",
    "cat": "tech",
    "day": "2026-12-03",
-   "count": 14
+   "count": 18
   },
   {
    "id": "5057a808836a",
@@ -40,7 +40,7 @@
    "source": "shinailbo.co.kr",
    "cat": "tech",
    "day": "2026-12-03",
-   "count": 13
+   "count": 14
   },
   {
    "id": "83d65f79daa9",
@@ -52,6 +52,15 @@
    "count": 9
   },
   {
+   "id": "28175fd5f9f9",
+   "title": "대구도시개발공사 학습동아리가 AI 안전점검 모델 자체 개발",
+   "url": "https://n.news.naver.com/mnews/article/015/0005361469?sid=102",
+   "source": "한국경제",
+   "cat": "tech",
+   "day": "2026-12-03",
+   "count": 7
+  },
+  {
    "id": "cb5a7319afe8",
    "title": "LG화학, 협력사 환경안전 역량 강화..상생협력 확대",
    "url": "https://n.news.naver.com/mnews/article/008/0005449984?sid=101",
@@ -59,18 +68,356 @@
    "cat": "tech",
    "day": "2026-12-03",
    "count": 7
-  },
-  {
-   "id": "28175fd5f9f9",
-   "title": "대구도시개발공사 학습동아리가 AI 안전점검 모델 자체 개발",
-   "url": "https://n.news.naver.com/mnews/article/015/0005361469?sid=102",
-   "source": "한국경제",
-   "cat": "tech",
-   "day": "2026-12-03",
-   "count": 6
   }
  ],
  "articles": [
+  {
+   "title": "경북도 사상 첫 ‘13조원 시대’ 열면서 광역교통망·푸드테크·첨단산...",
+   "summary": "행정안전부가 교부하는 지방교부세는 제외됐다. ◇푸드테크 중심 미래 먹거리 산업 육성 이번 예산 확보의... 이에 경북도는 식품 로봇과 세포배양 식품, 스마트제조 분야 연구지원센터를 중심으로 기술개발과 실증...",
+   "url": "https://www.kbmaeil.com/article/20261203500512",
+   "orig": "https://www.kbmaeil.com/article/20261203500512",
+   "source": "경북매일",
+   "published": "2026-12-03T16:50+09:00",
+   "cat": "sev",
+   "id": "37f951e5704e",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "남부발전, 하동복합 건설사무소 개소…안전 최우선 건설 '첫발'",
+   "summary": "지난 2일 열린 '하동복합 건설사무소 개소식'에서 서성재 기술안전부사장(왼쪽 네 번째)과 김현철... 현장 근로자를 위한 안전보건센터(SHC)도 방문했다. 모듈러 공법으로 건립된 이 센터에는 AI 기반 스마트...",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3771616",
+   "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3771616",
+   "source": "국제뉴스",
+   "published": "2026-12-03T16:50+09:00",
+   "cat": "tech",
+   "id": "caedaea63012",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "드론 띄우고 AI가 위험 찾아낸다...대구대공원 건설현장 안전관리 ‘스...",
+   "summary": "대구대공원에서 검증한 기술을 다른 건설현장에도 적용해 스마트 안전관리 체계를 확산한다는 구상이다. 이재용 대구도시개발공사 사장은 “사내 전문인력의 현장 경험과 AI 기술을 접목해 건설현장의 안전 사각지대를...",
+   "url": "https://n.news.naver.com/mnews/article/002/0002468833?sid=102",
+   "orig": "https://www.pressian.com/pages/articles/2026120315292672027?utm_source=naver&utm_medium=search",
+   "source": "프레시안",
+   "published": "2026-12-03T16:47+09:00",
+   "cat": "tech",
+   "id": "e1c1e167e4b8",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "정읍시, 농작업 안전부터 농산물 판매까지 '현장 중심 농정'",
+   "summary": "특히 공사현장에서 철근이나 파이프 끝부분에 씌우는 안전캡을 농업현장에 적용해 작업 중 찔림과 부딪힘 사고를 예방하도록 했다. 현장 아이디어에서 출발한 이 대책은 전북지역 시·군에 일괄 보급되는 성과로...",
+   "url": "https://www.agrinet.co.kr/news/articleView.html?idxno=409407",
+   "orig": "https://www.agrinet.co.kr/news/articleView.html?idxno=409407",
+   "source": "agrinet.co.kr",
+   "published": "2026-12-03T16:46+09:00",
+   "cat": "tech",
+   "id": "6cde8d68cf85",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "남경주, 학창 시절 '시한부 인생' 일화 재소환…형 남경읍 \"사고뭉치였...",
+   "summary": "한 동창은 \"내 여자친구도 그 작업에 속아 넘어가 날 차고 남경주를 택했다\"고 밝혔다. 방송 당시에는 학창... 정도의 사고뭉치였다\"고 학창 시절을 언급한 바 있다. 서울중앙지법 형사합의29부는 지난 1일 피감독자간음...",
+   "url": "https://mhnse.com/news/articleView.html?idxno=1722023",
+   "orig": "https://mhnse.com/news/articleView.html?idxno=1722023",
+   "source": "mhnse.com",
+   "published": "2026-12-03T16:43+09:00",
+   "cat": "acc",
+   "id": "b33ca2c75695",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "여수국가산단 금호티앤엘서 또 노동자 사망…반복되는 사고에 안전대책...",
+   "summary": "고용노동부도 중대재해 관련 법 위반 여부를 조사 중이다. 문제는 금호티앤엘에서 과거에도 노동자 사망과 설비 사고가 이어졌다는 점이다. 2021년 1월에는 노동자가 컨베이어벨트에 끼여 숨졌고 2018년에는 협력업체...",
+   "url": "https://n.news.naver.com/mnews/article/310/0000142331?sid=102",
+   "orig": "https://www.womennews.co.kr/news/articleView.html?idxno=285263",
+   "source": "womennews.co.kr",
+   "published": "2026-12-03T16:42+09:00",
+   "cat": "sev",
+   "id": "47b26db964c7",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "[2026 유통총수 경영결산] SPC 허영인, 글로벌 확장·3세 승계 속도…'수...",
+   "summary": "다만 올해 SPC삼립 시화공장 화재 등이 발생하면서 투자 성과가 현장에 충분히 반영되고 있는지에 대한 관심이 커졌다. 업계 관계자는 \"설비 개선과 함께 예방 중심의 관리체계를 정착시키고 현장 근로자의 의견이 안전...",
+   "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=316910",
+   "orig": "https://www.straightnews.co.kr/news/articleView.html?idxno=316910",
+   "source": "스트레이트뉴스",
+   "published": "2026-12-03T16:42+09:00",
+   "cat": "tech",
+   "id": "1abaefd216ff",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": [
+    "SPC 허영인",
+    "허영인"
+   ]
+  },
+  {
+   "title": "노동계, \"여수 산단 매몰 사고는 인재\"…원청 처벌 촉구",
+   "summary": "사고 당시 작업자 6명이 물청소를 하던 중 석탄 1톤가량이 쏟아지면서 50대 작업자 1명이 심정지 상태로 병원에 이송됐지만 끝내 숨졌으며, 60대 작업자는 중상을 입고 병원 치료를 받았습니다. 이와 관련해 민주노총...",
+   "url": "http://news.lghellovision.net/news/articleView.html?idxno=564747",
+   "orig": "http://news.lghellovision.net/news/articleView.html?idxno=564747",
+   "source": "lghellovision.net",
+   "published": "2026-12-03T16:36+09:00",
+   "cat": "acc",
+   "id": "10505e197b80",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "성남 샤니 제빵공장 오븐실서 불…근로자 330여 명 대피",
+   "summary": "화재 당시 천장에서 불꽃이 튀고 연기가 나자 해당 제조라인에서 근무하던 13명을 포함해 공장 근로자 330여 명이 대피해 인명피해는 없었다. 소방 당국은 공장 관계자의 신고를 받고 장비 10여 대와 인력 40여 명을...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016479595?sid=102",
+   "orig": "https://www.yna.co.kr/view/AKR20261203159800061?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-03T16:34+09:00",
+   "cat": "law",
+   "id": "f1bab8412084",
+   "related": [
+    {
+     "source": "경향신문",
+     "url": "https://n.news.naver.com/mnews/article/032/0003486850?sid=102",
+     "orig": "https://www.khan.co.kr/article/202612031645001",
+     "title": "성남 샤니 공장서 불···노동자 330여명 대피"
+    },
+    {
+     "source": "천지일보",
+     "url": "https://www.newscj.com/news/articleView.html?idxno=3454495",
+     "orig": "https://www.newscj.com/news/articleView.html?idxno=3454495",
+     "title": "샤니 성남 제빵공장 오븐실서 화재… 근로자 330여명 대피"
+    }
+   ],
+   "day": "2026-12-03",
+   "watch": [
+    "샤니"
+   ]
+  },
+  {
+   "title": "산사태 위험, AI가 먼저 감지한다… 재난안전 관리의 진화",
+   "summary": "관리자는 현장을 직접 방문하지 않고도 PC와 스마트폰을 통해 비탈면의 상태와 시간대별 지반 변화 등을... AI 기술의 발전이 재난안전 관리의 패러다임을 사후 대응에서 사전 예방으로 전환하는 계기가 될지 주목된다.",
+   "url": "https://www.ccdailynews.com/news/articleView.html?idxno=2454793",
+   "orig": "https://www.ccdailynews.com/news/articleView.html?idxno=2454793",
+   "source": "충청일보",
+   "published": "2026-12-03T16:34+09:00",
+   "cat": "tech",
+   "id": "99dbdf26856c",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "[위클리오늘] 고용노동부, 내년 예산 39조1401억···청년 첫 취업부터...",
+   "summary": "인공지능(AI) 확산에 따른 노동시장 변화에 대응해 청년의 첫 취업과 경력 형성 지원을 강화하고 취약노동자 사회안전망 확충과 산업재해 예방에 재원을 투입한다. 고용노동부는 2027년도 소관 예산이 올해...",
+   "url": "http://www.weeklytoday.com/news/articleView.html?idxno=804480",
+   "orig": "http://www.weeklytoday.com/news/articleView.html?idxno=804480",
+   "source": "weeklytoday.com",
+   "published": "2026-12-03T16:32+09:00",
+   "cat": "law",
+   "id": "4a83aa581e98",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "어르신, 안전하게 묶어드리겠습니다",
+   "summary": "움직여도 안전한 환경을 만드는 데 힘을 쏟아야 한다. 보호자의 포괄적 동의서로 책임 끝? 보건복지부의「장기요양급여 제공기준 및 급여비용 산정방법 등에 관한 고시」는 올해 10월 1일 신체적 제한을 원칙적으로...",
+   "url": "https://slownews.kr/170649",
+   "orig": "https://slownews.kr/170649",
+   "source": "slownews.kr",
+   "published": "2026-12-03T16:24+09:00",
+   "cat": "law",
+   "id": "cccb4a36f9d6",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "성남 샤니 공장 화재, 56분 만에 진화…330명 모두 대피",
+   "summary": "3일 오전 11시22분께 경기 성남시 중원구 샤니 공장에 불이 났다. \"공장 내 식빵 오븐에서 불이 났다\"는 관계자 신고를 접수한 경기소방은 장비 16대와 소방관 43명을 투입해 낮 12시18분 완전히 불을 껐다. 화재 당시...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014362421?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261203_0003894818",
+   "source": "뉴시스",
+   "published": "2026-12-03T16:24+09:00",
+   "cat": "acc",
+   "id": "0d9b27fb5539",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": [
+    "샤니"
+   ]
+  },
+  {
+   "title": "중대재해ㆍ불법하도급ㆍ부실시공… “영업ㆍ수주까지 내다보고 대응해...",
+   "summary": "작업지시서와 CCTV, 장비기록 등을 확보해 지시된 내용과 실제 작업을 비교하고, 의무 위반과 사고 사이의 인과관계, 사고를 미리 예상할 수 있었는지도 검토해야 한다고 설명했다. 이와 함께 평상시에도 원ㆍ하도급계약상...",
+   "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612031440254480880",
+   "orig": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612031440254480880",
+   "source": "대한경제",
+   "published": "2026-12-03T16:20+09:00",
+   "cat": "hlt",
+   "id": "1aa8ef55a80b",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "광주지방고용노동청, 가전부품업체 불시점검·안전위반 재적발",
+   "summary": "고용노동청 관계자는 이들 항목이 사소해 보여도 실제 중대재해 발생 시 사망으로 이어지는 비중이 높은 유형이라고 설명했다. 이도영 광주지방고용노동청장은 \"경각심을 주기 위해 현장에서 계고장을 직접 부착했다\"며...",
+   "url": "https://www.gokorea.kr/news/articleView.html?idxno=887876",
+   "orig": "https://www.gokorea.kr/news/articleView.html?idxno=887876",
+   "source": "gokorea.kr",
+   "published": "2026-12-03T16:18+09:00",
+   "cat": "acc",
+   "id": "0c376ebf338a",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "'자살막자' 예산 1인당 226만원 뿐…\"기금 마련 절실\"",
+   "summary": "반면 지난해 전담기관 예산은 한국생명존중희망재단 312억원, 교통안전공단·도로교통공단 1조3800억원, 산업안전보건공단 1조4696억원으로 나타났다. 이를 사망자 1인당으로 환산하면 자살은 226만원, 교통사고는...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014362394?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261203_0003894129",
+   "source": "뉴시스",
+   "published": "2026-12-03T16:18+09:00",
+   "cat": "tech",
+   "id": "d22e16260e03",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "한국전기안전공사, 9개 안전기관 감사에 AI·데이터 분석 공동 활용",
+   "summary": "협의회는 한국전기안전공사, 한국가스안전공사, 국토안전관리원, 한국교통안전공단, 한국도로교통공단, 한국산업안전보건공단, 한국승강기안전공단, 한국에너지공단, 한국해양교통안전공단 등 9개 기관의 감사들이...",
+   "url": "http://www.newsmaker.or.kr/news/articleView.html?idxno=186938",
+   "orig": "http://www.newsmaker.or.kr/news/articleView.html?idxno=186938",
+   "source": "newsmaker.or.kr",
+   "published": "2026-12-03T16:16+09:00",
+   "cat": "tech",
+   "id": "4e79980ea5b4",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "경북도회, 2026년 위험성평가 및 공공계약 입찰제도 강습회",
+   "summary": "강습회에선 안전보건공단 경북동부지사 김경환 건설보건부장(포항)과 경북지역본부 최혁재 건설보건부장(안동)이 위험성평가 절차 및 실시방법을 강의했다. 또 아이건설넷 채석민 강사(포항)와 이용재 강사(안동)의...",
+   "url": "https://www.koscaj.com/news/articleView.html?idxno=327785",
+   "orig": "https://www.koscaj.com/news/articleView.html?idxno=327785",
+   "source": "대한전문건설신문",
+   "published": "2026-12-03T16:16+09:00",
+   "cat": "tech",
+   "id": "270a8744f539",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "창원경상국립대학교병원·경상남도 마산의료원 2026년 제2차 경남 중부...",
+   "summary": "공공보건의료 정책 동향' ▲국민건강보험공단 창원진해지사 통합돌봄지원팀 이윤겸 과장의 '통합돌봄의... 지역사회 연계 ▲중증 응급환자 이송·전원 및 진료협력 ▲감염 및 환자안전관리 사업 등을 추진하고 있다.",
+   "url": "https://www.newsgn.com/news/articleView.html?idxno=589836",
+   "orig": "https://www.newsgn.com/news/articleView.html?idxno=589836",
+   "source": "newsgn.com",
+   "published": "2026-12-03T16:16+09:00",
+   "cat": "acc",
+   "id": "2e3d22ccc2c1",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "구리시, 한파 취약계층부터 제설 현장까지···겨울철 시민 안전 점검",
+   "summary": "제설 작업을 통해 시민 불편과 안전사고를 최소화할 것을 지시했다. 시민들은 한파 취약계층에 대한... 아울러 제설 근무자들이 대기 중 이용하는 휴게 공간이 좁고 청결 상태가 미흡한 점을 확인하고, 근무자들이 쾌적한...",
+   "url": "https://www.kmaeil.com/news/articleView.html?idxno=660929",
+   "orig": "https://www.kmaeil.com/news/articleView.html?idxno=660929",
+   "source": "경인매일",
+   "published": "2026-12-03T16:10+09:00",
+   "cat": "law",
+   "id": "cc68cecd8648",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "여수국산단서 연달아 안전사고 발생…매몰자 1명 숨져",
+   "summary": "고용노동부는 해당 업체의 중대재해 관련 법 위반 여부를 조사 중이며 이 업체는 2018년과 2021년 2024년에 이어 올해도 사망사고가 발생한 것으로 전해졌다. 지난 1일 오후 3시 21분쯤에는 합성고무 제조업체...",
+   "url": "https://www.newspim.com/news/view/20261203001090",
+   "orig": "https://www.newspim.com/news/view/20261203001090",
+   "source": "뉴스핌",
+   "published": "2026-12-03T16:09+09:00",
+   "cat": "sev",
+   "id": "66225de9c42d",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "국토위, 가덕도신공항·우주항공복합도시법 심사…행정수도·건설안전법...",
+   "summary": "사망사고 발생 시 매출액의 최대 3%를 과징금으로 부과하는 내용 등이 담긴 법안이다. 건설업계는 기존 중대재해처벌법 등과의 중복 처벌 가능성과 경영 부담을 이유로 처벌 규정 완화를 요구해 왔다. 국토위는 오는 8일...",
+   "url": "https://www.etoday.co.kr/news/view/2656588",
+   "orig": "https://www.etoday.co.kr/news/view/2656588",
+   "source": "이투데이",
+   "published": "2026-12-03T16:08+09:00",
+   "cat": "law",
+   "id": "49fd9de34596",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "청주 환경미화원 사망사고 대책위 출범…분향소 설치 몸싸움",
+   "summary": "공동대책위는 이날 청주시청 임시청사 현관 앞에서 기자회견을 열고 \"고인의 사망사고는 단순한 교통사고가... 청주시장을 중대재해처벌법 위반 혐의로 고발했고, 이 시장의 처벌을 촉구하는 서명부를...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016479434?sid=102",
+   "orig": "https://www.yna.co.kr/view/AKR20261203148900064?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-03T15:54+09:00",
+   "cat": "sev",
+   "id": "ee82cf665b87",
+   "related": [
+    {
+     "source": "뉴시스",
+     "url": "https://n.news.naver.com/mnews/article/003/0014362360?sid=102",
+     "orig": "https://www.newsis.com/view/NISX20261203_0003894762",
+     "title": "환경미화원 사망 한달…청주시청 분향소 설치 놓고 대치"
+    },
+    {
+     "source": "gokorea.kr",
+     "url": "https://www.gokorea.kr/news/articleView.html?idxno=888006",
+     "orig": "https://www.gokorea.kr/news/articleView.html?idxno=888006",
+     "title": "청주 환경미화원 사망사고 대책위 출범, 분향소 설치 두고 충돌"
+    }
+   ],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "'샤니' 빵 공장에서 불...6명 연기흡입·330명 대피",
+   "summary": "오늘(3일) 오전 11시 20분쯤 경기 성남시 중원구에 있는 샤니 공장에서 불이 나 50여 분 만에 꺼졌습니다. 다친 사람은 없었지만 6명이 연기를 마셨고, 직원 등 330명이 대피했습니다. 경찰과 소방 당국은 오븐 부근에서...",
+   "url": "https://n.news.naver.com/mnews/article/052/0002441810?sid=102",
+   "orig": "https://www.ytn.co.kr/_ln/0103_202612031552156392",
+   "source": "YTN",
+   "published": "2026-12-03T15:52+09:00",
+   "cat": "law",
+   "id": "17fdaf5d282d",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": [
+    "샤니"
+   ]
+  },
   {
    "title": "KB손해보험 도서산간 어르신 금융안전 디지털 교육 성료",
    "summary": "김규동 KB손해보험 ESG상생금융Unit장은 \"어르신들이 안전하고 편리하게 일상을 영위할 수 있도록 돕기 위해... 금융 소외와 범죄 피해를 막기 위한 현장 중심의 디지털 포용 교육이 주요 ESG 경영 과제로 자리 잡고 있습니다.",
@@ -106,7 +453,14 @@
    "published": "2026-12-03T15:42+09:00",
    "cat": "law",
    "id": "36c7715b6b08",
-   "related": [],
+   "related": [
+    {
+     "source": "popcornnews.net",
+     "url": "http://www.popcornnews.net/news/articleView.html?idxno=142708",
+     "orig": "http://www.popcornnews.net/news/articleView.html?idxno=142708",
+     "title": "롯데건설, 동절기 현장근로자 한랭질환 예방 집중관리 돌입"
+    }
+   ],
    "day": "2026-12-03",
    "watch": []
   },
@@ -132,7 +486,14 @@
    "published": "2026-12-03T15:40+09:00",
    "cat": "tech",
    "id": "70ec0cd63693",
-   "related": [],
+   "related": [
+    {
+     "source": "경북일보",
+     "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092994",
+     "orig": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4092994",
+     "title": "드론·AI로 대구대공원 공사장 안전 사각지대 살핀다"
+    }
+   ],
    "day": "2026-12-03",
    "watch": []
   },
@@ -646,6 +1007,18 @@
      "url": "https://n.news.naver.com/mnews/article/030/0003492960?sid=101",
      "orig": "https://www.etnews.com/20261203000337",
      "title": "LX판토스, 경총 '제3회 안전문화혁신대상' 우수상"
+    },
+    {
+     "source": "이뉴스투데이",
+     "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500389",
+     "orig": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500389",
+     "title": "현장 위험요인 신고 97.3% 개선···LX판토스, 안전문화혁신대상 우수상"
+    },
+    {
+     "source": "financialreview.co.kr",
+     "url": "http://www.financialreview.co.kr/news/articleView.html?idxno=46839",
+     "orig": "http://www.financialreview.co.kr/news/articleView.html?idxno=46839",
+     "title": "안전문화 확산 노력해온 LX판토스, 안전문화혁신대상 '우수상'"
     }
    ],
    "day": "2026-12-03",
@@ -877,7 +1250,20 @@
    "published": "2026-12-03T12:12+09:00",
    "cat": "tech",
    "id": "9105314fc697",
-   "related": [],
+   "related": [
+    {
+     "source": "경기신문",
+     "url": "https://www.kgnews.co.kr/news/article.html?no=922417",
+     "orig": "https://www.kgnews.co.kr/news/article.html?no=922417",
+     "title": "인천항만공사, 전 임직원 대상 ‘재난·안전 인문학’ 교육"
+    },
+    {
+     "source": "기호일보",
+     "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043083",
+     "orig": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043083",
+     "title": "인천항만공사, 재난·안전 인문학 특강"
+    }
+   ],
    "day": "2026-12-03",
    "watch": []
   },
@@ -1154,6 +1540,12 @@
      "url": "https://www.m-i.kr/news/articleView.html?idxno=2026895",
      "orig": "https://www.m-i.kr/news/articleView.html?idxno=2026895",
      "title": "대구도시개발공사, 드론 기반 AI 안전점검 모델 자체 개발"
+    },
+    {
+     "source": "한스경제",
+     "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890079",
+     "orig": "http://www.hansbiz.co.kr/news/articleView.html?idxno=890079",
+     "title": "대구도시개발공사, 드론·AI 결합 건설현장 안전점검 모델 자체 개발"
     }
    ],
    "day": "2026-12-03",
@@ -1207,6 +1599,12 @@
      "url": "https://www.pennmike.com/news/articleView.html?idxno=133424",
      "orig": "https://www.pennmike.com/news/articleView.html?idxno=133424",
      "title": "대구도시개발공사, 드론·AI 안전점검 모델 자체 개발…대구대공원 현장..."
+    },
+    {
+     "source": "브릿지경제",
+     "url": "https://www.viva100.com/article/20261203501304",
+     "orig": "https://www.viva100.com/article/20261203501304",
+     "title": "대구도시개발공사, AI 안전점검 모델 자체 개발"
     }
    ],
    "day": "2026-12-03",
@@ -1365,6 +1763,12 @@
      "url": "https://n.news.naver.com/mnews/article/009/0005772914?sid=101",
      "orig": "https://www.mk.co.kr/article/12225190",
      "title": "현대엘리베이터·세아제강, 제3회 안전문화혁신대상"
+    },
+    {
+     "source": "서울경제",
+     "url": "https://n.news.naver.com/mnews/article/011/0004689107?sid=101",
+     "orig": "https://www.sedaily.com/article/20122419?ref=naver",
+     "title": "‘제3회 안전문화혁신대상’에 현대엘리베이터·세아제강"
     }
    ],
    "day": "2026-12-03",
@@ -1722,6 +2126,12 @@
      "url": "https://n.news.naver.com/mnews/article/011/0004689078?sid=102",
      "orig": "https://www.sedaily.com/article/20122386?ref=naver",
      "title": "서울시, 노후 아파트 870곳 경비·미화노동자 휴게실 전수조사"
+    },
+    {
+     "source": "디지털타임스",
+     "url": "https://n.news.naver.com/mnews/article/029/0003062691?sid=101",
+     "orig": "https://www.dt.co.kr/article/12098804?ref=naver",
+     "title": "서울시, 노후 아파트 870곳 경비·미화노동자 휴게시설 전수조사"
     }
    ],
    "day": "2026-12-03",
@@ -1931,6 +2341,12 @@
      "url": "http://www.epj.co.kr/news/articleView.html?idxno=39928",
      "orig": "http://www.epj.co.kr/news/articleView.html?idxno=39928",
      "title": "서울에너지공사, 열수송관 사고 예방체계 강화"
+    },
+    {
+     "source": "이투뉴스",
+     "url": "http://www.e2news.com/news/articleView.html?idxno=336761",
+     "orig": "http://www.e2news.com/news/articleView.html?idxno=336761",
+     "title": "열수송관 보수기준 강화 등 사고 재발방지대책 추진"
     }
    ],
    "day": "2026-12-03",
@@ -2255,6 +2671,30 @@
      "url": "http://www.beyondpost.co.kr/view.php?ud=20261203150325830718ef25b590_30",
      "orig": "http://www.beyondpost.co.kr/view.php?ud=20261203150325830718ef25b590_30",
      "title": "KT&G, 상상마당 홍대 등 총 5곳... 한국안전인증원 ‘공간안전인증’ 획..."
+    },
+    {
+     "source": "s-journal.co.kr",
+     "url": "https://www.s-journal.co.kr/news/articleView.html?idxno=45943",
+     "orig": "https://www.s-journal.co.kr/news/articleView.html?idxno=45943",
+     "title": "KT&G, 상상마당·상상플래닛 5곳 '공간안전인증' 획득"
+    },
+    {
+     "source": "siminilbo.co.kr",
+     "url": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160290057480491",
+     "orig": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160290057480491",
+     "title": "KT&G, 상상마당·상상플래닛 ‘공간안전인증’ 획득"
+    },
+    {
+     "source": "KPI뉴스",
+     "url": "https://www.kpinews.kr/newsView/1065595466673249",
+     "orig": "https://www.kpinews.kr/newsView/1065595466673249",
+     "title": "KT&G, 상상마당·상상플래닛 5곳 '공간안전인증' 획득"
+    },
+    {
+     "source": "joongangenews.com",
+     "url": "https://www.joongangenews.com/news/articleView.html?idxno=568616",
+     "orig": "https://www.joongangenews.com/news/articleView.html?idxno=568616",
+     "title": "KT&G, 상상마당·상상플래닛 5곳 공간안전인증 획득"
     }
    ],
    "day": "2026-12-03",
@@ -2300,6 +2740,12 @@
      "url": "https://www.kukinews.com/article/view/kuk202612030096",
      "orig": "https://www.kukinews.com/article/view/kuk202612030096",
      "title": "노동부, 내년 예산 39조1401억원…AI 부정행위 방지에 213억원 투입"
+    },
+    {
+     "source": "TV조선",
+     "url": "https://n.news.naver.com/mnews/article/448/0000655084?sid=102",
+     "orig": "https://news.tvchosun.com/site/data/html_dir/2026/12/03/2026120390205.html",
+     "title": "노동부 내년 예산 39.1조원…AI 부정행위 대응 등에 증액"
     }
    ],
    "day": "2026-12-03",
@@ -3725,7 +4171,14 @@
    "published": "2026-12-02T17:22+09:00",
    "cat": "acc",
    "id": "d480d7055245",
-   "related": [],
+   "related": [
+    {
+     "source": "gokorea.kr",
+     "url": "https://www.gokorea.kr/news/articleView.html?idxno=887881",
+     "orig": "https://www.gokorea.kr/news/articleView.html?idxno=887881",
+     "title": "강릉해경, 선박충돌 잇따르자 출입항 안전관리 강화 나서"
+    }
+   ],
    "day": "2026-12-02",
    "watch": []
   },
