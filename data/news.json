@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T14:52+09:00",
+ "updatedAt": "2026-12-03T15:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "충청일보",
    "cat": "tech",
    "day": "2026-12-03",
-   "count": 13
+   "count": 14
   },
   {
    "id": "5057a808836a",
@@ -40,7 +40,7 @@
    "source": "shinailbo.co.kr",
    "cat": "tech",
    "day": "2026-12-03",
-   "count": 12
+   "count": 13
   },
   {
    "id": "83d65f79daa9",
@@ -49,7 +49,7 @@
    "source": "hbnpress.com",
    "cat": "tech",
    "day": "2026-12-03",
-   "count": 8
+   "count": 9
   },
   {
    "id": "cb5a7319afe8",
@@ -61,16 +61,270 @@
    "count": 7
   },
   {
-   "id": "7822eb6d7b07",
-   "title": "롯데건설, 겨울철 취약현장 57곳 특별점검…한랭질환 예방 강화",
-   "url": "https://thetracker.co.kr/View.aspx?No=4341164",
-   "source": "thetracker.co.kr",
-   "cat": "hlt",
+   "id": "28175fd5f9f9",
+   "title": "대구도시개발공사 학습동아리가 AI 안전점검 모델 자체 개발",
+   "url": "https://n.news.naver.com/mnews/article/015/0005361469?sid=102",
+   "source": "한국경제",
+   "cat": "tech",
    "day": "2026-12-03",
    "count": 6
   }
  ],
  "articles": [
+  {
+   "title": "KB손해보험 도서산간 어르신 금융안전 디지털 교육 성료",
+   "summary": "김규동 KB손해보험 ESG상생금융Unit장은 \"어르신들이 안전하고 편리하게 일상을 영위할 수 있도록 돕기 위해... 금융 소외와 범죄 피해를 막기 위한 현장 중심의 디지털 포용 교육이 주요 ESG 경영 과제로 자리 잡고 있습니다.",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085394",
+   "orig": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085394",
+   "source": "뉴스클레임",
+   "published": "2026-12-03T15:48+09:00",
+   "cat": "tech",
+   "id": "e50318b77a7b",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "동부지방산림청, 겨울철 산림사업장 안전보건 현장점검",
+   "summary": "안전사고 및 한랭질환 발생 위험에 선제적으로 대응하고, 현장 근로자의 안전의식을 높이기 위해 마련됐다. 이날 동부지방산림청장은 임도 현장의 작업 여건과 안전보건관리 실태를 살펴보고, 작업 중 발생할 수 있는...",
+   "url": "https://n.news.naver.com/mnews/article/087/0001235330?sid=102",
+   "orig": "https://www.kwnews.co.kr/article/20261203501174",
+   "source": "강원일보",
+   "published": "2026-12-03T15:47+09:00",
+   "cat": "hlt",
+   "id": "3ba409628246",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "롯데건설, 동절기 건설현장 집중 관리",
+   "summary": "롯데건설 관계자는 \"근로자들이 겨울철 혹한 속에서도 안전하게 일할 수 있도록 현장 의견을 수렴해 실질적인 방한 대책을 마련했다\"며 \"휴게시설 확보와 충분한 휴식, 작업중지권 보장을 통해 동절기 안전사고 예방에...",
+   "url": "https://www.cnbnews.com/news/articleView.html?idxno=1026521",
+   "orig": "https://www.cnbnews.com/news/articleView.html?idxno=1026521",
+   "source": "cnbnews.com",
+   "published": "2026-12-03T15:42+09:00",
+   "cat": "law",
+   "id": "36c7715b6b08",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "[단독] DL그룹서 터져나온 제보들 \"새벽 2~3시 피드백, 자다가 일어나\"",
+   "summary": "▲ 이해욱 DL그룹 회장이 2023년 12월 1일 오전 서울 여의도 국회에서 열린 환경노동위원회의 노동자 사망사고 산업재해 관련 청문회에 증인으로 출석해 중대재해처벌법 시행 이후 8명 사망 사고가 발생한 것에 대해...",
+   "url": "https://n.news.naver.com/mnews/article/047/0002538228?sid=102",
+   "orig": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003290737&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+   "source": "오마이뉴스",
+   "published": "2026-12-03T15:41+09:00",
+   "cat": "law",
+   "id": "4da1518c64f1",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "대구도시개발공사, 드론·AI로 건설현장 안전 사각지대 잡는다…자체 기...",
+   "summary": "대구도시개발공사는 대구대공원 민간공원조성 특례사업의 건설현장 안전관리 강화를 위해 드론과 AI를 결합한 안전점검 모델 ‘DUDC Grand Park Aerial AI Model(Beta)’을 자체 개발하고 현장 시범 적용을 완료했다고 밝혔다....",
+   "url": "https://n.news.naver.com/mnews/article/031/0001080939?sid=102",
+   "orig": "http://www.inews24.com/view/2033462",
+   "source": "아이뉴스24",
+   "published": "2026-12-03T15:40+09:00",
+   "cat": "tech",
+   "id": "70ec0cd63693",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "한전KPS, '인적자원개발 종합대회' 2관왕 달성",
+   "summary": "한편 한전KPS는 지난 1일 본사 대회의실에서 노사 관계자와 안전 분야 전문가, 협력회사 관계자 등 40여 명이 참석한 가운데 '2026년 하반기 안전경영위원회'를 개최했다. 이번 회의는 경영진과 안전보건 전문가, 근로자...",
+   "url": "https://www.newspost.kr/news/articleView.html?idxno=228073",
+   "orig": "https://www.newspost.kr/news/articleView.html?idxno=228073",
+   "source": "newspost.kr",
+   "published": "2026-12-03T15:38+09:00",
+   "cat": "tech",
+   "id": "8e4360f89881",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "대전교통공사, 시민·근로자 안전 최우선…현장 중심 안전보건관리 강화",
+   "summary": "이번 위원회에는 이광축 사장을 비롯해 노사 내부위원 10명과 산업안전·보건 분야 외부 전문가 2명 등 총 13명이 참석했다. 주요 안건은 △2027년 안전기본(안전보건관리)계획안 검토 △산업재해 사고조사 보고서 및 재발...",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2026888",
+   "orig": "https://www.m-i.kr/news/articleView.html?idxno=2026888",
+   "source": "m-i.kr",
+   "published": "2026-12-03T15:36+09:00",
+   "cat": "hlt",
+   "id": "c73f381948a1",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "[부산은 오늘] 부산동래구·부산강서구·부산사상구",
+   "summary": "김경민 단국대 스포츠경영학과 겸임교수는 사직야구장을 팬들의 기억과 지역 상권의 역사가 축적된 문화적... 부산시는 16개 구·군의 올해 1~10월 추진 실적을 바탕으로 건축행정 절차의 합리성, 건축 관련 안전관리...",
+   "url": "http://www.iminju.net/news/articleView.html?idxno=173564",
+   "orig": "http://www.iminju.net/news/articleView.html?idxno=173564",
+   "source": "iminju.net",
+   "published": "2026-12-03T15:36+09:00",
+   "cat": "sev",
+   "id": "d51d381d9c48",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "전북 노사민정 \"안전한 일터 함께 만들자\"",
+   "summary": "변산에서 '2026 안전일터·기초노동질서 확립 선포식 및 공동선언'을 열었습니다. 이날 행사에는 유희숙 기업유치지원실장을 비롯해 노동계와 경영계, 시민사회 대표, 고용노동부 전주지청 관계자 등 150여 명이...",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085389",
+   "orig": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085389",
+   "source": "뉴스클레임",
+   "published": "2026-12-03T15:30+09:00",
+   "cat": "law",
+   "id": "3ea70a7b0f22",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "민주노총 \"금호티앤엘 사망사고, 원·하청 최고 책임자 엄중 처벌하라\"",
+   "summary": "노동자 사망사고 등을 거론하며 안전관리 체계가 근본적으로 개선되지 않았다고 비판했다. 특히 2021년 사고 당시 고용노동부 특별근로감독에서 산업안전보건법 위반 사항 117건이 적발됐지만, 당시 중대재해처벌법 시행...",
+   "url": "http://www.netongs.com/news/articleView.html?idxno=336804",
+   "orig": "http://www.netongs.com/news/articleView.html?idxno=336804",
+   "source": "netongs.com",
+   "published": "2026-12-03T15:26+09:00",
+   "cat": "sev",
+   "id": "811e90d53b1e",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "인천공항, 스마트 기술로 시설물 관리체계 혁신…안전·효율 높인다",
+   "summary": "인천국제공항이 건설 단계에서 축적한 디지털 기술을 시설물 운영 및 유지관리 분야까지 확대하며 스마트... 등 스마트 시설관리체계를 지속적으로 고도화해 더욱 안전하고 편리한 대국민 공항 서비스를 제공해...",
+   "url": "https://www.econovill.com/news/articleView.html?idxno=759456",
+   "orig": "https://www.econovill.com/news/articleView.html?idxno=759456",
+   "source": "이코노믹리뷰",
+   "published": "2026-12-03T15:24+09:00",
+   "cat": "tech",
+   "id": "e319e247a577",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "오세훈 \"서울 근로감독 1호는 아파트 경비노동자 휴식권 보장\"",
+   "summary": "시는 심야노동자 등 취약노동자 300명을 대상으로 하는 특수건강진단 지원 인원 중 100명을 교대근무 아파트 경비노동자에게 배정할 계획이다. 특수건강진단은 수면장애와 뇌심혈관계질환 등 심야노동자의 건강위험을...",
+   "url": "https://n.news.naver.com/mnews/article/629/0000558166?sid=102",
+   "orig": "https://news.tf.co.kr/read/life/2396588.htm",
+   "source": "tf.co.kr",
+   "published": "2026-12-03T15:19+09:00",
+   "cat": "hlt",
+   "id": "0b9a9e67d183",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "드론이 찍고 AI가 찾는다… 대구도시공사 건설현장 안전관리 혁신",
+   "summary": "다른 건설현장으로 적용 범위를 넓혀 예방 중심의 스마트 안전관리 체계를 구축한다는 구상이다. 이재용 대구도시개발공사 사장은 \"사내 전문인력의 현장 경험과 AI 기술을 접목해 건설현장의 안전 사각지대를 해소할...",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085378",
+   "orig": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085378",
+   "source": "뉴스클레임",
+   "published": "2026-12-03T15:06+09:00",
+   "cat": "tech",
+   "id": "ee07f2551abf",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "충남도교육청 안전수련원, 2026년 마무리 월례회의 실시",
+   "summary": "충남도교육청 안전수련원은 전 직원이 참석한 가운데 한 해를 마무리하는 12월 월례회의와 함께 'ESG 경영 활성화 교직원 교육'을 실시했다고 3일 밝혔다. 이번 월례회의는 올 한 해 동안 안전한 교육 환경 조성과 수련원...",
+   "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1115437",
+   "orig": "https://www.ccdn.co.kr/news/articleView.html?idxno=1115437",
+   "source": "ccdn.co.kr",
+   "published": "2026-12-03T15:06+09:00",
+   "cat": "tech",
+   "id": "65cd93142d61",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "오세훈, 아파트 경비노동자 처우 개선…30년 이상 노후단지 870곳 전수조...",
+   "summary": "시는 심야노동자 등 취약노동자 300명을 대상으로 실시하는 특수건강진단 지원 인원 중 100명을 교대근무 아파트 경비노동자에게 배정할 계획이다. 야간근무에 따른 수면장애와 뇌심혈관계질환 등 건강 이상을 조기에...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005613919?sid=102",
+   "orig": "https://www.fnnews.com/news/202612031455378865",
+   "source": "파이낸셜뉴스",
+   "published": "2026-12-03T15:05+09:00",
+   "cat": "hlt",
+   "id": "a9bdf51142ab",
+   "related": [
+    {
+     "source": "ifm.kr",
+     "url": "https://news.ifm.kr/news/articleView.html?idxno=486312",
+     "orig": "https://news.ifm.kr/news/articleView.html?idxno=486312",
+     "title": "오세훈, 아파트 경비노동자 처우 개선 나섰다…노후 단지 870곳 전수조사"
+    }
+   ],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "롯데건설, 한랭질환 예방 6대 원칙 마련하고 근로자 보호 강화",
+   "summary": "근로자가 작업 중 위험을 느낄 경우 즉시 작업을 중단할 수 있도록 작업중지권도 보장한다. 고령자와... 충분한 휴식 보장은 물론, 작업중지권을 철저히 보장해 동절기 안전사고 예방에 최선을 다할 것\"이라고 강조했다.",
+   "url": "http://www.beyondpost.co.kr/view.php?ud=202612031502018722205868f676_30",
+   "orig": "http://www.beyondpost.co.kr/view.php?ud=202612031502018722205868f676_30",
+   "source": "비욘드포스트",
+   "published": "2026-12-03T15:04+09:00",
+   "cat": "hlt",
+   "id": "fcb7ba51af29",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "인천공항 시설물 운영·관리도 디지털화…여객 안전성·효율성 ↑",
+   "summary": "제도, 기술을 혁신하는 내용이 담겼다. 박남춘 공사 사장은 \"이번 시스템 도입으로 인천공항 시설물의 유지관리 효율성이 향상되고 여객안전도 강화될 것으로 기대한다\"며 \"앞으로 스마트 시설관리 체계를 지속적으로...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014362016?sid=101",
+   "orig": "https://www.newsis.com/view/NISX20261203_0003894340",
+   "source": "뉴시스",
+   "published": "2026-12-03T14:55+09:00",
+   "cat": "tech",
+   "id": "05f5259e5913",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "롯데건설, 혹한기 현장 안전관리 강화 실시",
+   "summary": "근로자가 작업 중 위험을 인지했을 때 즉시 작업을 중단할 수 있도록 작업중지권도 보장한다. 고령자와... 보장은 물론 작업중지권을 철저히 보장해 동절기 안전사고 예방에 최선을 다할 것\"이라고 강조했다. /김미나 기자",
+   "url": "https://www.asiatime.co.kr/article/20261203500338",
+   "orig": "https://www.asiatime.co.kr/article/20261203500338",
+   "source": "asiatime.co.kr",
+   "published": "2026-12-03T14:54+09:00",
+   "cat": "tech",
+   "id": "8e1dfb06c819",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "한국승강기안전공단 고성균 이사장, 지역대학 ESG 특강 통해 생명존중 ...",
+   "summary": "한국승강기안전공단 고성균 이사장이 경상국립대학교 학생들을 대상으로 특별강연을 하고 있다.... 이러한 공로를 인정받아 지난 9월 열린 '2026년 자살예방의 날 기념식'에서 보건복지부 장관 표창을 받았다. 한편, 이번...",
+   "url": "http://www.ikld.kr/news/articleView.html?idxno=345361",
+   "orig": "http://www.ikld.kr/news/articleView.html?idxno=345361",
+   "source": "국토일보",
+   "published": "2026-12-03T14:52+09:00",
+   "cat": "tech",
+   "id": "600b548cc4d3",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
   {
    "title": "부·울·경, 내년 예산 국비 확보 사상 최대…현안 추진 탄력",
    "summary": "울산시의 증액 예산은 국회 심의 과정에서 제조업의 인공지능(AI) 전환과 국가산업단지 재난 대응... 도민 생활과 직결된 민생 분야는 보건·복지 5조4642억원, 교육 3680억원, 공공질서·안전 2480억원 등이 반영됐다....",
@@ -288,7 +542,14 @@
    "published": "2026-12-03T13:42+09:00",
    "cat": "tech",
    "id": "614b0dfe699b",
-   "related": [],
+   "related": [
+    {
+     "source": "국토일보",
+     "url": "http://www.ikld.kr/news/articleView.html?idxno=345371",
+     "orig": "http://www.ikld.kr/news/articleView.html?idxno=345371",
+     "title": "안전보건공단 인천광역본부, 현장 중심 재해예방 문화 확산"
+    }
+   ],
    "day": "2026-12-03",
    "watch": []
   },
@@ -379,7 +640,14 @@
    "published": "2026-12-03T13:02+09:00",
    "cat": "tech",
    "id": "ea61fc932f91",
-   "related": [],
+   "related": [
+    {
+     "source": "전자신문",
+     "url": "https://n.news.naver.com/mnews/article/030/0003492960?sid=101",
+     "orig": "https://www.etnews.com/20261203000337",
+     "title": "LX판토스, 경총 '제3회 안전문화혁신대상' 우수상"
+    }
+   ],
    "day": "2026-12-03",
    "watch": []
   },
@@ -868,6 +1136,24 @@
      "url": "https://www.kbsm.net/news/view.php?idx=544512",
      "orig": "https://www.kbsm.net/news/view.php?idx=544512",
      "title": "대구도시개발공사, 드론·AI 활용 안전점검 모델 자체 개발"
+    },
+    {
+     "source": "bbsi.co.kr",
+     "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122663",
+     "orig": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122663",
+     "title": "대구도시개발공사, 드론·AI 결합 건설현장 안전점검 모델 자체 개발"
+    },
+    {
+     "source": "세계일보",
+     "url": "https://n.news.naver.com/mnews/article/022/0004180215?sid=102",
+     "orig": "https://www.segye.com/newsView/20261203513997?OutUrl=naver",
+     "title": "대구도시개발공사, ‘드론AI’ 결합 안전점검 모델 자체 개발"
+    },
+    {
+     "source": "m-i.kr",
+     "url": "https://www.m-i.kr/news/articleView.html?idxno=2026895",
+     "orig": "https://www.m-i.kr/news/articleView.html?idxno=2026895",
+     "title": "대구도시개발공사, 드론 기반 AI 안전점검 모델 자체 개발"
     }
    ],
    "day": "2026-12-03",
@@ -974,7 +1260,14 @@
    "published": "2026-12-03T11:02+09:00",
    "cat": "tech",
    "id": "2776b71b7844",
-   "related": [],
+   "related": [
+    {
+     "source": "cnbnews.com",
+     "url": "https://www.cnbnews.com/news/articleView.html?idxno=1026508",
+     "orig": "https://www.cnbnews.com/news/articleView.html?idxno=1026508",
+     "title": "안전보건공단, 산업현장 위험은 줄이고 안전은 높이는 디자인 확산"
+    }
+   ],
    "day": "2026-12-03",
    "watch": []
   },
@@ -1066,6 +1359,12 @@
      "url": "https://n.news.naver.com/mnews/article/422/0000932600?sid=101",
      "orig": "http://www.yonhapnewstv.co.kr/news/AKR20261203144811z7L",
      "title": "경총 안전문화혁신대상에 현대엘리베이터·세아제강"
+    },
+    {
+     "source": "매일경제",
+     "url": "https://n.news.naver.com/mnews/article/009/0005772914?sid=101",
+     "orig": "https://www.mk.co.kr/article/12225190",
+     "title": "현대엘리베이터·세아제강, 제3회 안전문화혁신대상"
     }
    ],
    "day": "2026-12-03",
@@ -1417,6 +1716,12 @@
      "url": "https://www.discoverynews.kr/news/articleView.html?idxno=1108672",
      "orig": "https://www.discoverynews.kr/news/articleView.html?idxno=1108672",
      "title": "서울시, 노후 아파트 870곳 경비·미화노동자 휴게시설 전수조사 및 개..."
+    },
+    {
+     "source": "서울경제",
+     "url": "https://n.news.naver.com/mnews/article/011/0004689078?sid=102",
+     "orig": "https://www.sedaily.com/article/20122386?ref=naver",
+     "title": "서울시, 노후 아파트 870곳 경비·미화노동자 휴게실 전수조사"
     }
    ],
    "day": "2026-12-03",
@@ -1799,6 +2104,12 @@
      "url": "http://www.bizwnews.com/news/articleView.html?idxno=154061",
      "orig": "http://www.bizwnews.com/news/articleView.html?idxno=154061",
      "title": "KT&G, 상상마당·상상플래닛 등 5곳 '공간안전인증' 받았다"
+    },
+    {
+     "source": "매일경제",
+     "url": "https://n.news.naver.com/mnews/article/009/0005772921?sid=101",
+     "orig": "https://www.mk.co.kr/article/12225198",
+     "title": "“안전에 타협 없다”…KT&G, 상상마당·상상플래닛 ‘공간안전인증’ ..."
     }
    ],
    "day": "2026-12-03",
@@ -1846,7 +2157,14 @@
    "published": "2026-12-03T09:36+09:00",
    "cat": "hlt",
    "id": "fd57aef273b1",
-   "related": [],
+   "related": [
+    {
+     "source": "businessplus.kr",
+     "url": "https://www.businessplus.kr/news/articleView.html?idxno=120919",
+     "orig": "https://www.businessplus.kr/news/articleView.html?idxno=120919",
+     "title": "롯데건설, 동절기 현장 근로자 한랭질환 예방 '6대 원칙' 운영"
+    }
+   ],
    "day": "2026-12-03",
    "watch": []
   },
@@ -1931,6 +2249,12 @@
      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612031001161350781",
      "orig": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612031001161350781",
      "title": "KT&G, 상상마당·상상플래닛 ‘공간안전인증’ 획득"
+    },
+    {
+     "source": "비욘드포스트",
+     "url": "http://www.beyondpost.co.kr/view.php?ud=20261203150325830718ef25b590_30",
+     "orig": "http://www.beyondpost.co.kr/view.php?ud=20261203150325830718ef25b590_30",
+     "title": "KT&G, 상상마당 홍대 등 총 5곳... 한국안전인증원 ‘공간안전인증’ 획..."
     }
    ],
    "day": "2026-12-03",
@@ -2781,7 +3105,14 @@
    "published": "2026-12-02T19:56+09:00",
    "cat": "sev",
    "id": "3b38b018ced0",
-   "related": [],
+   "related": [
+    {
+     "source": "gokorea.kr",
+     "url": "https://www.gokorea.kr/news/articleView.html?idxno=887985",
+     "orig": "https://www.gokorea.kr/news/articleView.html?idxno=887985",
+     "title": "여수산단 이틀 연속 산업재해… 석탄 저장시설 매몰로 1명 사망·1명 중..."
+    }
+   ],
    "day": "2026-12-02",
    "watch": []
   },
@@ -2924,6 +3255,19 @@
    "published": "2026-12-02T19:04+09:00",
    "cat": "tech",
    "id": "729fd2d5c5f1",
+   "related": [],
+   "day": "2026-12-02",
+   "watch": []
+  },
+  {
+   "title": "“노사 상생·지역산업 경쟁력 강화 노력”",
+   "summary": "중대재해예방 유공표창(경남경영자총협회장 표창)은 산업현장의 안전문화 확산에 기여한 한국산업안전보건공단 경남지역본부 서수풀 과장과 부산광역본부 이건우 과장, 국토안전관리원 박지영 사원, 한국도로교통공단...",
+   "url": "https://www.knnews.co.kr/news/articleView.php?idxno=1556494",
+   "orig": "https://www.knnews.co.kr/news/articleView.php?idxno=1556494",
+   "source": "경남신문",
+   "published": "2026-12-02T19:04+09:00",
+   "cat": "tech",
+   "id": "dd31674ca183",
    "related": [],
    "day": "2026-12-02",
    "watch": []
