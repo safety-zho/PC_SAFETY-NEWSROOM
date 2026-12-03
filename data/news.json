@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-03T10:52+09:00",
+ "updatedAt": "2026-12-03T11:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,10 +25,28 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
+   "id": "5057a808836a",
+   "title": "현대엘리베이터·세아제강, 경총 '안전문화혁신대상' 수상",
+   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090796",
+   "source": "shinailbo.co.kr",
+   "cat": "tech",
+   "day": "2026-12-03",
+   "count": 9
+  },
+  {
    "id": "eeb633b0ae93",
    "title": "KT&G 상상마당 논산 공간안전인증 획득…대한민국 안전대상 장관상 이어...",
    "url": "https://www.ccdailynews.com/news/articleView.html?idxno=2454663",
    "source": "충청일보",
+   "cat": "tech",
+   "day": "2026-12-03",
+   "count": 9
+  },
+  {
+   "id": "83d65f79daa9",
+   "title": "KT&G, 상상마당·상상플래닛 등 다중이용시설 5곳 '공간안전인증' 획득",
+   "url": "https://hbnpress.com/news/view/1065573516478345",
+   "source": "hbnpress.com",
    "cat": "tech",
    "day": "2026-12-03",
    "count": 7
@@ -40,7 +58,7 @@
    "source": "머니투데이",
    "cat": "tech",
    "day": "2026-12-03",
-   "count": 6
+   "count": 7
   },
   {
    "id": "26646c2788bc",
@@ -50,27 +68,500 @@
    "cat": "hlt",
    "day": "2026-12-03",
    "count": 4
-  },
-  {
-   "id": "83d65f79daa9",
-   "title": "KT&G, 상상마당·상상플래닛 등 다중이용시설 5곳 '공간안전인증' 획득",
-   "url": "https://hbnpress.com/news/view/1065573516478345",
-   "source": "hbnpress.com",
-   "cat": "tech",
-   "day": "2026-12-03",
-   "count": 4
-  },
-  {
-   "id": "7822eb6d7b07",
-   "title": "롯데건설, 겨울철 취약현장 57곳 특별점검…한랭질환 예방 강화",
-   "url": "https://thetracker.co.kr/View.aspx?No=4341164",
-   "source": "thetracker.co.kr",
-   "cat": "hlt",
-   "day": "2026-12-03",
-   "count": 4
   }
  ],
  "articles": [
+  {
+   "title": "[패트롤]경북도-경북도의회-경북교육청-한국국학진흥원-경북문화재단 콘...",
+   "summary": "첨단산업 '4대 파운드리'·호텔 투자 확대- 경북=에너지경제신문 정재우 기자 경북도가 도비 약 141억 원을... 환경보건 대책을 촉구했다. 정용채 위원(비례)은 통합신공항 건설 지연 상황을 고려해 불요불급한 홍보 예산을...",
+   "url": "https://www.ekn.kr/web/view.php?key=20261203026458123",
+   "orig": "https://www.ekn.kr/web/view.php?key=20261203026458123",
+   "source": "에너지경제",
+   "published": "2026-12-03T11:50+09:00",
+   "cat": "hlt",
+   "id": "3621aa25fdf1",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "소비자 절반 '안전한 전기차' 기대…유로 NCAP 최고등급 '폴스타 3' 눈길",
+   "summary": "다양한 안전 기술이 적용됐다. 12개의 초음파 센서, 5개의 미드레인지 레이더, 5개의 카메라를 기반으로... 특히 차량 전면부에 위치한 스마트존(Smart Zone)은 카메라와 센서, 레이더를 통합해 다양한 기상 및 시야...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009324782?sid=103",
+   "orig": "https://www.news1.kr/industry/auto-industry/6374738",
+   "source": "뉴스1",
+   "published": "2026-12-03T11:45+09:00",
+   "cat": "tech",
+   "id": "78c81f144751",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "여수산단 금호티앤엘 사일로서 석탄 무너져 1명 사망·1명 중상",
+   "summary": "노동부는 작업 과정에서 안전조치 이행 여부를 비롯해 산업안전보건법과 중대재해처벌법 위반 가능성 등을 조사하고 있는 것으로 알려졌다. 경찰도 함께 작업하던 동료들을 상대로 사고 경위를 조사 중이다. 한편...",
+   "url": "https://n.news.naver.com/mnews/article/020/0003767171?sid=101",
+   "orig": "https://www.donga.com/news/Economy/article/all/20261203/135136109/1",
+   "source": "동아일보",
+   "published": "2026-12-03T11:40+09:00",
+   "cat": "sev",
+   "id": "270d3c39ae14",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "스프링클러부터 비상 대피 시설까지... KT&G 상상마당 등 5곳 안전인증 ...",
+   "summary": "건축물의 설계와 시공 단계부터 실제 운영 및 관리에 이르기까지 시설 전반의 안전 수준을 종합적으로 평가한다.KT&G는 7개월 동안 ▲안전경영 ▲건축방재 ▲소방안전 ▲위험물안전 ▲설비안전 ▲설비성능 ▲신기술 및...",
+   "url": "https://www.insight.co.kr/news/584640",
+   "orig": "https://www.insight.co.kr/news/584640",
+   "source": "인사이트",
+   "published": "2026-12-03T11:36+09:00",
+   "cat": "tech",
+   "id": "397d1931e942",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "근로복지공단 노조, 8일 총파업 초읽기…“사측에 산재환자 전원 준비 ...",
+   "summary": "2008년 업무상질병판정위원회와 산재심사위원회 설치에 따라 증원된 정원 71명의 2027년도 인건비다. 공단은 이 인력의 인건비가 내년부터 예산에 안정적으로 반영되도록 증액을 요청했으나, 해당 증액분은 2일 국회를...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002732093?sid=101",
+   "orig": "https://biz.heraldcorp.com/article/10957967?ref=naver",
+   "source": "헤럴드경제",
+   "published": "2026-12-03T11:33+09:00",
+   "cat": "hlt",
+   "id": "3b4d32dba35c",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "중흥그룹 중흥건설·중흥토건, '현장 안전 높이는 실전체험'…전국 안전...",
+   "summary": "한편 중흥그룹 중흥건설과 중흥토건은 이와 함께 전국 공사현장에서 경영진이 직접 나서는 점검, 안전교육, 사고 상황 대응 실습 등 다양한 무사고 캠페인을 상시로 전개하고 있다고 강조했다.",
+   "url": "http://www.bizwnews.com/news/articleView.html?idxno=153698",
+   "orig": "http://www.bizwnews.com/news/articleView.html?idxno=153698",
+   "source": "비즈월드",
+   "published": "2026-12-03T11:32+09:00",
+   "cat": "tech",
+   "id": "dd19f8135dee",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "“중대재해 예방, 기업의 안전문화 확립 중요”",
+   "summary": "손경식 경총 회장은 “산업재해 사고사망자 수가 감소하는 등 산업현장의 안전에 긍정적인 변화가 나타나고 있다”며 “지속적인 중대재해 감소로 이어지기 위해서는 기업의 자율적인 산재예방 활동과 안전문화 확립이...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002732072?sid=101",
+   "orig": "https://biz.heraldcorp.com/article/10957943?ref=naver",
+   "source": "헤럴드경제",
+   "published": "2026-12-03T11:29+09:00",
+   "cat": "tech",
+   "id": "a094b767e1d2",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "오세훈 시장 “경비노동자, 안전하게 일해야”",
+   "summary": "개선과 건강진단 지원, 노동 감독을 적극 추진하겠다”고 밝혔다. 먼저 서울시는 서울시가 준공 후 30년이... 최대 3000만원을 지원한다. 이와 함께 서울시가 지원하는 ‘특수건강검진’ 대상에 경비노동자를 포함한다.",
+   "url": "https://n.news.naver.com/mnews/article/016/0002732073?sid=102",
+   "orig": "https://biz.heraldcorp.com/article/10957944?ref=naver",
+   "source": "헤럴드경제",
+   "published": "2026-12-03T11:29+09:00",
+   "cat": "hlt",
+   "id": "691f2e554209",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "금호석유화학 종속회사 금호티앤엘서 사망 사고, 저장시설 내부 석탄 무...",
+   "summary": "금호석유화학은 금호티앤엘 사업장에서 일어난 사고로 근로자 1명이 사망하고 1명이 다쳤다고 3일 공시했다. 금호석유화학의 종속회사 금호티앤엘에서 근로자가 숨지는 중대재해가 발생했다. <금호석유화학> 근로자들이...",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453600",
+   "orig": "https://www.businesspost.co.kr/BP?command=article_view&num=453600",
+   "source": "비즈니스포스트",
+   "published": "2026-12-03T11:28+09:00",
+   "cat": "sev",
+   "id": "94047d9bde77",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "[민주 유통가] 현대백화점그룹·롯데마트·KT&G",
+   "summary": "KT&G는 7개월간 안전경영과 건축방재, 소방안전, 설비안전 등 7개 분야에서 안전관리 체계를 점검받았으며 2일 서울 마포구 상상마당 홍대에서 인증서를 수여받았다. 다중이용시설의 특성을 반영한 자체 위험성평가와...",
+   "url": "http://www.iminju.net/news/articleView.html?idxno=173541",
+   "orig": "http://www.iminju.net/news/articleView.html?idxno=173541",
+   "source": "iminju.net",
+   "published": "2026-12-03T11:26+09:00",
+   "cat": "tech",
+   "id": "5317f1323352",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "천안고용노동지청, 제조업 중대재해 예방 집중관리 ··· 사업주 안전역...",
+   "summary": "분석해 사고 원인과 재발 방지 대책을 공유했다. 또한 실제 사업장 감독·점검 과정에서 적발된 주요 안전... 실제 작업 과정에서 이행되는지 확인하는 것이 중요하다\"며 \"천안지청도 고위험 사업장 집중관리와 현장...",
+   "url": "https://www.ggilbo.com/news/articleView.html?idxno=1197214",
+   "orig": "https://www.ggilbo.com/news/articleView.html?idxno=1197214",
+   "source": "금강일보",
+   "published": "2026-12-03T11:24+09:00",
+   "cat": "law",
+   "id": "68027b16754d",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "롯데건설, 겨울철 취약현장 집중점검...건설사들, '한파 대응' 확산",
+   "summary": "물론, 작업중지권을 철저히 보장해 동절기 안전사고 예방에 최선을 다할 것\"이라고 말했다. 한편, 다른 건설사들도 동절기 근로자 건강관리와 안전사고 예방에 나서고 있다. DL이앤씨는 지난 1월 국토교통부와...",
+   "url": "http://www.choicenews.co.kr/news/articleView.html?idxno=173740",
+   "orig": "http://www.choicenews.co.kr/news/articleView.html?idxno=173740",
+   "source": "choicenews.co.kr",
+   "published": "2026-12-03T11:24+09:00",
+   "cat": "tech",
+   "id": "a64537f55021",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "지역마다 다른 안전 문제, AI도 달라져야 한다 - 위트콘 이황기 대표",
+   "summary": "기술의 발전이 국민이 체감하는 안전서비스로 이어지려면 새로운 접근이 필요하다. 물리보안 분야에서... 영상분석 기술에 온디바이스 AI, 스마트 관제에 집중하고 있다. 궁극적인 목적은 영상 속 위험을 발견하고...",
+   "url": "https://www.handmk.com/news/articleView.html?idxno=45733",
+   "orig": "https://www.handmk.com/news/articleView.html?idxno=45733",
+   "source": "handmk.com",
+   "published": "2026-12-03T11:24+09:00",
+   "cat": "tech",
+   "id": "7aaa5c36b383",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "DL이앤씨, 이해욱 회장 '갑질' 제한 대책 …제왕적 경영체제서 실효성은...",
+   "summary": "이번 쇄신안은 사건 발생 6일 만이자, 고용노동부의 본사 기획근로감독 착수와 경찰의 모욕·근로기준법 위반... 국회 산업재해 청문회에서도 안전한 일터를 만들겠다고 고개를 숙인 바 있다. 하지만 이후에도 중대재해와...",
+   "url": "http://www.nongaek.com/news/articleView.html?idxno=97717",
+   "orig": "http://www.nongaek.com/news/articleView.html?idxno=97717",
+   "source": "nongaek.com",
+   "published": "2026-12-03T11:22+09:00",
+   "cat": "law",
+   "id": "5408edcb0a69",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "연세의대 조직병리실, 연구실 안전 우수사례 공모전 대상",
+   "summary": "사전유해인자위험분석 분야에서는 연구 활동 중 발생할 수 있는 위험 요인에 대한 분석의 체계성과 사고... 또 표준작업절차서(SOP)를 마련하고 개인보호구 확보, 연구 장비와 안전시설 점검, 비상 대응 체계 구축, 교육...",
+   "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045119",
+   "orig": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045119",
+   "source": "청년의사",
+   "published": "2026-12-03T11:20+09:00",
+   "cat": "tech",
+   "id": "7aab385ee67a",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "대구도시개발공사 학습동아리가 AI 안전점검 모델 자체 개발",
+   "summary": "공사는 정부의 AI 강국 실현 및 건설현장 안전관리 강화 정책에 발맞춰 드론과 인공지능 기술을 접목한 현장 맞춤형 안전점검 모델 개발을 추진했다. 이번 기술은 외부 전문업체 용역에 의존하지 않고, 대공원건설부...",
+   "url": "https://n.news.naver.com/mnews/article/015/0005361469?sid=102",
+   "orig": "https://www.hankyung.com/article/202612036909h",
+   "source": "한국경제",
+   "published": "2026-12-03T11:17+09:00",
+   "cat": "tech",
+   "id": "28175fd5f9f9",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "리스크제로, 서울에프엔비와 'AI 스마트 안전관리 시스템 도입' 업무협...",
+   "summary": "리스크제로 최영호 대표는 “공공기관 현장에서 검증된 AI 스마트안전관리 기술을 식품·음료 제조현장에 적용하게 돼 뜻깊다”며 “서울에프엔비 원주·횡성 공장을 식품 제조업 스마트 안전관리의 모범 사례로 만들고...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006419579?sid=105",
+   "orig": "https://www.edaily.co.kr/News/Read?newsId=02679766645674912&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "source": "이데일리",
+   "published": "2026-12-03T11:13+09:00",
+   "cat": "tech",
+   "id": "13e321830b26",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "[스타트업 모닝커피 1451회] 새임, 안전문서·교육·관제를 연결하는 인...",
+   "summary": "기업은 산업현장의 안전관리 업무를 디지털로 연결하는 새임입니다. 회사는... 세이프에듀는 근로자의 안전보건교육을 위한 스마트 교육 시스템입니다. 개인별 태블릿...",
+   "url": "https://platum.kr/archives/300103",
+   "orig": "https://platum.kr/archives/300103",
+   "source": "platum.kr",
+   "published": "2026-12-03T11:12+09:00",
+   "cat": "tech",
+   "id": "0964c61e2a2e",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "대구도시개발공사, 대구대공원 현장에 자체 개발 AI 안전망 가동",
+   "summary": "공사는 정부의 AI 강국 실현 및 건설현장 안전관리 강화 기조에 맞춰 현장 여건에 특화된 맞춤형 기술 도입을 추진했다. 주목할 점은 외부 전문업체에 용역을 맡기지 않고 내부 인력의 역량만으로 기술 개발을...",
+   "url": "https://www.kukinews.com/article/view/kuk202612030087",
+   "orig": "https://www.kukinews.com/article/view/kuk202612030087",
+   "source": "쿠키뉴스",
+   "published": "2026-12-03T11:10+09:00",
+   "cat": "tech",
+   "id": "9187b983bc12",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "서울시, 아파트 경비노동자 휴게실 개선·건강 보호 나선다",
+   "summary": "시는 심야노동자 등 취약노동자 300명을 대상으로 하는 특수건강진단 지원 인원 중 100명을 교대근무 아파트 경비노동자에게 배정할 계획이다. 권익보호 방안도 마련했다. 우선 12월 8일부터 시행되는 지방노동감독을 통해...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006419573?sid=102",
+   "orig": "https://www.edaily.co.kr/News/Read?newsId=02656806645674912&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "source": "이데일리",
+   "published": "2026-12-03T11:08+09:00",
+   "cat": "hlt",
+   "id": "06ba8d324fda",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "김해·고양·서초 등 8곳 ‘스마트도시’ 인증…AI 행정·안전 서비스 확...",
+   "summary": "경남 김해시와 경기 고양시, 서울 서초구 등 8개 지방정부가 올해 스마트도시 인증을 받았다. 인공지능(AI)을 활용한 행정서비스와 범죄예방 시스템, 교통·안전 관리 등 도시문제 해결을 위한 기술 활용 성과를...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006419566?sid=101",
+   "orig": "https://www.edaily.co.kr/News/Read?newsId=02630566645674912&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "source": "이데일리",
+   "published": "2026-12-03T11:04+09:00",
+   "cat": "tech",
+   "id": "125cad4cd542",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "현장 안전 챙기고 신규 인력 확보… 건설업계의 분주한 연말 움직임",
+   "summary": "건축사업본부장 출신인 나 대표는 재임 당시 데이터센터 등 산업건축 분야의 사업 확대를 담당했다. 취임... 회사는 고용노동부의 한파안전 5대 수칙에 예방교육을 추가한 자체 '6대 원칙'을 전국 공사 현장에 적용하고...",
+   "url": "https://www.pressman.kr/news/articleView.html?idxno=104796",
+   "orig": "https://www.pressman.kr/news/articleView.html?idxno=104796",
+   "source": "pressman.kr",
+   "published": "2026-12-03T11:02+09:00",
+   "cat": "law",
+   "id": "0a0eff4dce90",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "\"위험은 한눈에, 안전은 습관으로\"…안전보건공단, 산업현장 디자인 혁...",
+   "summary": "한국산업안전보건공단이 우수사례 발굴을 통해 사람 중심의 안전한 작업환경 조성에 나섰다. 한국산업안전보건공단(KOSHA·이사장 김현중)은 지난 2일 공단 서울남부지사에서 '2026년 산업안전디자인 우수사례 경진대회'를...",
+   "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=90717",
+   "orig": "https://www.industrynews.co.kr/news/articleView.html?idxno=90717",
+   "source": "industrynews.co.kr",
+   "published": "2026-12-03T11:02+09:00",
+   "cat": "tech",
+   "id": "2776b71b7844",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "작업시간 줄이고 QR코드로 위험 신고…현대엘리베이터·세아제강 ‘안전...",
+   "summary": "손경식 경총 회장은 “산업재해 사고사망자 수가 감소하는 등 산업현장의 안전에 긍정적인 변화가 나타나고 있다”며 “지속적인 중대재해 감소로 이어지기 위해서는 기업의 자율적인 산재예방 활동과 안전문화 확립이...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002732025?sid=101",
+   "orig": "https://biz.heraldcorp.com/article/10957388?ref=naver",
+   "source": "헤럴드경제",
+   "published": "2026-12-03T11:01+09:00",
+   "cat": "law",
+   "id": "85500d62e775",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "현대엘리베이터·세아제강, 경총 '안전문화혁신대상' 수상",
+   "summary": "사고사망자 수가 감소하는 등 산업현장의 안전에 긍정적인 변화가 나타나고 있다\"며 \"이러한 변화가 일시적인 성과에 그치지 않고 지속적인 중대재해 감소로 이어지기 위해서는 기업의 자율적인 산재예방 활동과...",
+   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090796",
+   "orig": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5090796",
+   "source": "shinailbo.co.kr",
+   "published": "2026-12-03T11:00+09:00",
+   "cat": "tech",
+   "id": "5057a808836a",
+   "related": [
+    {
+     "source": "아시아경제",
+     "url": "https://n.news.naver.com/mnews/article/277/0005851423?sid=101",
+     "orig": "https://view.asiae.co.kr/article/2026120307470182635",
+     "title": "경총, 안전문화혁신대상에 현대엘리베이터·세아제강 선정"
+    },
+    {
+     "source": "뉴스1",
+     "url": "https://n.news.naver.com/mnews/article/421/0009324543?sid=101",
+     "orig": "https://www.news1.kr/industry/general-industry/6374572",
+     "title": "\"안전문화 혁신\"…경총, 현대엘리베이터·세아제강 등 5개사 선정"
+    },
+    {
+     "source": "이투데이",
+     "url": "https://www.etoday.co.kr/news/view/2656039",
+     "orig": "https://www.etoday.co.kr/news/view/2656039",
+     "title": "경총 안전문화혁신대상에 현대엘리베이터·세아제강"
+    },
+    {
+     "source": "wolyo.co.kr",
+     "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=321403",
+     "orig": "https://www.wolyo.co.kr/news/articleView.html?idxno=321403",
+     "title": "현대엘리베이터, 경총 안전문화혁신대상 대기업 부문 대상"
+    },
+    {
+     "source": "파이낸셜뉴스",
+     "url": "https://n.news.naver.com/mnews/article/014/0005613723?sid=101",
+     "orig": "https://www.fnnews.com/news/202612021737196850",
+     "title": "현대엘리베이터·세아제강, 경총 안전문화혁신대상 수상"
+    },
+    {
+     "source": "데일리안",
+     "url": "https://n.news.naver.com/mnews/article/119/0003162409?sid=101",
+     "orig": "https://www.dailian.co.kr/news/view/1722820/?sc=Naver",
+     "title": "현대엘리베이터·세아제강, 경총 안전문화혁신대상 수상"
+    },
+    {
+     "source": "브릿지경제",
+     "url": "https://www.viva100.com/article/20261203500079",
+     "orig": "https://www.viva100.com/article/20261203500079",
+     "title": "현대엘리베이터•세아제강, ‘안전문화혁신대상’ 수상"
+    },
+    {
+     "source": "연합뉴스",
+     "url": "https://n.news.naver.com/mnews/article/001/0016478454?sid=102",
+     "orig": "https://www.yna.co.kr/view/AKR20261203096800003?input=1195m",
+     "title": "경총 안전문화혁신대상에 현대엘리베이터·세아제강"
+    }
+   ],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "[건설 Pick] 롯데건설·삼성E&A·현대건설, 현장 안전관리·신용등급 획...",
+   "summary": "롯데건설은 고용노동부 한파 안전 대책기간에 맞춰 기존 5대 수칙에 '한랭질환 예방 5분 교육'을 더한 '6대... 1조 원, 영업이익 9619억 원을 기록하며 연간 목표를 조기 달성해 목표치를 상향 조정했으며, 화공·첨단산업...",
+   "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212471",
+   "orig": "https://www.lcnews.co.kr/news/articleView.html?idxno=212471",
+   "source": "lcnews.co.kr",
+   "published": "2026-12-03T11:00+09:00",
+   "cat": "law",
+   "id": "0a904a73ad86",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "식품안전관리인증원, '케이 푸드 스마트제조 얼라이언스' 운영기관 선정",
+   "summary": "한국식품안전관리인증원(원장 한상배)과 중소기업기술혁신협회(회장 정광천, 이노비즈협회) 컨소시엄이... 케이 푸드 얼라이언스는 식품 대·중소 제조기업과 스마트제조기술 공급기업, 전문기관이 참여하는 산업 전반의...",
+   "url": "http://www.foodnews.co.kr/news/articleView.html?idxno=121260",
+   "orig": "http://www.foodnews.co.kr/news/articleView.html?idxno=121260",
+   "source": "foodnews.co.kr",
+   "published": "2026-12-03T11:00+09:00",
+   "cat": "tech",
+   "id": "3cf7abc846e3",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "금호티앤엘, 석탄 저장시설 청소 중 매몰…2명 사상",
+   "summary": "산업재해로 사망자가 1명 이상 발생하면 중대산업재해에 해당한다. 안전·보건 확보 의무 위반으로 사망사고에 이르게 한 사업주나 경영책임자는 1년 이상의 징역 또는 10억원 이하의 벌금에 처할 수 있다....",
+   "url": "https://n.news.naver.com/mnews/article/293/0000094207?sid=101",
+   "orig": "https://www.bloter.net/news/articleView.html?idxno=680333",
+   "source": "블로터",
+   "published": "2026-12-03T10:56+09:00",
+   "cat": "sev",
+   "id": "6d3538e2ce38",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "[기자수첩] 일상이된 김 양식장 화학물질 사용 실태",
+   "summary": "그러나 국민의 건강과 안전보다 우선할 수는 없다. 산업을 보호한다는 명분으로 잘못된 관행까지 묵인한다면... 관리·감독 체계에 허점은 없는지 철저히 점검해야 한다. 아울러 생산 김의 잔류물질과 안전성, 해양생태계에...",
+   "url": "https://www.ggilbo.com/news/articleView.html?idxno=1197177",
+   "orig": "https://www.ggilbo.com/news/articleView.html?idxno=1197177",
+   "source": "금강일보",
+   "published": "2026-12-03T10:56+09:00",
+   "cat": "law",
+   "id": "922d2f0068f8",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "에스포스텔레콤 등 산업재해예방 공로 인정받아",
+   "summary": "/사진 = 안전보건공단 인천광역본부 제공 에스포스텔레콤과 제일건설안전기술 등 인천지역 산업현장의 안전보건 수준 향상과 재해예방에 기여한 기관 및 사업장 관계자들이 공로를 인정받았다. 안전보건공단...",
+   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=251939",
+   "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=251939",
+   "source": "안전신문",
+   "published": "2026-12-03T10:56+09:00",
+   "cat": "tech",
+   "id": "e4f8600fe8a8",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "금호티앤엘 여수사업장서 유연탄 매몰 사고...1명 사망·1명 부상",
+   "summary": "정확한 사고 경위와 함께 산업안전보건법 및 중대재해처벌법 위반 여부를 조사하고 있다. 한편 금호티앤엘은 금호석유화학그룹 계열사로 여수국가산업단지에서 유연탄 등 벌크 화물의 하역과 보관 사업을 운영하고...",
+   "url": "http://www.newslock.co.kr/news/articleView.html?idxno=141648",
+   "orig": "http://www.newslock.co.kr/news/articleView.html?idxno=141648",
+   "source": "newslock.co.kr",
+   "published": "2026-12-03T10:54+09:00",
+   "cat": "sev",
+   "id": "ad7fe4c952ac",
+   "related": [
+    {
+     "source": "m-i.kr",
+     "url": "https://www.m-i.kr/news/articleView.html?idxno=2026630",
+     "orig": "https://www.m-i.kr/news/articleView.html?idxno=2026630",
+     "title": "금호티앤엘서 매몰 사고…1명 사망"
+    },
+    {
+     "source": "디지털데일리",
+     "url": "https://n.news.naver.com/mnews/article/138/0002250818?sid=101",
+     "orig": "https://www.ddaily.co.kr/page/view/2026120311142615668",
+     "title": "금호티앤엘 여수 사업장서 매몰 사고…1명 숨지고 1명 부상"
+    }
+   ],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "롯데건설 \"한파경보 땐 오전 9시 전 작업 금지\"…겨울철 근로자 보호 총...",
+   "summary": "롯데건설 관계자는 \"근로자들이 혹한 속에서도 안전하게 근무할 수 있도록 현장 의견을 반영한 실질적인 방한 대책을 마련했다\"며 \"휴게실 확보와 충분한 휴식, 작업중지권 보장을 통해 동절기 안전사고 예방에 최선을...",
+   "url": "https://www.ajunews.com/view/20261203101144758",
+   "orig": "https://www.ajunews.com/view/20261203101144758",
+   "source": "아주경제",
+   "published": "2026-12-03T10:54+09:00",
+   "cat": "hlt",
+   "id": "8738b5486811",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "안동시, 노인·장애인 복지안전망 촘촘히…맞춤형 돌봄 확대",
+   "summary": "복지안전망을 강화하고 있다.시는 올해 노인일자리 및 사회활동 지원사업에 228억 2299만 원을 투입해 노인... 시는 관련 법률을 기반으로 보건소와 국민건강보험공단 등 관계기관과 협력해 67개 돌봄서비스를 연계하는...",
+   "url": "https://www.kbsm.net/news/view.php?idx=544408",
+   "orig": "https://www.kbsm.net/news/view.php?idx=544408",
+   "source": "kbsm.net",
+   "published": "2026-12-03T10:54+09:00",
+   "cat": "tech",
+   "id": "29088a8418c7",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
   {
    "title": "한국산업 등 4개 기업 산업안전디자인 우수사업장 선정",
    "summary": "/사진 = 안전보건공단 제공 한국산업, 케이앤이, 풍산디에이케이, CJ제일제당 부산공장이 디자인을 활용한 작업환경 개선과 산업재해 예방 성과를 인정받아 안전보건공단 이사장상을 수상했다. 안전보건공단은 2일...",
@@ -138,6 +629,12 @@
      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000089430",
      "orig": "https://www.jnilbo.com/news/articleView.html?idxno=90000089430",
      "title": "영암서 400㎏ 강선 뭉치에 맞은 70대 작업자 숨져"
+    },
+    {
+     "source": "tf.co.kr",
+     "url": "https://n.news.naver.com/mnews/article/629/0000557972?sid=102",
+     "orig": "https://news.tf.co.kr/read/national/2396407.htm",
+     "title": "영암서 화물차에 실린 400㎏ 강선 뭉치 떨어져…70대 작업자 사망"
     }
    ],
    "day": "2026-12-03",
@@ -619,6 +1116,24 @@
      "url": "https://www.news2day.co.kr/article/20261203500118",
      "orig": "https://www.news2day.co.kr/article/20261203500118",
      "title": "KT&G, 상상마당·상상플래닛 5곳 공간안전인증 획득...안전관리 역량 인..."
+    },
+    {
+     "source": "kpenews.com",
+     "url": "https://kpenews.com/View.aspx?No=4341405",
+     "orig": "https://kpenews.com/View.aspx?No=4341405",
+     "title": "KT&G, 안전관리 수준 높인다..상상마당·상상플래닛 ‘공간안전인증’ ..."
+    },
+    {
+     "source": "inthenews.co.kr",
+     "url": "https://www.inthenews.co.kr/news/article.html?no=95410",
+     "orig": "https://www.inthenews.co.kr/news/article.html?no=95410",
+     "title": "KT&G, 상상마당·상상플래닛 등 다중이용시설 5곳 공간안전인증"
+    },
+    {
+     "source": "핀포인트뉴스",
+     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510770",
+     "orig": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=510770",
+     "title": "KT&G, 상상마당·상상플래닛 공간안전인증…방문객들 안심 이용"
     }
    ],
    "day": "2026-12-03",
@@ -708,6 +1223,18 @@
      "url": "https://www.inews365.com/news/article.html?no=946395",
      "orig": "https://www.inews365.com/news/article.html?no=946395",
      "title": "KT&G, 상상마당·상상플래닛 '공간안전인증' 획득"
+    },
+    {
+     "source": "swtvnews.com",
+     "url": "https://www.swtvnews.com/news/newsview.php?ncode=1065574514659585",
+     "orig": "https://www.swtvnews.com/news/newsview.php?ncode=1065574514659585",
+     "title": "KT&G, 상상마당·상상플래닛 등 5곳 ‘공간안전인증’ 획득"
+    },
+    {
+     "source": "동아일보",
+     "url": "https://n.news.naver.com/mnews/article/020/0003767170?sid=101",
+     "orig": "https://www.donga.com/news/Economy/article/all/20261203/135136040/1",
+     "title": "KT&G, 상상마당·상상플래닛 ‘공간안전인증’ 획득…“안전관리 수준 ..."
     }
    ],
    "day": "2026-12-03",
@@ -741,6 +1268,12 @@
      "url": "https://n.news.naver.com/mnews/article/374/0000547391?sid=101",
      "orig": "https://biz.sbs.co.kr/article_hub/20000350529?division=NAVER",
      "title": "노동부 내년 예산 39조원…AI 부정행위 대응 등 증액"
+    },
+    {
+     "source": "tf.co.kr",
+     "url": "https://n.news.naver.com/mnews/article/629/0000557992?sid=102",
+     "orig": "https://news.tf.co.kr/read/life/2396438.htm",
+     "title": "내년 노동부 예산 39.1조…'AI 부정행위' 대응에 213억"
     }
    ],
    "day": "2026-12-03",
@@ -1038,6 +1571,12 @@
      "url": "https://www.econovill.com/news/articleView.html?idxno=759380",
      "orig": "https://www.econovill.com/news/articleView.html?idxno=759380",
      "title": "LG화학, 협력사 환경안전 역량 강화…AI 기반 안전관리 확대"
+    },
+    {
+     "source": "디지털타임스",
+     "url": "https://n.news.naver.com/mnews/article/029/0003062595?sid=101",
+     "orig": "https://www.dt.co.kr/article/12098703?ref=naver",
+     "title": "LG화학, 협력회사와 환경안전 상생협력 나선다"
     }
    ],
    "day": "2026-12-03",
@@ -2220,6 +2759,12 @@
      "url": "https://sjbnews.com/news/news.php?number=894329",
      "orig": "https://sjbnews.com/news/news.php?number=894329",
      "title": "전기안전공사 등 9개 기관, 감사 전문성 강화 위한 공동협약"
+    },
+    {
+     "source": "epj.co.kr",
+     "url": "http://www.epj.co.kr/news/articleView.html?idxno=39924",
+     "orig": "http://www.epj.co.kr/news/articleView.html?idxno=39924",
+     "title": "전기안전공사 등 9개 기관, 감사 전문성 강화 위한 공동협약"
     }
    ],
    "day": "2026-12-02",
@@ -3255,7 +3800,14 @@
    "published": "2026-12-02T14:28+09:00",
    "cat": "law",
    "id": "c10aa63aa36a",
-   "related": [],
+   "related": [
+    {
+     "source": "대한경제",
+     "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612021026160650606",
+     "orig": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612021026160650606",
+     "title": "천안시, 겨울철 도로공사 현장 안전관리 강화"
+    }
+   ],
    "day": "2026-12-02",
    "watch": []
   },
