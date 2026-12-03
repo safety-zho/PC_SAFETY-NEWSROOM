@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T07:05+09:00",
+ "updatedAt": "2026-12-04T08:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,43 +25,195 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
-   "id": "783ee4bec0b0",
-   "title": "달비계 작업 시 로프와 구명줄은 서로 다른 고정점에 묶어야 안전",
-   "url": "https://www.koscaj.com/news/articleView.html?idxno=327801",
-   "source": "대한전문건설신문",
-   "cat": "law",
-   "day": "2026-12-04",
-   "count": 1
-  },
-  {
-   "id": "2f8576b1c81e",
-   "title": "노동자 숨진 기업에 경총 안전문화혁신대상?",
-   "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238081",
-   "source": "매일노동뉴스",
-   "cat": "sev",
-   "day": "2026-12-04",
-   "count": 1
-  },
-  {
-   "id": "fbf3596d43de",
-   "title": "[원광디지털대] 웰니스부터 산업안전까지 특성화 교육에 AI·XR 접목 … ...",
-   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/03/2026120350458.html",
-   "source": "뉴데일리",
+   "id": "7f9c8781fc98",
+   "title": "딥핑소스, SK에코플랜트 시공 현장·SK이노베이션 연구소서 안전 관리 A...",
+   "url": "https://platum.kr/archives/300231",
+   "source": "platum.kr",
    "cat": "tech",
    "day": "2026-12-04",
    "count": 1
   },
   {
-   "id": "fac1a2bead62",
-   "title": "'전진♥' 류이서, 승무원 직업병으로 얻은 무지외반증…\"비행할 때 점점...",
-   "url": "https://www.xportsnews.com/article/2225708",
-   "source": "xportsnews.com",
+   "id": "77d9a374894e",
+   "title": "제주 한림서 70대 해녀 손가락 절단 사고",
+   "url": "https://n.news.naver.com/mnews/article/661/0000087498?sid=102",
+   "source": "jibs.co.kr",
+   "cat": "acc",
+   "day": "2026-12-04",
+   "count": 1
+  },
+  {
+   "id": "e2f9f0591dfb",
+   "title": "화성특례시, 국제 안전보건경영시스템 'ISO 45001' 1차 사후심사 통과",
+   "url": "https://www.eroun.net/news/articleView.html?idxno=97524",
+   "source": "eroun.net",
    "cat": "hlt",
+   "day": "2026-12-04",
+   "count": 1
+  },
+  {
+   "id": "3393b1a1d5fc",
+   "title": "현장 따로, 정책 따로…부실 조사가 부실 정책 낳았다",
+   "url": "http://www.kwangju.co.kr/article.php?aid=1796338800806019006",
+   "source": "광주일보",
+   "cat": "law",
+   "day": "2026-12-04",
+   "count": 1
+  },
+  {
+   "id": "8d378017333c",
+   "title": "할리우드 소재가 된 '죽음의 길', 중국 국민당 '항일전쟁의 동맥' [서영...",
+   "url": "https://n.news.naver.com/mnews/article/094/0000014005?sid=103",
+   "source": "조선일보",
+   "cat": "sev",
    "day": "2026-12-04",
    "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "딥핑소스, SK에코플랜트 시공 현장·SK이노베이션 연구소서 안전 관리 A...",
+   "summary": "찾아내 사고를 막고 운영 효율을 높이려는 것이다. 두 건의 협약은 SK그룹의 스타트업 육성 프로그램... 작업자 개인정보 보호가 요구되는 현장에 영상 AI를 들일 수 있는 근거가 되는 기술이다. 이 회사는 지금까지...",
+   "url": "https://platum.kr/archives/300231",
+   "orig": "https://platum.kr/archives/300231",
+   "source": "platum.kr",
+   "published": "2026-12-04T08:50+09:00",
+   "cat": "tech",
+   "id": "7f9c8781fc98",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "제주 한림서 70대 해녀 손가락 절단 사고",
+   "summary": "어선에서 크레인 작업을 하던 70대 해녀의 손가락이 절단되는 사고가 발생했습니다. 제주소방안전본부에 따르면 어제(3일) 아침 7시 반쯤 제주시 한림읍 비양도에서 정박 어선 작업용 크레인 작업 중 70대 해녀 A 씨의...",
+   "url": "https://n.news.naver.com/mnews/article/661/0000087498?sid=102",
+   "orig": "https://www.jibs.co.kr/news/articles/articlesDetail/68248?feed=na",
+   "source": "jibs.co.kr",
+   "published": "2026-12-04T08:48+09:00",
+   "cat": "acc",
+   "id": "77d9a374894e",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "화성특례시, 국제 안전보건경영시스템 'ISO 45001' 1차 사후심사 통과",
+   "summary": "'ISO 45001'은 국제표준화기구가 제정한 안전보건 분야 국제표준으로, 사업장 내 유해·위험요인을 사전에 발굴·개선해 산업재해를 막기 위한 체계적 요구사항을 규정한다. 화성시는 지난해 11월 특례시 가운데 처음으로...",
+   "url": "https://www.eroun.net/news/articleView.html?idxno=97524",
+   "orig": "https://www.eroun.net/news/articleView.html?idxno=97524",
+   "source": "eroun.net",
+   "published": "2026-12-04T08:42+09:00",
+   "cat": "hlt",
+   "id": "e2f9f0591dfb",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "경남대, AI 활용 식품안전·위생 교육 아카데미 운영",
+   "summary": "교육은 위생사 국가시험 대비와 스마트 식품안전관리 실무를 중심으로 총 10회에 걸쳐 30시간 동안... 강옥주·서은희 교수가 국가시험에 필요한 이론과 식품안전관리 분야의 기술 적용 사례를 가르쳤다. 학생들은...",
+   "url": "http://www.metroseoul.co.kr/article/20261203500551",
+   "orig": "http://www.metroseoul.co.kr/article/20261203500551",
+   "source": "metroseoul.co.kr",
+   "published": "2026-12-04T08:08+09:00",
+   "cat": "tech",
+   "id": "79cabb36d642",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "현장 따로, 정책 따로…부실 조사가 부실 정책 낳았다",
+   "summary": "염전근로자 실태조사에서는 노동자 인권 보호를 고민하긴커녕, 사업주의 경영환경 개선에 가까운 정책을... 손상용 광전노동안전보건지킴이 운영위원장은 “노동자가 피해 사실을 신고했다가 일자리를 잃거나 이듬해...",
+   "url": "http://www.kwangju.co.kr/article.php?aid=1796338800806019006",
+   "orig": "http://www.kwangju.co.kr/article.php?aid=1796338800806019006",
+   "source": "광주일보",
+   "published": "2026-12-04T08:06+09:00",
+   "cat": "law",
+   "id": "3393b1a1d5fc",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "화성시, 특례시 최초 획득 국제표준 안전경영시스템 현장 실효성 입증",
+   "summary": "개선해 산업재해를 예방하는 안전보건경영체계를 갖춘 기관이나 기업에 부여하는 국제인증이다, 매년 사후심사를 통해 관리체계의 운영 상태를 검증받는다. 시는 이번 사후심사 결과를 토대로 근로자가 직접...",
+   "url": "https://www.kpinews.kr/newsView/1065564421584484",
+   "orig": "https://www.kpinews.kr/newsView/1065564421584484",
+   "source": "KPI뉴스",
+   "published": "2026-12-04T07:56+09:00",
+   "cat": "tech",
+   "id": "c1055581b970",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "신창열 원장, 축제·행사 안전관리 전문서 펴낸다",
+   "summary": "특히 축제·행사 위험성 평가 모델(ERAM)을 통해 위험요인 식별과 예방대책 수립 과정을 설명하고, 산업안전보건법과 중대재해처벌법 등 관련 법률을 현장 실무와 연계했다. 부록에는 국내외 축제·행사 안전사고 및 사회적...",
+   "url": "https://www.tournews21.com/news/articleView.html?idxno=149856",
+   "orig": "https://www.tournews21.com/news/articleView.html?idxno=149856",
+   "source": "tournews21.com",
+   "published": "2026-12-04T07:48+09:00",
+   "cat": "tech",
+   "id": "538b65405370",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "세종시 스마트도시 재인증…교통·안전 분야 호평",
+   "summary": "시는 교통·안전 등 시민 생활과 밀접한 분야에 첨단기술을 접목하며 지속 가능한 스마트도시 조성을 추진한다. 조상호 시장은 스마트도시 조성을 위해 꾸준히 추진해 온 정책과 노력의 성과라며 첨단기술을 도시서비스에...",
+   "url": "https://www.ccdailynews.com/news/articleView.html?idxno=2454858",
+   "orig": "https://www.ccdailynews.com/news/articleView.html?idxno=2454858",
+   "source": "충청일보",
+   "published": "2026-12-04T07:46+09:00",
+   "cat": "tech",
+   "id": "bbc45142be63",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "안성시시설관리공단, 안전보건경영 국제표준 'ISO 45001' 인증",
+   "summary": "아울러 현장 근로자의 의견을 안전보건교육과 작업절차 개선에 반영해 산업재해 예방 활동을 강화할 방침이다. 이정찬 안성시시설관리공단 이사장은 \"무사고·무재해를 목표로 현장의 작은 위험요인도 놓치지 않고...",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2027044",
+   "orig": "https://www.m-i.kr/news/articleView.html?idxno=2027044",
+   "source": "m-i.kr",
+   "published": "2026-12-04T07:20+09:00",
+   "cat": "tech",
+   "id": "3193ecbb8dc7",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "美 법무부, 초지능 AI 기업 사법처리 기준 마련…기업 책임 강화",
+   "summary": "Woodward Jr.) 법무부 법무차관보는 기업 규모와 관계없이 초지능 기술의 안전한 도입을 촉진하는 것이 이번... 개별 범죄의 구성요건과 기업 또는 임직원의 고의·과실, 관리·감독 의무 위반 여부 등 관련 법률에 따른...",
+   "url": "http://www.4th.kr/news/articleView.html?idxno=2123394",
+   "orig": "http://www.4th.kr/news/articleView.html?idxno=2123394",
+   "source": "포쓰저널",
+   "published": "2026-12-04T07:06+09:00",
+   "cat": "tech",
+   "id": "3b328d0c7c15",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "할리우드 소재가 된 '죽음의 길', 중국 국민당 '항일전쟁의 동맥' [서영...",
+   "summary": "중국 윈난성 성도 쿤밍에서 버마 국경 완딩까지 구간은 20만 명이 넘는 중국인 노동자들이 참여했다. 그들은... 차를 수출하고 군수물자가 들어오는 버마 로드는 '사망공로死亡公路'로도 불리며 전 세계에서 가장 위험한...",
+   "url": "https://n.news.naver.com/mnews/article/094/0000014005?sid=103",
+   "orig": "http://san.chosun.com/news/articleView.html?idxno=26391",
+   "source": "조선일보",
+   "published": "2026-12-04T07:05+09:00",
+   "cat": "sev",
+   "id": "8d378017333c",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
   {
    "title": "달비계 작업 시 로프와 구명줄은 서로 다른 고정점에 묶어야 안전",
    "summary": "특히 안전관리 인력과 여력이 부족한 중·소규모 현장에 사고사망이 집중되고 있다. 본지는 사고사망이 잦은 12개 작업을 중심으로 현장에서 반드시 지켜야 할 안전조치를 세 차례에 걸쳐 짚어본다. ◇지붕·대들보=지붕...",
@@ -229,6 +381,19 @@
    "published": "2026-12-03T22:30+09:00",
    "cat": "sev",
    "id": "ac21e462d079",
+   "related": [],
+   "day": "2026-12-03",
+   "watch": []
+  },
+  {
+   "title": "[현장]금호티앤엘, 반복되는 죽음에도 안전은 뒷전인가…솜방망이 처벌...",
+   "summary": "금호티앤엘에서는 지난 2014년 유연탄 저장고 붕괴·화재 사고를 비롯해 2018년 협력업체 노동자 추락 사망... 전문가들도 반복되는 중대재해를 막기 위해서는 사고 원인에 대한 철저한 조사와 함께 경영진의 안전보건관리...",
+   "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=820907",
+   "orig": "https://www.startuptoday.co.kr/news/articleView.html?idxno=820907",
+   "source": "startuptoday.co.kr",
+   "published": "2026-12-03T22:28+09:00",
+   "cat": "sev",
+   "id": "29c6484dc2c1",
    "related": [],
    "day": "2026-12-03",
    "watch": []
@@ -918,6 +1083,12 @@
      "url": "https://n.news.naver.com/mnews/article/082/0001410310?sid=101",
      "orig": "https://www.busan.com/view/busan/view.php?code=2026120317180632325",
      "title": "남부발전, ‘하동복합 건설사무소’ 개소…안전 최우선 하동복합발전본..."
+    },
+    {
+     "source": "데일리안",
+     "url": "https://n.news.naver.com/mnews/article/119/0003162703?sid=101",
+     "orig": "https://www.dailian.co.kr/news/view/1723292/?sc=Naver",
+     "title": "남부발전, 하동복합 건설사무소 개소"
     }
    ],
    "day": "2026-12-03",
@@ -1607,7 +1778,14 @@
    "published": "2026-12-03T14:52+09:00",
    "cat": "tech",
    "id": "600b548cc4d3",
-   "related": [],
+   "related": [
+    {
+     "source": "metroseoul.co.kr",
+     "url": "http://www.metroseoul.co.kr/article/20261203500553",
+     "orig": "http://www.metroseoul.co.kr/article/20261203500553",
+     "title": "한국승강기안전공단 고성균 이사장, 경상국립대서 특강"
+    }
+   ],
    "day": "2026-12-03",
    "watch": []
   },
@@ -2526,6 +2704,12 @@
      "source": "브레이크뉴스",
      "url": "http://www.breaknews.com/1256582",
      "orig": "http://www.breaknews.com/1256582",
+     "title": "대구도시개발공사, 드론·AI 결합 안전점검 모델 자체 개발"
+    },
+    {
+     "source": "헤럴드경제",
+     "url": "https://n.news.naver.com/mnews/article/016/0002732396?sid=102",
+     "orig": "https://biz.heraldcorp.com/article/10958739?ref=naver",
      "title": "대구도시개발공사, 드론·AI 결합 안전점검 모델 자체 개발"
     }
    ],
@@ -3766,6 +3950,12 @@
      "url": "https://www.ggilbo.com/news/articleView.html?idxno=1197428",
      "orig": "https://www.ggilbo.com/news/articleView.html?idxno=1197428",
      "title": "KT&G, 상상마당·상상플래닛 '공간안전인증' 획득"
+    },
+    {
+     "source": "newsinside.kr",
+     "url": "https://www.newsinside.kr/news/articleView.html?idxno=5063538",
+     "orig": "https://www.newsinside.kr/news/articleView.html?idxno=5063538",
+     "title": "KT&G, 상상마당·상상플래닛 등 5개 시설 '공간안전인증' 획득"
     }
    ],
    "day": "2026-12-03",
