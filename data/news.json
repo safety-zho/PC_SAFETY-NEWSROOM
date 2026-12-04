@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T15:52+09:00",
+ "updatedAt": "2026-12-04T16:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,6 +25,15 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
+   "id": "cc7b0a66e2ce",
+   "title": "대우건설, 측량부터 안전관리까지…AI 기반 혁신기술 선보여",
+   "url": "https://n.news.naver.com/mnews/article/001/0016480448?sid=101",
+   "source": "연합뉴스",
+   "cat": "tech",
+   "day": "2026-12-04",
+   "count": 8
+  },
+  {
    "id": "9028fe37bead",
    "title": "더존비즈온, 환경·안전보건 국제표준 인증…ESG 경영 강화",
    "url": "https://www.sentv.co.kr/article/view/sentv202612040049",
@@ -32,15 +41,6 @@
    "cat": "tech",
    "day": "2026-12-04",
    "count": 8
-  },
-  {
-   "id": "cc7b0a66e2ce",
-   "title": "대우건설, 측량부터 안전관리까지…AI 기반 혁신기술 선보여",
-   "url": "https://n.news.naver.com/mnews/article/001/0016480448?sid=101",
-   "source": "연합뉴스",
-   "cat": "tech",
-   "day": "2026-12-04",
-   "count": 7
   },
   {
    "id": "a90456fa19d6",
@@ -61,16 +61,250 @@
    "count": 6
   },
   {
-   "id": "19380dc53658",
-   "title": "가스안전公, 2년 연속 감사 분야 기관대상 수상",
-   "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230334",
-   "source": "에너지신문",
+   "id": "c222f8d47dfc",
+   "title": "안전보건공단, 한국감사인대회 청렴윤리 최우수기관 선정",
+   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=251961",
+   "source": "안전신문",
    "cat": "tech",
    "day": "2026-12-04",
    "count": 5
   }
  ],
  "articles": [
+  {
+   "title": "검단소방서 119구조대, 기계 끼임 사고 현장서 신속ㆍ안전 구조",
+   "summary": "= 검단소방서(서장 오원신)는 119구조대가 4일 기계 끼임 사고 현장에서 구조대상자를 안전하게 구조했다고 밝혔다. 소방서에 따르면 이날 요양원 1층 후문에서 작업하던 50대 남성의 오른손이 콩 분쇄 기계에 끼여...",
+   "url": "http://fpn119.co.kr/260509",
+   "orig": "http://fpn119.co.kr/260509",
+   "source": "fpn119.co.kr",
+   "published": "2026-12-04T16:46+09:00",
+   "cat": "acc",
+   "id": "6067b610357a",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "원전 안전, 자연재해 대응까지···한수원-산림청, 산불 대응 협력 강화",
+   "summary": "하경석 한수원 안전경영단장은 \"산불 대응 자원의 연계 운용과 관계기관 간 협업 절차를 현장에서 확인했다\"며 \"산림청과 긴밀히 협력해 발전소 주요시설을 보호하고 안정적인 전력 공급에 힘쓰겠다\"고 말했다. 이넷뉴스",
+   "url": "https://www.enetnews.co.kr/news/articleView.html?idxno=57164",
+   "orig": "https://www.enetnews.co.kr/news/articleView.html?idxno=57164",
+   "source": "enetnews.co.kr",
+   "published": "2026-12-04T16:46+09:00",
+   "cat": "tech",
+   "id": "aae84747c274",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "남원서 '무너진 정자 지붕에 1명 깔려' 신고…구조 중",
+   "summary": "쌍교동에서 '공사 중이던 정자의 지붕이 무너져 1명이 깔렸다'는 신고가 119에 접수됐다. 현장에 출동한 소방 당국이 구조 작업을 진행 중이다. 경찰과 소방 당국은 구조를 마치는 대로 사고 원인 등을 조사할 예정이다.",
+   "url": "https://n.news.naver.com/mnews/article/001/0016481553?sid=102",
+   "orig": "https://www.yna.co.kr/view/AKR20261204141100055?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-04T16:45+09:00",
+   "cat": "acc",
+   "id": "53951f41921c",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "마을버스엔 노조 광고 안 되나?…‘산재 지원’ 광고 막은 대행사",
+   "summary": "돌봄 노동자는 노인, 장애인 등을 돌보며 자세를 바꿔주거나 이동을 도우면서 손과 손목 등을 많이 써 근골격계 질환을 앓는 경우가 많지만, 산재 신청으로 이어지는 경우는 드물다. 부산연구원이 지난달 30일 펴낸...",
+   "url": "https://n.news.naver.com/mnews/article/028/0002835440?sid=102",
+   "orig": "https://www.hani.co.kr/arti/society/labor/1290590.html",
+   "source": "한겨레",
+   "published": "2026-12-04T16:30+09:00",
+   "cat": "hlt",
+   "id": "3b131671a2c3",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "대구대공원 공사현장 겨울철 안전점검…화재·결빙 대비",
+   "summary": "현장이 산림과 맞닿아 있는 점을 고려해 화기 작업 중 불씨가 번지는 것을 막기 위한 조치와 한파·결빙 대응... 결빙 구간에서 근로자가 미끄러져 넘어지는 사고를 막기 위한 대책과 휴게시설 상태도 점검했다. 공사는...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006420463?sid=100",
+   "orig": "https://www.edaily.co.kr/News/Read?newsId=03742486645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "source": "이데일리",
+   "published": "2026-12-04T16:25+09:00",
+   "cat": "acc",
+   "id": "a178d54b4422",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "[법정24] 대전 안전공업 공장 화재, 법인·일부 관계자 불구속 기소…안...",
+   "summary": "인추협이 전달받은 지난 11월 23일자 결정 통지서에 따르면 기소된 법인과 관계자들에게 적용된 혐의에는 중대재해 처벌 등에 관한 법률 위반(산업재해치사), 업무상과실치사·치상, 산업안전보건법 위반, 소방시설 설치 및...",
+   "url": "https://www.cfnews.kr/news/article.html?no=113976",
+   "orig": "https://www.cfnews.kr/news/article.html?no=113976",
+   "source": "cfnews.kr",
+   "published": "2026-12-04T16:24+09:00",
+   "cat": "acc",
+   "id": "7ea32d89ff82",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "한수원, 헬기 활용 산불 대응 강화…원전 안전·전력 공급 안정성 확보",
+   "summary": "보완하고 내년 봄철 산불에 대비해 전 사업장으로 확대 적용할 계획이다. 하경석 한수원 안전경영단장은 “산림청과 긴밀히 협력해 산불로부터 발전소 주요 시설을 보호하고 안정적인 전력 공급에 힘쓰겠다”고 말했다.",
+   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065597711965908",
+   "orig": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065597711965908",
+   "source": "megaeconomy.co.kr",
+   "published": "2026-12-04T16:24+09:00",
+   "cat": "tech",
+   "id": "91f1b95697d5",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "가스안전공사, 북한이탈주민과 따뜻한 동행…사회적 포용·상생의 ESG 경...",
+   "summary": "이는 가스사고 예방이라는 공사의 고유 업무와 사회적 책임을 결합한 업역 특화형 ESG 경영모델로서 공공서비스의 사각지대를 줄이고 국민의 안전권을 보장하는 데에도 기여할 수 있다. 박경국 한국가스안전공사 사장은...",
+   "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205838",
+   "orig": "https://www.energydaily.co.kr/news/articleView.html?idxno=205838",
+   "source": "energydaily.co.kr",
+   "published": "2026-12-04T16:24+09:00",
+   "cat": "tech",
+   "id": "10fd98f76154",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "사업장 명예산업안전감독관은 근로자대표가 추천",
+   "summary": "산업안전보건법 제23조와 시행령 제32조에 따라 고용노동부장관은 추천된 사람을 위촉해야 한다. 근로감독관은 사업장 감독을 할 때 해당 사업장의 명예산업안전감독관이 참여하도록 해야 한다. 다만 해당 사업장에 위촉된...",
+   "url": "https://www.vegannews.co.kr/news/article.html?no=416241",
+   "orig": "https://www.vegannews.co.kr/news/article.html?no=416241",
+   "source": "vegannews.co.kr",
+   "published": "2026-12-04T16:12+09:00",
+   "cat": "law",
+   "id": "1ee7193d1e78",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "귀뚜라미환경테크, 안전보건경영시스템(KOSHA-MS) 인증 획득",
+   "summary": "음식물쓰레기 자동이송시스템 전문기업 귀뚜라미환경테크가 한국산업안전보건공단의 안전보건경영시스템(KOSHA-MS) 인증을 획득했다고 밝혔다. KOSHA-MS 인증은 사업장의 위험요인을 체계적으로 관리하고 산업재해를...",
+   "url": "https://n.news.naver.com/mnews/article/469/0000969572?sid=101",
+   "orig": "https://www.hankookilbo.com/news/article/A2026120414030001362?did=NA",
+   "source": "한국일보",
+   "published": "2026-12-04T16:12+09:00",
+   "cat": "tech",
+   "id": "ea686d4419cf",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "안전보건공단 경기동부지사, 이동노동자 한랭질환 예방 활동",
+   "summary": "/사진 = 안전보건공단 경기동부지사 제공 한파 속에서 장시간 야외 업무를 수행하는 배달 및 택배 종사자들의 건강을 보호하기 위한 재해예방 활동이 전개됐다. 안전보건공단 경기동부지사(지사장 정선식)는 4일 성남시...",
+   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=251974",
+   "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=251974",
+   "source": "안전신문",
+   "published": "2026-12-04T16:06+09:00",
+   "cat": "tech",
+   "id": "7ade19a0007e",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "중부지방고용노동청, 노동감독관 직무집행법 시행 앞두고 중부권역 통합...",
+   "summary": "노동사건 수사와 개정 노동관계 법령 적용 사례, 산업재해 예방대책 등을 공유하며 노동감독 업무의 전문성을 높일 계획이다. 중부지방고용노동청은 오는 7일 오후 2시 본청과 각 지청 노동감독관, 안전보건공단 관계자...",
+   "url": "https://www.kmaeil.com/news/articleView.html?idxno=661119",
+   "orig": "https://www.kmaeil.com/news/articleView.html?idxno=661119",
+   "source": "경인매일",
+   "published": "2026-12-04T16:04+09:00",
+   "cat": "law",
+   "id": "247e38d89ff9",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "부산도시공사, 겨울철 화재·한파 대비 전 시설 안전점검",
+   "summary": "특히 노후 임대주택 등 화재 취약시설은 공사 안전자문단 소속 외부전문가가 참여하는 합동점검을 통해 안전관리 상태를 집중적으로 살피고 있다. 경영진도 직접 현장 점검에 나섰다. 신창호 사장은 지난 2일 동삼2지구...",
+   "url": "https://n.news.naver.com/mnews/article/277/0005852235?sid=102",
+   "orig": "https://view.asiae.co.kr/article/2026120416015577840",
+   "source": "아시아경제",
+   "published": "2026-12-04T16:04+09:00",
+   "cat": "acc",
+   "id": "bb0510d53a8e",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "한 달째 장례도 못 치렀는데... 숨진 20대 미화원 분향소 설치마저 막나",
+   "summary": "▲ 지난 3일 오후, '청주시 폐기물 수집운반 비정규 노동자 이선규 중대재해 사망사고 공동대책위원회'(아래 이선규 대책위)는 청주시청 임시청사 현관 앞에서 대책위 출범 기자회견을 열었다. ⓒ 이선규 대책위 제공 지난...",
+   "url": "https://n.news.naver.com/mnews/article/047/0002538388?sid=102",
+   "orig": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003291337&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+   "source": "오마이뉴스",
+   "published": "2026-12-04T16:01+09:00",
+   "cat": "sev",
+   "id": "e355501338fb",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "요진건설, 신입·경력 공개채용···AI부터 건축·안전까지 인력 확보",
+   "summary": "| 스마트비즈 = 최형호 기자 | 건설업계가 사업 경쟁력 유지를 위한 전문인력 확보에 나서는 가운데... 건설업계의 디지털 전환이 설계와 시공, 공정관리, 안전관리 등 사업 전반으로 확산하면서 관련 기술을 이해하고...",
+   "url": "https://www.smartbizn.com/news/articleView.html?idxno=161601",
+   "orig": "https://www.smartbizn.com/news/articleView.html?idxno=161601",
+   "source": "smartbizn.com",
+   "published": "2026-12-04T16:00+09:00",
+   "cat": "tech",
+   "id": "305519274eb4",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "국가철도공단, 추락·폭발 가정해 장항선 건설현장 대응 점검",
+   "summary": "근로자 추락사고와 위험물 저장소 폭발에 따른 화재 상황을 가정해 인명 구조와 주민 대피 등을 훈련했다. 훈련 뒤에는 상황별 조치 절차와 기관 간 협력·지원체계가 적절했는지 평가하고, 미흡한 부분의 개선 방안을...",
+   "url": "http://www.newsmaker.or.kr/news/articleView.html?idxno=186973",
+   "orig": "http://www.newsmaker.or.kr/news/articleView.html?idxno=186973",
+   "source": "newsmaker.or.kr",
+   "published": "2026-12-04T15:58+09:00",
+   "cat": "acc",
+   "id": "7381220d7428",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "포항시, 태영산전과·부창산업 올해 산업안전보건 우수기업 선정",
+   "summary": "경북 포항시는 4일 올해 산업 안전보건 우수기업으로 선정된 ㈜태영산전과 ㈜부창산업에 인증서와 현판을 수여했다. 산업 안전보건 우수기업은 상시근로자 50인 미만 사업장 중 산업재해 예방과 안전보건 관리에 모범이...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009327916?sid=102",
+   "orig": "https://www.news1.kr/local/daegu-gyeongbuk/6376634",
+   "source": "뉴스1",
+   "published": "2026-12-04T15:55+09:00",
+   "cat": "hlt",
+   "id": "fc9bb94e35d5",
+   "related": [
+    {
+     "source": "국제뉴스",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3772670",
+     "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3772670",
+     "title": "포항시, 태영산전·부창산업 안전 우수기업 선정…각 1천만 원 지원"
+    },
+    {
+     "source": "kbsm.net",
+     "url": "https://www.kbsm.net/news/view.php?idx=544603",
+     "orig": "https://www.kbsm.net/news/view.php?idx=544603",
+     "title": "포항시, 태영산전·부창산업 산업안전보건 우수기업 선정"
+    }
+   ],
+   "day": "2026-12-04",
+   "watch": []
+  },
   {
    "title": "박채근 피클 대표 \"안전한 서비스 최우선…에이전트 좋은 기준 만들어야...",
    "summary": "에이전트 스타트업 '피클(Pickle)'의 박채근 대표가 서비스 안전성과 신뢰성 확보를 최우선 과제로 내세웠다.... 그러면서 \"AI 에이전트 산업이 건강하게 자리 잡으려면 업계가 수용할 수 있는 좋은 기준을 만드는 것이 첫...",
@@ -360,7 +594,14 @@
    "published": "2026-12-04T14:13+09:00",
    "cat": "tech",
    "id": "7402e7cfa380",
-   "related": [],
+   "related": [
+    {
+     "source": "뉴스토마토",
+     "url": "http://www.newstomato.com/ReadNews.aspx?no=1323035&inflow=N",
+     "orig": "http://www.newstomato.com/ReadNews.aspx?no=1323035&inflow=N",
+     "title": "대우건설, 자율주행 측량 로봇 공개…AI 건설기술 확대"
+    }
+   ],
    "day": "2026-12-04",
    "watch": []
   },
@@ -393,7 +634,14 @@
    "published": "2026-12-04T14:02+09:00",
    "cat": "law",
    "id": "bf559b8c5308",
-   "related": [],
+   "related": [
+    {
+     "source": "헤럴드경제",
+     "url": "https://n.news.naver.com/mnews/article/016/0002732766?sid=101",
+     "orig": "https://biz.heraldcorp.com/article/10959582?ref=naver",
+     "title": "中 시장총국, 한국식품과학연구원 방문…식품안전 교류 확대"
+    }
+   ],
    "day": "2026-12-04",
    "watch": []
   },
@@ -1150,6 +1398,12 @@
      "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212571",
      "orig": "https://www.lcnews.co.kr/news/articleView.html?idxno=212571",
      "title": "대우건설, 측량부터 안전관리…AI·로봇 기반 스마트건설 혁신 속도전"
+    },
+    {
+     "source": "wolyo.co.kr",
+     "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=321563",
+     "orig": "https://www.wolyo.co.kr/news/articleView.html?idxno=321563",
+     "title": "대우건설, AI·로봇으로 건설현장 혁신…측량부터 안전관리까지 자동화"
     }
    ],
    "day": "2026-12-04",
@@ -1215,6 +1469,12 @@
      "url": "https://www.ajunews.com/view/20261204105748206",
      "orig": "https://www.ajunews.com/view/20261204105748206",
      "title": "대우건설, 측량부터 안전관리까지…AI·로봇 기술 현장 적용 확대"
+    },
+    {
+     "source": "동아일보",
+     "url": "https://n.news.naver.com/mnews/article/020/0003767487?sid=101",
+     "orig": "https://www.donga.com/news/Economy/article/all/20261204/135144459/1",
+     "title": "대우건설, AI 건설기술 현장에 확대 적용…측량 로봇부터 안전관제까지"
     }
    ],
    "day": "2026-12-04",
@@ -1394,6 +1654,12 @@
      "url": "https://www.cnbnews.com/news/articleView.html?idxno=1026705",
      "orig": "https://www.cnbnews.com/news/articleView.html?idxno=1026705",
      "title": "안전보건공단, 감사인대회서 최우수기관상·자랑스러운 감사인상"
+    },
+    {
+     "source": "에너지경제",
+     "url": "https://www.ekn.kr/web/view.php?key=20261204026189056",
+     "orig": "https://www.ekn.kr/web/view.php?key=20261204026189056",
+     "title": "안전보건공단 한국감사인대회 2관왕…‘청렴·감사’ 역량 인정"
     }
    ],
    "day": "2026-12-04",
