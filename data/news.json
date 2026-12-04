@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T12:52+09:00",
+ "updatedAt": "2026-12-04T13:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "서울경제TV",
    "cat": "tech",
    "day": "2026-12-04",
-   "count": 7
+   "count": 8
   },
   {
    "id": "19380dc53658",
@@ -52,25 +52,181 @@
    "count": 5
   },
   {
-   "id": "cc7b0a66e2ce",
-   "title": "대우건설, 측량부터 안전관리까지…AI 기반 혁신기술 선보여",
-   "url": "https://n.news.naver.com/mnews/article/001/0016480448?sid=101",
-   "source": "연합뉴스",
+   "id": "c222f8d47dfc",
+   "title": "안전보건공단, 한국감사인대회 청렴윤리 최우수기관 선정",
+   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=251961",
+   "source": "안전신문",
    "cat": "tech",
    "day": "2026-12-04",
-   "count": 3
+   "count": 4
   },
   {
-   "id": "ec7fd5a0f6a9",
-   "title": "대우건설, 측량 로봇부터 설계·안전관리 AI까지 현장 도입 확대",
-   "url": "https://www.businessplus.kr/news/articleView.html?idxno=120945",
-   "source": "businessplus.kr",
-   "cat": "tech",
+   "id": "a90456fa19d6",
+   "title": "천안 폐기물 처리업체 70대 작업자 후진 화물차에 치여 사망",
+   "url": "https://n.news.naver.com/mnews/article/001/0016480780?sid=102",
+   "source": "연합뉴스",
+   "cat": "sev",
    "day": "2026-12-04",
    "count": 3
   }
  ],
  "articles": [
+  {
+   "title": "인공지능 활용 식품안전 혁신 모색",
+   "summary": "식품의약품안전처(이하 식약처)는 국내 식품안전관리 정책 및 기술 동향과 AI를 활용한 관리 방향을 제시했으며, 해썹인증원은 스마트 해썹 사업의 추진 현황과 구축 사례, 도입 효과 및 향후 발전 방향을 소개했다. 이어...",
+   "url": "https://www.chukkyung.co.kr/news/articleView.html?idxno=84093",
+   "orig": "https://www.chukkyung.co.kr/news/articleView.html?idxno=84093",
+   "source": "chukkyung.co.kr",
+   "published": "2026-12-04T13:48+09:00",
+   "cat": "tech",
+   "id": "78eabb6e0d58",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "의정부 장암동서 택시·SUV 충돌…1명 경상, 1명 심정지",
+   "summary": "택시에 불이 나 소방은 진화 작업을 벌였다. 쏘렌토 운전자인 남성(68)은 심정지 상태로 구조됐다. 현장에서... 타박상을 입어 의정부 소재 병원으로 옮겨졌다. 경찰과 소방은 정확한 사고 원인과 경위를 조사하고 있다.",
+   "url": "https://n.news.naver.com/mnews/article/014/0005614445?sid=102",
+   "orig": "https://www.fnnews.com/news/202612041339399778",
+   "source": "파이낸셜뉴스",
+   "published": "2026-12-04T13:47+09:00",
+   "cat": "sev",
+   "id": "ebb09df75b7e",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "AI 가짜 목소리 판별 기준 마련…TTA, 생활안전·AI 표준 285건 채택",
+   "summary": "관련 기술 표준도 채택했다. 화재 발생 시 건물 내부에서 안전한 비상구를 찾도록 돕는 표준도 마련됐다.... 2026년 우수 표준화위원회(의장) △광전송 이한협(ETRI) △공간정보 홍상기(안양대) △스마트 에너지·환경...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006420288?sid=105",
+   "orig": "https://www.edaily.co.kr/News/Read?newsId=02896246645675240&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "source": "이데일리",
+   "published": "2026-12-04T13:45+09:00",
+   "cat": "tech",
+   "id": "c068a7f64a4b",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "‘야간근로 가이드라인’ 발표…수당 감소부터 주간 전환까지 쟁점 짚어...",
+   "summary": "고용노동부가 연속 야간근무를 3일 이하로 관리하도록 권고하는 첫 야간근로 가이드라인을 내놨다. 법적... 산업안전보건법 제5조 제1항 제2호도 사업주에게 근로자의 신체적 피로와 정신적 스트레스를 줄일 수 있는...",
+   "url": "http://www.worklaw.co.kr/view/view.asp?accessSite=Naver&accessMethod=Search&accessMenu=News&in_cate=124&in_cate2=0&gopage=1&bi_pidx=39802",
+   "orig": "http://www.worklaw.co.kr/view/view.asp?accessSite=Naver&accessMethod=Search&accessMenu=News&in_cate=124&in_cate2=0&gopage=1&bi_pidx=39802",
+   "source": "worklaw.co.kr",
+   "published": "2026-12-04T13:44+09:00",
+   "cat": "law",
+   "id": "ef6f9398c0d1",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "유통업계, 인재 키우고 사회 안전망 넓힌다",
+   "summary": "유통업계가 임직원 역량 강화와 미래 인재 육성에 투자를 확대하는 한편, 철도 이용객의 안전을 위한 공익... 그룹은 경영진의 교육 참여와 학습 중심 조직문화, 현장에 적용할 수 있는 실무 교육 등을 주요 성과로...",
+   "url": "https://www.pressman.kr/news/articleView.html?idxno=104836",
+   "orig": "https://www.pressman.kr/news/articleView.html?idxno=104836",
+   "source": "pressman.kr",
+   "published": "2026-12-04T13:44+09:00",
+   "cat": "tech",
+   "id": "0f92d86774f0",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "\"신뢰는 하루아침에 회복되지 않는다\" 당진 노사민정, 일터 갈등 해법 ...",
+   "summary": "노사민정,노사갈등,토크콘서트,갈등을넘어상생으로,당진시근로자종합복지관,KG스틸,한국노총,한국노총충남세종지역본부,명지안전보건연구소,당진정보고,자동화,세대갈등,산업안전,노사상생,일터갈등,당진시",
+   "url": "https://www.idjnews.kr/news/articleView.html?idxno=304432",
+   "orig": "https://www.idjnews.kr/news/articleView.html?idxno=304432",
+   "source": "idjnews.kr",
+   "published": "2026-12-04T13:38+09:00",
+   "cat": "hlt",
+   "id": "ad6ef5975849",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "대우건설, AI·로봇으로 건설 현장 디지털화…측량·설계·안전관리 기술...",
+   "summary": "건설산업의 디지털 전환을 추진해 온 성과도 소개했다. 이번 전시에서 주목받은 기술 중 하나는 자율주행... 안전보건교육 시스템 등을 선보였다. 영상 기반 관제 기술을 활용해 현장 위험 요소를 파악하고, 외국인...",
+   "url": "https://www.e-science.co.kr/news/articleView.html?idxno=141543",
+   "orig": "https://www.e-science.co.kr/news/articleView.html?idxno=141543",
+   "source": "e-science.co.kr",
+   "published": "2026-12-04T13:28+09:00",
+   "cat": "tech",
+   "id": "c9494c9c49df",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "대우건설, AI활용도 더 커진다…측량·분석·점검·안전까지",
+   "summary": "지난해 11월 스마트건설 얼라이언스 제3기 의장사를 맡은 이후 기술기업 간 협력과 건설산업의 디지털... 대우건설은 지난 6월 과천 G-TOWN 개발사업 현장에서 열린 안전보건 소통 간담회에서 AI 기반 CCTV 스마트...",
+   "url": "https://www.autodaily.co.kr/news/articleView.html?idxno=602748",
+   "orig": "https://www.autodaily.co.kr/news/articleView.html?idxno=602748",
+   "source": "autodaily.co.kr",
+   "published": "2026-12-04T13:26+09:00",
+   "cat": "tech",
+   "id": "aa88741efc77",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "HN스마트코리아, 맨홀 추락 막는 혁신기술로 시민안전 지킨다",
+   "summary": "기후재난에 대한 선제적 대응이 중요해지는 가운데 시민의 생명과 안전을 지키기 위한 에이치엔스마트코리아의 기술 혁신이 도시안전 인프라의 새로운 대안으로 주목받고 있다.",
+   "url": "https://www.newspim.com/news/view/20261204000591",
+   "orig": "https://www.newspim.com/news/view/20261204000591",
+   "source": "뉴스핌",
+   "published": "2026-12-04T13:15+09:00",
+   "cat": "tech",
+   "id": "7bb006400828",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "서왕진 \"CSO 세워도 CEO 중대재해 책임 못 피해\"",
+   "summary": "없도록 법 개정 추진 \"CSO가 실질적 경영책임자의 면죄부가 돼선 안 된다\"며 생명·안전 보호 책임을 명확히 해야 한다고 강조.사진=국제뉴스DB 서왕진 조국혁신당 의원이 이른바 '방패막이 CSO'를 차단하는 중대재해처벌...",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3772398",
+   "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3772398",
+   "source": "국제뉴스",
+   "published": "2026-12-04T13:04+09:00",
+   "cat": "law",
+   "id": "c586f022521f",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "가스안전公, '한국감사인 대회' 준법감시부문 기관大賞 영예",
+   "summary": "한국가스안전공사는 3일 부산 웨스틴 조선에서 감사 분야 전문가와 공공·민간 부문 감사인들이 참석한... 공사는 위험기반 감사체계 운영과 일상감사·상시 모니터링을 통한 사전 예방 중심의 준법감시, 청렴·윤리경영...",
+   "url": "http://www.e2news.com/news/articleView.html?idxno=336792",
+   "orig": "http://www.e2news.com/news/articleView.html?idxno=336792",
+   "source": "이투뉴스",
+   "published": "2026-12-04T13:04+09:00",
+   "cat": "tech",
+   "id": "cf69433fced6",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "대전서부소방서, 도마큰시장 스마트 안전 플랫폼 보고회ㆍ시연",
+   "summary": "소방서는 이번 시연을 통해 디지털트윈 기반 스마트 안전관리 기술의 현장 활용 가능성을 검토하고 전통시장 화재 등 각종 재난에 효과적으로 대응할 수 있는 안전관리 체계 구축을 위해 지속적으로 협력해 나갈 계획이다....",
+   "url": "http://fpn119.co.kr/260484",
+   "orig": "http://fpn119.co.kr/260484",
+   "source": "fpn119.co.kr",
+   "published": "2026-12-04T13:02+09:00",
+   "cat": "tech",
+   "id": "0da3dbbe8f0a",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
   {
    "title": "'한마음 한뜻' 전북 노사민정, 부안서 '안전일터 확산' 공동선언",
    "summary": "상영, 고용노동부 전주지청의 ‘전북형 안심일터’ 정책 특강, 노사민정 대표 선포식, 참석자 전원 공동선언 순으로 진행됐다. 정책 특강에서는 기초노동질서 확립과 소규모 사업장 지원 강화, 산업재해 예방, 지방정부...",
@@ -138,6 +294,12 @@
      "url": "https://n.news.naver.com/mnews/article/421/0009327245?sid=102",
      "orig": "https://www.news1.kr/local/daejeon-chungnam/6376297",
      "title": "천안 폐기물처리업체서 70대 작업자 화물차에 치여 숨져"
+    },
+    {
+     "source": "lghellovision.net",
+     "url": "http://news.lghellovision.net/news/articleView.html?idxno=564874",
+     "orig": "http://news.lghellovision.net/news/articleView.html?idxno=564874",
+     "title": "천안 폐기물 처리 업체 70대 작업자 후진 화물차에 치여 사망"
     }
    ],
    "day": "2026-12-04",
@@ -669,6 +831,12 @@
      "url": "http://www.popcornnews.net/news/articleView.html?idxno=142836",
      "orig": "http://www.popcornnews.net/news/articleView.html?idxno=142836",
      "title": "더존비즈온, 안전보건 국제표준 인증 획득…환경경영 인증도 갱신"
+    },
+    {
+     "source": "kdpress.co.kr",
+     "url": "https://www.kdpress.co.kr/news/articleView.html?idxno=210204",
+     "orig": "https://www.kdpress.co.kr/news/articleView.html?idxno=210204",
+     "title": "더존비즈온, 환경·안전보건 경영시스템 신규 획득 및 국제표준 재인증"
     }
    ],
    "day": "2026-12-04",
@@ -735,6 +903,18 @@
      "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230338",
      "orig": "https://www.energy-news.co.kr/news/articleView.html?idxno=230338",
      "title": "안전보건공단, 한국감사인대회 2관왕…청렴·감사 역량 인정"
+    },
+    {
+     "source": "한국경제",
+     "url": "https://n.news.naver.com/mnews/article/015/0005361984?sid=102",
+     "orig": "https://www.hankyung.com/article/202612049706h",
+     "title": "안전보건공단, \"한국감사인대회 2관왕\""
+    },
+    {
+     "source": "cnbnews.com",
+     "url": "https://www.cnbnews.com/news/articleView.html?idxno=1026705",
+     "orig": "https://www.cnbnews.com/news/articleView.html?idxno=1026705",
+     "title": "안전보건공단, 감사인대회서 최우수기관상·자랑스러운 감사인상"
     }
    ],
    "day": "2026-12-04",
