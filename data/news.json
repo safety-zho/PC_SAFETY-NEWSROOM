@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T22:34+09:00",
+ "updatedAt": "2026-12-05T08:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,52 +25,203 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
-   "id": "cc7b0a66e2ce",
-   "title": "대우건설, 측량부터 안전관리까지…AI 기반 혁신기술 선보여",
-   "url": "https://n.news.naver.com/mnews/article/001/0016480448?sid=101",
-   "source": "연합뉴스",
-   "cat": "tech",
-   "day": "2026-12-04",
-   "count": 8
-  },
-  {
-   "id": "9028fe37bead",
-   "title": "더존비즈온, 환경·안전보건 국제표준 인증…ESG 경영 강화",
-   "url": "https://www.sentv.co.kr/article/view/sentv202612040049",
-   "source": "서울경제TV",
-   "cat": "tech",
-   "day": "2026-12-04",
-   "count": 8
-  },
-  {
-   "id": "a90456fa19d6",
-   "title": "천안 폐기물 처리업체 70대 작업자 후진 화물차에 치여 사망",
-   "url": "https://n.news.naver.com/mnews/article/001/0016480780?sid=102",
+   "id": "5e18cdcf2822",
+   "title": "문경 고무제품 제조공장서 60대 작업자 기계에 끼여 숨져",
+   "url": "https://n.news.naver.com/mnews/article/001/0016481882?sid=102",
    "source": "연합뉴스",
    "cat": "sev",
-   "day": "2026-12-04",
-   "count": 6
+   "day": "2026-12-05",
+   "count": 8
   },
   {
-   "id": "c222f8d47dfc",
-   "title": "안전보건공단, 한국감사인대회 청렴윤리 최우수기관 선정",
-   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=251961",
-   "source": "안전신문",
+   "id": "3e4961178408",
+   "title": "이동엽 전기안전공사 발전사용전검사부장 \"안전은 지키고 검사 지연은 ...",
+   "url": "https://www.electimes.com/news/articleView.html?idxno=375614",
+   "source": "electimes.com",
    "cat": "tech",
-   "day": "2026-12-04",
-   "count": 6
+   "day": "2026-12-05",
+   "count": 1
   },
   {
-   "id": "e2f9f0591dfb",
-   "title": "화성특례시, 국제 안전보건경영시스템 'ISO 45001' 1차 사후심사 통과",
-   "url": "https://www.eroun.net/news/articleView.html?idxno=97524",
-   "source": "eroun.net",
-   "cat": "hlt",
-   "day": "2026-12-04",
-   "count": 6
+   "id": "f53fea6895a9",
+   "title": "\"경영책임자 처벌 회피 꼼수 막는다\".. 서왕진 의원, 중처법 개정안 대...",
+   "url": "https://n.news.naver.com/mnews/article/659/0000049311?sid=102",
+   "source": "jmbc.co.kr",
+   "cat": "law",
+   "day": "2026-12-05",
+   "count": 1
+  },
+  {
+   "id": "f1621c82da8a",
+   "title": "[데스크 칼럼] 산업 육성보다 사고 안 치기만 바라는 금융 당국",
+   "url": "https://n.news.naver.com/mnews/article/366/0001209572?sid=110",
+   "source": "조선일보",
+   "cat": "acc",
+   "day": "2026-12-05",
+   "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "이동엽 전기안전공사 발전사용전검사부장 \"안전은 지키고 검사 지연은 ...",
+   "summary": "일정과 기술지원을 연계하는 선제적 검사체계 구축에 힘쓰고 있다. 사업자의 부담을 줄이면서 안전성을 확보할 수 있도록 조직과 검사방법, 업무 절차를 함께 개선하고 있다. 대표적인 사례가 해상풍력 스마트검사다. 기존...",
+   "url": "https://www.electimes.com/news/articleView.html?idxno=375614",
+   "orig": "https://www.electimes.com/news/articleView.html?idxno=375614",
+   "source": "electimes.com",
+   "published": "2026-12-05T07:06+09:00",
+   "cat": "tech",
+   "id": "3e4961178408",
+   "related": [],
+   "day": "2026-12-05",
+   "watch": []
+  },
+  {
+   "title": "\"경영책임자 처벌 회피 꼼수 막는다\".. 서왕진 의원, 중처법 개정안 대...",
+   "summary": "안전 의무를 어긴 경영책임자 처벌을 골자로 만들어진 중대재해처벌법의 실효성을 높이기 위한 법 개정이... 따로 선임하고 있다는 이유로 중대재해가 발생한 사업체의 대표이사에게 무죄를 선고한 바 있습니다.",
+   "url": "https://n.news.naver.com/mnews/article/659/0000049311?sid=102",
+   "orig": "http://www.jmbc.co.kr/news/view/70325",
+   "source": "jmbc.co.kr",
+   "published": "2026-12-05T07:05+09:00",
+   "cat": "law",
+   "id": "f53fea6895a9",
+   "related": [],
+   "day": "2026-12-05",
+   "watch": []
+  },
+  {
+   "title": "문경 고무제품 제조공장서 60대 작업자 기계에 끼여 숨져",
+   "summary": "제품 제조사업장에서 60대 작업자 A씨가 기계에 끼였다. A씨는 동료의 신고를 받고 출동한 119에 의해 심정지 상태로 병원으로 옮겨졌으나 숨졌다. 경찰은 사업장 관계자 등을 상대로 정확한 사고 경위를 조사 중이다.",
+   "url": "https://n.news.naver.com/mnews/article/001/0016481882?sid=102",
+   "orig": "https://www.yna.co.kr/view/AKR20261205009900053?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-05T06:35+09:00",
+   "cat": "sev",
+   "id": "5e18cdcf2822",
+   "related": [
+    {
+     "source": "경북매일",
+     "url": "https://www.kbmaeil.com/article/20261205500011",
+     "orig": "https://www.kbmaeil.com/article/20261205500011",
+     "title": "문경 고무제품 공장서 60대 작업자 끼임 사고로 숨져"
+    },
+    {
+     "source": "뉴스1",
+     "url": "https://n.news.naver.com/mnews/article/421/0009328340?sid=102",
+     "orig": "https://www.news1.kr/local/daegu-gyeongbuk/6377020",
+     "title": "문경 고무제품 제조공장서 60대 기계에 끼여 숨져"
+    },
+    {
+     "source": "MBC",
+     "url": "https://n.news.naver.com/mnews/article/214/0001540168?sid=102",
+     "orig": "https://imnews.imbc.com/news/2026/society/article/6871139_36918.html",
+     "title": "경북 문경 고무제품 제조공장에서 60대 기계에 끼여 숨져"
+    },
+    {
+     "source": "서울신문",
+     "url": "https://n.news.naver.com/mnews/article/081/0003706234?sid=102",
+     "orig": "https://www.seoul.co.kr/news/society/2026/12/05/20261205500008?wlog_tag3=naver",
+     "title": "문경 제조공장서 작업자 숨져…기계에 끼여"
+    },
+    {
+     "source": "kbsm.net",
+     "url": "https://www.kbsm.net/news/view.php?idx=544627",
+     "orig": "https://www.kbsm.net/news/view.php?idx=544627",
+     "title": "문경 고무제품 제조공장서 60대 작업자 기계에 끼여 숨져"
+    },
+    {
+     "source": "뉴시스",
+     "url": "https://n.news.naver.com/mnews/article/003/0014365098?sid=102",
+     "orig": "https://www.newsis.com/view/NISX20261205_0003896881",
+     "title": "문경 고무 제품 제조 공장서 기계 끼임…60대 심정지"
+    },
+    {
+     "source": "동아일보",
+     "url": "https://n.news.naver.com/mnews/article/020/0003767616?sid=102",
+     "orig": "https://www.donga.com/news/Society/article/all/20261205/135147478/2",
+     "title": "문경 고무제품 제조공장서 60대 작업자 기계에 끼여 숨져"
+    }
+   ],
+   "day": "2026-12-05",
+   "watch": []
+  },
+  {
+   "title": "\"오수혈 비극 방지 위한 '구조적 안전망' 구축 중요\"",
+   "summary": "﻿﻿﻿﻿﻿﻿최근 발생한 수혈 관련 환자안전사고로 오수혈에 대한 사회적 불안이 다시 커지고 있다.... 차단형’ 기술 시스템을 도입해야 한다. 환자와 혈액제제 바코드를 대조하는 스마트 수혈 시스템을 구축하고...",
+   "url": "https://dailymedi.com/news/news_view.php?wr_id=941295",
+   "orig": "https://dailymedi.com/news/news_view.php?wr_id=941295",
+   "source": "dailymedi.com",
+   "published": "2026-12-05T06:32+09:00",
+   "cat": "tech",
+   "id": "dc4656ce829b",
+   "related": [],
+   "day": "2026-12-05",
+   "watch": []
+  },
+  {
+   "title": "포항시, 산업안전보건 우수기업 2곳 선정…개선비 2000만원 지원",
+   "summary": "선정 과정에는 고용노동부 포항지청과 안전보건공단 경북동부지사, 산업안전 분야 전문가 등이 참여했다. 서류심사와 현장평가를 통해 산업재해 발생 여부, 안전보건관리체계 구축, 안전보건교육 참여도, 위험성평가...",
+   "url": "https://www.ajunews.com/view/20261205012134560",
+   "orig": "https://www.ajunews.com/view/20261205012134560",
+   "source": "아주경제",
+   "published": "2026-12-05T05:02+09:00",
+   "cat": "law",
+   "id": "b067ce994179",
+   "related": [],
+   "day": "2026-12-05",
+   "watch": []
+  },
+  {
+   "title": "[데스크 칼럼] 산업 육성보다 사고 안 치기만 바라는 금융 당국",
+   "summary": "이후 감사원은 부실 감독 책임을 물어 금융감독원 직원 2명에게 정직, 2명에게 경징계 이상을 요구했다.... 당국부터 자유롭게 해줘야 한다. 당국자가 아무것도 안 하는 게 안전하다고 느끼면 새로운 산업이 자랄 여지가 없다.",
+   "url": "https://n.news.naver.com/mnews/article/366/0001209572?sid=110",
+   "orig": "https://biz.chosun.com/opinion/desk_column/2026/12/05/J5VII2TTBBFFZHBELTXA4ZOQT4/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "source": "조선일보",
+   "published": "2026-12-05T04:03+09:00",
+   "cat": "acc",
+   "id": "f1621c82da8a",
+   "related": [],
+   "day": "2026-12-05",
+   "watch": []
+  },
+  {
+   "title": "러 핵무기 연구소서 폭발 사고… 직원 5명 사망",
+   "summary": "4일(현지시간) 연합뉴스와 러시아 관영 타스 통신에 따르면 러시아 연방 핵센터 전러시아 실험물리연구소(RFNC-VNIIEF)는 산업시설 유지보수 작업 중 사고가 발생했다고 밝혔다. 조사 결과 재래식 탄약 제조시설에서...",
+   "url": "https://www.newscj.com/news/articleView.html?idxno=3454861",
+   "orig": "https://www.newscj.com/news/articleView.html?idxno=3454861",
+   "source": "천지일보",
+   "published": "2026-12-05T00:40+09:00",
+   "cat": "sev",
+   "id": "73e7c0673f56",
+   "related": [],
+   "day": "2026-12-05",
+   "watch": []
+  },
+  {
+   "title": "19위 추락 맨유, 팬이 건넨 가짜 해고 서류에 CEO 투척 대응",
+   "summary": "P45는 영국에서 근로자가 퇴사할 때 고용주로부터 받는 세금 관련 서류로, 구단을 떠나라는 뜻을 담은 행동이었다. 현재 맨유는 올 시즌 잉글랜드 프리미어리그(PL) 13경기에서 1승 5무 7패를 기록하며 19위까지...",
+   "url": "https://www.ftimes.kr/news/articleView.html?idxno=41538",
+   "orig": "https://www.ftimes.kr/news/articleView.html?idxno=41538",
+   "source": "ftimes.kr",
+   "published": "2026-12-05T00:00+09:00",
+   "cat": "acc",
+   "id": "51bc9b32f773",
+   "related": [],
+   "day": "2026-12-05",
+   "watch": []
+  },
+  {
+   "title": "세종시, 행정 '협업 감찰', 소방 '실전 강제처분' 시민 생명 지킨다",
+   "summary": "국토안전관리원은 장마철 침수 피해를 막기 위한 '우기 대비 배수펌프장 합동 안전점검' 사례를, 한국산업안전보건공단은 사고 위험이 큰 현장을 불시에 파고든 '중·소규모 고위험 건설현장 패트롤 불시점검' 사례를 각각...",
+   "url": "http://www.ccnnews.co.kr/news/articleView.html?idxno=418993",
+   "orig": "http://www.ccnnews.co.kr/news/articleView.html?idxno=418993",
+   "source": "ccnnews.co.kr",
+   "published": "2026-12-04T23:10+09:00",
+   "cat": "tech",
+   "id": "b41db3787a61",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
   {
    "title": "[속보] 창원 공장서 50대, 용접작업 중 4.5m 아래로 추락 사망…작업중...",
    "summary": "사고가 난 공장은 상시근로자 5인 이상 사업장으로, 중대재해처벌법 적용 대상인 곳으로 파악됐다. 고용부는 이 사업장에 작업 중지 명령을 내리는 한편, 업무상 과실 여부를 수사하고 있다.",
@@ -379,7 +530,14 @@
    "published": "2026-12-04T17:51+09:00",
    "cat": "tech",
    "id": "268d5a8edfa9",
-   "related": [],
+   "related": [
+    {
+     "source": "파이낸셜뉴스",
+     "url": "https://n.news.naver.com/mnews/article/014/0005614627?sid=102",
+     "orig": "https://www.fnnews.com/news/202612050148434783",
+     "title": "지평, '중대재해 예방과 CEO의 안전 경영' 세미나 [로펌소식]"
+    }
+   ],
    "day": "2026-12-04",
    "watch": []
   },
@@ -1714,7 +1872,14 @@
    "published": "2026-12-04T11:24+09:00",
    "cat": "tech",
    "id": "659163e43d01",
-   "related": [],
+   "related": [
+    {
+     "source": "sisacast.kr",
+     "url": "http://www.sisacast.kr/news/articleView.html?idxno=102799",
+     "orig": "http://www.sisacast.kr/news/articleView.html?idxno=102799",
+     "title": "대우건설, '2026 스마트건설·안전·AI EXPO' 참가…건설산업 디지털 전..."
+    }
+   ],
    "day": "2026-12-04",
    "watch": []
   },
@@ -1772,6 +1937,12 @@
      "url": "http://www.newsdream.kr/news/articleView.html?idxno=123713",
      "orig": "http://www.newsdream.kr/news/articleView.html?idxno=123713",
      "title": "대우건설, '2026 스마트건설·안전·AI 엑스포' 참가"
+    },
+    {
+     "source": "라이브뉴스",
+     "url": "https://www.livesnews.com/news/article.html?no=66709",
+     "orig": "https://www.livesnews.com/news/article.html?no=66709",
+     "title": "대우건설, '2026 스마트건설안전 AI EXPO' 참가…협력사와 혁신기술 6종..."
     }
    ],
    "day": "2026-12-04",
