@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T13:53+09:00",
+ "updatedAt": "2026-12-04T14:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -34,6 +34,24 @@
    "count": 8
   },
   {
+   "id": "e2f9f0591dfb",
+   "title": "화성특례시, 국제 안전보건경영시스템 'ISO 45001' 1차 사후심사 통과",
+   "url": "https://www.eroun.net/news/articleView.html?idxno=97524",
+   "source": "eroun.net",
+   "cat": "hlt",
+   "day": "2026-12-04",
+   "count": 6
+  },
+  {
+   "id": "cc7b0a66e2ce",
+   "title": "대우건설, 측량부터 안전관리까지…AI 기반 혁신기술 선보여",
+   "url": "https://n.news.naver.com/mnews/article/001/0016480448?sid=101",
+   "source": "연합뉴스",
+   "cat": "tech",
+   "day": "2026-12-04",
+   "count": 5
+  },
+  {
    "id": "19380dc53658",
    "title": "가스안전公, 2년 연속 감사 분야 기관대상 수상",
    "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230334",
@@ -43,34 +61,179 @@
    "count": 5
   },
   {
-   "id": "e2f9f0591dfb",
-   "title": "화성특례시, 국제 안전보건경영시스템 'ISO 45001' 1차 사후심사 통과",
-   "url": "https://www.eroun.net/news/articleView.html?idxno=97524",
-   "source": "eroun.net",
-   "cat": "hlt",
-   "day": "2026-12-04",
-   "count": 5
-  },
-  {
-   "id": "c222f8d47dfc",
-   "title": "안전보건공단, 한국감사인대회 청렴윤리 최우수기관 선정",
-   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=251961",
-   "source": "안전신문",
-   "cat": "tech",
-   "day": "2026-12-04",
-   "count": 4
-  },
-  {
    "id": "a90456fa19d6",
    "title": "천안 폐기물 처리업체 70대 작업자 후진 화물차에 치여 사망",
    "url": "https://n.news.naver.com/mnews/article/001/0016480780?sid=102",
    "source": "연합뉴스",
    "cat": "sev",
    "day": "2026-12-04",
-   "count": 3
+   "count": 4
   }
  ],
  "articles": [
+  {
+   "title": "인천교통공사, 시설물 동파·화재 예방부터 제설장비 관리까지 겨울철 ...",
+   "summary": "이번 점검에서는 시설물 동파 방지와 화재 예방 상태, 폭설 대비 제설 자재·장비 비치 및 관리 상태, 작업장 시설물의 안전관리 실태 등을 확인했다. 공사 경영진은 중정비 작업장과 검사고를 직접 찾아 시설물 관리 상태와...",
+   "url": "https://www.kmaeil.com/news/articleView.html?idxno=661081",
+   "orig": "https://www.kmaeil.com/news/articleView.html?idxno=661081",
+   "source": "경인매일",
+   "published": "2026-12-04T14:46+09:00",
+   "cat": "tech",
+   "id": "6b0a12546ede",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "과징금 14배에 노란봉투법·중대재해까지… 로펌은 호황, 기업은 부담",
+   "summary": "김위상 국민의힘 의원실이 고용노동부에서 받은 자료에 따르면 법 시행 이후 지난달 20일까지 하청 노조의... 공소청 자료에 따르면 중대재해처벌법 위반 혐의 기소 건수는 2022년 11건에서 지난해 97건으로 약 8.8배...",
+   "url": "https://n.news.naver.com/mnews/article/366/0001209479?sid=102",
+   "orig": "https://biz.chosun.com/topics/law_firm/2026/12/04/U6SA5ISP35EIBL63QBM5KBRJTE/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "source": "조선일보",
+   "published": "2026-12-04T14:36+09:00",
+   "cat": "law",
+   "id": "aedf563c1116",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "중대재해 '회장님 방패막이' 차단한다",
+   "summary": "실제 지난해 12월 19일 수원지법 여주지원은 물류센터 신축공사 현장에서 하청업체 노동자가 사망한 사고와 관련해 중대재해처벌법 위반 혐의로 기소된 원청 대표이사에게 무죄를 선고했다. 법원은 안전보건 업무에 관한...",
+   "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248263",
+   "orig": "https://www.safetimes.co.kr/news/articleView.html?idxno=248263",
+   "source": "세이프타임즈",
+   "published": "2026-12-04T14:26+09:00",
+   "cat": "law",
+   "id": "e1dc44d013ba",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "자율주행 측량 로봇·AI 설계 분석…대우건설, 스마트건설 기술 현장 배...",
+   "summary": "안전보건교육 시스템을 가동해 외국인 근로자 안전관리 역량을 높였다. 대우건설 관계자는 \"스마트건설... 건설산업의 디지털 혁신을 선도해 나가겠다\"고 말했다. [AI Q&A] Q. 대우건설이 참가한 '2026 스마트건설·안전·AI...",
+   "url": "https://www.newspim.com/news/view/20261204000713",
+   "orig": "https://www.newspim.com/news/view/20261204000713",
+   "source": "뉴스핌",
+   "published": "2026-12-04T14:13+09:00",
+   "cat": "tech",
+   "id": "7402e7cfa380",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "대우건설, AI 기반 스마트건설 기술 확대···건설현장 생산성, 안전성...",
+   "summary": "대우건설은 4일 \"지난 11월 25일부터 27일까지 경기도 고양시 킨텍스에서 열린 '2026 스마트건설·안전·AI EXPO'에 참가, 협력사들과 총 6개의 혁신 기술을 선보였다\"고 밝혔다. '스마트건설·안전·AI엑스포'는 국토교통부가...",
+   "url": "https://www.ngonews.kr/news/articleView.html?idxno=245150",
+   "orig": "https://www.ngonews.kr/news/articleView.html?idxno=245150",
+   "source": "ngonews.kr",
+   "published": "2026-12-04T14:06+09:00",
+   "cat": "tech",
+   "id": "04de046ba3f0",
+   "related": [
+    {
+     "source": "intn.co.kr",
+     "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000754",
+     "orig": "https://www.intn.co.kr/news/articleView.html?idxno=3000754",
+     "title": "대우건설, AI·로봇 활용 스마트건설 기술 확대…현장 생산성·안전 강화"
+    }
+   ],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "한국식품과학연구원, 중국 국가시장감독관리총국과 식품안전 분야 교류...",
+   "summary": "식품안전 분야 상호 이해 증진 한국식품산업협회(회장 박진선, 이하 협회)는 중국 국가시장감독관리총국(이하 중국 시장총국) 관계자들이 12월 3일 협회 부설 한국식품과학연구원(원장 정용익, 이하 연구원)을 방문해 시험...",
+   "url": "https://www.kenews.co.kr/news/article.html?no=90307",
+   "orig": "https://www.kenews.co.kr/news/article.html?no=90307",
+   "source": "kenews.co.kr",
+   "published": "2026-12-04T14:02+09:00",
+   "cat": "law",
+   "id": "bf559b8c5308",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "대구도시개발공사, 대구대공원 공사현장 동절기 안전점검",
+   "summary": "대구도시개발공사가 겨울철 한파와 화재 등 건설현장 안전사고를 예방하기 위해 대구대공원 조성공사 현장... 열어 작업 중 애로사항을 들었다. 간담회에서는 따뜻한 옷과 쉼터, 물을 확보하는 한파 안전수칙 준수와 이른...",
+   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091408",
+   "orig": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5091408",
+   "source": "shinailbo.co.kr",
+   "published": "2026-12-04T14:00+09:00",
+   "cat": "tech",
+   "id": "bf45fb287d56",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "중대재해 발생 시 회장님·대표이사 못 빠져나가게 만든다",
+   "summary": "(이하 중대재해처벌법 개정안)을 대표 발의했다. 개정안이 통과되면 기업이 안전보건최고책임자(CSO)를 따로... 실제 지난해 12월 수원지방법원 여주지원은 CSO가 선임돼 있다는 이유로 대표이사에게 무죄를 선고하기도...",
+   "url": "http://www.newscape.co.kr/news/articleView.html?idxno=126321",
+   "orig": "http://www.newscape.co.kr/news/articleView.html?idxno=126321",
+   "source": "newscape.co.kr",
+   "published": "2026-12-04T13:58+09:00",
+   "cat": "sev",
+   "id": "db8e0c24a46c",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "CSO 선임해 1심 중처법 무죄 받았는데…2심 “실질 권한 없으면 대표 유...",
+   "summary": "하청업체 소속 근로자 B 씨는 고소작업대에 탑승해 작업을 마치고 다음 장소로 이동하던 중 하부 철제 구조물과 고소작업대 안전 난간 사이에 머리가 끼여 사망했다. 검찰은 원청 대표 A 씨를 중대재해처벌법 위반...",
+   "url": "http://www.worklaw.co.kr/view/view.asp?accessSite=Naver&accessMethod=Search&accessMenu=News&in_cate=122&in_cate2=0&gopage=1&bi_pidx=39801",
+   "orig": "http://www.worklaw.co.kr/view/view.asp?accessSite=Naver&accessMethod=Search&accessMenu=News&in_cate=122&in_cate2=0&gopage=1&bi_pidx=39801",
+   "source": "worklaw.co.kr",
+   "published": "2026-12-04T13:56+09:00",
+   "cat": "sev",
+   "id": "3e2dfedf91eb",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "[HD현대일렉트릭 리스크] 한전 입찰 담합 소송 이어 하청노동자 추락사",
+   "summary": "하청노동자 사망사고가 발생했다. 한전 입찰참가자격 제한처분 취소소송은 지난 9월 두 번째 변론을... 회사는 산업안전보건위원회를 정기적으로 개최하고 2028년까지 중대재해 발생 0건을 안전보건경영 중기 목표로...",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085481",
+   "orig": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085481",
+   "source": "뉴스클레임",
+   "published": "2026-12-04T13:56+09:00",
+   "cat": "acc",
+   "id": "776bc93b6c2d",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "이노폴리스벤처협회, 대전 스마트안전기업 싱가포르 현지 사업화 협력 ...",
+   "summary": "매칭데이에서는 참여기업 5개사의 스마트 안전 관련 기술과 솔루션이 소개됐다. 이엠시티는 AI·IoT 기반 시설물 통합관제 솔루션을, 린솔은 음향·센서 기반 산업안전 솔루션을 선보였다. 이어 한컴어썸텍의 드론...",
+   "url": "https://www.etoday.co.kr/news/view/2657014",
+   "orig": "https://www.etoday.co.kr/news/view/2657014",
+   "source": "이투데이",
+   "published": "2026-12-04T13:52+09:00",
+   "cat": "tech",
+   "id": "8d2eb90fe7da",
+   "related": [
+    {
+     "source": "세계일보",
+     "url": "https://n.news.naver.com/mnews/article/022/0004180517?sid=101",
+     "orig": "https://www.segye.com/newsView/20261204509232?OutUrl=naver",
+     "title": "이노폴리스벤처협회, 대전 스마트안전 기업 싱가포르 진출 지원…상담..."
+    },
+    {
+     "source": "파이낸셜뉴스",
+     "url": "https://n.news.naver.com/mnews/article/014/0005614464?sid=101",
+     "orig": "https://www.fnnews.com/news/202612041044522868",
+     "title": "이노폴리스벤처협회, 대전 스마트안전 기업 싱가포르 판로 개척 지원....."
+    }
+   ],
+   "day": "2026-12-04",
+   "watch": []
+  },
   {
    "title": "인공지능 활용 식품안전 혁신 모색",
    "summary": "식품의약품안전처(이하 식약처)는 국내 식품안전관리 정책 및 기술 동향과 AI를 활용한 관리 방향을 제시했으며, 해썹인증원은 스마트 해썹 사업의 추진 현황과 구축 사례, 도입 효과 및 향후 발전 방향을 소개했다. 이어...",
@@ -158,7 +321,14 @@
    "published": "2026-12-04T13:28+09:00",
    "cat": "tech",
    "id": "c9494c9c49df",
-   "related": [],
+   "related": [
+    {
+     "source": "kdfnews.com",
+     "url": "http://www.kdfnews.com/news/articleView.html?idxno=191830",
+     "orig": "http://www.kdfnews.com/news/articleView.html?idxno=191830",
+     "title": "대우건설, AI∙로봇으로 건설 공정 디지털화…설계∙시공∙안전관리 혁..."
+    }
+   ],
    "day": "2026-12-04",
    "watch": []
   },
@@ -300,6 +470,12 @@
      "url": "http://news.lghellovision.net/news/articleView.html?idxno=564874",
      "orig": "http://news.lghellovision.net/news/articleView.html?idxno=564874",
      "title": "천안 폐기물 처리 업체 70대 작업자 후진 화물차에 치여 사망"
+    },
+    {
+     "source": "뉴시스",
+     "url": "https://n.news.naver.com/mnews/article/003/0014364082?sid=102",
+     "orig": "https://www.newsis.com/view/NISX20261204_0003896091",
+     "title": "천안 폐기물업체서 화물차에 친 70대 작업자, 사망"
     }
    ],
    "day": "2026-12-04",
@@ -392,7 +568,14 @@
    "published": "2026-12-04T11:02+09:00",
    "cat": "tech",
    "id": "76904115445c",
-   "related": [],
+   "related": [
+    {
+     "source": "newsdream.kr",
+     "url": "http://www.newsdream.kr/news/articleView.html?idxno=123713",
+     "orig": "http://www.newsdream.kr/news/articleView.html?idxno=123713",
+     "title": "대우건설, '2026 스마트건설·안전·AI 엑스포' 참가"
+    }
+   ],
    "day": "2026-12-04",
    "watch": []
   },
@@ -677,6 +860,18 @@
      "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9211",
      "orig": "https://www.moneystorm.kr/news/articleView.html?idxno=9211",
      "title": "대우건설, 측량부터 안전관리까지…AI·로봇 활용 스마트건설 적용 확대"
+    },
+    {
+     "source": "스마트투데이",
+     "url": "https://www.smarttoday.co.kr/ko-kr/articles/114336",
+     "orig": "https://www.smarttoday.co.kr/ko-kr/articles/114336",
+     "title": "측량·안전관리까지...대우, AI 기반 혁신기술 선봬"
+    },
+    {
+     "source": "아이뉴스24",
+     "url": "https://n.news.naver.com/mnews/article/031/0001081292?sid=101",
+     "orig": "http://www.inews24.com/view/2034036",
+     "title": "대우건설, 측량부터 안전관리까지…AI·로봇 혁신기술 공개"
     }
    ],
    "day": "2026-12-04",
@@ -863,6 +1058,12 @@
      "url": "https://www.mediajeju.com/news/articleView.html?idxno=367712",
      "orig": "https://www.mediajeju.com/news/articleView.html?idxno=367712",
      "title": "제주개발공사, 한국경영자총협회 '안전문화혁신대상' 우수상"
+    },
+    {
+     "source": "제주의소리",
+     "url": "https://www.jejusori.net/news/articleView.html?idxno=508987",
+     "orig": "https://www.jejusori.net/news/articleView.html?idxno=508987",
+     "title": "제주개발공사, 안전문화혁신대상 우수상 수상"
     }
    ],
    "day": "2026-12-04",
@@ -1213,6 +1414,12 @@
      "url": "https://n.news.naver.com/mnews/article/468/0001285505?sid=102",
      "orig": "https://www.sportsseoul.com/news/read/1654327?ref=naver",
      "title": "화성시,‘ISO 45001’ 1차 사후심사 통과...정명근“안전한 일터 만들겠..."
+    },
+    {
+     "source": "m-i.kr",
+     "url": "https://www.m-i.kr/news/articleView.html?idxno=2027279",
+     "orig": "https://www.m-i.kr/news/articleView.html?idxno=2027279",
+     "title": "화성특례시, 'ISO 45001' 1차 사후심사 통과로 안전보건 인증 유지"
     }
    ],
    "day": "2026-12-04",
