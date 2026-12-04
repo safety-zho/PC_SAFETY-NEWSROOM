@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-04T10:52+09:00",
+ "updatedAt": "2026-12-04T11:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "서울경제TV",
    "cat": "tech",
    "day": "2026-12-04",
-   "count": 5
+   "count": 7
   },
   {
    "id": "19380dc53658",
@@ -40,16 +40,7 @@
    "source": "에너지신문",
    "cat": "tech",
    "day": "2026-12-04",
-   "count": 4
-  },
-  {
-   "id": "c1df14e9a05c",
-   "title": "대우건설, 건설현장에 AI·로봇 도입 확대…시공·안전관리 고도화",
-   "url": "https://www.lawissue.co.kr/view.php?ud=20261204094948621867191f6c6e_12",
-   "source": "로이슈",
-   "cat": "tech",
-   "day": "2026-12-04",
-   "count": 3
+   "count": 5
   },
   {
    "id": "e2f9f0591dfb",
@@ -58,7 +49,7 @@
    "source": "eroun.net",
    "cat": "hlt",
    "day": "2026-12-04",
-   "count": 3
+   "count": 5
   },
   {
    "id": "cc7b0a66e2ce",
@@ -67,10 +58,227 @@
    "source": "연합뉴스",
    "cat": "tech",
    "day": "2026-12-04",
-   "count": 2
+   "count": 3
+  },
+  {
+   "id": "ec7fd5a0f6a9",
+   "title": "대우건설, 측량 로봇부터 설계·안전관리 AI까지 현장 도입 확대",
+   "url": "https://www.businessplus.kr/news/articleView.html?idxno=120945",
+   "source": "businessplus.kr",
+   "cat": "tech",
+   "day": "2026-12-04",
+   "count": 3
   }
  ],
  "articles": [
+  {
+   "title": "“중대재해 ZERO”... KTC, 안전보건경영방침 선포",
+   "summary": "안전보건경영방침 선포식을 개최했다. KTC 관계자는 “이번 선포식은 양병내 원장 취임 이후 이어 온 안전... ‘중대재해 ZERO 사업장’을 실현하고, 시험인증산업 전반에 안전문화를 확산하는 데 앞장서겠다”고 말했다.",
+   "url": "https://n.news.naver.com/mnews/article/021/0002837695?sid=101",
+   "orig": "https://www.munhwa.com/article/11636317?ref=naver",
+   "source": "문화일보",
+   "published": "2026-12-04T11:48+09:00",
+   "cat": "tech",
+   "id": "d9008298fc7c",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "초광역특구 사회적 대화 첫 합의 핵심 쟁점 ‘노동특례’는 평행선",
+   "summary": "4일 고용노동부에 따르면, 지난 1일 열린 초광역특구법 원포인트 사회적 대화 제12차 실국장급 실무협의체... 정주지원인력양성 산업안전보건 및 노동시간건강권 고용형태노동자 보호 노사관계참여로 잡고, 순차적으로...",
+   "url": "https://vop.co.kr/A00001697902.html",
+   "orig": "https://vop.co.kr/A00001697902.html",
+   "source": "vop.co.kr",
+   "published": "2026-12-04T11:46+09:00",
+   "cat": "law",
+   "id": "8829c765ecc3",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "사고 위치 실시간 알린다…청송군, 임대농기계 71대에 센서 설치",
+   "summary": "이렇게 구조의 골든타임을 놓치는 문제를 기술로 줄이겠다는 것이다. 청송군은 '2026년 스마트빌리지 보급... 촘촘한 안전관리체계를 갖춰 나가겠다\"고 말했다. 청송=조성제 기자 chosj@agrinet.co.kr 스마트빌리지 국비...",
+   "url": "https://www.agrinet.co.kr/news/articleView.html?idxno=409395",
+   "orig": "https://www.agrinet.co.kr/news/articleView.html?idxno=409395",
+   "source": "agrinet.co.kr",
+   "published": "2026-12-04T11:44+09:00",
+   "cat": "tech",
+   "id": "9adada9c838d",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "천안 폐기물 처리업체 70대 작업자 후진 화물차에 치여 사망",
+   "summary": "이 사고로 A(70대)씨가 심정지 상태로 구조돼 인근 병원으로 옮겨졌으나 숨졌다. 경찰과 노동 당국은 업체 관계자 등을 상대로 정확한 사고 경위를 조사하는 동시에 중대재해처벌법 적용 여부 등을 살펴보고 있다.",
+   "url": "https://n.news.naver.com/mnews/article/001/0016480780?sid=102",
+   "orig": "https://www.yna.co.kr/view/AKR20261204077800063?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-04T11:36+09:00",
+   "cat": "sev",
+   "id": "a90456fa19d6",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "귀뚜라미환경테크, 음식물쓰레기 KOSHA-MS 인증 획득",
+   "summary": "음식물쓰레기 자동이송시스템 전문기업 귀뚜라미환경테크가 한국산업안전보건공단의 KOSHA-MS 인증을 획득했다고 4일 밝혔다. 회사 측에 따르면 음식물쓰레기 자동이송시스템 업계에서 이 인증을 받은 것은...",
+   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065579609661306",
+   "orig": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065579609661306",
+   "source": "megaeconomy.co.kr",
+   "published": "2026-12-04T11:26+09:00",
+   "cat": "tech",
+   "id": "6b866b008c59",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "중대재해처벌법에 매출 최대 3% 과징금까지…건설안전특별법 처벌 수위...",
+   "summary": "중대재해처벌법은 안전보건 확보 의무를 위반해 사망사고에 이르게 한 사업주나 경영책임자에게 1년 이상의 징역 또는 10억원 이하의 벌금을 부과하도록 규정하고 있다. 징역형과 벌금형을 동시에 선고할 수도 있다....",
+   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065578676141023",
+   "orig": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065578676141023",
+   "source": "megaeconomy.co.kr",
+   "published": "2026-12-04T11:24+09:00",
+   "cat": "law",
+   "id": "d11c93bbda33",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "건설업계 '2026 스마트건설·안전·AI EXPO' 참가 협력사들과 혁신기술 ...",
+   "summary": "건설산업의 디지털 전환과 기술기업 간 협력 확대에 힘써왔다. 대우건설은 이번 전시에서 가덕도 신공항과... 지난 6월 과천 G-TOWN 개발사업 현장에서 열린 안전보건 소통 간담회에서는 AI 기반 CCTV 스마트 통합안전관제...",
+   "url": "https://www.wsobi.com/news/articleView.html?idxno=400156",
+   "orig": "https://www.wsobi.com/news/articleView.html?idxno=400156",
+   "source": "wsobi.com",
+   "published": "2026-12-04T11:24+09:00",
+   "cat": "tech",
+   "id": "659163e43d01",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "[공기업 센터] 코레일유통물류·한국농어촌공사·한국식품안전관리인증...",
+   "summary": "절차와 평가 기준을 이해하고 스마트 제조시설을 활용한 식품안전관리 방안을 살펴볼 수 있도록 지원했다. 앞으로도 현장 중심의 교육과 맞춤형 기술지원을 확대해 스마트 해썹의 안정적인 현장 정착을 지원할 계획이다.",
+   "url": "http://www.iminju.net/news/articleView.html?idxno=173608",
+   "orig": "http://www.iminju.net/news/articleView.html?idxno=173608",
+   "source": "iminju.net",
+   "published": "2026-12-04T11:16+09:00",
+   "cat": "tech",
+   "id": "bfd9f61bf8e3",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "금호석유화학, 백종훈 대표 IISRP 'General Award' 수상자 선정·'2026 대한...",
+   "summary": "금호미쓰이화학은 이중 중대성 평가를 통해 유해화학물질 관리, 산업안전보건, 기후변화 대응 등을 핵심 이슈로 선정했다. 회사는 이번 보고서에서 각 이슈의 중요성을 설명하고 거버넌스, 대응 전략, 리스크...",
+   "url": "https://www.wsobi.com/news/articleView.html?idxno=400154",
+   "orig": "https://www.wsobi.com/news/articleView.html?idxno=400154",
+   "source": "wsobi.com",
+   "published": "2026-12-04T11:10+09:00",
+   "cat": "tech",
+   "id": "d24bf29ae832",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "다보스병원, 용인 반도체클러스터 근로자 건강관리 나선다",
+   "summary": "용인 반도체클러스터 조성 사업이 본격화되면서 산업현장 근로자의 건강관리 중요성이 커지는 가운데 지역 종합병원이 현장 중심의 산업보건 의료서비스 강화에 나섰다. 영문의료재단 다보스병원(이사장 양성범)은...",
+   "url": "http://www.whosaeng.com/sub_read.html?uid=175926&section=sc4",
+   "orig": "http://www.whosaeng.com/sub_read.html?uid=175926&section=sc4",
+   "source": "whosaeng.com",
+   "published": "2026-12-04T11:02+09:00",
+   "cat": "hlt",
+   "id": "91e9abb18829",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "대우건설, 스마트건설·안전·AI 엑스포 참여해 혁신기술 발표",
+   "summary": "대우건설이 건설업계 스마트 건설 기술 행사에 참여해 혁신 기술을 발표했다. 대우건설은 스마트 건설·안전·AI 엑스포에 참여해 협력사들과 함께 여섯 가지 혁신 기술을 내놨다고 4일 밝혔다. 대우건설이 건설업계 스마트...",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=453697",
+   "orig": "https://www.businesspost.co.kr/BP?command=article_view&num=453697",
+   "source": "비즈니스포스트",
+   "published": "2026-12-04T11:02+09:00",
+   "cat": "tech",
+   "id": "76904115445c",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "화재보험협회, 전주소방과 손잡고 한옥마을 안전 지킨다",
+   "summary": "이 장치는 화재 징후를 즉각 포착해 관계자 스마트폰으로 알림을 보내고 실시간 모니터링을 제공함으로써... 한옥체험업의 안전관리 강화에 실질적인 보탬이 되길 바란다\"며 \"앞으로도 AI 기술을 활용한 예방 중심의...",
+   "url": "http://www.newslock.co.kr/news/articleView.html?idxno=141771",
+   "orig": "http://www.newslock.co.kr/news/articleView.html?idxno=141771",
+   "source": "newslock.co.kr",
+   "published": "2026-12-04T11:00+09:00",
+   "cat": "tech",
+   "id": "248575869d2a",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "올 3분기 뇌심질환 산재로 272명 숨져… \"전조 증상 살펴야\"",
+   "summary": "작년 전체를 놓고 봐선 뇌심혈관질환 사망자는 408명에 달한다. 이는 산재로 인정된 수치로, 통상 장시간 근무와 과도한 업무 부담이 사망과 연관성이 깊을 때 이 같은 통계에 잡힌다. 당국에 따르면 뇌심혈관질환에는...",
+   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=251964",
+   "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=251964",
+   "source": "안전신문",
+   "published": "2026-12-04T10:58+09:00",
+   "cat": "sev",
+   "id": "e2eed2d958f3",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "\"한국, 미국·중국보다 AI 규제 안해…안전 고민하는 컨트롤타워 세워야...",
+   "summary": "스마트안경 등 앞선 시험에서 AI 커닝이 벌어졌단 경고가 있었음에도 불구하고 수능을 일주일 앞두고서야... \"안전한 AI 기술을 한국의 전략적 강점으로 내세우자는 제안도 하고 싶다. 규제를 한다고 하지만, 미국과...",
+   "url": "https://n.news.naver.com/mnews/article/002/0002468921?sid=102",
+   "orig": "https://www.pressian.com/pages/articles/2026120316424121518?utm_source=naver&utm_medium=search",
+   "source": "프레시안",
+   "published": "2026-12-04T10:57+09:00",
+   "cat": "tech",
+   "id": "22a03dacb743",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "[이재훈 노무사의 산재를 말하다] 뇌혈관·심장 질병의 산재 인정기준",
+   "summary": "산업재해보상보험법 시행령 제34조제3항 [별표 3] 제1호에서 뇌심혈관질병의 업무상 질병 인정기준을 규정하고 고용노동부장관이 고시로 뇌심혈관질병의 업무상 질병 인정여부 결정에 필요한 사항을 규정하고 있다....",
+   "url": "http://www.newsprime.co.kr/news/article.html?no=757827",
+   "orig": "http://www.newsprime.co.kr/news/article.html?no=757827",
+   "source": "프라임경제",
+   "published": "2026-12-04T10:56+09:00",
+   "cat": "law",
+   "id": "9bc52b340a32",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "대구대공원 건설현장 찾은 이재용 사장…한파·화재 동절기 안전점검",
+   "summary": "최고경영자(CEO) 직접 현장 점검이 실시됐다. 대구도시개발공사는 이재용 사장이 지난 2일 대구대공원 조성공사 현장을 방문해 동절기 안전사고 대비를 위한 CEO 주관 현장 안전점검을 진행했다고 4일 밝혔다. 이번...",
+   "url": "https://www.kukinews.com/article/view/kuk202612040055",
+   "orig": "https://www.kukinews.com/article/view/kuk202612040055",
+   "source": "쿠키뉴스",
+   "published": "2026-12-04T10:56+09:00",
+   "cat": "acc",
+   "id": "38c604169b84",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
   {
    "title": "롯데의료재단, 의료현장 안전체계 강화…하남 보바스병원 장관상",
    "summary": "4일 재단에 따르면, 최근에는 안전보건경영시스템 인증을 받았고, 하남 보바스병원은 의료혁신 분야 장관상을 수상했다. 재단은 지난달 24일 보바스기념병원에서 국제표준 안전보건경영시스템 ‘ISO 45001:2018’ 인증서...",
@@ -132,6 +340,19 @@
    "published": "2026-12-04T10:44+09:00",
    "cat": "law",
    "id": "3e7ec5ed83fe",
+   "related": [],
+   "day": "2026-12-04",
+   "watch": []
+  },
+  {
+   "title": "\"안전벨트 매세요\" 한국어 안내…미국 달리는 무인택시 정체",
+   "summary": "아울러 모셔널은 우버의 '자율주행 모빌리티 및 배송 서비스 제공업체를 위한 안전 지침'을 만족함으로써, 우버 플랫폼에서 자율주행 서비스를 운영할 수 있는 안전 요건을 갖췄다. 로라 메이저 모셔널 사장 겸 최고경영자...",
+   "url": "https://n.news.naver.com/mnews/article/015/0005361954?sid=103",
+   "orig": "https://www.hankyung.com/article/202612049404g",
+   "source": "한국경제",
+   "published": "2026-12-04T10:43+09:00",
+   "cat": "tech",
+   "id": "e8b2b469790e",
    "related": [],
    "day": "2026-12-04",
    "watch": []
@@ -268,6 +489,12 @@
      "url": "https://www.getnews.co.kr/news/articleView.html?idxno=889548",
      "orig": "https://www.getnews.co.kr/news/articleView.html?idxno=889548",
      "title": "대우건설, 측량부터 안전관리까지... AI 기반 건설 혁신 늘린다"
+    },
+    {
+     "source": "moneystorm.kr",
+     "url": "https://www.moneystorm.kr/news/articleView.html?idxno=9211",
+     "orig": "https://www.moneystorm.kr/news/articleView.html?idxno=9211",
+     "title": "대우건설, 측량부터 안전관리까지…AI·로봇 활용 스마트건설 적용 확대"
     }
    ],
    "day": "2026-12-04",
@@ -327,6 +554,12 @@
      "url": "https://n.news.naver.com/mnews/article/629/0000558391?sid=101",
      "orig": "https://news.tf.co.kr/read/economy/2396921.htm",
      "title": "대우건설, 측량 로봇부터 안전관리까지…AI 건설 기술 확대"
+    },
+    {
+     "source": "아주경제",
+     "url": "https://www.ajunews.com/view/20261204105748206",
+     "orig": "https://www.ajunews.com/view/20261204105748206",
+     "title": "대우건설, 측량부터 안전관리까지…AI·로봇 기술 현장 적용 확대"
     }
    ],
    "day": "2026-12-04",
@@ -404,6 +637,18 @@
      "url": "https://www.it-b.co.kr/news/articleView.html?idxno=90995",
      "orig": "https://www.it-b.co.kr/news/articleView.html?idxno=90995",
      "title": "더존비즈온, 안전보건·환경 경영시스템 국제표준 인증 획득"
+    },
+    {
+     "source": "intn.co.kr",
+     "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000744",
+     "orig": "https://www.intn.co.kr/news/articleView.html?idxno=3000744",
+     "title": "더존비즈온, ISO 45001 신규 인증…환경·안전보건 ESG 경영 강화"
+    },
+    {
+     "source": "popcornnews.net",
+     "url": "http://www.popcornnews.net/news/articleView.html?idxno=142836",
+     "orig": "http://www.popcornnews.net/news/articleView.html?idxno=142836",
+     "title": "더존비즈온, 안전보건 국제표준 인증 획득…환경경영 인증도 갱신"
     }
    ],
    "day": "2026-12-04",
@@ -424,6 +669,12 @@
      "url": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603259",
      "orig": "https://www.headlinejeju.co.kr/news/articleView.html?idxno=603259",
      "title": "제주개발공사, 제3회 안전문화혁신대상 공공기관 최초 우수상 수상"
+    },
+    {
+     "source": "mediajeju.com",
+     "url": "https://www.mediajeju.com/news/articleView.html?idxno=367712",
+     "orig": "https://www.mediajeju.com/news/articleView.html?idxno=367712",
+     "title": "제주개발공사, 한국경영자총협회 '안전문화혁신대상' 우수상"
     }
    ],
    "day": "2026-12-04",
@@ -561,6 +812,12 @@
      "url": "http://amenews.kr/news/view.php?idx=68982",
      "orig": "http://amenews.kr/news/view.php?idx=68982",
      "title": "가스안전公, 2년 연속 감사 부문 기관대상 수상"
+    },
+    {
+     "source": "이뉴스투데이",
+     "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500745",
+     "orig": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2500745",
+     "title": "가스안전공사, 예방 중심 감사 역량 입증···2년 연속 기관대상"
     }
    ],
    "day": "2026-12-04",
@@ -744,6 +1001,18 @@
      "url": "https://n.news.naver.com/mnews/article/421/0009326880?sid=102",
      "orig": "https://www.news1.kr/local/gyeonggi/6376080",
      "title": "화성시, 국제 안전보건경영시스템 인증 유지"
+    },
+    {
+     "source": "sejungilbo.com",
+     "url": "https://www.sejungilbo.com/news/articleView.html?idxno=61442",
+     "orig": "https://www.sejungilbo.com/news/articleView.html?idxno=61442",
+     "title": "더존비즈온, 안전보건경영시스템 ISO 45001 획득·환경경영시스템 ISO 14..."
+    },
+    {
+     "source": "스포츠서울",
+     "url": "https://n.news.naver.com/mnews/article/468/0001285505?sid=102",
+     "orig": "https://www.sportsseoul.com/news/read/1654327?ref=naver",
+     "title": "화성시,‘ISO 45001’ 1차 사후심사 통과...정명근“안전한 일터 만들겠..."
     }
    ],
    "day": "2026-12-04",
