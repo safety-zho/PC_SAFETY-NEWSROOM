@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T15:52+09:00",
+ "updatedAt": "2026-12-05T16:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -34,6 +34,15 @@
    "count": 10
   },
   {
+   "id": "a8b14bfc5ce5",
+   "title": "경북 문경서 기계 끼임 사고…60대 작업자 숨져",
+   "url": "https://n.news.naver.com/mnews/article/422/0000933227?sid=102",
+   "source": "yonhapnewstv.co.kr",
+   "cat": "sev",
+   "day": "2026-12-05",
+   "count": 3
+  },
+  {
    "id": "b067ce994179",
    "title": "포항시, 산업안전보건 우수기업 2곳 선정…개선비 2000만원 지원",
    "url": "https://www.ajunews.com/view/20261205012134560",
@@ -41,36 +50,35 @@
    "cat": "law",
    "day": "2026-12-05",
    "count": 2
-  },
-  {
-   "id": "55ecc94fb325",
-   "title": "증평 다세대 주택서 가스폭발 추정 화재발생",
-   "url": "http://www.inews365.com/news/article.html?no=946573",
-   "source": "충북일보",
-   "cat": "acc",
-   "day": "2026-12-05",
-   "count": 1
-  },
-  {
-   "id": "6a99f1b20251",
-   "title": "울산항 하역안전지수, 전국 무역항 확대 추진",
-   "url": "https://www.mhns.co.kr/news/articleView.html?idxno=771745",
-   "source": "더쎈뉴스",
-   "cat": "tech",
-   "day": "2026-12-05",
-   "count": 1
-  },
-  {
-   "id": "cbdd0de0ac4d",
-   "title": "대구경북 직업병 안심센터, 진폐증 집단발병 예방 나선다",
-   "url": "https://www.kbmaeil.com/article/20261205500134",
-   "source": "경북매일",
-   "cat": "hlt",
-   "day": "2026-12-05",
-   "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "한파특보 날 새벽 작업, 6시 시작은 9시로 조정 권고",
+   "summary": "안전보건공단 한랭질환 예방가이드는 특보 단계에 따라 작업시간과 휴식시간을 조정하고, 한랭질환에 취약한 노동자와 중작업을 하는 노동자를 우선 고려하도록 안내한다. 작업시간 조정과 함께 따뜻한 옷과 방한장구...",
+   "url": "https://www.vegannews.co.kr/news/article.html?no=416884",
+   "orig": "https://www.vegannews.co.kr/news/article.html?no=416884",
+   "source": "vegannews.co.kr",
+   "published": "2026-12-05T16:46+09:00",
+   "cat": "tech",
+   "id": "e5cb10632922",
+   "related": [],
+   "day": "2026-12-05",
+   "watch": []
+  },
+  {
+   "title": "해양에너지, 하반기 '안전委' 개최…현장 안전관리 우수사례 공유",
+   "summary": "이번 안전위원회는 외부 전문가들의 의견을 회사의 안전경영 정책에 반영하고, 안정적인 도시가스 공급과 중대재해 예방을 위한 안전관리 체계를 강화하기 위해 이뤄졌다. 이날 회의에서는 현장의 안전 관리 우수 사례를...",
+   "url": "http://www.e2news.com/news/articleView.html?idxno=336824",
+   "orig": "http://www.e2news.com/news/articleView.html?idxno=336824",
+   "source": "이투뉴스",
+   "published": "2026-12-05T16:00+09:00",
+   "cat": "tech",
+   "id": "58597cd25d81",
+   "related": [],
+   "day": "2026-12-05",
+   "watch": []
+  },
   {
    "title": "증평 다세대 주택서 가스폭발 추정 화재발생",
    "summary": "증평소방서는 재산피해액과 자세한 사고원인을 조사 중이다. 증평 / 이종억기자 증평소방서 소방대원들이 증평읍 초중리 L다세대주택 화재현장에 출동해 진화작업과 함께 인명구조에 나서고 있다. 사진제공...",
@@ -210,7 +218,20 @@
    "published": "2026-12-05T09:38+09:00",
    "cat": "sev",
    "id": "a8b14bfc5ce5",
-   "related": [],
+   "related": [
+    {
+     "source": "tbc.co.kr",
+     "url": "https://www.tbc.co.kr/news/view?pno=20261205081836AE09653&id=214181",
+     "orig": "https://www.tbc.co.kr/news/view?pno=20261205081836AE09653&id=214181",
+     "title": "문경에서 기계 끼임 사고로 60대 남성 숨져"
+    },
+    {
+     "source": "TV조선",
+     "url": "https://n.news.naver.com/mnews/article/448/0000655509?sid=102",
+     "orig": "https://news.tvchosun.com/site/data/html_dir/2026/12/05/2026120590078.html",
+     "title": "경북 문경 공장서 끼임 사고…60대 작업자 사망"
+    }
+   ],
    "day": "2026-12-05",
    "watch": []
   },
