@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T18:52+09:00",
+ "updatedAt": "2026-12-06T08:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,34 +25,245 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
-   "id": "5e18cdcf2822",
-   "title": "문경 고무제품 제조공장서 60대 작업자 기계에 끼여 숨져",
-   "url": "https://n.news.naver.com/mnews/article/001/0016481882?sid=102",
+   "id": "3c4a713a2f4f",
+   "title": "부산 앞바다서 심정지 상태로 발견된 해녀 숨져",
+   "url": "https://n.news.naver.com/mnews/article/001/0016482377?sid=102",
    "source": "연합뉴스",
    "cat": "sev",
-   "day": "2026-12-05",
-   "count": 10
-  },
-  {
-   "id": "a8b14bfc5ce5",
-   "title": "경북 문경서 기계 끼임 사고…60대 작업자 숨져",
-   "url": "https://n.news.naver.com/mnews/article/422/0000933227?sid=102",
-   "source": "yonhapnewstv.co.kr",
-   "cat": "sev",
-   "day": "2026-12-05",
-   "count": 3
-  },
-  {
-   "id": "b067ce994179",
-   "title": "포항시, 산업안전보건 우수기업 2곳 선정…개선비 2000만원 지원",
-   "url": "https://www.ajunews.com/view/20261205012134560",
-   "source": "아주경제",
-   "cat": "law",
-   "day": "2026-12-05",
+   "day": "2026-12-06",
    "count": 2
+  },
+  {
+   "id": "07fc51f59580",
+   "title": "부평IC 인근서 넘어진 크레인 12일째 방치…경찰 내사 착수",
+   "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000090333",
+   "source": "전남일보",
+   "cat": "tech",
+   "day": "2026-12-06",
+   "count": 1
+  },
+  {
+   "id": "4e5ed655964f",
+   "title": "부산백병원 부산울산직업병안심센터, 간질성폐질환 심포지엄 개최",
+   "url": "https://www.medigatenews.com/news/3076480570",
+   "source": "medigatenews.com",
+   "cat": "law",
+   "day": "2026-12-06",
+   "count": 1
+  },
+  {
+   "id": "7d5ce427cb6e",
+   "title": "[청년발언대] 약 배송 확대, 편의성만큼 안전성도 확보해야",
+   "url": "https://www.youthdaily.co.kr/news/article.html?no=230752",
+   "source": "youthdaily.co.kr",
+   "cat": "hlt",
+   "day": "2026-12-06",
+   "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "부평IC 인근서 넘어진 크레인 12일째 방치…경찰 내사 착수",
+   "summary": "교체 작업에 투입된 크레인이 넘어졌다. 부평IC 진입로를 가로막았던 대형 전광판은 사고 이튿날 철거됐으나 크레인은 여전히 편도 4개 차로 중 4차로와 인도를 막고 있다. 계양구는 2차 사고 예방을 위해 현장 주변에...",
+   "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000090333",
+   "orig": "https://www.jnilbo.com/news/articleView.html?idxno=90000090333",
+   "source": "전남일보",
+   "published": "2026-12-06T08:40+09:00",
+   "cat": "tech",
+   "id": "07fc51f59580",
+   "related": [],
+   "day": "2026-12-06",
+   "watch": []
+  },
+  {
+   "title": "부산백병원 부산울산직업병안심센터, 간질성폐질환 심포지엄 개최",
+   "summary": "심포지엄은 고용노동부 산업안전보건본부, 안전보건공단, 한국노동안전보건연구소 부산지역, 근로복지공단 관계자와 직업환경의학 및 호흡기내과 분야 전문의 등 200여 명이 참석했다. 총 3부로 진행된 심포지엄에서는...",
+   "url": "https://www.medigatenews.com/news/3076480570",
+   "orig": "https://www.medigatenews.com/news/3076480570",
+   "source": "medigatenews.com",
+   "published": "2026-12-06T08:26+09:00",
+   "cat": "law",
+   "id": "4e5ed655964f",
+   "related": [],
+   "day": "2026-12-06",
+   "watch": []
+  },
+  {
+   "title": "[청년발언대] 약 배송 확대, 편의성만큼 안전성도 확보해야",
+   "summary": "약학을 전공하며 보건의료 현장을 준비하는 예비 약사로서, 비대면 약 배송은 산업 발전이나 직능 간 갈등의 문제로만 볼 수 없다고 생각한다. 비대면 환경에서도 처방의 적절성 검토와 복약 지도, 사용 중 발생하는 문제...",
+   "url": "https://www.youthdaily.co.kr/news/article.html?no=230752",
+   "orig": "https://www.youthdaily.co.kr/news/article.html?no=230752",
+   "source": "youthdaily.co.kr",
+   "published": "2026-12-06T08:02+09:00",
+   "cat": "hlt",
+   "id": "7d5ce427cb6e",
+   "related": [],
+   "day": "2026-12-06",
+   "watch": []
+  },
+  {
+   "title": "푸젠성 고속도로 터널 화재로 26명 사망…출구 600m 앞에서 짙은 연기에...",
+   "summary": "구조 작업을 진행했다고 전했다. 이 가운데 22명은 현장에서 숨졌고, 병원으로 이송된 14명 중 4명도 끝내 숨졌다. 나머지 10명은 치료를 받고 있으며, 생명에는 이상이 없는 것으로 알려졌다.푸딩시 응급관리국은 사고...",
+   "url": "https://www.wikitree.co.kr/articles/1180720",
+   "orig": "https://www.wikitree.co.kr/articles/1180720",
+   "source": "위키트리",
+   "published": "2026-12-06T07:38+09:00",
+   "cat": "sev",
+   "id": "aa6d7110a93e",
+   "related": [],
+   "day": "2026-12-06",
+   "watch": []
+  },
+  {
+   "title": "부산 앞바다서 심정지 상태로 발견된 해녀 숨져",
+   "summary": "부산 바다에서 작업하던 해녀가 숨졌다. 6일 부산소방재난본부에 따르면 전날 오후 1시 12분께 70대 해녀... 해경은 A씨가 바다에서 물질을 하던 중 사고가 난 것으로 보고 정확한 경위를 조사하고 있다.",
+   "url": "https://n.news.naver.com/mnews/article/001/0016482377?sid=102",
+   "orig": "https://www.yna.co.kr/view/AKR20261206006500051?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-06T07:07+09:00",
+   "cat": "sev",
+   "id": "3c4a713a2f4f",
+   "related": [
+    {
+     "source": "뉴시스",
+     "url": "https://n.news.naver.com/mnews/article/003/0014365659?sid=102",
+     "orig": "https://www.newsis.com/view/NISX20261206_0003897246",
+     "title": "부산 앞바다서 심정지 상태로 발견된 80대 해녀 사망"
+    }
+   ],
+   "day": "2026-12-06",
+   "watch": []
+  },
+  {
+   "title": "남원서 정자 보수공사 중 붕괴…50대 심정지",
+   "summary": "신고를 받고 출동한 소방당국은 굴착기 등 장비 17대와 인력 50명을 투입해 구조작업을 벌였다. 사고는 정자 리모델링을 위한 보수공사 과정에서 발생한 것으로 파악됐다.",
+   "url": "http://www.jeonmin.co.kr/news/articleView.html?idxno=451735",
+   "orig": "http://www.jeonmin.co.kr/news/articleView.html?idxno=451735",
+   "source": "jeonmin.co.kr",
+   "published": "2026-12-06T03:40+09:00",
+   "cat": "sev",
+   "id": "9941b7573491",
+   "related": [],
+   "day": "2026-12-06",
+   "watch": []
+  },
+  {
+   "title": "유영채 천안시의원, '천안시 석면안전관리 및 지원에 관한 조례 일부개...",
+   "summary": "신설 ▲ '산업안전보건법' 개정에 따른 인용 조문 정비 ▲ 건강취약계층 이용시설 내 석면건축물의 석면 철거 및 처리 비용 지원 근거 신설 등이다. 유영채 의원은 제안 설명을 통해 \"천안시 석면건축물의 철거 및 처리...",
+   "url": "https://www.newstnt.com/news/articleView.html?idxno=732549",
+   "orig": "https://www.newstnt.com/news/articleView.html?idxno=732549",
+   "source": "newstnt.com",
+   "published": "2026-12-06T02:30+09:00",
+   "cat": "law",
+   "id": "c8e17b638562",
+   "related": [],
+   "day": "2026-12-06",
+   "watch": []
+  },
+  {
+   "title": "안전보건공단, 전국 각 사업장 '산업디자인 활용 안전 실천 작업 환경 ...",
+   "summary": "한국산업안전보건공단(KOSHA)은 전국 각 사업장들이 디자인을 통해 안전을 실천하는 작업 환경을 조성할 수 있도록 지원하고 있다. 이를 위해 지난 2일 공단 서울남부지사에서 '2026년 산업안전디자인 우수사례 경진대회'를...",
+   "url": "https://www.todayenergy.kr/news/articleView.html?idxno=306559",
+   "orig": "https://www.todayenergy.kr/news/articleView.html?idxno=306559",
+   "source": "투데이에너지",
+   "published": "2026-12-06T00:28+09:00",
+   "cat": "tech",
+   "id": "ece6b26f3734",
+   "related": [],
+   "day": "2026-12-06",
+   "watch": []
+  },
+  {
+   "title": "정부 안전관리 지침은 '공사장 밖 선회 방지'…현장은 제대로 지키나",
+   "summary": "고용노동부도 타워크레인 작업 과정에서 작업계획서 준수와 안전교육, 자격 확인 등을 강조하고 있다. 한국산업안전보건공단의 2026년 건설장비 작업계획서 기술지원 규정 역시 타워크레인 설치·조립·해체 과정의 위험...",
+   "url": "http://www.jeonmin.co.kr/news/articleView.html?idxno=451727",
+   "orig": "http://www.jeonmin.co.kr/news/articleView.html?idxno=451727",
+   "source": "jeonmin.co.kr",
+   "published": "2026-12-05T22:36+09:00",
+   "cat": "tech",
+   "id": "14362beaf9fc",
+   "related": [],
+   "day": "2026-12-05",
+   "watch": []
+  },
+  {
+   "title": "비 내린 주말 대구서 사고 잇따라…18명 부상·신천대로 정체",
+   "summary": "이 사고로 탑승자 4명 중 1명이 중상을, 3명이 경상을 입어 병원으로 옮겨졌다. 대구소방안전본부 제공... 별도의 구조 작업이나 병원 이송은 이뤄지지 않았다. 소방대는 현장 조치를 마치고 오후 4시23분쯤 철수했다....",
+   "url": "https://www.yeongnam.com/web/view.php?key=20261205023284832",
+   "orig": "https://www.yeongnam.com/web/view.php?key=20261205023284832",
+   "source": "영남일보",
+   "published": "2026-12-05T22:20+09:00",
+   "cat": "acc",
+   "id": "9483d7137d59",
+   "related": [],
+   "day": "2026-12-05",
+   "watch": []
+  },
+  {
+   "title": "가스안전공사, '한국감사인대회' 준법감시부문 기관대상 수상…2년 연속...",
+   "summary": "이번 평가에서 한국가스안전공사는 위험기반 감사체계 운영을 비롯해 일상감사 및 상시 모니터링을 통한 사전 예방 중심의 준법감시, 청렴·윤리경영 강화 등 다방면에서 거둔 실적을 바탕으로 준법감시 부문 높은...",
+   "url": "https://www.cstimes.com/news/articleView.html?idxno=730792",
+   "orig": "https://www.cstimes.com/news/articleView.html?idxno=730792",
+   "source": "컨슈머타임스",
+   "published": "2026-12-05T21:28+09:00",
+   "cat": "tech",
+   "id": "71f9d596c78a",
+   "related": [],
+   "day": "2026-12-05",
+   "watch": []
+  },
+  {
+   "title": "헝가리, 배터리 사업장 80곳 전수조사서 위반 약 300건 적발과 벌금 부과",
+   "summary": "성분표와 안전 라벨 표시가 불완전한 상태로 현장에 반입된 아시아산 수입 화학물질도 다수 확인됐다. 가이도시 장관은 \"배터리 산업이 번개처럼 빠른 속도로 확장하면서 당국이 그동안 규제와 감독 속도를 따라잡기...",
+   "url": "https://www.g-enews.com/view.php?ud=2026120521010584342bd56fbc3c_1",
+   "orig": "https://www.g-enews.com/view.php?ud=2026120521010584342bd56fbc3c_1",
+   "source": "글로벌이코노믹",
+   "published": "2026-12-05T21:10+09:00",
+   "cat": "acc",
+   "id": "610ab6fd0509",
+   "related": [],
+   "day": "2026-12-05",
+   "watch": []
+  },
+  {
+   "title": "한국남동발전, 기술혁신·고용창출 '두각'…상생경영 결실",
+   "summary": "성과로 고용노동부 장관상을 받았다. 발전현장의 기술혁신과 에너지산업 전환을 연계한 상생경영이 성과를... 작업자의 수작업 부담을 줄이고 발전설비 운영 효율과 현장 안전성을 높이는 동시에 다양한 산업현장으로...",
+   "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=90910",
+   "orig": "https://www.industrynews.co.kr/news/articleView.html?idxno=90910",
+   "source": "industrynews.co.kr",
+   "published": "2026-12-05T20:50+09:00",
+   "cat": "law",
+   "id": "5c6863ea8b9e",
+   "related": [],
+   "day": "2026-12-05",
+   "watch": []
+  },
+  {
+   "title": "[단독]인천 검단 택지개발사업 현장서 25t 덤프트럭 전도… 사고 수습 미...",
+   "summary": "사고 책임과 보상 범위에 대한 당사자 간 협의도 필요한 상황이다. B씨는 \"현장에서 암을 운송하던 중 차량이... LH와 공사 계약업체 C회사, 암 매각업체 A회사 역시 사고 당시 작업 지휘와 안전관리 책임, 운전자 보호 조치...",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085687",
+   "orig": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085687",
+   "source": "뉴스클레임",
+   "published": "2026-12-05T20:32+09:00",
+   "cat": "acc",
+   "id": "da7dc5a26761",
+   "related": [],
+   "day": "2026-12-05",
+   "watch": []
+  },
+  {
+   "title": "제주 전역 강풍에 시설물 피해 속출...소방 안전조치 17건",
+   "summary": "제거 작업이 이뤄졌고, 오라삼동과 영평동 등에서는 나무가 쓰러졌다. 연동에서는 건물 옥상 가건물이 지상으로 떨어졌으며, 일도이동에서는 안전바가 떨어지는 사고도 발생했다. 지역별로는 제주시 동 지역에서 15건...",
+   "url": "https://www.jejusori.net/news/articleView.html?idxno=509012",
+   "orig": "https://www.jejusori.net/news/articleView.html?idxno=509012",
+   "source": "제주의소리",
+   "published": "2026-12-05T20:04+09:00",
+   "cat": "law",
+   "id": "cc2405a7cf0d",
+   "related": [],
+   "day": "2026-12-05",
+   "watch": []
+  },
   {
    "title": "성수기 파업 예고 ‘인천공항 자회사 노조’… 시험대 오르는 박남춘 신...",
    "summary": "고용노동부는 최근 ‘야간노동자 건강보호 방안’을 발표하고 노동자들이 충분한 회복시간을 확보할 수... 개편이 산업안전보건 의제로 다뤄질 수 있을지 주목된다. 민주노총 공공운수노조 인천공항지역지부 관계자는...",
@@ -218,7 +429,14 @@
    "published": "2026-12-05T13:10+09:00",
    "cat": "tech",
    "id": "f26b97f0c658",
-   "related": [],
+   "related": [
+    {
+     "source": "tournews21.com",
+     "url": "https://www.tournews21.com/news/articleView.html?idxno=149939",
+     "orig": "https://www.tournews21.com/news/articleView.html?idxno=149939",
+     "title": "울산항만공사, '전국 첫 하역안전지수'로 안전경영대상 우수상"
+    }
+   ],
    "day": "2026-12-05",
    "watch": []
   },
@@ -527,7 +745,14 @@
    "published": "2026-12-04T22:31+09:00",
    "cat": "sev",
    "id": "ea82a5b4d374",
-   "related": [],
+   "related": [
+    {
+     "source": "KBS",
+     "url": "https://n.news.naver.com/mnews/article/056/0012307577?sid=102",
+     "orig": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731059&ref=A",
+     "title": "창원 선박 부품 공장서 50대 추락사…“작업 중지”"
+    }
+   ],
    "day": "2026-12-04",
    "watch": []
   },
