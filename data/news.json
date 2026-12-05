@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-05T11:53+09:00",
+ "updatedAt": "2026-12-05T12:54+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,23 +31,23 @@
    "source": "연합뉴스",
    "cat": "sev",
    "day": "2026-12-05",
-   "count": 9
+   "count": 10
   },
   {
-   "id": "566e2178f6d2",
-   "title": "대우건설, AI·로봇 활용해 건설 현장 혁신 확대",
-   "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4122946",
-   "source": "bbsi.co.kr",
-   "cat": "tech",
-   "day": "2026-12-05",
-   "count": 1
-  },
-  {
-   "id": "f53fea6895a9",
-   "title": "\"경영책임자 처벌 회피 꼼수 막는다\".. 서왕진 의원, 중처법 개정안 대...",
-   "url": "https://n.news.naver.com/mnews/article/659/0000049311?sid=102",
-   "source": "jmbc.co.kr",
+   "id": "b067ce994179",
+   "title": "포항시, 산업안전보건 우수기업 2곳 선정…개선비 2000만원 지원",
+   "url": "https://www.ajunews.com/view/20261205012134560",
+   "source": "아주경제",
    "cat": "law",
+   "day": "2026-12-05",
+   "count": 2
+  },
+  {
+   "id": "5fd86a079388",
+   "title": "일도2동, 공공근로 참여자 혹한기 대비 안전교육 실시",
+   "url": "https://www.newsjeju.net/news/articleView.html?idxno=429379",
+   "source": "newsjeju.net",
+   "cat": "tech",
    "day": "2026-12-05",
    "count": 1
   },
@@ -62,6 +62,19 @@
   }
  ],
  "articles": [
+  {
+   "title": "일도2동, 공공근로 참여자 혹한기 대비 안전교육 실시",
+   "summary": "안전사고 방지를 위한 안전교육을 실시했다. 이번 교육은 겨울철 한파로 인한 저체온증 등 한랭질환을 예방하고 안전의식을 높이기 위해 마련됐으며, 응급상황 발생 시 대처요령, 겨울철 작업 중 안전수칙 등을 중심으로...",
+   "url": "https://www.newsjeju.net/news/articleView.html?idxno=429379",
+   "orig": "https://www.newsjeju.net/news/articleView.html?idxno=429379",
+   "source": "newsjeju.net",
+   "published": "2026-12-05T12:44+09:00",
+   "cat": "tech",
+   "id": "5fd86a079388",
+   "related": [],
+   "day": "2026-12-05",
+   "watch": []
+  },
   {
    "title": "대우건설, AI·로봇 활용해 건설 현장 혁신 확대",
    "summary": "특히 스마트건설 얼라이언스 제3기 의장사로서 지난 1년간 건설산업의 디지털 전환과 기술기업 간 협력을... 안전보건교육 시스템 등을 선보였습니다. 위험 상황에 신속하게 대응하고 외국인 근로자의 안전교육...",
@@ -223,6 +236,12 @@
      "url": "https://n.news.naver.com/mnews/article/629/0000558677?sid=102",
      "orig": "https://news.tf.co.kr/read/national/2397278.htm",
      "title": "문경 고무제품 제조공장서 60대 작업자 기계 끼임 사고로 숨져"
+    },
+    {
+     "source": "dkilbo.com",
+     "url": "https://www.dkilbo.com/news/articleView.html?idxno=563277",
+     "orig": "https://www.dkilbo.com/news/articleView.html?idxno=563277",
+     "title": "문경 고무제품 제조공장서 60대 작업자 기계에 끼여 숨져"
     }
    ],
    "day": "2026-12-05",
@@ -250,7 +269,14 @@
    "published": "2026-12-05T05:02+09:00",
    "cat": "law",
    "id": "b067ce994179",
-   "related": [],
+   "related": [
+    {
+     "source": "헤럴드경제",
+     "url": "https://n.news.naver.com/mnews/article/016/0002732951?sid=102",
+     "orig": "https://biz.heraldcorp.com/article/10960037?ref=naver",
+     "title": "포항시, 산업안전보건 우수기업 2곳 선정…각 1000만원 지원"
+    }
+   ],
    "day": "2026-12-05",
    "watch": []
   },
