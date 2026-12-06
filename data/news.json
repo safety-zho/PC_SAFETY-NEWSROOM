@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T12:52+09:00",
+ "updatedAt": "2026-12-06T13:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,6 +25,15 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
+   "id": "b63aba3da39c",
+   "title": "은평구서 쓰레기 수거 작업 30대, 청소차량 끼임 사고로 숨져",
+   "url": "https://n.news.naver.com/mnews/article/001/0016482632?sid=102",
+   "source": "연합뉴스",
+   "cat": "sev",
+   "day": "2026-12-06",
+   "count": 6
+  },
+  {
    "id": "a0c7d167e995",
    "title": "안전고리 걸 곳부터 설계한다…건설 추락사고 예방 아이디어 16점 선정",
    "url": "https://n.news.naver.com/mnews/article/119/0003163041?sid=102",
@@ -43,25 +52,136 @@
    "count": 3
   },
   {
-   "id": "82d9432ccee8",
-   "title": "제주도개발공사 안전문화혁신대상 우수상",
-   "url": "http://www.samdailbo.com/news/articleView.html?idxno=273562",
-   "source": "samdailbo.com",
-   "cat": "tech",
+   "id": "86d3d61969ba",
+   "title": "서울 은평구서 쓰레기 수거하던 30대 숨져…중대재해법 조사",
+   "url": "https://n.news.naver.com/mnews/article/003/0014366038?sid=102",
+   "source": "뉴시스",
+   "cat": "sev",
    "day": "2026-12-06",
    "count": 2
   },
   {
-   "id": "3c4a713a2f4f",
-   "title": "부산 앞바다서 심정지 상태로 발견된 해녀 숨져",
-   "url": "https://n.news.naver.com/mnews/article/001/0016482377?sid=102",
-   "source": "연합뉴스",
+   "id": "329ba2e05af4",
+   "title": "부산 기장 앞바다서 물질하던 70대 해녀 숨져(종합)",
+   "url": "https://n.news.naver.com/mnews/article/421/0009329006?sid=102",
+   "source": "뉴스1",
    "cat": "sev",
    "day": "2026-12-06",
    "count": 2
   }
  ],
  "articles": [
+  {
+   "title": "더존비즈온, 안전보건경영시스템 국제표준 인증 획득",
+   "summary": "더존비즈온(공동대표:이강수·지용구)이 한국생산성본부인증원(KPC인증원)의 안전보건경영시스템 국제표준 ‘ISO 45001’ 인증을 신규로 획득하고 환경경영시스템 국제표준 ‘ISO 14001’ 재인증도 함께 받았다. 인증...",
+   "url": "https://n.news.naver.com/mnews/article/087/0001235736?sid=101",
+   "orig": "https://www.kwnews.co.kr/article/20261206500664",
+   "source": "강원일보",
+   "published": "2026-12-06T13:46+09:00",
+   "cat": "tech",
+   "id": "018d5e95af27",
+   "related": [],
+   "day": "2026-12-06",
+   "watch": []
+  },
+  {
+   "title": "제주 비양도서 70대 해녀 손가락 절단",
+   "summary": "▲ 제주도소방안전본부 청사제주시 한림읍 비양도에서 작업 중이던 70대 해녀가 손가락이 절단되는 사고가 발생했다. 6일 제주도소방안전본부에 따르면 지난 3일 오전 7시32분께 비양도에서 정박 중인 어선의 작업용...",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=850336",
+   "orig": "https://www.jemin.com/news/articleView.html?idxno=850336",
+   "source": "jemin.com",
+   "published": "2026-12-06T13:44+09:00",
+   "cat": "acc",
+   "id": "016ce394928e",
+   "related": [],
+   "day": "2026-12-06",
+   "watch": []
+  },
+  {
+   "title": "한밤중 청소차량에 받히고 끼여 비극, 30대 작업자 사망…노동청 산재 ...",
+   "summary": "산업안전보건법·중대재해처벌법 위반 여부 등도 수사한다. 중처법은 사업주나 경영책임자 등이 안전·보건 확보 의무를 위반해 ▲노동자 사망 발생 ▲동일사고로 6개월 이상 치료 필요 부상자가 2명 이상 발생 ▲동일...",
+   "url": "https://n.news.naver.com/mnews/article/029/0003062977?sid=102",
+   "orig": "https://www.dt.co.kr/article/12099093?ref=naver",
+   "source": "디지털타임스",
+   "published": "2026-12-06T13:38+09:00",
+   "cat": "sev",
+   "id": "133657b1f798",
+   "related": [],
+   "day": "2026-12-06",
+   "watch": []
+  },
+  {
+   "title": "국토부·고용부, 건설 추락사고 예방 공모전 시상…우수작 정책 반영",
+   "summary": "이 밖에도 공사비 5억원 미만 소규모 건설현장에 추락방지시설을 지원하는 방안과 공정 전환 시 작업자 간 위험정보를 인계하는 방안, 안전시설 설치·해체에 필요한 인건비를 산업안전보건관리비에 반영하고 공사...",
+   "url": "https://www.asiatime.co.kr/article/20261206500041",
+   "orig": "https://www.asiatime.co.kr/article/20261206500041",
+   "source": "asiatime.co.kr",
+   "published": "2026-12-06T13:32+09:00",
+   "cat": "law",
+   "id": "bfe82468d844",
+   "related": [],
+   "day": "2026-12-06",
+   "watch": []
+  },
+  {
+   "title": "수급업체 소속 30대 청소노동자, 청소차량 사이에 끼여 숨져",
+   "summary": "쓰레기 수거 작업을 하던 수급업체 소속 30대 노동자가 청소차량 끼임 사고로 숨졌습니다. 6일 고용노동부에 따르면 전날 밤 11시 50분쯤 서울 은평구의 한 도로에서 쓰레기 수거 작업을 하던 수급업체 소속의 39살 A씨가...",
+   "url": "https://n.news.naver.com/mnews/article/660/0000122991?sid=102",
+   "orig": "https://www.ikbc.co.kr/article/view/kbc202612060018",
+   "source": "ikbc.co.kr",
+   "published": "2026-12-06T13:25+09:00",
+   "cat": "sev",
+   "id": "ed814775a100",
+   "related": [],
+   "day": "2026-12-06",
+   "watch": []
+  },
+  {
+   "title": "여주도시공사 경영평가 ‘가’→‘다’ 추락…고강도 경영혁신 시급",
+   "summary": "경영성과는 89.56점이었으나 안전·윤리·조직관리 등 경영관리 부문은 79.46점에 그쳤다. 우선 위험성 평가에서 지적된 117건 가운데 개선되지 않은 12건에 대한 조속한 개선과 시민 이용시설의 안전예산 우선 확보...",
+   "url": "https://n.news.naver.com/mnews/article/666/0000135300?sid=102",
+   "orig": "https://www.kyeonggi.com/article/20261206580080",
+   "source": "kyeonggi.com",
+   "published": "2026-12-06T13:13+09:00",
+   "cat": "acc",
+   "id": "6127536a337f",
+   "related": [],
+   "day": "2026-12-06",
+   "watch": []
+  },
+  {
+   "title": "\"노동자가 안심하고 일하는 산업현장 만든다\"… 포항시, 산업안전보건 ...",
+   "summary": "◇ 고용노동부·안전보건공단 합동 정밀 검증… 태영산전·부창산업, 탄탄한 안전관리 역량 입증 산업안전보건 우수기업 인증은 지역 내 상시근로자 50인 미만 사업장 가운데 산업재해 예방과 안전보건관리에 모범을...",
+   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501182",
+   "orig": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2501182",
+   "source": "이뉴스투데이",
+   "published": "2026-12-06T12:57+09:00",
+   "cat": "tech",
+   "id": "66a85d70d8d3",
+   "related": [],
+   "day": "2026-12-06",
+   "watch": []
+  },
+  {
+   "title": "서울 은평구서 쓰레기 수거하던 30대 숨져…중대재해법 조사",
+   "summary": "중대재해처벌법은 사업주나 경영책임자 등이 안전·보건 확보 의무를 위반해 노동자가 사망하는 등 중대산업재해가 발생하면 이들을 처벌하도록 규정하고 있다. 구체적으로 ▲사망자가 1명 이상 발생한 경우 ▲동일한...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014366038?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261206_0003897487",
+   "source": "뉴시스",
+   "published": "2026-12-06T12:56+09:00",
+   "cat": "sev",
+   "id": "86d3d61969ba",
+   "related": [
+    {
+     "source": "cjb.co.kr",
+     "url": "https://n.news.naver.com/mnews/article/655/0000033838?sid=102",
+     "orig": "https://www.cjb.co.kr/home/sub.php?menukey=61&mod=view&P_NO=261206504&PRO_CODE=99",
+     "title": "[속보] 서울 은평구서 쓰레기 수거하던 30대 숨져…중대재해법 조사"
+    }
+   ],
+   "day": "2026-12-06",
+   "watch": []
+  },
   {
    "title": "대구도시개발공사, 대구대공원 공사현장 동절기 안전점검 실시",
    "summary": "뉴데일리 강승탁 기자 = 겨울철 건설현장의 화재와 한파 사고를 막기 위해 대구도시개발공사가 현장 근로자... 현장 근로자들과의 간담회에서는 겨울철 작업 중 겪는 어려움도 들었다. 이 사장은 제설제와 혹한기...",
@@ -84,7 +204,38 @@
    "published": "2026-12-06T12:19+09:00",
    "cat": "sev",
    "id": "b63aba3da39c",
-   "related": [],
+   "related": [
+    {
+     "source": "KBS",
+     "url": "https://n.news.naver.com/mnews/article/056/0012307676?sid=102",
+     "orig": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731177&ref=A",
+     "title": "서울 은평구서 쓰레기 청소차량 끼임사고…30대 남성 숨져"
+    },
+    {
+     "source": "서울신문",
+     "url": "https://n.news.naver.com/mnews/article/081/0003706315?sid=102",
+     "orig": "https://www.seoul.co.kr/news/society/accident/2026/12/06/20261206500051?wlog_tag3=naver",
+     "title": "[속보] 서울 은평구서 쓰레기 수거 작업하던 30대 청소차량 끼임 사고로..."
+    },
+    {
+     "source": "매일경제",
+     "url": "https://n.news.naver.com/mnews/article/057/0001981391?sid=102",
+     "orig": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5234813",
+     "title": "서울 은평구서 쓰레기 수거 작업하던 30대, 청소 차량에 끼어 숨져"
+    },
+    {
+     "source": "한국일보",
+     "url": "https://n.news.naver.com/mnews/article/469/0000969738?sid=102",
+     "orig": "https://www.hankookilbo.com/news/article/A2026120613280004093?did=NA",
+     "title": "은평구서 쓰레기 수거 30대 작업자, 청소 차량에 끼여 사망"
+    },
+    {
+     "source": "조선일보",
+     "url": "https://n.news.naver.com/mnews/article/023/0004013700?sid=102",
+     "orig": "https://www.chosun.com/national/national_general/2026/12/06/2EUTRRRONRBKHHXXAZZAYLU2Y4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "title": "은평구서 쓰레기 수거 작업 30대 근로자, 청소차에 끼여 숨져"
+    }
+   ],
    "day": "2026-12-06",
    "watch": []
   },
@@ -201,7 +352,14 @@
    "published": "2026-12-06T11:35+09:00",
    "cat": "sev",
    "id": "329ba2e05af4",
-   "related": [],
+   "related": [
+    {
+     "source": "yonhapnewstv.co.kr",
+     "url": "https://n.news.naver.com/mnews/article/422/0000933511?sid=102",
+     "orig": "http://www.yonhapnewstv.co.kr/news/MYH20261206130927wYm",
+     "title": "부산 바다서 물질하던 70대 해녀 숨져"
+    }
+   ],
    "day": "2026-12-06",
    "watch": []
   },
