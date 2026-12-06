@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-06T13:52+09:00",
+ "updatedAt": "2026-12-06T14:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "연합뉴스",
    "cat": "sev",
    "day": "2026-12-06",
-   "count": 6
+   "count": 10
   },
   {
    "id": "a0c7d167e995",
@@ -43,11 +43,11 @@
    "count": 4
   },
   {
-   "id": "efac0382723d",
-   "title": "건설현장 추락 예방 아이디어 16점 선정…우수 제안 시범 적용 검토",
-   "url": "https://n.news.naver.com/mnews/article/030/0003493655?sid=100",
-   "source": "전자신문",
-   "cat": "tech",
+   "id": "904e9f7e88d2",
+   "title": "[속보] 쓰레기 수거하던 30대 근로자, 청소차 2대 사이 끼여 숨져",
+   "url": "https://n.news.naver.com/mnews/article/082/0001410521?sid=102",
+   "source": "부산일보",
+   "cat": "sev",
    "day": "2026-12-06",
    "count": 3
   },
@@ -58,19 +58,97 @@
    "source": "뉴시스",
    "cat": "sev",
    "day": "2026-12-06",
-   "count": 2
+   "count": 3
   },
   {
-   "id": "329ba2e05af4",
-   "title": "부산 기장 앞바다서 물질하던 70대 해녀 숨져(종합)",
-   "url": "https://n.news.naver.com/mnews/article/421/0009329006?sid=102",
-   "source": "뉴스1",
-   "cat": "sev",
+   "id": "efac0382723d",
+   "title": "건설현장 추락 예방 아이디어 16점 선정…우수 제안 시범 적용 검토",
+   "url": "https://n.news.naver.com/mnews/article/030/0003493655?sid=100",
+   "source": "전자신문",
+   "cat": "tech",
    "day": "2026-12-06",
-   "count": 2
+   "count": 3
   }
  ],
  "articles": [
+  {
+   "title": "충남도 환경미화원 겨울철 작업 안전관리 강화",
+   "summary": "한국산업안전보건공단 충남지역본부는 생활폐기물 처리 업무 중 발생한 산업재해 사례를 소개하고 수집·운반 과정에서 지켜야 할 안전수칙과 재해 예방 대책을 교육했다. 이어 15개 시군은 안전관리 추진 현황과 최근...",
+   "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1115699",
+   "orig": "https://www.ccdn.co.kr/news/articleView.html?idxno=1115699",
+   "source": "ccdn.co.kr",
+   "published": "2026-12-06T14:44+09:00",
+   "cat": "tech",
+   "id": "8970b964bbb6",
+   "related": [],
+   "day": "2026-12-06",
+   "watch": []
+  },
+  {
+   "title": "산재 예방 모범 50인 미만 기업 2곳에 ‘작업환경 개선비 1000만원’",
+   "summary": "심사는 포항시와 고용노동부 포항지청, 안전보건공단 경북동부지사, 산업안전 분야 전문가가 합동으로 맡았다. 서류심사와 현장평가를 통해 △산업재해 발생 여부 △안전보건관리체계 구축 △교육 참여도 △위험성평가...",
+   "url": "https://www.kbmaeil.com/article/20261206500511",
+   "orig": "https://www.kbmaeil.com/article/20261206500511",
+   "source": "경북매일",
+   "published": "2026-12-06T14:40+09:00",
+   "cat": "tech",
+   "id": "9b1437bb2715",
+   "related": [],
+   "day": "2026-12-06",
+   "watch": []
+  },
+  {
+   "title": "주말 부산 앞바다서 해양사고 잇따라…2명 구조·1명 사망",
+   "summary": "부산 남외항 응급환자 이송 현장/제공=부산해경 부산해양경찰서는 지난 5일 부산 남외항과 남항, 다대항 인근 해상에서 발생한 사고 3건에 대해 구조·수습 작업을 벌이고, 사고 경위를 조사하고 있다고 6일 밝혔다. 이날...",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3773628",
+   "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3773628",
+   "source": "국제뉴스",
+   "published": "2026-12-06T14:24+09:00",
+   "cat": "sev",
+   "id": "a6d5f2bc9d2a",
+   "related": [],
+   "day": "2026-12-06",
+   "watch": []
+  },
+  {
+   "title": "[속보] 쓰레기 수거하던 30대 근로자, 청소차 2대 사이 끼여 숨져",
+   "summary": "6일 연합뉴스 보도에 따르면, 고용노동부는 지난 5일 오후 11시 52분께 서울 은평구의 한 도로에서 쓰레기... 노동부 서울서부지청은 사고 원인 조사에 착수했으며 산업안전보건법, 중대재해처벌법 위반 여부 등을 수사할...",
+   "url": "https://n.news.naver.com/mnews/article/082/0001410521?sid=102",
+   "orig": "https://www.busan.com/view/busan/view.php?code=2026120614134375258",
+   "source": "부산일보",
+   "published": "2026-12-06T14:14+09:00",
+   "cat": "sev",
+   "id": "904e9f7e88d2",
+   "related": [
+    {
+     "source": "YTN",
+     "url": "https://n.news.naver.com/mnews/article/052/0002442754?sid=102",
+     "orig": "https://www.ytn.co.kr/_ln/0103_202612061416126659",
+     "title": "쓰레기 수거하던 30대, 청소차 적재함에 끼어 숨져"
+    },
+    {
+     "source": "kyeonggi.com",
+     "url": "https://n.news.naver.com/mnews/article/666/0000135317?sid=102",
+     "orig": "https://www.kyeonggi.com/article/20261206580137",
+     "title": "한밤중 쓰레기 수거하던 30대, 청소차 사이 끼여 참변"
+    }
+   ],
+   "day": "2026-12-06",
+   "watch": []
+  },
+  {
+   "title": "최관병 중부노동청장 “근로감독관 수사 역량 높여 노동법 위반 엄정 대...",
+   "summary": "개정 형사소송법 시행 맞춰 현장 감독관 수사 전문성 강화 인천 산업단지별 맞춤형 안전 대책…‘위험의... 최 청장은 ‘소속’을 중요하게 여기는 노동자 보호 체계와 형식적인 안전보건 인증에 의존하는 관행 등을 산재...",
+   "url": "https://www.kyeongin.com/article/1776048",
+   "orig": "https://www.kyeongin.com/article/1776048",
+   "source": "경인일보",
+   "published": "2026-12-06T13:54+09:00",
+   "cat": "law",
+   "id": "405f7c878348",
+   "related": [],
+   "day": "2026-12-06",
+   "watch": []
+  },
   {
    "title": "더존비즈온, 안전보건경영시스템 국제표준 인증 획득",
    "summary": "더존비즈온(공동대표:이강수·지용구)이 한국생산성본부인증원(KPC인증원)의 안전보건경영시스템 국제표준 ‘ISO 45001’ 인증을 신규로 획득하고 환경경영시스템 국제표준 ‘ISO 14001’ 재인증도 함께 받았다. 인증...",
@@ -177,6 +255,12 @@
      "url": "https://n.news.naver.com/mnews/article/655/0000033838?sid=102",
      "orig": "https://www.cjb.co.kr/home/sub.php?menukey=61&mod=view&P_NO=261206504&PRO_CODE=99",
      "title": "[속보] 서울 은평구서 쓰레기 수거하던 30대 숨져…중대재해법 조사"
+    },
+    {
+     "source": "뉴스핌",
+     "url": "https://www.newspim.com/news/view/20261206000070",
+     "orig": "https://www.newspim.com/news/view/20261206000070",
+     "title": "서울 은평구서 쓰레기 수거하던 30대 근로자, 청소차 적재장치에 끼여 ..."
     }
    ],
    "day": "2026-12-06",
@@ -234,6 +318,30 @@
      "url": "https://n.news.naver.com/mnews/article/023/0004013700?sid=102",
      "orig": "https://www.chosun.com/national/national_general/2026/12/06/2EUTRRRONRBKHHXXAZZAYLU2Y4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
      "title": "은평구서 쓰레기 수거 작업 30대 근로자, 청소차에 끼여 숨져"
+    },
+    {
+     "source": "인사이트",
+     "url": "https://www.insight.co.kr/news/585003",
+     "orig": "https://www.insight.co.kr/news/585003",
+     "title": "서울 은평구서 쓰레기 수거하던 30대 노동자, 청소차량에 끼어 숨져"
+    },
+    {
+     "source": "뉴스1",
+     "url": "https://n.news.naver.com/mnews/article/421/0009329208?sid=101",
+     "orig": "https://www.news1.kr/economy/trend/6377530",
+     "title": "은평구서 쓰레기 수거 작업 30대, 청소차에 끼여 사망"
+    },
+    {
+     "source": "MBC",
+     "url": "https://n.news.naver.com/mnews/article/214/0001540281?sid=102",
+     "orig": "https://imnews.imbc.com/news/2026/society/article/6871305_36918.html",
+     "title": "서울 은평구서 쓰레기 수거하던 30대 노동자, 청소 차량에 끼여 숨져"
+    },
+    {
+     "source": "강원도민일보",
+     "url": "https://n.news.naver.com/mnews/article/654/0000215306?sid=102",
+     "orig": "https://www.kado.net/news/articleView.html?idxno=2089403",
+     "title": "[속보] 쓰레기 수거 작업중이던 30대, 청소차량 끼임 사고로 숨져"
     }
    ],
    "day": "2026-12-06",
