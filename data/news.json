@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T13:52+09:00",
+ "updatedAt": "2026-12-07T14:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "중소기업뉴스",
    "cat": "law",
    "day": "2026-12-07",
-   "count": 8
+   "count": 9
   },
   {
    "id": "fb6dc02c3176",
@@ -40,7 +40,16 @@
    "source": "경향신문",
    "cat": "law",
    "day": "2026-12-07",
-   "count": 6
+   "count": 8
+  },
+  {
+   "id": "61bd9e5ba79e",
+   "title": "진천군, 학교 주변 CCTV 집중 관제…학생 안전 강화",
+   "url": "https://www.newstnt.com/news/articleView.html?idxno=732642",
+   "source": "newstnt.com",
+   "cat": "tech",
+   "day": "2026-12-07",
+   "count": 4
   },
   {
    "id": "1fd74779a00e",
@@ -59,18 +68,269 @@
    "cat": "acc",
    "day": "2026-12-07",
    "count": 4
-  },
-  {
-   "id": "61bd9e5ba79e",
-   "title": "진천군, 학교 주변 CCTV 집중 관제…학생 안전 강화",
-   "url": "https://www.newstnt.com/news/articleView.html?idxno=732642",
-   "source": "newstnt.com",
-   "cat": "tech",
-   "day": "2026-12-07",
-   "count": 3
   }
  ],
  "articles": [
+  {
+   "title": "“조리종사자 안전=학생 급식 질 높여”…경기도교육청, 조리종사자 460...",
+   "summary": "확대 △폐암 산업재해 승인자 소속 학교에 조리실무사 1명 추가 배치 등이다. 먼저 조리종사자 1인당... 백성열 도교육청 학교급식보건과장은 “아이들의 밥을 짓는 조리종사자가 건강하고 안전하게 일할 수 있어야...",
+   "url": "https://n.news.naver.com/mnews/article/031/0001081794?sid=102",
+   "orig": "http://www.inews24.com/view/2034665",
+   "source": "아이뉴스24",
+   "published": "2026-12-07T14:51+09:00",
+   "cat": "hlt",
+   "id": "0006b05d3e93",
+   "related": [],
+   "day": "2026-12-07",
+   "watch": []
+  },
+  {
+   "title": "무안군, 소음·분진·야간작업 등 '유해인자 노출 근로자 특수건강진단...",
+   "summary": "이번 건강진단은 산업안전보건법 제130조 규정에 의거해 소음과 분진, 화학물질 등 물리적·화학적 유해인자에 노출되거나 심야 시간대 야간작업에 종사하는 근로자들의 신체 건강 상태를 면밀히 점검하고, 업무와 연관된...",
+   "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=518229",
+   "orig": "https://www.newsworker.co.kr/news/articleView.html?idxno=518229",
+   "source": "newsworker.co.kr",
+   "published": "2026-12-07T14:48+09:00",
+   "cat": "hlt",
+   "id": "f3b7599e7472",
+   "related": [],
+   "day": "2026-12-07",
+   "watch": []
+  },
+  {
+   "title": "근로복지공단 전면파업 보류… \"근본적 제도 개선 촉구\"",
+   "summary": "배경을 보면 2008년 산업재해보상보험법 개정에 따른 업무상질병판정위원회와 산재심사위원회 설치... 전날(6일) 근로복지공단 노조 찾은 류현철 산업안전보건본부장. / 사진 = 류 본부장 공식 사회관계망서비스. 한편...",
+   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=251986",
+   "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=251986",
+   "source": "안전신문",
+   "published": "2026-12-07T14:44+09:00",
+   "cat": "law",
+   "id": "006777336ebc",
+   "related": [],
+   "day": "2026-12-07",
+   "watch": []
+  },
+  {
+   "title": "경기도 산업재해 사고사망자 19.4% 감소…예방사업 성과 공유",
+   "summary": "사진=경기도청 제공 경기도 내 재해조사 대상 사고사망자가 지난해보다 19.4% 감소한 것으로 나타났다. 경기도는 7일 도청 다산홀에서 '지역 중대재해 예방 사각지대 해소 지원사업 성과공유회'를 열고 올해 처음 추진한...",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3774498",
+   "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3774498",
+   "source": "국제뉴스",
+   "published": "2026-12-07T14:42+09:00",
+   "cat": "sev",
+   "id": "6ceff4390a9b",
+   "related": [],
+   "day": "2026-12-07",
+   "watch": []
+  },
+  {
+   "title": "귀뚜라미환경테크, KOSHA-MS 인증 획득…현장 안전관리체계 인정",
+   "summary": "기술력에 안전 경쟁력 더했다… 음식물쓰레기 자동이송시스템 시장 경쟁력 강화 귀뚜라미환경테크는 한국산업안전보건공단의 안전보건경영시스템(KOSHA-MS) 인증을 획득했다고 밝혔다. 회사 측은 음식물쓰레기...",
+   "url": "https://n.news.naver.com/mnews/article/022/0004181116?sid=101",
+   "orig": "https://www.segye.com/newsView/20261207510819?OutUrl=naver",
+   "source": "세계일보",
+   "published": "2026-12-07T14:32+09:00",
+   "cat": "tech",
+   "id": "94bed1a9c3c7",
+   "related": [],
+   "day": "2026-12-07",
+   "watch": []
+  },
+  {
+   "title": "전북농기원, 새해 영농교육 강사 역량 강화…기후재해·농작업 안전 중...",
+   "summary": "스마트팜 관련 기술교육에 실제 현장의 민원 대응 경험을 더해 지도 역량을 높이는 데 초점을 맞췄다. 치유·농작업안전 분야는 치유농업 정책 추진 방향과 농업 분야 중대재해의 이해·예방 교육으로 구성됐다. 치유농업...",
+   "url": "https://www.youngnong.co.kr/news/articleView.html?idxno=72540",
+   "orig": "https://www.youngnong.co.kr/news/articleView.html?idxno=72540",
+   "source": "youngnong.co.kr",
+   "published": "2026-12-07T14:30+09:00",
+   "cat": "tech",
+   "id": "643d67a72ec5",
+   "related": [],
+   "day": "2026-12-07",
+   "watch": []
+  },
+  {
+   "title": "한전KPS, 에너지복지 넘어 지역사회 안전까지…8년 연속 사회공헌 인정...",
+   "summary": "7개 심사 분야 모두 최고등급…광주·전남경찰청 감사장 잇따라 발전설비 정비 전문 공기업인 한전KPS가 에너지 취약계층 지원과 지역사회 안전망 구축 등 본업과 연계한 사회공헌활동을 통해 공기업의 사회적 책임 경영...",
+   "url": "https://n.news.naver.com/mnews/article/002/0002469277?sid=102",
+   "orig": "https://www.pressian.com/pages/articles/2026120714022209376?utm_source=naver&utm_medium=search",
+   "source": "프레시안",
+   "published": "2026-12-07T14:26+09:00",
+   "cat": "tech",
+   "id": "8a13cc744ade",
+   "related": [],
+   "day": "2026-12-07",
+   "watch": []
+  },
+  {
+   "title": "강원농업기술원, 2027년 농작업안전관리자 모집…21일까지 신청",
+   "summary": "응시 자격은 산업안전보건법에 따른 안전·보건 관리 실무경력 2년 이상 또는 관리감독자 실무경력 1년 이상으로, 농작업 안전 관련 경험이 있거나 안전·보건 관련 자격증 소지자도 지원할 수 있다. 1차 서류심사와 2차...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016484373?sid=101",
+   "orig": "https://www.yna.co.kr/view/AKR20261207102200062?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-07T14:23+09:00",
+   "cat": "law",
+   "id": "a167733434ef",
+   "related": [],
+   "day": "2026-12-07",
+   "watch": []
+  },
+  {
+   "title": "경기 학교 조리종사자 460명 증원…'폐암 산재' 학교에 인력 추가 배치",
+   "summary": "폐암 산업재해 승인자가 근무하는 학교에는 조리실무사 1명을 추가 배치한다. 도교육청은 안민석... 백성열 도교육청 학교급식보건과장은 \"아이들의 밥을 짓는 조리종사자가 건강하고 안전하게 일할 수 있어야 급식의...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009330770?sid=102",
+   "orig": "https://www.news1.kr/local/gyeonggi/6378421",
+   "source": "뉴스1",
+   "published": "2026-12-07T14:21+09:00",
+   "cat": "hlt",
+   "id": "6011be0639d6",
+   "related": [],
+   "day": "2026-12-07",
+   "watch": []
+  },
+  {
+   "title": "광역 음식물류 폐기물 자원화시설, 안전과 환경을 지켜낸 현장의 힘",
+   "summary": "올해 상반기 위탁운영사인 태영건설 컨소시엄은 고용노동부 광주지방고용노동청에서 실시한 공정안전보고... 산업안전과 환경관리 분야에서 거둔 두 성과는 현장에서 기본을 지켜온 노력을 인정받았다는 점에서 의미가...",
+   "url": "https://www.jejudomin.co.kr/news/articleView.html?idxno=403171",
+   "orig": "https://www.jejudomin.co.kr/news/articleView.html?idxno=403171",
+   "source": "jejudomin.co.kr",
+   "published": "2026-12-07T14:20+09:00",
+   "cat": "law",
+   "id": "92e96ac4a95b",
+   "related": [],
+   "day": "2026-12-07",
+   "watch": []
+  },
+  {
+   "title": "수공 금강유역본부, 건설 추락사고 예방 콘텐츠 공모전 '국토부장관상'...",
+   "summary": "현장에서 근로자가 실제로 안전대를 걸고 작업할 수 있는 여건을 마련하자는 취지\"라며 \"앞으로도 현장의 목소리를 바탕으로 실효성 있는 안전관리 개선방안을 발굴하고, 건설현장 추락사고 예방과 안전문화 확산에...",
+   "url": "http://www.jeollailbo.com/news/articleView.html?idxno=818991",
+   "orig": "http://www.jeollailbo.com/news/articleView.html?idxno=818991",
+   "source": "jeollailbo.com",
+   "published": "2026-12-07T14:14+09:00",
+   "cat": "tech",
+   "id": "e81bd1db057f",
+   "related": [],
+   "day": "2026-12-07",
+   "watch": []
+  },
+  {
+   "title": "[위클리오늘] 의정부도시공사, 대한민국 공공기관대상 '안전문화부문 대...",
+   "summary": "전현영 의정부도시공사 사장은 \"이번 수상은 시민과 근로자의 안전을 위해 전 직원이 함께 노력한 결과\"라며 \"앞으로도 AI 등 첨단기술을 활용한 스마트 안전관리체계를 고도화하고, 현장 중심의 예방활동과 안전문화...",
+   "url": "http://www.weeklytoday.com/news/articleView.html?idxno=804786",
+   "orig": "http://www.weeklytoday.com/news/articleView.html?idxno=804786",
+   "source": "weeklytoday.com",
+   "published": "2026-12-07T14:12+09:00",
+   "cat": "tech",
+   "id": "9821975490a0",
+   "related": [],
+   "day": "2026-12-07",
+   "watch": []
+  },
+  {
+   "title": "남부지방산림청, 산림분야 안전보건 우수사례 '대상'…3년 연속 중대재...",
+   "summary": "안전보건 교육과 현장점검을 강화했다. 아울러 유관 기관과의 협업체계를 구축해 산업재해 예방 역량을 높이는 등 현장 실행력을 중심으로 안전관리 시스템을 정착시켰다. 이 같은 노력은 구체적인 성과로 이어졌다....",
+   "url": "https://n.news.naver.com/mnews/article/629/0000559087?sid=102",
+   "orig": "https://news.tf.co.kr/read/national/2397789.htm",
+   "source": "tf.co.kr",
+   "published": "2026-12-07T14:11+09:00",
+   "cat": "hlt",
+   "id": "ef40b23c6947",
+   "related": [
+    {
+     "source": "한국아이닷컴",
+     "url": "https://daily.hankooki.com/news/articleView.html?idxno=1432901",
+     "orig": "https://daily.hankooki.com/news/articleView.html?idxno=1432901",
+     "title": "남부지방산림청, 산림분야 안전보건 우수사례 경진대회 대상"
+    },
+    {
+     "source": "imwood.co.kr",
+     "url": "https://www.imwood.co.kr/news/articleView.html?idxno=42605",
+     "orig": "https://www.imwood.co.kr/news/articleView.html?idxno=42605",
+     "title": "남부지방산림청, 산림분야 안전보건 우수사례 경진대회 대상 수상"
+    }
+   ],
+   "day": "2026-12-07",
+   "watch": []
+  },
+  {
+   "title": "천안시, 21일부터 시 발주 건설공사 중지… 동절기 안전관리 강화",
+   "summary": "강설과 결빙에 따른 미끄러짐·추락은 물론 화재·질식 등 근로자 안전사고 위험도 높아진다. 시는 공사 중지 기간 현장대리인 등 공사 관계자와 비상연락체계를 유지하고 정기 순찰을 통해 안전표지판과 자재 적치 상태...",
+   "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1115869",
+   "orig": "https://www.ccdn.co.kr/news/articleView.html?idxno=1115869",
+   "source": "ccdn.co.kr",
+   "published": "2026-12-07T14:08+09:00",
+   "cat": "law",
+   "id": "00d8c862c393",
+   "related": [],
+   "day": "2026-12-07",
+   "watch": []
+  },
+  {
+   "title": "경기도, 중대재해 예방 사각지대 해소 사업 성과공유회 개최",
+   "summary": "경기도는 7일 경기도청 다산홀에서 '지역 중대재해 예방 사각지대 해소 지원사업 성과공유회'를 열고 올해... 올해 9월 말 기준 도내 재해조사 대상 사고사망자는 75명으로 지난해 같은 기간 93명보다 18명(19.4%) 감소했다....",
+   "url": "http://www.econonews.co.kr/news/articleView.html?idxno=448305",
+   "orig": "http://www.econonews.co.kr/news/articleView.html?idxno=448305",
+   "source": "econonews.co.kr",
+   "published": "2026-12-07T14:06+09:00",
+   "cat": "law",
+   "id": "bd6e6d8aa2d4",
+   "related": [
+    {
+     "source": "뉴스핌",
+     "url": "https://www.newspim.com/news/view/20261207000792",
+     "orig": "https://www.newspim.com/news/view/20261207000792",
+     "title": "경기도, 중대재해 예방사업 성과 공유회 개최"
+    },
+    {
+     "source": "이데일리",
+     "url": "https://n.news.naver.com/mnews/article/018/0006421343?sid=100",
+     "orig": "https://www.edaily.co.kr/News/Read?newsId=02574806645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "title": "경기도, 중대재해 해소사업 '성과'…사고사망자 19.4%↓"
+    }
+   ],
+   "day": "2026-12-07",
+   "watch": []
+  },
+  {
+   "title": "“죽음의 공항, 언제까지 방치할 것인가”…인천공항 노동자들, 공항공...",
+   "summary": "공공안전을 위협하는 인력 부족 문제가 수년째 이어지고 있지만, 인천공항공사가 책임을 회피하고 있다고 비판했다. 공항공사는 그동안 관련 요구에 대해 불법 파견 소지가 있거나 자회사 경영권에 해당하는 사안이며...",
+   "url": "https://www.viva100.com/article/20261207500695",
+   "orig": "https://www.viva100.com/article/20261207500695",
+   "source": "브릿지경제",
+   "published": "2026-12-07T14:02+09:00",
+   "cat": "sev",
+   "id": "865d315679ff",
+   "related": [],
+   "day": "2026-12-07",
+   "watch": []
+  },
+  {
+   "title": "인천 부평나들목 인근 전도된 대형 크레인 12일만에 수습",
+   "summary": "인천 계양구는 고속도로 전광판 교체 작업 중 전도 사고를 낸 크레인 기사 A씨와 해당 작업을 의뢰한 시공사 측이 사고 처리 비용 등에 대해 합의했다고 7일 밝혔다. 이에 따라 A씨는 이날 다른 크레인 장비를 불러 전도된...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016484278?sid=102",
+   "orig": "https://www.yna.co.kr/view/AKR20261207096500065?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-07T13:57+09:00",
+   "cat": "law",
+   "id": "b7f00c225b85",
+   "related": [],
+   "day": "2026-12-07",
+   "watch": []
+  },
+  {
+   "title": "화정아이파크 참사 5주기 앞…유가족 \"추모 표지석 설치해야\"",
+   "summary": "당시 건물 201동의 고층부 바닥과 외벽 등 구조물이 무너져 현장 작업자 6명이 숨지고 1명이 다쳤다. 사고 이후 아파트는 철거와 재시공을 거쳤으며, 현재 '광주 센테니얼아이파크'라는 이름으로 올해 12월 말 준공과 내년...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009330679?sid=102",
+   "orig": "https://www.news1.kr/local/gwangju-jeonnam/6378373",
+   "source": "뉴스1",
+   "published": "2026-12-07T13:50+09:00",
+   "cat": "sev",
+   "id": "9376878edae3",
+   "related": [],
+   "day": "2026-12-07",
+   "watch": []
+  },
   {
    "title": "모션데스크 내구성은 비슷한데 가격은 2.4배…43만원 차이의 비밀",
    "summary": "신체 끼임과 감전 위험, 폼알데하이드 등 유해물질 방출량에서도 전 제품이 관련 안전기준에 적합했다.... # 평균 무게 47kg…직접 조립·설치시 안전사고 주의 시험대상 제품의 평균 무게는 약 47kg으로 소비자가 직접...",
@@ -595,6 +855,12 @@
      "url": "https://www.ggilbo.com/news/articleView.html?idxno=1197807",
      "orig": "https://www.ggilbo.com/news/articleView.html?idxno=1197807",
      "title": "진천군, 학교 주변 CCTV 집중 관제로 학생 안전 지킨다"
+    },
+    {
+     "source": "ccdn.co.kr",
+     "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1115865",
+     "orig": "https://www.ccdn.co.kr/news/articleView.html?idxno=1115865",
+     "title": "진천군 학교 주변 CCTV 집중 관제로 학생 안전 지킨다"
     }
    ],
    "day": "2026-12-07",
@@ -691,6 +957,18 @@
      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612071053594210206",
      "orig": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612071053594210206",
      "title": "서울시, 지방노동감독 착수…첫 분야는 ‘경비노동자 근로조건’"
+    },
+    {
+     "source": "TV조선",
+     "url": "https://n.news.naver.com/mnews/article/448/0000655786?sid=102",
+     "orig": "https://news.tvchosun.com/site/data/html_dir/2026/12/07/2026120790152.html",
+     "title": "\"경비노동자 근무 실태 점검\"…서울시, 1호 지방노동감독 착수"
+    },
+    {
+     "source": "아이뉴스24",
+     "url": "https://n.news.naver.com/mnews/article/031/0001081749?sid=102",
+     "orig": "http://www.inews24.com/view/2034623",
+     "title": "서울시, 8일부터 첫 지방노동감독…경비노동자 근로조건 집중 점검"
     }
    ],
    "day": "2026-12-07",
@@ -906,7 +1184,14 @@
    "published": "2026-12-07T10:56+09:00",
    "cat": "acc",
    "id": "e2ad0bae2d80",
-   "related": [],
+   "related": [
+    {
+     "source": "ccdn.co.kr",
+     "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1115877",
+     "orig": "https://www.ccdn.co.kr/news/articleView.html?idxno=1115877",
+     "title": "충남 당진시, 공장 화재안전 실태조사 추진"
+    }
+   ],
    "day": "2026-12-07",
    "watch": []
   },
@@ -925,6 +1210,12 @@
      "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612071248109810241",
      "orig": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612071248109810241",
      "title": "주택관리사협회 교육ㆍ안전문화센터, 안전보건교육기관 평가 S등급"
+    },
+    {
+     "source": "hapt.co.kr",
+     "url": "https://www.hapt.co.kr/news/articleView.html?idxno=170194",
+     "orig": "https://www.hapt.co.kr/news/articleView.html?idxno=170194",
+     "title": "대한주택관리사협회, 근로자 안전보건교육기관 평가 'S등급'"
     }
    ],
    "day": "2026-12-07",
@@ -997,6 +1288,12 @@
      "url": "https://n.news.naver.com/mnews/article/055/0001408609?sid=102",
      "orig": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008880735&plink=ORI&cooper=NAVER",
      "title": "인천공항 안전체험교육장 조성 추진…사고 대응력 강화"
+    },
+    {
+     "source": "skbroadband.com",
+     "url": "https://news.skbroadband.com/news/articleView.html?idxno=245238",
+     "orig": "https://news.skbroadband.com/news/articleView.html?idxno=245238",
+     "title": "\"사고 대응력 강화\"…인천공항, 안전체험교육장 추진"
     }
    ],
    "day": "2026-12-07",
@@ -1408,7 +1705,14 @@
    "published": "2026-12-07T09:00+09:00",
    "cat": "tech",
    "id": "73bc8168ae37",
-   "related": [],
+   "related": [
+    {
+     "source": "기호일보",
+     "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043338",
+     "orig": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3043338",
+     "title": "iH 노조, 인천시에 루원복합청사 안전대책 촉구"
+    }
+   ],
    "day": "2026-12-07",
    "watch": []
   },
@@ -1536,6 +1840,12 @@
      "url": "http://www.newsdream.kr/news/articleView.html?idxno=123794",
      "orig": "http://www.newsdream.kr/news/articleView.html?idxno=123794",
      "title": "신용보증기금, 대한산업보건협회와 '안전보건 경영 활성화' 업무협약 체..."
+    },
+    {
+     "source": "bbsi.co.kr",
+     "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123177",
+     "orig": "https://news.bbsi.co.kr/news/articleView.html?idxno=4123177",
+     "title": "신용보증기금·대한산업보건협회, '안전보건 경영 활성화' 맞손"
     }
    ],
    "day": "2026-12-07",
