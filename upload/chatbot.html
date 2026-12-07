@@ -1,0 +1,594 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>안심AI | 안전경영실</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns="http://www.w3.org/2000/svg" viewBox="44 76 212 206"%3E%3Cellipse cx="150" cy="270" rx="84" ry="8" fill="%23000000" opacity="0.07"%3E%3C/ellipse%3E%3Cellipse cx="60" cy="216" rx="11" ry="14" transform="rotate%2820 60 216%29" fill="%23FFF7EC" stroke="%23D9C2A6" stroke-width="3"%3E%3C/ellipse%3E%3Cellipse cx="240" cy="216" rx="11" ry="14" transform="rotate%28-20 240 216%29" fill="%23FFF7EC" stroke="%23D9C2A6" stroke-width="3"%3E%3C/ellipse%3E%3Cpath d="M62 212 Q62 120 150 114 Q238 120 238 212 Q238 264 150 264 Q62 264 62 212 Z" fill="%23FFF7EC" stroke="%23D9C2A6" stroke-width="3"%3E%3C/path%3E%3Cellipse cx="104" cy="156" rx="15" ry="7" transform="rotate%28-32 104 156%29" fill="%23FFFFFF"%3E%3C/ellipse%3E%3Cg transform="rotate%28-11 150 126%29 translate%28-4 0%29"%3E%3Cpath d="M116 126 Q116 90 150 90 Q184 90 184 126 Z" fill="%23FFC93C" stroke="%23D9A100" stroke-width="3" stroke-linejoin="round"%3E%3C/path%3E%3Crect x="106" y="121" width="88" height="11" rx="5.5" fill="%23FFB703" stroke="%23D9A100" stroke-width="3"%3E%3C/rect%3E%3Ccircle cx="150" cy="107" r="8.5" fill="%23FFFFFF"%3E%3C/circle%3E%3Crect x="147.5" y="101" width="5" height="12" rx="1.2" fill="%231FA05A"%3E%3C/rect%3E%3Crect x="144" y="104.5" width="12" height="5" rx="1.2" fill="%231FA05A"%3E%3C/rect%3E%3C/g%3E%3Cellipse cx="94" cy="220" rx="16" ry="9.5" fill="%23FFA7B5" opacity="0.75"%3E%3C/ellipse%3E%3Cellipse cx="206" cy="220" rx="16" ry="9.5" fill="%23FFA7B5" opacity="0.75"%3E%3C/ellipse%3E%3Cellipse cx="117" cy="192" rx="11" ry="13.5" fill="%233A2E28"%3E%3C/ellipse%3E%3Ccircle cx="120.8" cy="186.6" r="4.6" fill="%23FFFFFF"%3E%3C/circle%3E%3Ccircle cx="113.2" cy="197.1" r="2.2" fill="%23FFFFFF"%3E%3C/circle%3E%3Cellipse cx="183" cy="192" rx="11" ry="13.5" fill="%233A2E28"%3E%3C/ellipse%3E%3Ccircle cx="186.8" cy="186.6" r="4.6" fill="%23FFFFFF"%3E%3C/circle%3E%3Ccircle cx="179.2" cy="197.1" r="2.2" fill="%23FFFFFF"%3E%3C/circle%3E%3Cpath d="M140 213 Q145 220 150 213 Q155 220 160 213" fill="none" stroke="%233A2E28" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"%3E%3C/path%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700&family=IBM+Plex+Sans+KR:wght@400;500;600;700&display=swap">
+<style>
+/* 안전보건표지 색: 안내(녹색)=답변, 지시(파랑)=법령 근거, 경고(노랑·검정)=재해사례.
+   대화 칼럼 하나 + 아래 고정 입력부(재해유형 아이콘 한 줄 + 질문창). */
+:root{color-scheme:light dark;--col:880px;--gut:16px;--mark-w:url("data:image/png;base64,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");
+--bg:light-dark(#ffffff,#111413);--panel:light-dark(#f4f5f2,#1a1e1c);--ink:light-dark(#141614,#eceeea);--mute:light-dark(#5b615c,#a4aba5);--line:light-dark(#dfe2dc,#2c322e);
+--green:light-dark(#00704a,#3fbf8a);--greenH:light-dark(#00704a,#17603f);--blueH:light-dark(#0055a5,#1f4f86);--redH:light-dark(#c8102e,#8f1d2c);--greenbg:light-dark(#e6f3ec,#16291f);--blue:light-dark(#0055a5,#6aa9ec);--bluebg:light-dark(#e8f0fa,#152234);
+--yellow:#f5c400;--black:#141414;--red:light-dark(#c8102e,#ff6b7d);--hl:light-dark(#fff1a8,#4a3f00)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:12px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "IBM Plex Sans KR",system-ui,sans-serif;overflow-x:clip}
+button,input{font:inherit;color:inherit}
+.sr{position:absolute;left:-9999px}
+/* 머리 영역: 안전보건 재해현황과 같은 모양 (남색 그라데이션 · 로고 · 이동 버튼 · 맨 위 빛줄기) */
+.hero{--wm:url("data:image/png;base64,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")}
+.hero{position:relative;overflow:hidden;color:#fff;background:radial-gradient(110% 160% at 100% 0%,#23558f 0%,#17365f 42%,#0b1f3a 100%);font-family:"Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo",sans-serif;font-size:14px;line-height:normal;word-break:keep-all;padding-top:env(safe-area-inset-top,0px);-webkit-print-color-adjust:exact;print-color-adjust:exact}
+.hero::after{content:"";position:absolute;right:-40px;top:-60px;width:320px;height:370px;background:var(--mark-w) center/contain no-repeat;opacity:.07;pointer-events:none}
+.hero .rule{position:relative;z-index:2;height:2px;background:linear-gradient(90deg,transparent 0%,rgba(255,255,255,.18) 18%,rgba(255,255,255,.8) 50%,rgba(255,255,255,.18) 82%,transparent 100%)}
+.hero-in{position:relative;z-index:1;max-width:calc(var(--col) + 2*var(--gut));margin:0 auto;padding:16px var(--gut) 24px}
+.hero-top{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding-bottom:16px;border-bottom:1px solid rgba(255,255,255,.14)}
+.hero .wm{display:block;width:205px;height:31px;background:var(--wm) left center/contain no-repeat;flex:none}
+.brand{display:flex;align-items:center;gap:16px;text-decoration:none;color:inherit;border-radius:6px;flex:none}
+.brand:hover{opacity:.82}
+.brand:focus-visible{outline:2px solid #fff;outline-offset:4px}
+.hero .team{font-size:18px;font-weight:700;letter-spacing:.14em;color:#fff;padding-left:16px;border-left:1px solid rgba(255,255,255,.35)}
+.hero-right{margin-left:auto;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.navpill{font-size:13px;font-weight:500;color:#fff;text-decoration:none;padding:7px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.06);white-space:nowrap}
+.navpill:hover{background:rgba(255,255,255,.16)}
+.hero-main{display:flex;align-items:flex-end;justify-content:space-between;gap:16px 24px;flex-wrap:wrap;padding-top:22px}
+.hero-eye{font-size:12px;letter-spacing:.28em;color:rgba(255,255,255,.6);font-weight:600;margin-bottom:6px}
+.hero h1{margin:0;font-family:inherit;font-size:clamp(28px,4vw,38px);font-weight:800;letter-spacing:-.02em;line-height:1.15;color:#fff}
+.hero h1 .ai{font-weight:600;letter-spacing:0;margin-left:2px;color:#ffd9a8}
+.hero-sub{margin:6px 0 0;font-size:14px;color:rgba(255,255,255,.78);letter-spacing:-.01em}
+@media (max-width:480px){.hero-sub{font-size:13px}}
+.hero-id{display:flex;align-items:center;gap:14px}
+.hero .mascot{width:78px;height:76px;display:block;filter:drop-shadow(0 4px 10px rgba(0,0,0,.28))}
+.mhome{flex:none;background:none;border:0;padding:0;cursor:pointer;border-radius:16px;transition:transform .15s}
+.mhome:hover{transform:translateY(-2px) rotate(-3deg)}
+.mhome:focus-visible{outline:2px solid #ffd9a8;outline-offset:3px}
+/* 검색이력: 화면 오른쪽에 떠 있어 스크롤해도 따라옴 */
+.histfab{position:fixed;right:20px;top:50%;transform:translateY(-50%);z-index:15;display:flex;flex-direction:column;align-items:center;gap:2px;padding:10px 10px 8px;background:var(--bg);color:var(--ink);border:1px solid var(--line);border-radius:18px;box-shadow:0 6px 20px rgba(11,31,58,.18);cursor:pointer;font-size:12.5px;font-weight:700;transition:transform .15s,box-shadow .15s}
+.histfab .hm{width:58px;height:56px;display:block}
+.histfab b{position:absolute;top:-7px;right:-7px;min-width:24px;height:24px;padding:0 6px;border-radius:999px;background:var(--greenH,#0b6b45);color:#fff;font-size:12px;line-height:24px;text-align:center;font-variant-numeric:tabular-nums}
+.histfab:hover{transform:translateY(calc(-50% - 3px));box-shadow:0 10px 24px rgba(11,31,58,.24)}
+.histfab:focus-visible{outline:2px solid var(--green);outline-offset:3px}
+@media (max-width:1180px){.histfab{top:auto;bottom:calc(var(--dockH,160px) + 12px);right:12px;transform:none;padding:6px 7px 5px;border-radius:16px;font-size:11px}.histfab .hm{width:44px;height:43px}.histfab:hover{transform:translateY(-3px)}}
+.homebar{align-self:flex-start;display:inline-flex;align-items:center;gap:8px;background:none;border:0;padding:2px 8px 2px 0;margin-top:-2px;cursor:pointer;color:var(--mute);font-size:13.5px;text-align:left;border-radius:999px;min-height:44px}
+.homebar .hm{width:38px;height:37px;flex:none;transition:transform .15s}
+.homebar:hover{color:var(--ink)}.homebar:hover .hm{transform:translateY(-2px) rotate(-4deg)}
+.homebar:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+@media (max-width:640px){.hero .mascot{width:60px;height:58px}.homebar{font-size:13px}}
+.hello{display:flex;gap:18px;align-items:center;background:#FBF7F1;border:1px solid #EDE4D8;border-radius:18px;padding:18px 20px}
+.hello .m{width:124px;height:120px;flex:none}
+.hello b{font-size:18px;color:#0b1f3a;word-break:keep-all}
+.hello p{margin:6px 0 12px;line-height:1.6;color:#3d3a36;word-break:keep-all}
+.hello .ex{display:flex;flex-wrap:wrap;gap:8px}
+.hello .ex button{font:inherit;font-size:14px;color:#0b1f3a;background:#fff;border:1px solid #d9cfc2;border-radius:999px;padding:8px 14px;min-height:44px;cursor:pointer}
+.hello .ex button:hover{background:#fff3e3}
+@media (max-width:520px){.hello{flex-direction:column;text-align:center}.hello .ex{justify-content:center}.hello .m{width:108px;height:104px}}
+.box.none>h3{justify-content:flex-start;gap:8px}
+.none h3 .mini{width:40px;height:39px;flex:none;margin:-6px 0}
+@media (max-width:640px){.hero-in{padding:14px 16px 20px}.hero .wm{width:160px;height:24px}.hero .team{font-size:15px;padding-left:12px}.hero-right{margin-left:0;width:100%;justify-content:flex-start;gap:6px}.navpill{font-size:12px;padding:5px 9px}}
+@media (max-width:480px){.navpill .long{display:none}}
+.hero .hbtn{font:inherit;font-size:13px;font-weight:500;color:#fff;padding:7px 14px;border-radius:999px;border:1px solid rgba(255,255,255,.35);background:rgba(255,255,255,.06);cursor:pointer;display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
+.hero .hbtn:hover{background:rgba(255,255,255,.16)}
+.hero .hbtn b{font-weight:700;background:#fff;color:#0b1f3a;border-radius:999px;padding:0 7px;font-size:12px;line-height:1.5;font-variant-numeric:tabular-nums}
+@media (max-width:640px){.hero .hbtn{font-size:12px;padding:5px 10px}}
+.tb{border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:6px 12px;cursor:pointer;min-height:40px;font-size:14px;text-decoration:none;display:inline-flex;align-items:center;color:var(--ink);white-space:nowrap}
+main{max-width:calc(var(--col) + 2*var(--gut));margin:auto;padding:14px var(--gut) 210px}
+#log{display:flex;flex-direction:column;gap:18px}
+.qa{display:flex;flex-direction:column;gap:12px;scroll-margin-top:12px}
+.me{align-self:flex-end;background:var(--black);color:#fff;border-radius:14px 14px 2px 14px;padding:9px 14px;max-width:80%}
+@media (prefers-color-scheme:dark){.me{background:#2b3330}}
+.qa.flash .me{outline:3px solid var(--yellow);outline-offset:3px}
+.bot{display:flex;flex-direction:column;gap:14px}
+.lead{font-weight:500;margin:0}
+.box{border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--bg)}
+.box>h3{margin:0;font-size:15px;padding:9px 14px;display:flex;gap:8px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.box>.in{padding:12px 14px}
+.ans>h3,.act>h3{background:var(--greenH);color:#fff}
+.links>h3{background:var(--blueH);color:#fff}
+.case>h3{background:var(--yellow);color:var(--black)}
+.comic>h3{background:var(--black);color:#fff;border-bottom:4px solid var(--yellow)}
+.none>h3{background:var(--redH);color:#fff}
+.tag{font-size:12px;font-weight:500;padding:2px 8px;border-radius:10px;background:rgba(255,255,255,.22)}
+.case .tag{background:rgba(0,0,0,.12)}
+.ld{margin:0 0 10px;font-size:16px;line-height:1.65}
+.ld b,.it b{color:var(--green)}
+ul.its{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.it{padding-left:16px;position:relative;font-size:15px}
+.it::before{content:"";position:absolute;left:2px;top:.62em;width:6px;height:6px;border-radius:50%;background:var(--green)}
+.refs{display:inline-flex;flex-wrap:wrap;gap:4px;margin-left:4px;vertical-align:baseline}
+.ref{border:1px solid var(--blue);background:var(--bluebg);color:var(--blue);border-radius:6px;padding:0 7px;font-size:12.5px;cursor:pointer;min-height:26px;line-height:24px}
+.ref:hover{filter:brightness(.95)}
+.ref.qa{border-style:dashed;border-color:var(--mute);background:var(--panel);color:var(--ink)}
+.ref.tech{border-color:#c2410c;background:light-dark(#fff4ec,#2a1a10);color:light-dark(#9a3412,#fdba74)}
+.cat{display:inline-block;font-size:11px;font-weight:500;border-radius:4px;padding:0 5px;margin-right:6px;vertical-align:1px;border:1px solid var(--line);color:var(--mute);white-space:nowrap}
+.cat.law{border-color:var(--blue);color:var(--blue)}.cat.notice{border-color:var(--green);color:var(--green)}.cat.tech{border-color:#c2410c;color:light-dark(#9a3412,#fdba74)}
+.qh{font-weight:700;margin:10px 0 4px;color:var(--blue)}.qh:first-child{margin-top:0}
+.hzc{border:1px solid var(--line);background:var(--panel);border-radius:14px;padding:0 9px;font-size:13px;cursor:pointer;min-height:28px}
+details.more{margin-top:12px;border:1px solid var(--line);border-radius:8px}
+details.more summary{cursor:pointer;padding:8px 12px;font-weight:500;font-size:14.5px;color:var(--blue)}
+details.more ol{margin:0;padding:4px 14px 12px 40px;font-size:14px;columns:2 320px;column-gap:28px}
+details.more li{break-inside:avoid;margin:2px 0}
+.rel{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px;align-items:center;font-size:13px;color:var(--mute)}
+.rel button:not(.ref){border:1px solid var(--green);color:var(--green);background:var(--greenbg);border-radius:16px;padding:3px 12px;font-size:13.5px;cursor:pointer;min-height:34px}
+.lk{display:flex;flex-direction:column}
+.lk button{display:flex;flex-wrap:wrap;gap:2px 10px;align-items:baseline;text-align:left;border:0;border-top:1px solid var(--line);background:none;padding:10px 14px;cursor:pointer;min-height:44px}
+.lk button:first-child{border-top:0}
+.lk button:hover{background:var(--bluebg)}
+.lk .n{font-weight:700;color:var(--blue);word-break:keep-all}.lk .n+span{flex:1 1 210px}.lk .p{font-size:12px;color:var(--mute);display:block}
+.note{font-size:13px;color:var(--mute);margin:8px 0 0}
+/* 쉬운 말 요약 */
+.sumb{background:var(--greenbg);border-left:4px solid var(--green);border-radius:0 8px 8px 0;padding:8px 12px;margin:0 0 12px;font-size:15px}
+.sumb .sumh{display:block;font-size:12.5px;font-weight:700;color:var(--green);margin-bottom:2px}
+.sumb p{margin:2px 0}.sumb ul{margin:4px 0 0;padding-left:18px}.sumb li{margin:2px 0}.sumb b{color:var(--green)}
+.sumb .sfut{font-size:13px;color:var(--mute)}
+.si{padding:12px 0;border-top:1px solid var(--line)}.si:first-child{border-top:0;padding-top:0}
+.si .sih{margin:0 0 6px;font-weight:700;display:flex;flex-wrap:wrap;gap:4px 8px;align-items:center}
+.si .sumb{margin:0}
+.strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-inline:14px;padding:12px 14px 14px}
+.thumb{flex:none;scroll-snap-align:start;width:150px;border:1px solid var(--line);border-radius:8px;background:var(--panel);cursor:pointer;padding:0;text-align:left;overflow:hidden}
+.case .thumb{width:168px}
+.thumb span{display:block;font-size:12px;padding:6px 8px;line-height:1.4}
+.thumb b{font-weight:700}
+.crop{display:block;overflow:hidden;width:100%;background:#fff;position:relative}
+.crop img{display:block;width:100%;height:auto;max-width:none;transform-origin:0 0}
+.crop.miss{display:flex;align-items:center;justify-content:center;background:var(--panel);min-height:120px}.crop.miss img{display:none}.crop.miss::after{content:attr(data-miss);font-size:13px;color:var(--mute);padding:10px;text-align:center}
+.thumb .tcrop{max-height:210px;overflow:hidden;padding:0}
+.cmh{position:relative;margin:12px 14px 0;border:1px solid var(--line);border-radius:8px;overflow:hidden;cursor:zoom-in}
+.cmh .clip{max-height:540px;overflow:hidden}
+.cmh.open .clip{max-height:none}
+.cmh .fade{position:absolute;left:0;right:0;bottom:0;height:90px;background:linear-gradient(transparent,var(--bg));pointer-events:none}
+.cmh.open .fade{display:none}
+.hbar{display:flex;gap:8px;flex-wrap:wrap;padding:10px 14px 0}
+.hbar button{border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:5px 12px;font-size:13.5px;cursor:pointer;min-height:36px}
+.filters{display:flex;gap:6px;flex-wrap:wrap;padding:10px 14px 0;align-items:center}
+.filters .sep{width:1px;height:20px;background:var(--line);margin:0 4px}
+.filters button{border:1px solid var(--line);background:var(--bg);border-radius:16px;padding:3px 11px;font-size:13px;cursor:pointer;min-height:32px}
+.filters button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.more-btn{margin:0 14px 14px;border:1px solid var(--line);background:var(--panel);border-radius:8px;padding:8px 14px;cursor:pointer}
+.src{font-size:12px;color:var(--mute);padding:0 14px 12px}
+/* 아래 고정 입력부 */
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:6;background:var(--bg);border-top:1px solid var(--line);padding:6px 0 calc(10px + env(safe-area-inset-bottom))}
+.dock .w{max-width:calc(var(--col) + 2*var(--gut));margin:auto;padding:0 var(--gut)}
+.hz{display:flex;gap:1px;overflow-x:auto;padding:2px 0 8px;scrollbar-width:thin}
+.hz button{flex:1 0 57px;width:57px;display:flex;flex-direction:column;align-items:center;gap:2px;border:1px solid transparent;background:none;border-radius:8px;padding:4px 1px;cursor:pointer;font-size:11.5px;line-height:1.2;word-break:keep-all;text-align:center;color:var(--ink)}
+.hz button:hover,.hz button:focus-visible{border-color:var(--line);background:var(--panel)}
+.hz .ic{width:36px;height:34px;display:flex;align-items:center;justify-content:center}
+.hz .ic img,.hz .ic svg{width:36px;height:34px;object-fit:contain}
+form.ask{display:flex;gap:8px}
+form.ask input{flex:1;border:2px solid var(--ink);border-radius:10px;padding:10px 14px;font-size:16px;background:var(--bg);min-height:48px}
+form.ask button{border:0;background:var(--greenH);color:#fff;border-radius:10px;padding:0 20px;font-weight:700;cursor:pointer;min-height:48px}
+input:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--yellow);outline-offset:2px}
+/* 검색이력 */
+.drawer{position:fixed;inset:0;z-index:25;display:none;background:rgba(0,0,0,.35)}
+.drawer.on{display:block}
+.drawer .card{position:absolute;right:0;top:0;bottom:0;width:min(360px,92vw);background:var(--bg);display:flex;flex-direction:column;box-shadow:-6px 0 24px rgba(0,0,0,.2)}
+.drawer h2{margin:0;font-size:17px;padding:12px 16px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.drawer ol{list-style:none;margin:0;padding:6px 0;overflow:auto;flex:1}
+.drawer li button{width:100%;text-align:left;border:0;background:none;padding:10px 16px;cursor:pointer;display:flex;flex-direction:column;gap:2px;min-height:44px}
+.drawer li button:hover{background:var(--panel)}
+.drawer small{color:var(--mute);font-size:12px}
+.drawer .here{color:var(--green);font-weight:500}
+.drawer .foot{padding:10px 16px;border-top:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:8px}
+.drawer .empty{padding:16px;color:var(--mute);font-size:14px}
+/* 근거 조문 창 */
+.modal{position:fixed;inset:0;z-index:30;display:none;background:rgba(0,0,0,.45);align-items:flex-start;justify-content:center;padding:5vh 12px;overflow:auto}
+.modal.on{display:flex}
+.modal .card{background:var(--bg);border-radius:12px;max-width:760px;width:100%;overflow:hidden}
+.modal .mh{background:var(--blueH);color:#fff;padding:12px 16px;display:flex;gap:10px;justify-content:space-between;align-items:flex-start}
+.modal .mh h2{margin:0;font-size:17px;line-height:1.4}.modal .mh small{display:block;font-weight:400;font-size:12.5px;opacity:.85}
+.modal .mh button{background:#fff;color:#111;border:0;border-radius:8px;min-width:40px;min-height:40px;font-size:16px;cursor:pointer}
+.modal .mb{padding:12px 16px 16px;max-height:72vh;overflow:auto}
+.lines p{margin:3px 0;font-size:15px;border-radius:4px;padding:1px 4px}
+.lines p.l1{padding-left:1.4em}.lines p.l2{padding-left:2.6em}.lines p.l3{padding-left:3.8em}
+.lines p.hl,.lines mark.hl{background:var(--hl);color:inherit}
+.lines pre{white-space:pre;overflow-x:auto;font-size:12.5px;line-height:1.45;background:var(--panel);padding:10px;border-radius:6px;margin:0}
+.meta{font-size:12.5px;color:var(--mute);margin-top:10px}.meta a{color:var(--blue)}
+.fut{margin-top:10px;padding:8px 10px;border:1px dashed var(--blue);border-radius:6px;font-size:14px;white-space:pre-wrap}
+/* 이미지 뷰어 */
+.viewer{position:fixed;inset:0;background:rgba(10,12,11,.92);display:none;z-index:40;flex-direction:column}
+.viewer.on{display:flex}
+.vbar{display:flex;gap:6px;align-items:center;justify-content:space-between;padding:8px 10px;color:#fff;font-size:14px;flex-wrap:wrap}
+.vbar .g{display:flex;gap:6px;align-items:center}
+.vbar button{background:#fff;color:#111;border:0;border-radius:8px;min-width:40px;min-height:40px;font-size:15px;cursor:pointer;padding:0 10px}
+.vbar button[aria-pressed=true]{background:var(--yellow)}
+#vtitle{flex:1 1 200px;text-align:center}
+.vimg{flex:1;overflow:auto;padding:0 10px 16px}
+.vstack{margin:0 auto;display:flex;flex-direction:column;width:calc(min(100vw - 20px,980px) * var(--z,1))}
+.vcap{color:#d8dcd8;font-size:12.5px;padding:0 14px 10px;text-align:center}
+.loading{color:var(--mute);font-size:14px}
+@media(max-width:600px){.me{max-width:92%}.thumb{width:128px}.case .thumb{width:140px}main{padding-bottom:200px}.cmh .clip{max-height:420px}}
+@media (prefers-reduced-motion:no-preference){.bot{animation:in .25s ease-out}@keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1}}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="rule" aria-hidden="true"></div>
+  <div class="hero-in">
+    <div class="hero-top">
+      <a class="brand" href="https://hub.spc.co.kr/ekp/main/home/homGwMain" target="_top" title="그룹웨어 홈으로 이동">
+        <i class="wm" role="img" aria-label="PARIS CROISSANT"></i>
+        <span class="team">안전경영실</span>
+      </a>
+      <div class="hero-right">
+        <a class="navpill" href="./" target="_top"><span class="long">안전보건 </span>뉴스룸 ↗</a>
+        <a class="navpill" href="./dashboard.html" target="_top"><span class="long">안전보건 </span>재해현황 ↗</a>
+        <a class="navpill" href="./map.html" target="_top">사업장 현황 지도 ↗</a>
+      </div>
+    </div>
+    <div class="hero-main">
+      <div class="hero-id">
+        <button type="button" class="mhome" id="mhome" aria-label="처음 화면으로 돌아가기"><svg class="mascot" viewBox="44 76 212 206" aria-hidden="true" focusable="false"><ellipse cx="150" cy="270" rx="84" ry="8" fill="#000000" opacity="0.07"></ellipse><ellipse cx="60" cy="216" rx="11" ry="14" transform="rotate(20 60 216)" fill="#FFF7EC" stroke="#D9C2A6" stroke-width="3"></ellipse><ellipse cx="240" cy="216" rx="11" ry="14" transform="rotate(-20 240 216)" fill="#FFF7EC" stroke="#D9C2A6" stroke-width="3"></ellipse><path d="M62 212 Q62 120 150 114 Q238 120 238 212 Q238 264 150 264 Q62 264 62 212 Z" fill="#FFF7EC" stroke="#D9C2A6" stroke-width="3"></path><ellipse cx="104" cy="156" rx="15" ry="7" transform="rotate(-32 104 156)" fill="#FFFFFF"></ellipse><g transform="rotate(-11 150 126) translate(-4 0)"><path d="M116 126 Q116 90 150 90 Q184 90 184 126 Z" fill="#FFC93C" stroke="#D9A100" stroke-width="3" stroke-linejoin="round"></path><rect x="106" y="121" width="88" height="11" rx="5.5" fill="#FFB703" stroke="#D9A100" stroke-width="3"></rect><circle cx="150" cy="107" r="8.5" fill="#FFFFFF"></circle><rect x="147.5" y="101" width="5" height="12" rx="1.2" fill="#1FA05A"></rect><rect x="144" y="104.5" width="12" height="5" rx="1.2" fill="#1FA05A"></rect></g><ellipse cx="94" cy="220" rx="16" ry="9.5" fill="#FFA7B5" opacity="0.75"></ellipse><ellipse cx="206" cy="220" rx="16" ry="9.5" fill="#FFA7B5" opacity="0.75"></ellipse><ellipse cx="117" cy="192" rx="11" ry="13.5" fill="#3A2E28"></ellipse><circle cx="120.8" cy="186.6" r="4.6" fill="#FFFFFF"></circle><circle cx="113.2" cy="197.1" r="2.2" fill="#FFFFFF"></circle><ellipse cx="183" cy="192" rx="11" ry="13.5" fill="#3A2E28"></ellipse><circle cx="186.8" cy="186.6" r="4.6" fill="#FFFFFF"></circle><circle cx="179.2" cy="197.1" r="2.2" fill="#FFFFFF"></circle><path d="M140 213 Q145 220 150 213 Q155 220 160 213" fill="none" stroke="#3A2E28" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg></button>
+        <div>
+        <div class="hero-eye">SAFETY &amp; HEALTH AI</div>
+        <h1>안심<span class="ai">AI</span></h1>
+        <p class="hero-sub">임직원의 안전과 건강을 지키는 안전보건 도우미</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+<main>
+  <div id="log" aria-live="polite">
+    <p class="loading" id="loading">자료를 불러오는 중…</p>
+  </div>
+</main>
+<button class="histfab" id="histBtn" type="button" aria-haspopup="dialog" aria-label="검색이력 열기"><svg class="hm" viewBox="44 76 212 206" aria-hidden="true" focusable="false"><ellipse cx="150" cy="270" rx="84" ry="8" fill="#000000" opacity="0.07"></ellipse><ellipse cx="60" cy="216" rx="11" ry="14" transform="rotate(20 60 216)" fill="#FFF7EC" stroke="#D9C2A6" stroke-width="3"></ellipse><ellipse cx="240" cy="216" rx="11" ry="14" transform="rotate(-20 240 216)" fill="#FFF7EC" stroke="#D9C2A6" stroke-width="3"></ellipse><path d="M62 212 Q62 120 150 114 Q238 120 238 212 Q238 264 150 264 Q62 264 62 212 Z" fill="#FFF7EC" stroke="#D9C2A6" stroke-width="3"></path><ellipse cx="104" cy="156" rx="15" ry="7" transform="rotate(-32 104 156)" fill="#FFFFFF"></ellipse><g transform="rotate(-11 150 126) translate(-4 0)"><path d="M116 126 Q116 90 150 90 Q184 90 184 126 Z" fill="#FFC93C" stroke="#D9A100" stroke-width="3" stroke-linejoin="round"></path><rect x="106" y="121" width="88" height="11" rx="5.5" fill="#FFB703" stroke="#D9A100" stroke-width="3"></rect><circle cx="150" cy="107" r="8.5" fill="#FFFFFF"></circle><rect x="147.5" y="101" width="5" height="12" rx="1.2" fill="#1FA05A"></rect><rect x="144" y="104.5" width="12" height="5" rx="1.2" fill="#1FA05A"></rect></g><ellipse cx="94" cy="220" rx="16" ry="9.5" fill="#FFA7B5" opacity="0.75"></ellipse><ellipse cx="206" cy="220" rx="16" ry="9.5" fill="#FFA7B5" opacity="0.75"></ellipse><ellipse cx="117" cy="192" rx="11" ry="13.5" fill="#3A2E28"></ellipse><circle cx="120.8" cy="186.6" r="4.6" fill="#FFFFFF"></circle><circle cx="113.2" cy="197.1" r="2.2" fill="#FFFFFF"></circle><ellipse cx="183" cy="192" rx="11" ry="13.5" fill="#3A2E28"></ellipse><circle cx="186.8" cy="186.6" r="4.6" fill="#FFFFFF"></circle><circle cx="179.2" cy="197.1" r="2.2" fill="#FFFFFF"></circle><path d="M140 213 Q145 220 150 213 Q155 220 160 213" fill="none" stroke="#3A2E28" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg><span class="t">검색이력</span><b id="histN">0</b></button>
+<div class="dock"><div class="w">
+  <div class="hz" id="hz" role="toolbar" aria-label="재해유형으로 찾기"></div>
+  <form class="ask" id="ask" autocomplete="off">
+    <label for="qin" class="sr">질문</label>
+    <input id="qin" placeholder="예: 특별교육 대상, 안전난간 높이, 끼임 사례" enterkeyhint="send">
+    <button type="submit">묻기</button>
+  </form>
+</div></div>
+<div class="drawer" id="hist" role="dialog" aria-modal="true" aria-label="검색이력"><div class="card">
+  <h2>검색이력 <button class="tb" type="button" id="histClose">닫기</button></h2>
+  <ol id="histList"></ol>
+  <div class="foot"><small>이 기기에만 저장돼요(최근 40개).</small><button class="tb" type="button" id="histClear">모두 지우기</button></div>
+</div></div>
+<div class="modal" id="lawm" role="dialog" aria-modal="true" aria-labelledby="lawT"><div class="card">
+  <div class="mh"><h2 id="lawT"></h2><button type="button" id="lawClose" aria-label="닫기">✕</button></div>
+  <div class="mb" id="lawB"></div>
+</div></div>
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="자료 크게 보기">
+  <div class="vbar">
+    <div class="g"><button type="button" id="vprev" aria-label="이전">‹</button><button type="button" id="vnext" aria-label="다음">›</button></div>
+    <span id="vtitle"></span>
+    <div class="g"><button type="button" id="vpage" aria-pressed="false">전체 쪽</button><button type="button" id="vzo" aria-label="축소">−</button><button type="button" id="vzi" aria-label="확대">＋</button><button type="button" id="vclose" aria-label="닫기">✕</button></div>
+  </div>
+  <div class="vimg" id="vimg"><div class="vstack" id="vstack"></div></div>
+  <div class="vcap" id="vcap"></div>
+</div>
+<script>
+{
+const BASE='chatbot/';
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const bold=s=>esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>');
+const norm=s=>String(s||'').toLowerCase().replace(/[\s·ㆍ.,()「」“”"'?!~:;\[\]<>\/\-]/g,'');
+let LAW,COMIC,SIREN,KB,AMAP={},APPX={},DOCS=[],QRAW='',BANDS_BY={},TYPES={};
+const DEMOTE=/궤도|항만|벌목|잠함|선박|방사선|이상기압|터널|교량|채석|발파|석면|허가대상|금지유해물질|양중기|건설기계|거푸집|흙막이|입환|해체작업|중량물 취급 시/;
+let LAWM={},XMAP={},QSRC={},NFSTD={},REFP=null,REF=null,SUM=null,SUMP=null;
+const CATL={law:'법령',notice:'고시',qa:'질의회시·참고',tech:'화재안전기준'};
+const NF_MAIN=new Set(['101','103','103A','201','203','206','301','303','304']);
+const JOSA=['에서는','으로는','에서','으로','에게','까지','부터','이랑','하고','이나','에는','은','는','이','가','을','를','에','의','도','만','과','와','로','요'];
+const STOP=new Set(['몇','어떻게','뭐','무엇','무슨','관련','대해','대한','좀','알려줘','알려주세요','보여줘','보여주세요','기준','기준은','법','법적','규정','해야','하나요','있나요','되나요','인가요','얼마','언제','어디','누가','사례','사례들','경우','때','등','설치','해야하나요','하면','하려면','방법','뭔가요','건가요','우리','매장','점포','알고','싶어','싶어요','관련법','조항','해줘','어떤','어느','재해','사고','조치','예방','대책','유형','종류','사항','주의']);
+
+function tokens(q){const raw=q.split(/[\s,.?!~·ㆍ()\/]+/).filter(Boolean);const out=[];
+  for(let t of raw){let x=t.toLowerCase();for(const j of JOSA){if(x.length>j.length+1&&x.endsWith(j)){x=x.slice(0,-j.length);break}}
+    x=x.replace(/(해줘|알려줘|보여줘|인가요|하나요|되나요|있나요|해야|합니까|입니까)$/,'');if(!x||STOP.has(x))continue;if(x.length<2&&!/\d/.test(x))continue;out.push(x)}
+  return [...new Set(out)]}
+function expand(toks){const w=new Map();toks.forEach(t=>{const n=norm(t);w.set(n,1);if(n.length>=4&&/[권법상측]$/.test(n)&&!w.has(n.slice(0,-1)))w.set(n.slice(0,-1),.9)});for(let i=0;i<toks.length-1;i++)w.set(norm(toks[i]+toks[i+1]),1.2);
+  for(const g of KB.syn){const ng=g.map(norm);const hit=[...w.keys()].filter(k=>ng.some(s=>k.includes(s)||(k.length>=2&&s.includes(k))));if(hit.length){const full=DOCS.length&&hit.every(k=>df(k)===0);ng.forEach(s=>{if(!w.has(s)||w.get(s)<(full?1:.6))w.set(s,full?1:.6)})}}return w}
+function hazards(q){const nq=norm(q),ws=String(q||'').split(/\s+/).map(norm).filter(Boolean);return KB.types.filter(t=>t.trig.some(w=>{const nw=norm(w);return /\s/.test(w)?nq.includes(nw):ws.some(x=>x.includes(nw))}))}
+function count(h,n){let c=0,i=0;while((i=h.indexOf(n,i))!==-1){c++;i+=n.length;if(c>3)break}return c}
+/* 검색에 쓰지 않는 흔한 말: 질문에 다른 핵심어가 있으면 이 말만 맞는 조문은 보여 주지 않음 */
+const WEAK=new Set(['대상','기준','시간','방법','의무','여부','설치','사용','가능','항목','해당','책임','관련','교육','중대재해','중대재해처벌법','중처법','산안법','산업안전보건법','경영책임자','사업주','안전보건','안전','보건','실시','시기','절차','내용','범위','조치','이행','관리','산업재해','재해','예방','발생','근로자','작업','사업장','선임','신고','보고','제출','규칙','법령','법률','조문','시행령','시행규칙','고시','지침','규정','조항','기간','경우']);
+const TDF=new Map();function tdf(t){if(!TDF.has(t))TDF.set(t,DOCS.filter(d=>d.nt.includes(t)||(d.np&&d.np.includes(t))).length);return TDF.get(t)}
+/* 엉뚱한 질문 판정: 핵심어 절반 이상이 자료에 아예 없고(동의어도 없음), 나머지 핵심어도 조문 제목·절 제목에 한 번도 안 나오면
+   (예: '퀴디치 경기 규칙' → '경기'는 '감경기준'·'경기도' 속 글자일 뿐) 법령 검색 결과를 내지 않는다 */
+const OODC={k:'',v:false};function ood(){const k=QRAW+'|'+DOCS.length;if(OODC.k===k)return OODC.v;
+  const S=tokens(QRAW).map(norm).filter(t=>t.length>=2&&!WEAK.has(t));const syn=t=>[...expand([t]).keys()].filter(k=>k!==t);
+  const U=S.filter(t=>df(t)===0&&!syn(t).some(k=>df(k)>0)),K=S.filter(t=>!U.includes(t));
+  const v=U.length>0&&U.length*2>=S.length&&K.every(t=>tdf(t)===0&&!syn(t).some(k=>tdf(k)>0));OODC.k=k;OODC.v=v;return v}
+const DF=new Map();function df(t){if(!DF.has(t))DF.set(t,DOCS.filter(d=>d.nx.includes(t)||d.nt.includes(t)).length);return DF.get(t)}
+/* 다른 낱말 속에 우연히 들어 있는 글자를 가려서 본다: 질문에 앞 낱말이 없으면 뒤 표현을 가림
+   ('안전관리자' 검색에 '소방안전관리자', 'MSDS 게시' 검색에 '휴게시설'이 섞이지 않게) */
+const MASKS=[[/소방/,/소방안전관리/g,'소방_관리'],[/휴게/,/휴게시/g,'휴_시']];
+function maskSig(){return MASKS.map(m=>m[0].test(QRAW)?'0':'1').join('')}
+function masked(d,sig){if(!/1/.test(sig))return [d.nt,d.nx];d._m=d._m||{};if(!d._m[sig]){let t=d.nt,x=d.nx;MASKS.forEach((m,i)=>{if(sig[i]==='1'){t=t.replace(m[1],m[2]);x=x.replace(m[1],m[2])}});d._m[sig]=[t,x]}return d._m[sig]}
+function searchLaw(w,haz,only){if(ood())return [];const N=DOCS.length,boost=new Set(haz.flatMap(h=>h.arts)),NQ=norm(QRAW),SG=maskSig();const res=[];
+  const needStrong=tokens(QRAW).some(t=>{t=norm(t);return t.length>=2&&!WEAK.has(t)});
+  /* 질문 낱말(동의어 포함)이 모두 조문 제목·절 제목에 들어 있으면 가점 (예: '특검 대상' → '특수건강진단 대상업무') */
+  const QT=tokens(QRAW).map(norm).filter(t=>t.length>=2).map(t=>[...expand([t]).keys()].filter(k=>k.length>=2));
+  for(const d of DOCS){const [T,X]=masked(d,SG);let s=0,hits=0,tHit=false,strong=false;for(const [t,wt] of w){if(t.length<2)continue;const inT=T.includes(t),inP=!inT&&!!d.np&&d.np.includes(t),c=count(X,t);if(!inT&&!inP&&!c)continue;if(wt>=1){hits++;if(inT)tHit=true}if(wt>=.6&&!WEAK.has(t))strong=true;s+=wt*Math.log(1+N/(1+df(t)))*((inT?5:inP?3:0)+Math.min(3,c))}
+    if(s>0&&needStrong&&!strong)continue;
+    if(s>0&&QT.length>=2&&QT.every(ks=>ks.some(k=>T.includes(k)||(!!d.np&&d.np.includes(k)))))s*=1.6;
+    if(s>0&&(d.kind==='qa'||d.kind==='tech')&&!tHit&&hits<2)continue;
+    if(s>0&&d.nt.length>=3&&NQ.includes(d.nt))s*=w.has(d.nt)?2.2:1.5;
+    if(s>0&&/기관/.test(d.title)&&!/기관/.test(QRAW))s*=.4;if(s>0&&/건설업|건설공사|건설현장/.test(d.title)&&!/건설|공사|산안비|안전관리비|기초안전/.test(QRAW))s*=.5;/* 점포·공장 질문에 건설업 전용 조문이 앞서지 않게 *//* 'OO기관 지정·평가' 같은 행정 조문은 질문에 '기관'이 없으면 뒤로 */
+    if(s>0&&boost.has(d.id))s+=4;if(s>0&&DEMOTE.test(d.path||'')&&!DEMOTE.test(QRAW))s*=.35;
+    if(s>0&&d.kind==='qa')s*=.8;if(s>0&&d.kind==='tech')s*=(NF_MAIN.has(d.std)||QRAW.includes((NFSTD[d.std]||{}).name||'@@')?.6:.25);
+    if(s>0&&only&&!only(d))continue;if(s>0)res.push([s,d])}
+  res.sort((a,b)=>b[0]-a[0]);if(!res.length)return [];const top=res[0][0];const ok=res.filter(r=>r[0]>=top*.35&&r[0]>2);
+  if(only)return ok.slice(0,6).map(r=>r[1]);
+  /* 질의회시(참고자료)가 법령 조문을 밀어내지 않도록 목록 안 질의회시는 2건까지만 */
+  const out=[];let nq=0;for(const [,d] of ok){if(d.kind==='qa'){if(nq>=2)continue;nq++}out.push(d);if(out.length>=6)break}return out}
+function direct(q){const out=[];const L=[['중처법시행령','sapa_dec'],['중대재해처벌법시행령','sapa_dec'],['중대재해처벌법','sapa'],['중처법','sapa'],['화재예방법시행규칙','fire_rule'],['화재예방법시행령','fire_dec'],['화재예방법','fire'],['소방시설법시행규칙','fac_rule'],['소방시설법시행령','fac_dec'],['소방시설법','fac'],['다중이용업소법시행규칙','mu_rule'],['다중이용업소법시행령','mu_dec'],['다중이용업소법','mu'],['위험성평가지침','g_risk'],['산안비고시','g_cost'],['기준규칙','rule_std'],['안전보건규칙','rule_std'],['시행규칙','rule_enf'],['시행령','decree'],['산안법','act'],['법','act']];const nq=q.replace(/\s+/g,'');
+  const mb=nq.match(/별표(\d+(?:의\d+)?)/);const ma=[...nq.matchAll(/제?(\d+)조(?:의(\d+))?/g)];let law=null;for(const [k,v] of L){if(nq.includes(k)){law=v;break}}
+  if(mb){const laws=law?[law]:['rule_enf','decree','rule_std'];for(const l of laws){const a=APPX[l+'-별표'+mb[1]];if(a){out.push(a);if(law)break}}}
+  for(const m of ma){const no=m[1]+(m[2]?'의'+m[2]:'');const laws=law?[law]:['rule_std','act','decree','rule_enf'];for(const l of laws){const a=AMAP[l+'-'+no];if(a){out.push(a);if(!law)break}}}
+  return out}
+/* 키 [낱말, 점수, 제외어]: 제외어가 질문에 있으면 그 키는 세지 않음 (예: '안전교육'은 '소방안전교육'이면 제외) */
+function cardScore(q){const nq=norm(q);return KB.cards.map(c=>[c.keys.reduce((s,[k,w,ex])=>s+(nq.includes(norm(k))&&!(ex&&nq.includes(norm(ex)))?w:0),0),c]).sort((a,b)=>b[0]-a[0])}
+const docOf=id=>AMAP[id]||APPX[id]||XMAP[id];
+const disp=l=>(LAWM[l]||{}).disp||l;
+function idName(id){let m=id.match(/^(qa_sapa|qa_cost)-(\d+)$/);if(m)return `${m[1]==='qa_sapa'?'중처법':'산안비'} 질의회시 ${m[2]}번`;
+  m=id.match(/^(nfpc|nftc)([0-9A-Z]+)-([0-9.의]+)/);if(m)return m[1]==='nfpc'?`NFPC ${m[2]} 제${m[3]}조`:`NFTC ${m[2]} ${m[3]}`;return null}
+function docName(d){if(d.kind==='qa'||d.kind==='tech')return idName(d.id);if(d.no==='부칙')return `${disp(d.law)} 부칙`;
+  return d.kind==='appx'?`${disp(d.law)} 별표 ${d.no}`.trim():`${disp(d.law)} 제${d.no.replace(/의/,'조의').replace(/^(\d+)$/,'$1조')}`}
+function catOf(d){if(!d)return 'law';if(d.kind==='qa')return 'qa';if(d.kind==='tech')return 'tech';return (LAWM[d.law]||{}).cat||'law'}
+function refLabel(r){const [id,lab]=r.split('|');const d=docOf(id);const n=d?docName(d):idName(id);if(!n)return null;return n+(lab?' '+lab:'')}
+const refBtns=rs=>`<span class="refs">${rs.map(r=>{const l=refLabel(r);const id=r.split('|')[0];const c=/^qa_/.test(id)?' qa':(/^nf/.test(id)?' tech':'');return l?`<button type="button" class="ref${c}" data-r="${esc(r)}">${esc(l)}</button>`:''}).join('')}</span>`;
+function lawLink(d){const m=LAWM[d.law];if(!m)return '';if(m.cat==='notice'||d.kind==='appx'||d.no==='부칙')return encodeURI(m.url);return encodeURI(m.url+'/제'+d.no.replace(/의(\d+)$/,'조의$1').replace(/^(\d+)$/,'$1조'))}
+function lawMeta(l){const m=LAWM[l];return m?`시행 ${m.effective} · ${m.promulgation}`:''}
+
+/* ---------- 근거 조문 창 ---------- */
+const CIRC='①②③④⑤⑥⑦⑧⑨⑩⑪⑫⑬⑭⑮⑯⑰⑱⑲⑳';
+function nums(s){const out=new Set();for(const m of s.matchAll(/(\d+)(?:\s*[~∼]\s*(\d+))?/g)){const a=+m[1],b=m[2]?+m[2]:a;for(let i=a;i<=b&&i<a+40;i++)out.add(i)}return out}
+function target(lab){if(!lab)return null;const H=new Set(),O=new Set();
+  for(const m of lab.matchAll(/제?([\d·~]+)항/g))nums(m[1]).forEach(x=>H.add(x));
+  for(const m of lab.matchAll(/제?([\d·~]+)호/g))nums(m[1]).forEach(x=>O.add(x));
+  return (H.size||O.size)?{H,O}:null}
+function lineHTML(text,lab){const t=target(lab);let h=0,o=0;const ls=text.split('\n');const base=ls.some(l=>/^[①-⑳]/.test(l))?1:0;
+  return ls.map(l=>{let lv=0;const c=CIRC.indexOf(l[0]);
+    if(c>=0){h=c+1;o=0}else{const m=l.match(/^(\d+)(의\d+)?\.\s/);if(m){o=+m[1];lv=base}else if(/^[가-하]\.\s/.test(l))lv=base+1;else if(/^\d+\)\s/.test(l))lv=base+2;else if(/^[가-하]\)\s/.test(l))lv=base+3}
+    let on=false;if(t){const hOk=!t.H.size||t.H.has(h);on=hOk&&(t.O.size?(o&&t.O.has(o)):(t.H.size?h>0:false))}
+    return `<p class="l${Math.min(3,lv)}${on?' hl':''}">${esc(l)}</p>`}).join('')}
+function appxHTML(text,lab){const ls=text.split('\n');let at=-1;
+  if(lab){const steps=[];if(/비고/.test(lab))steps.push(/^\s*(※\s*)?비고/);
+    const ho=lab.match(/제(\d+(?:의\d+)?)호/);if(ho)steps.push(new RegExp('^\\s*'+ho[1]+'\\.\\s'));
+    const mo=lab.match(/호([가-하])목/);if(mo)steps.push(new RegExp('^\\s*'+mo[1]+'\\.\\s'));
+    let i=0;for(const re of steps){let j=i;while(j<ls.length&&!re.test(ls[j]))j++;if(j>=ls.length){at=-1;break}at=j;i=j+1}}
+  return `<pre>${ls.map((l,i)=>i===at?`<mark class="hl">${esc(l)}</mark>`:esc(l)).join('\n')}</pre>`}
+async function openLaw(r){const [id,lab]=r.split('|');let d=docOf(id);if(!d&&REFP){await REFP;d=docOf(id)}if(!d)return;if(!SUM&&SUMP)await SUMP.catch(()=>{});const SB=d.kind==='qa'?'':sumBlock(d);
+  const cat=catOf(d);
+  $('#lawT').innerHTML=`<span class="cat ${cat}" style="background:#fff">${CATL[cat]}</span>${esc(docName(d))} ${esc(d.title)}${lab?`<small>표시: ${esc(lab)}</small>`:''}${d.path?`<small>${esc(d.path)}</small>`:''}`;
+  if(d.kind==='qa'){const S=QSRC[d.law]||{};
+    $('#lawB').innerHTML=`<div class="lines"><p class="qh">질의</p>${lineHTML(d.q,'')}<p class="qh">회시</p>${lineHTML(d.a,'')}</div><p class="meta">(${esc(d.cite)}) · 출처: ${esc(S.publisher)} 「${esc(S.name)}」(${esc(S.date)}) ${d.page}쪽 · 법령이 아니라 행정해석(질의 회신)이므로 참고용입니다.</p>`;
+    $('#lawm').classList.add('on');$('#lawB').scrollTop=0;$('#lawClose').focus();return}
+  if(d.kind==='tech'){const S=NFSTD[d.std]||{};const meta=d.law==='nfpc'?S.nfpc_meta:S.nftc_meta;
+    const ls=d.text.split('\n');let hit=-1;if(lab&&d.law==='nftc'){const k=lab.replace(/\s/g,'');hit=ls.findIndex(l=>l.replace(/\s/g,'').startsWith(k));if(hit<0)hit=ls.findIndex(l=>l.replace(/\s/g,'').includes(k))}
+    $('#lawB').innerHTML=`${SB}<div class="lines">${d.law==='nfpc'?lineHTML(d.text,lab):ls.map((l,i)=>`<p class="${i===hit?'hl':''}">${esc(l)}</p>`).join('')}</div><p class="meta">${esc(S.name)}의 화재안전${d.law==='nfpc'?'성능':'기술'}기준(${d.law.toUpperCase()} ${esc(d.std)}) ${esc(meta||'')} · 출처: 소방청 「2026 화재안전기준집」 ${d.page}쪽 · 표는 글자만 뽑아 칸이 어긋날 수 있어 원문 확인 필요</p>`;
+    $('#lawm').classList.add('on');$('#lawB').scrollTop=0;const h=$('#lawB .hl');if(h)h.scrollIntoView({block:'center'});$('#lawClose').focus();return}
+  const body=d.kind==='appx'?appxHTML(d.text,lab)+`<p class="meta">별표는 PDF에서 글자만 뽑아 칸이 어긋날 수 있어요. 표 모양은 원문 링크에서 확인하세요.</p>`:lineHTML(d.text,lab);
+  const fut=d.futureVer?`<div class="fut"><b>시행 예정 개정(${esc(d.futureVer.future)} 시행)</b>\n${esc(d.futureVer.text)}</div>`:'';
+  $('#lawB').innerHTML=`${SB}<div class="lines">${body}</div>${fut}<p class="meta">${esc((LAWM[d.law]||{}).name||'')} · ${esc(lawMeta(d.law))} · <a href="${lawLink(d)}" target="_blank" rel="noopener">국가법령정보센터 원문</a></p>`;
+  $('#lawm').classList.add('on');$('#lawB').scrollTop=0;const hl=$('#lawB .hl');if(hl)hl.scrollIntoView({block:'center'});$('#lawClose').focus()}
+$('#lawClose').onclick=()=>$('#lawm').classList.remove('on');
+$('#lawm').addEventListener('click',e=>{if(e.target.id==='lawm')$('#lawm').classList.remove('on')});
+document.addEventListener('click',e=>{const b=e.target.closest('.ref,[data-law]');if(b){e.preventDefault();openLaw(b.dataset.r||b.dataset.law)}});
+
+/* ---------- 이미지(스프라이트) ---------- */
+const gridStyle=sp=>`width:${sp[1]*100}%;transform:translate(-${sp[3]*100/sp[1]}%,-${sp[4]*100/sp[2]}%)`;
+const bandStyle=sp=>`transform:translateY(-${sp[1]/sp[4]*100}%)`;
+function cropHTML(it){return `<i class="crop" style="aspect-ratio:${it.ar}" data-miss="${esc(it.miss)}"><img loading="lazy" style="${it.band?bandStyle(it.sp):gridStyle(it.sp)}" src="${esc(BASE+it.sp[0])}" alt="${esc(it.title)}"></i>`}
+function bindMiss(root){root.querySelectorAll('.crop img').forEach(im=>{const mark=()=>im.parentElement.classList.add('miss');im.addEventListener('error',mark);if(im.complete&&im.naturalWidth===0)mark()})}
+const COMIC_CAP='출처: 한국산업안전보건공단 「2027 만화로 보는 산업안전보건기준에 관한 규칙」(2026.11. 발행)';
+const sirenCap=y=>`출처: 고용노동부 「${y} 중대재해 사이렌」 — 공공누리 제4유형(출처표시·상업적 이용금지·변경금지)`;
+function bandItem(b){const t=b.cover?'장 표지 그림':`제${b.arts.join('·')}조${b.cont?' (이어짐)':''}`;
+  return {band:true,sp:b.sp,ar:`${b.sp[3]}/${b.sp[2]}`,p:b.p,miss:`만화규칙 ${b.printed}쪽 — 책자에서 확인`,title:`만화규칙 ${b.printed}쪽 · ${t}`,cap:COMIC_CAP}}
+function caseItem(c){const ar=c.year===2026?'560/792':'440/623';const where=c.year===2026?`${c.date}${c.sido?' · '+c.sido:''}`:`책자 ${c.printed}쪽${c.sido?' · '+c.sido:''}`;
+  return {sp:c.sp,ar,miss:`${c.year} 사이렌 ${c.year===2026?c.date:'책자 '+c.printed+'쪽'}`,title:`${c.year} 사이렌 · ${c.sector} · ${c.type_raw} · ${where}`,cap:sirenCap(c.year)+(c.sub?` (${c.sub})`:'')}}
+function pageItem(p){return p.year===2026?{sp:p.sp,ar:'560/792',miss:'2026 사이렌 위험 경보',title:`2026 사이렌 · ${p.title} (${p.date})`,cap:sirenCap(2026)}:{sp:p.sp,ar:'900/636',miss:`사이렌 책자 ${p.printed}쪽`,title:`2025 사이렌 ${p.printed}쪽 · ${p.section}`,cap:sirenCap(2025)+` (책자 ${p.printed}쪽)`}}
+function strip(items,labels,tc){return `<div class="strip">${items.map((it,i)=>`<button type="button" class="thumb" data-i="${i}">${tc?`<span class="tcrop">${cropHTML(it)}</span>`:cropHTML(it)}<span>${labels[i]}</span></button>`).join('')}</div>`}
+function bindStrip(el,items,off=0){el.querySelectorAll('.thumb').forEach(b=>b.onclick=()=>openViewer(items,+b.dataset.i+off));bindMiss(el)}
+
+/* ---------- 뷰어 ---------- */
+let VSET=[],VI=0,VZ=1,VPAGE=false;
+function openViewer(set,i,page=false){VSET=set;VI=i;VZ=1;VPAGE=page;showV();$('#viewer').classList.add('on');$('#vclose').focus()}
+function showV(){const v=VSET[VI];const st=$('#vstack');st.style.setProperty('--z',VZ);
+  let its=[v];if(v.band&&VPAGE)its=COMIC.bands.filter(b=>b.p===v.p).map(bandItem);
+  st.innerHTML=its.map(cropHTML).join('');bindMiss(st);
+  $('#vpage').hidden=!v.band;$('#vpage').setAttribute('aria-pressed',VPAGE);
+  $('#vtitle').textContent=`${v.title}${VSET.length>1?` (${VI+1}/${VSET.length})`:''}`;$('#vcap').textContent=v.cap;$('#vimg').scrollTop=0}
+function closeV(){$('#viewer').classList.remove('on')}
+$('#vclose').onclick=closeV;$('#vprev').onclick=()=>{VI=(VI-1+VSET.length)%VSET.length;VPAGE=false;showV()};$('#vnext').onclick=()=>{VI=(VI+1)%VSET.length;VPAGE=false;showV()};
+$('#vzi').onclick=()=>{VZ=Math.min(3,VZ+.5);$('#vstack').style.setProperty('--z',VZ)};$('#vzo').onclick=()=>{VZ=Math.max(1,VZ-.5);$('#vstack').style.setProperty('--z',VZ)};
+$('#vpage').onclick=()=>{VPAGE=!VPAGE;showV()};
+document.addEventListener('keydown',e=>{if(e.key==='Escape'){if($('#viewer').classList.contains('on'))closeV();else if($('#lawm').classList.contains('on'))$('#lawm').classList.remove('on');else if($('#hist').classList.contains('on'))closeHist()}
+  if(!$('#viewer').classList.contains('on'))return;if(e.key==='ArrowLeft')$('#vprev').click();if(e.key==='ArrowRight')$('#vnext').click()});
+$('#vimg').addEventListener('click',e=>{if(e.target.id==='vimg')closeV()});
+
+/* ---------- 자료 고르기 ---------- */
+const dkey=c=>{const m=(c.date||'').match(/(\d{4})\.(\d+)\.(\d+)/);return m?(+m[1])*1e4+(+m[2])*100+(+m[3]):c.year*1e4}
+function sirenFor(types,w,strict){const T=new Set(types);const terms=[...w].filter(([t])=>t.length>=2);const out=[];
+  for(const c of SIREN.cases){let ts=0;for(const [t,wt] of terms)if(c.nx.includes(t))ts+=wt*2;const m=T.size&&T.has(c.type);
+    if(strict){if(!m||ts<2)continue}else if(!m&&ts<4)continue;out.push([ts,c])}
+  const hit=x=>x[0]>0?1:0;
+  return out.sort((a,b)=>strict?(b[0]-a[0]||dkey(b[1])-dkey(a[1])):(hit(b)-hit(a)||dkey(b[1])-dkey(a[1]))).map(x=>x[1])}
+function sirenPagesFor(w){const terms=[...w].filter(([t,wt])=>t.length>=2&&wt>=1);const out=[];
+  for(const p of SIREN.pages){let s=0;for(const [t] of terms)if(p.nx.includes(t))s++;if(s>=1&&terms.length&&s>=Math.min(2,terms.length))out.push([s,p])}
+  return out.sort((a,b)=>b[0]-a[0]).slice(0,6).map(x=>x[1])}
+function bandsFor(refs,haz){const nos=[];for(const r of refs){const id=r.split('|')[0];if(id.startsWith('rule_std-')){const no=id.slice(9);if(!nos.includes(no))nos.push(no)}}
+  haz.forEach(h=>h.arts.forEach(a=>{if(a.startsWith('rule_std-')){const no=a.slice(9);if(!nos.includes(no))nos.push(no)}}));
+  const out=[];for(const no of nos){for(const b of (BANDS_BY[no]||[]))if(!out.includes(b))out.push(b);if(out.length>=10)break}
+  haz.forEach(h=>h.cover.forEach(p=>{const b=COMIC.bands.find(x=>x.cover&&x.p===p);if(b&&!out.includes(b))out.push(b)}));
+  return out.slice(0,10)}
+
+/* ---------- 쉬운 말 요약 ---------- */
+function sumText(t){const ls=t.split('\n').map(x=>x.trim()).filter(Boolean);let h='',ul=[];
+  const flush=()=>{if(ul.length){h+=`<ul>${ul.map(x=>`<li>${bold(x)}</li>`).join('')}</ul>`;ul=[]}};
+  for(const l of ls){const m=l.match(/^[·\-•]\s*(.*)$/);if(m)ul.push(m[1]);else{flush();h+=`<p>${bold(l)}</p>`}}flush();return h}
+function sumOf(d){if(!SUM||!d)return '';return d.sumKey?(SUM[d.sumKey]||''):(SUM[d.id]||'')}
+function sumBlock(d,head=true){const t=sumOf(d);if(!t)return '';
+  return `<div class="sumb">${head?'<span class="sumh">쉬운 말 요약</span>':''}${sumText(t)}${d.futureVer?`<p class="sfut">※ ${esc(d.futureVer.future)} 시행 예정 개정이 있어요. 원문에서 바뀌는 내용을 확인하세요.</p>`:''}</div>`}
+function sumListHTML(q,ds){return `<section class="box ans"><h3>${esc(q)}<span class="tag">조문 요약</span></h3><div class="in">${ds.map(d=>`<div class="si"><p class="sih">${refBtns([d.id])}<span>${esc(d.title)}</span></p>${sumBlock(d,false)}</div>`).join('')}<p class="note">정확한 근거는 버튼을 눌러 확인해주세요.</p></div></section>`}
+
+/* ---------- 화면 조각 ---------- */
+function cardHTML(c){return `<section class="box ans"><h3>${esc(c.q)}<span class="tag">법령 요약</span></h3><div class="in"><p class="ld">${bold(c.lead)}</p><ul class="its">${c.items.map(([t,r])=>`<li class="it">${bold(t)} ${refBtns(r)}</li>`).join('')}</ul>${c.more?`<details class="more"><summary>${esc(c.more.title)} 펼치기</summary><ol>${c.more.list.map(x=>`<li>${esc(x)}</li>`).join('')}</ol><p class="note" style="padding:0 14px 10px">근거 ${refBtns([c.more.ref])}</p></details>`:''}${c.also&&c.also.length?`<div class="rel">함께 볼 조문 ${refBtns(c.also)}</div>`:''}<p class="note">정확한 근거는 버튼을 눌러 확인해주세요.</p></div></section>`}
+function actHTML(t){const cs=t.cards.map(id=>KB.cards.find(c=>c.id===id)).filter(Boolean);
+  return `<section class="box act"><h3>해야 할 조치 — ${esc(t.acts.title)}<span class="tag">법령 요약</span></h3><div class="in"><ul class="its">${t.acts.items.map(([x,r])=>`<li class="it">${bold(x)} ${refBtns(r)}</li>`).join('')}</ul>${cs.length?`<div class="rel">자세한 기준 ${cs.map(c=>`<button type="button" data-ask="${esc(c.q)}">${esc(c.q)}</button>`).join('')}</div>`:''}</div></section>`}
+function linksHTML(ds,title,note){return `<section class="box links"><h3>${esc(title)}<span class="tag">눌러서 보기</span></h3><div class="lk">${ds.map(d=>{const c=catOf(d);return `<button type="button" data-law="${esc(d.id)}"><span class="n"><span class="cat ${c}">${CATL[c]}</span>${esc(docName(d))}</span><span>${esc(d.title)}${d.kind==='tech'?`<span class="p">${esc((NFSTD[d.std]||{}).name||'')}</span>`:(d.path?`<span class="p">${esc(d.path)}</span>`:'')}</span></button>`}).join('')}</div>${note?`<p class="note" style="padding:0 14px 12px">${note}</p>`:''}</section>`}
+function artBox(d){return `<section class="box links"><h3>${esc(docName(d))} ${esc(d.title)}<span class="tag">조문 원문</span></h3><div class="in lines">${sumBlock(d)}${d.kind==='appx'?`<pre>${esc(d.text)}</pre>`:lineHTML(d.text,'')}${d.futureVer?`<div class="fut"><b>시행 예정 개정(${esc(d.futureVer.future)} 시행)</b>\n${esc(d.futureVer.text)}</div>`:''}<p class="meta">${d.inForce?`이 조문은 ${esc(d.inForce)} 시행 개정 반영 · `:''}${esc(lawMeta(d.law))} · <a href="${lawLink(d)}" target="_blank" rel="noopener">국가법령정보센터 원문</a></p></div></section>`}
+function caseBox(cases,title){return `<section class="box case" data-k="case"><h3>${esc(title)}<span class="tag">${cases.length}건</span></h3><div class="filters"></div><div class="body"></div><div class="src">출처: 고용노동부 「2025·2026 중대재해 사이렌」 공공누리 제4유형(출처표시·상업적 이용금지·변경금지)</div></section>`}
+function renderCases(box,all){const years=['전체',2026,2025],secs=['전체','기타업종','제조업','건설업'];let Y='전체',S='전체',shown=12;
+  const list=()=>all.filter(c=>(Y==='전체'||c.year===Y)&&(S==='전체'||c.sector===S));
+  const draw=()=>{const L=list(),vis=L.slice(0,shown),items=vis.map(caseItem);
+    box.querySelector('.body').innerHTML=(vis.length?strip(items,vis.map(c=>`<b>${esc(c.type_raw)}</b> · ${esc(c.sector)}<br>${c.year===2026?esc(c.date):'2025 · 책자 '+c.printed+'쪽'}${c.sido?' · '+esc(c.sido):''}`)):'<p class="note" style="padding:12px 14px">조건에 맞는 사례가 없어요.</p>')+(L.length>shown?`<button type="button" class="more-btn">더 보기 (${L.length-shown}건 남음)</button>`:'');
+    bindStrip(box.querySelector('.body'),items);const mb=box.querySelector('.more-btn');if(mb)mb.onclick=()=>{shown+=12;draw()};
+    box.querySelectorAll('.filters button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.y?String(Y)===b.dataset.y:S===b.dataset.s))};
+  const n=y=>all.filter(c=>y==='전체'||c.year===y).length;
+  box.querySelector('.filters').innerHTML=years.map(y=>`<button type="button" data-y="${y}" ${n(y)?'':'disabled'}>${y==='전체'?'전체 연도':y+'년'} ${n(y)}</button>`).join('')+'<span class="sep"></span>'+secs.map(s=>`<button type="button" data-s="${s}">${s==='전체'?'전체 업종':s}</button>`).join('');
+  box.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{if(b.dataset.y)Y=b.dataset.y==='전체'?'전체':+b.dataset.y;else S=b.dataset.s;shown=12;draw()});draw()}
+function comicBox(bands){const first=bands[0];const art=first.cover?null:AMAP['rule_std-'+first.arts[0]];
+  return `<section class="box comic" data-k="comic"><h3>만화로 보기${art?` — 제${esc(first.arts[0])}조 ${esc(art.title)}`:''}<span class="tag">${bands.length}컷</span></h3><div class="hbar"><button type="button" class="h-open">크게 보기</button><button type="button" class="h-page">전체 쪽 보기</button><button type="button" class="h-unfold">끝까지 펼치기</button></div><div class="cmh"><div class="clip"></div><div class="fade"></div></div>${bands.length>1?'<div class="body"></div>':''}<div class="src">${esc(COMIC_CAP)}</div></section>`}
+function renderComic(box,bands){const items=bands.map(bandItem);const hero=box.querySelector('.cmh');hero.querySelector('.clip').innerHTML=cropHTML(items[0]);bindMiss(hero);
+  const unfold=()=>{hero.classList.toggle('open');box.querySelector('.h-unfold').textContent=hero.classList.contains('open')?'접기':'끝까지 펼치기'};
+  hero.onclick=()=>openViewer(items,0);box.querySelector('.h-open').onclick=()=>openViewer(items,0);box.querySelector('.h-page').onclick=()=>openViewer(items,0,true);box.querySelector('.h-unfold').onclick=unfold;
+  const body=box.querySelector('.body');if(body){body.innerHTML=strip(items.slice(1),bands.slice(1).map(b=>b.cover?`<b>${b.printed}쪽</b> 장 표지 그림`:`<b>제${esc(b.arts.join('·'))}조</b>${b.cont?' 이어짐':''} · ${b.printed}쪽`),true);bindStrip(body,items,1)}}
+
+/* ---------- 답하기 ---------- */
+let QN=0;const LIVE=new Map();
+const HOMEBAR='<button type="button" class="homebar" aria-label="처음 화면으로 돌아가기"><svg class="hm" viewBox="44 76 212 206" aria-hidden="true" focusable="false"><ellipse cx="150" cy="270" rx="84" ry="8" fill="#000000" opacity="0.07"></ellipse><ellipse cx="60" cy="216" rx="11" ry="14" transform="rotate(20 60 216)" fill="#FFF7EC" stroke="#D9C2A6" stroke-width="3"></ellipse><ellipse cx="240" cy="216" rx="11" ry="14" transform="rotate(-20 240 216)" fill="#FFF7EC" stroke="#D9C2A6" stroke-width="3"></ellipse><path d="M62 212 Q62 120 150 114 Q238 120 238 212 Q238 264 150 264 Q62 264 62 212 Z" fill="#FFF7EC" stroke="#D9C2A6" stroke-width="3"></path><ellipse cx="104" cy="156" rx="15" ry="7" transform="rotate(-32 104 156)" fill="#FFFFFF"></ellipse><g transform="rotate(-11 150 126) translate(-4 0)"><path d="M116 126 Q116 90 150 90 Q184 90 184 126 Z" fill="#FFC93C" stroke="#D9A100" stroke-width="3" stroke-linejoin="round"></path><rect x="106" y="121" width="88" height="11" rx="5.5" fill="#FFB703" stroke="#D9A100" stroke-width="3"></rect><circle cx="150" cy="107" r="8.5" fill="#FFFFFF"></circle><rect x="147.5" y="101" width="5" height="12" rx="1.2" fill="#1FA05A"></rect><rect x="144" y="104.5" width="12" height="5" rx="1.2" fill="#1FA05A"></rect></g><ellipse cx="94" cy="220" rx="16" ry="9.5" fill="#FFA7B5" opacity="0.75"></ellipse><ellipse cx="206" cy="220" rx="16" ry="9.5" fill="#FFA7B5" opacity="0.75"></ellipse><ellipse cx="117" cy="192" rx="11" ry="13.5" fill="#3A2E28"></ellipse><circle cx="120.8" cy="186.6" r="4.6" fill="#FFFFFF"></circle><circle cx="113.2" cy="197.1" r="2.2" fill="#FFFFFF"></circle><ellipse cx="183" cy="192" rx="11" ry="13.5" fill="#3A2E28"></ellipse><circle cx="186.8" cy="186.6" r="4.6" fill="#FFFFFF"></circle><circle cx="179.2" cy="197.1" r="2.2" fill="#FFFFFF"></circle><path d="M140 213 Q145 220 150 213 Q155 220 160 213" fill="none" stroke="#3A2E28" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg><span>안심이를 클릭하시면 처음으로 돌아가실 수 있어요.</span></button>';
+/* 처음 화면: 인사말을 다시 띄우고 지난 답변은 지움 (검색이력에는 남아 있음) */
+function showHello(){$('#log').insertAdjacentHTML('afterbegin',HELLO)}
+function goHome(){$('#log').innerHTML='';LIVE.clear();showHello();window.scrollTo({top:0,behavior:'smooth'})}
+const HELLO='<section class="hello" id="hello"><svg class="m" viewBox="44 76 212 206" aria-hidden="true" focusable="false"><ellipse cx="150" cy="270" rx="84" ry="8" fill="#000000" opacity="0.07"></ellipse><ellipse cx="60" cy="216" rx="11" ry="14" transform="rotate(20 60 216)" fill="#FFF7EC" stroke="#D9C2A6" stroke-width="3"></ellipse><ellipse cx="240" cy="216" rx="11" ry="14" transform="rotate(-20 240 216)" fill="#FFF7EC" stroke="#D9C2A6" stroke-width="3"></ellipse><path d="M62 212 Q62 120 150 114 Q238 120 238 212 Q238 264 150 264 Q62 264 62 212 Z" fill="#FFF7EC" stroke="#D9C2A6" stroke-width="3"></path><ellipse cx="104" cy="156" rx="15" ry="7" transform="rotate(-32 104 156)" fill="#FFFFFF"></ellipse><g transform="rotate(-11 150 126) translate(-4 0)"><path d="M116 126 Q116 90 150 90 Q184 90 184 126 Z" fill="#FFC93C" stroke="#D9A100" stroke-width="3" stroke-linejoin="round"></path><rect x="106" y="121" width="88" height="11" rx="5.5" fill="#FFB703" stroke="#D9A100" stroke-width="3"></rect><circle cx="150" cy="107" r="8.5" fill="#FFFFFF"></circle><rect x="147.5" y="101" width="5" height="12" rx="1.2" fill="#1FA05A"></rect><rect x="144" y="104.5" width="12" height="5" rx="1.2" fill="#1FA05A"></rect></g><ellipse cx="94" cy="220" rx="16" ry="9.5" fill="#FFA7B5" opacity="0.75"></ellipse><ellipse cx="206" cy="220" rx="16" ry="9.5" fill="#FFA7B5" opacity="0.75"></ellipse><ellipse cx="117" cy="192" rx="11" ry="13.5" fill="#3A2E28"></ellipse><circle cx="120.8" cy="186.6" r="4.6" fill="#FFFFFF"></circle><circle cx="113.2" cy="197.1" r="2.2" fill="#FFFFFF"></circle><ellipse cx="183" cy="192" rx="11" ry="13.5" fill="#3A2E28"></ellipse><circle cx="186.8" cy="186.6" r="4.6" fill="#FFFFFF"></circle><circle cx="179.2" cy="197.1" r="2.2" fill="#FFFFFF"></circle><path d="M140 213 Q145 220 150 213 Q155 220 160 213" fill="none" stroke="#3A2E28" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"></path></svg><div class="hb"><b>안녕하세요, 안심이예요!</b><p>안전·보건이 궁금할 때 편하게 물어보세요. 법령과 재해 사례에서 찾아서 쉬운 말로 알려 드릴게요.</p><div class="ex"><button type="button">교육 시간·내용</button><button type="button">안전난간 설치 기준</button><button type="button">위험성평가 실시</button><button type="button">끼임 사례</button></div></div></section>';
+/* ---------- 인사·소개, 사례 모아 보기 ---------- */
+const GREET=/^(안녕(하세요|하십니까)?|하이|헬로|hello|hi|반가워요?|반갑습니다)?(안심(아|이|ai|이야|ai야)?)?(안녕(하세요)?|반가워요?|반갑습니다)?$/i;
+const HELPQ=/(뭘|뭐|무엇|무슨\s*일|어떤\s*것|어떤거)\s*(을|를)?\s*(할\s*수|해\s*줄\s*수|해줄\s*수|도와|물어|알려|알\s*수)|사용법|사용\s*방법|도움말|어떻게\s*(써|쓰|사용)|(너|넌|너는)\s*(누구|뭐)|누구(야|세요|니)|자기\s*소개|소개\s*(해|좀)|기능(이|은)?\s*(뭐|있)/;
+const THANKS=/^(고마워요?|고맙습니다|감사합니다|감사해요|감사|땡큐|thanks|thankyou|수고했어요?|수고하셨습니다|잘했어|좋아요?|최고|굿|good)$/i;
+const EXQ=['경영책임자 의무','정기교육 시간','반죽기 끼임','한파 대비','비상구 물건 적치','직원이 다쳤을 때'];
+function smallTalk(q){const g=String(q).replace(/[\s!?.~,ㅎㅋ^]+/g,'').toLowerCase();if(!g)return null;
+  if(THANKS.test(g))return `<section class="box ans"><h3>도움이 됐다니 다행이에요!<span class="tag">안내</span></h3><div class="in"><p class="ld">더 궁금한 게 있으면 언제든 물어보세요.</p><div class="rel">이렇게 물어보세요 ${EXQ.map(x=>`<button type="button" data-ask="${esc(x)}">${esc(x)}</button>`).join('')}</div></div></section>`;
+  if(!GREET.test(g)&&!(String(q).length<=40&&HELPQ.test(q)))return null;
+  return `<section class="box ans"><h3>안녕하세요, 안심이예요!<span class="tag">안내</span></h3><div class="in"><p class="ld">임직원의 안전과 건강을 지키는 안전보건 도우미예요. 궁금한 걸 물어보시면 <b>근거와 함께 쉬운 말로</b> 알려 드려요.</p><ul class="its">
+<li class="it"><b>법령·기준</b>: 교육 시간, 안전난간 높이, 경영책임자 의무처럼 지켜야 할 기준을 근거 조문과 함께 정리해요 (산업안전보건법령, 중대재해처벌법, 소방 관계 법령, 위험성평가 지침, 산안비 고시, 화재안전기준)</li>
+<li class="it"><b>재해 사례</b>: 끼임·넘어짐 같은 재해유형별로 고용노동부 「중대재해 사이렌」 사례와 해야 할 조치를 보여 드려요</li>
+<li class="it"><b>만화</b>: 안전보건규칙 조문을 한국산업안전보건공단 만화로 쉽게 볼 수 있어요</li>
+<li class="it"><b>질의회시</b>: 고용노동부 질의 회신(행정해석)도 함께 찾아 드려요</li></ul>
+<div class="rel">이렇게 물어보세요 ${EXQ.map(x=>`<button type="button" data-ask="${esc(x)}">${esc(x)}</button>`).join('')}</div><p class="note">아래 재해유형 아이콘을 눌러도 바로 볼 수 있어요.</p></div></section>`}
+const FOODQ=/베이커리|빵|제과|제빵|식품|외식|카페|식당|음식점|주방|조리|매장|점포|우리\s*업종/;
+const FOODX=/빵류|제과|제빵|식품|조리|음식|급식|식당|외식|편의점/;
+const CASEW=new Set(['중대재해','사이렌','중대재해사이렌','사례','사고','재해','산업재해','산재','최근','사망','사망사고','관련','목록','전체','모든','요즘','올해','작년','어떤','뭐','뭐가','있어','보기','모음','유형별']);
+function caseQuery(q,toks){if(!/사례|사이렌/.test(q)&&!/(베이커리|빵|제과|제빵|식품|매장|점포)\s*(관련\s*)?(사고|재해)\s*$/.test(q))return null;
+  const byDate=a=>a.sort((x,y)=>dkey(y)-dkey(x));
+  if(FOODQ.test(q)){const cs=byDate(SIREN.cases.filter(c=>FOODX.test(c.nx)));if(cs.length)return {title:'중대재해 사이렌 — 빵류·식품·조리 관련 사례',cases:cs,note:'빵류·식품 제조나 조리 관련 사례만 골랐어요. 아래 재해유형을 누르면 유형별 사례와 해야 할 조치를 볼 수 있어요.',types:['caught','trip','burn','cut','crush']}}
+  if(toks.map(norm).every(t=>CASEW.has(t)))return {title:'중대재해 사이렌 — 전체 사례',cases:byDate([...SIREN.cases]),note:'최근 사례부터 보여 드려요. 재해유형 아이콘을 누르면 유형별 사례와 해야 할 조치를 볼 수 있어요.',types:[]};
+  return null}
+async function answer(q,opt={}){
+  document.getElementById('hello')?.remove();
+  const log=$('#log');const wrap=document.createElement('section');wrap.className='qa';wrap.id='qa'+(++QN);
+  const me=document.createElement('div');me.className='me';me.textContent=q;const bot=document.createElement('div');bot.className='bot';wrap.append(me,bot);log.appendChild(wrap);
+  QRAW=q;LIVE.set(q,wrap.id);pushHist(q);
+  const toks=tokens(q),w=expand(toks);const haz=opt.haz?[opt.haz]:hazards(q);const dir=opt.haz?[]:direct(q);
+  const cs=opt.haz?[]:cardScore(q);const cards=cs.filter(([s],i)=>s>=5&&(i===0||s>=cs[0][0]*.75)).slice(0,2).map(x=>x[1]);
+  const hazFlow=opt.haz||(haz.length&&!cards.length&&!dir.length);
+  let h='';const B=[];
+  const ST=opt.haz?null:smallTalk(q);const CQ=(opt.haz||ST||haz.length||dir.length)?null:caseQuery(q,toks);
+  if(ST){h+=ST}
+  else if(CQ){h+=`<p class="note">${esc(CQ.note)}</p>`+caseBox(CQ.cases,CQ.title);B.push(['case',CQ.cases]);
+    if(CQ.types.length)h+=`<div class="rel">재해유형으로 보기 ${CQ.types.map(k=>TYPES[k]).filter(Boolean).map(t=>`<button type="button" data-haz="${t.key}">${esc(t.short)} 사례·조치</button>`).join('')}</div>`}
+  else if(hazFlow){const t=haz[0];const others=haz.slice(1);
+    const own=new Set([...t.siren,t.short,t.label].flatMap(x=>x.split(/[·()]/)).map(norm).filter(Boolean));
+    const spec=new Map([...w].filter(([k])=>![...own].some(o=>o.includes(k)||k.includes(o))));
+    const cases=t.siren.length?sirenFor(t.siren,opt.haz?new Map():spec,false):[];
+    const sk=[...spec.keys()].filter(k=>k.length>=2);const nhit=sk.length?cases.filter(c=>sk.some(k=>c.nx.includes(k))).length:0;
+    const bands=bandsFor(t.acts.items.flatMap(x=>x[1]),[t]);
+    if(others.length)h+=`<div class="rel">함께 찾은 유형 ${others.map(o=>`<button type="button" class="hzc" data-haz="${o.key}">${esc(o.short)}</button>`).join(' ')}</div>`;
+    if(cases.length){h+=caseBox(cases,`중대재해 사이렌 — ${t.short} 사례${nhit?` (‘${toks.find(x=>sk.includes(norm(x)))||sk[0]}’ 포함 ${nhit}건 먼저)`:''}`);B.push(['case',cases])}
+    else h+=`<p class="note">‘${esc(t.short)}’ 유형으로 분류된 사례가 2025·2026 중대재해 사이렌에 없어 조치부터 보여드려요.</p>`;
+    h+=actHTML(t);
+    if(bands.length){h+=comicBox(bands);B.push(['comic',bands])}
+  }else{
+    for(const c of cards)h+=cardHTML(c);
+    if(cards.length&&!cards[0].solo){const used=new Set(cards.flatMap(c=>[...c.items.flatMap(x=>x[1].map(r=>r.split('|')[0])),...(c.also||[]).map(r=>r.split('|')[0])]));dir.forEach(d=>used.add(d.id));
+      const GEN=new Set(['대상','기준','시간','방법','의무','여부','설치','사용','가능','항목','해당','책임','관련','교육','중대재해','중대재해처벌법','중처법','산안법','산업안전보건법','경영책임자','사업주','안전보건','안전','보건','실시','시기','절차','내용','범위','조치','이행','관리','방법','산업재해','재해','예방','발생','근로자','작업','사업장','선임','신고','보고','제출','같은','같이','직원','처리','신청','대비','어떻게','해야','하는','되나','돼']);const key=toks.map(norm).filter(t=>t.length>=2&&!GEN.has(t)),kOK=d=>{const [T,X]=masked(d,maskSig());if(!key.length)return false;/* 질문 핵심어가 하나면 제목에 있어야 하고, 둘 이상이면 모두(동의어 포함) 조문 안에 있어야 '함께 볼 조문'으로 보여 준다 */const alt=k=>(KB.syn.map(g=>g.map(norm)).find(g=>g.includes(k))||[k]);return key.length===1?alt(key[0]).some(a=>T.includes(a)):key.every(k=>alt(k).some(a=>T.includes(a)||X.includes(a)))};
+      if(!SUM&&SUMP)await SUMP.catch(()=>{});
+      const ex=key.length?searchLaw(w,[],d=>(d.kind==='art'||d.kind==='appx')&&!used.has(d.id)&&sumOf(d)&&!(DEMOTE.test(d.path||'')&&!DEMOTE.test(QRAW))&&kOK(d)).slice(0,2):[];
+      if(ex.length)h+=sumListHTML('함께 볼 조문',ex);
+      if(REF){const qs=searchLaw(w,[],d=>d.kind==='qa'&&!used.has(d.id)&&key.some(t=>d.nt.includes(t))).slice(0,3);if(qs.length)h+=linksHTML(qs,'관련 질의회시','고용노동부 질의 회신(행정해석)으로, 법령이 아닌 참고자료입니다.')}}
+    if(dir.length&&!SUM&&SUMP)await SUMP.catch(()=>{});
+    if(dir.length)h+=dir.slice(0,2).map(artBox).join('')+(dir.length>2?linksHTML(dir.slice(2),'함께 찾은 조문',null):'');
+    const arts=(!cards.length&&!dir.length)?searchLaw(w,haz):[];
+    if(arts.length&&!SUM&&SUMP)await SUMP.catch(()=>{});
+    if(arts.length){const top=arts.filter(d=>sumOf(d)).slice(0,3);const rest=arts.filter(d=>!top.includes(d));
+      if(top.length)h+=sumListHTML(q,top);
+      if(rest.length)h+=linksHTML(rest,top.length?'함께 찾은 조문·자료':'관련 조문·자료',top.length?null:'이 자료는 아직 쉬운 말 요약이 없어요. 눌러서 원문을 확인하세요.'+(REF?'':' (질의회시·화재안전기준은 아직 불러오는 중)'))}
+    const refs=[...cards.flatMap(c=>c.items.flatMap(x=>x[1])),...dir.map(d=>d.id),...arts.map(d=>d.id)];
+    const lawQ=/교육|시간|몇|cm|센티|미터|기준|의무|보고|설치|해야|과태료|선임|조\b|별표|법/.test(q);
+    const wantMedia=haz.length>0||/사례|만화|그림|재해|사고/.test(q)||!lawQ;
+    const grounded=cards.length||arts.length||dir.length||haz.length;
+    const askCase=/사례|사고|재해|사이렌/.test(q);const media=cards.length?askCase:wantMedia;
+    const bands=grounded&&(wantMedia||cards.length||dir.length)?bandsFor(refs,cards.length?[]:haz):[];
+    const cases=grounded&&media&&haz.length?sirenFor(haz.flatMap(x=>x.siren),w,cards.length>0):(grounded&&media&&!cards.length?sirenFor([],w,false).slice(0,24):[]);
+    const spages=grounded&&media?sirenPagesFor(w):[];
+    if(cases.length){h+=caseBox(cases,'관련 중대재해 사이렌 사례');B.push(['case',cases])}
+    if(bands.length){h+=comicBox(bands);B.push(['comic',bands])}
+    if(spages.length){h+=`<section class="box case" data-k="spage"><h3>사이렌 예방자료·경보<span class="tag">${spages.length}쪽</span></h3><div class="body"></div></section>`;B.push(['spage',spages])}
+    if(haz.length)h+=`<div class="rel">재해유형으로 보기 ${haz.map(t=>`<button type="button" data-haz="${t.key}">${esc(t.short)} 사례·조치</button>`).join('')}</div>`;
+    if(!cards.length&&!arts.length&&!dir.length&&!bands.length&&!cases.length)h+=`<section class="box none"><h3><svg class="mini" viewBox="44 76 212 206" aria-hidden="true" focusable="false"><ellipse cx="150" cy="270" rx="84" ry="8" fill="#000000" opacity="0.07"></ellipse><ellipse cx="60" cy="216" rx="11" ry="14" transform="rotate(20 60 216)" fill="#FFF7EC" stroke="#D9C2A6" stroke-width="3"></ellipse><ellipse cx="240" cy="216" rx="11" ry="14" transform="rotate(-20 240 216)" fill="#FFF7EC" stroke="#D9C2A6" stroke-width="3"></ellipse><path d="M62 212 Q62 120 150 114 Q238 120 238 212 Q238 264 150 264 Q62 264 62 212 Z" fill="#FFF7EC" stroke="#D9C2A6" stroke-width="3"></path><ellipse cx="104" cy="156" rx="15" ry="7" transform="rotate(-32 104 156)" fill="#FFFFFF"></ellipse><g transform="rotate(-11 150 126) translate(-4 0)"><path d="M116 126 Q116 90 150 90 Q184 90 184 126 Z" fill="#FFC93C" stroke="#D9A100" stroke-width="3" stroke-linejoin="round"></path><rect x="106" y="121" width="88" height="11" rx="5.5" fill="#FFB703" stroke="#D9A100" stroke-width="3"></rect><circle cx="150" cy="107" r="8.5" fill="#FFFFFF"></circle><rect x="147.5" y="101" width="5" height="12" rx="1.2" fill="#1FA05A"></rect><rect x="144" y="104.5" width="12" height="5" rx="1.2" fill="#1FA05A"></rect></g><ellipse cx="94" cy="220" rx="16" ry="9.5" fill="#FFA7B5" opacity="0.75"></ellipse><ellipse cx="206" cy="220" rx="16" ry="9.5" fill="#FFA7B5" opacity="0.75"></ellipse><ellipse cx="117" cy="192" rx="11" ry="13.5" fill="#3A2E28"></ellipse><circle cx="120.8" cy="186.6" r="4.6" fill="#FFFFFF"></circle><circle cx="113.2" cy="197.1" r="2.2" fill="#FFFFFF"></circle><ellipse cx="183" cy="192" rx="11" ry="13.5" fill="#3A2E28"></ellipse><circle cx="186.8" cy="186.6" r="4.6" fill="#FFFFFF"></circle><circle cx="179.2" cy="197.1" r="2.2" fill="#FFFFFF"></circle><path d="M102 172 L124 164 M198 172 L176 164" stroke="#3A2E28" stroke-width="3" stroke-linecap="round"></path><ellipse cx="150" cy="216" rx="4.5" ry="5.5" fill="#3A2E28"></ellipse><path d="M226 150 Q235 165 226 171 Q217 165 226 150 Z" fill="#8EC9FF" stroke="#4F97D9" stroke-width="2"></path></svg>등록된 근거를 찾지 못했어요</h3><div class="in">안심AI는 산업안전보건법령·중대재해처벌법·소방 관계 법령과 고시, 질의회시집, 화재안전기준, 만화규칙, 중대재해 사이렌 안에서만 답합니다. 다른 표현(예: ‘추락’, ‘사다리’, ‘교육 시간’)으로 다시 물어보시거나 안전보건팀에 문의해 주세요.</div></section>`;
+  }
+  h+=HOMEBAR;
+  bot.innerHTML=h;
+  for(const [k,v] of B){if(k==='case')renderCases(bot.querySelector('[data-k=case]'),v);if(k==='comic')renderComic(bot.querySelector('[data-k=comic]'),v);
+    if(k==='spage'){const el=bot.querySelector('[data-k=spage]');const it=v.map(pageItem);el.querySelector('.body').innerHTML=strip(it,v.map(p=>p.year===2026?`<b>2026 경보</b> ${esc(p.title)}`:`<b>${p.printed}쪽</b> ${esc(p.section)}`));bindStrip(el,it)}}
+  wrap.scrollIntoView({behavior:'smooth',block:'start'});
+}
+document.addEventListener('click',e=>{const a=e.target.closest('[data-ask]');if(a)answer(a.dataset.ask);const z=e.target.closest('[data-haz]');if(z){const t=TYPES[z.dataset.haz];if(t)answer(t.short+' 사례·조치',{haz:t})}});
+
+/* ---------- 검색이력 ---------- */
+const HK='safety-chatbot-history';
+const getH=()=>{try{return JSON.parse(localStorage.getItem(HK)||'[]')}catch(e){return []}};
+function pushHist(q){let H=getH().filter(x=>x.q!==q);H.unshift({q,at:Date.now()});H=H.slice(0,40);try{localStorage.setItem(HK,JSON.stringify(H))}catch(e){}drawHist()}
+function fmt(t){const d=new Date(t);const p=n=>String(n).padStart(2,'0');return `${d.getMonth()+1}.${d.getDate()} ${p(d.getHours())}:${p(d.getMinutes())}`}
+function drawHist(){const H=getH();$('#histN').textContent=H.length;
+  $('#histList').innerHTML=H.length?H.map((x,i)=>`<li><button type="button" data-i="${i}"><span>${esc(x.q)}</span><small>${fmt(x.at)} · ${LIVE.has(x.q)?'<span class="here">이 화면에 있음 — 누르면 이동</span>':'누르면 다시 찾기'}</small></button></li>`).join(''):'<li class="empty">아직 검색한 기록이 없어요.</li>';
+  $('#histList').querySelectorAll('button').forEach(b=>b.onclick=()=>{const q=H[+b.dataset.i].q;closeHist();goHist(q)})}
+function goHist(q){const id=LIVE.get(q);const el=id&&document.getElementById(id);
+  if(el){el.scrollIntoView({behavior:'smooth',block:'start'});el.classList.add('flash');setTimeout(()=>el.classList.remove('flash'),1600)}
+  else{const t=KB.types.find(t=>q===t.short+' 사례·조치');answer(q,t?{haz:t}:{})}}
+function openHist(){drawHist();$('#hist').classList.add('on');$('#histClose').focus()}
+function closeHist(){$('#hist').classList.remove('on')}
+$('#histBtn').onclick=openHist;$('#histClose').onclick=closeHist;$('#hist').addEventListener('click',e=>{if(e.target.id==='hist')closeHist()});
+$('#histClear').onclick=()=>{try{localStorage.removeItem(HK)}catch(e){}drawHist()};
+
+$('#log').addEventListener('click',e=>{if(e.target.closest('.homebar')){goHome();return}const b=e.target.closest('#hello .ex button');if(b&&LAW)answer(b.textContent)});
+$('#mhome').onclick=()=>{if(LAW)goHome()};
+/* 아래 질문창 높이에 맞춰 검색이력 버튼 위치 조정 (좁은 화면) */
+const setDockH=()=>document.documentElement.style.setProperty('--dockH',$('.dock').offsetHeight+'px');setDockH();if(window.ResizeObserver)new ResizeObserver(setDockH).observe($('.dock'));else addEventListener('resize',setDockH);
+$('#ask').addEventListener('submit',e=>{e.preventDefault();const q=$('#qin').value.trim();if(!q||!LAW)return;$('#qin').value='';$('#qin').blur();answer(q)});
+
+Promise.all(['laws','comic','siren','kb'].map(n=>fetch(`${BASE}d/${n}.json`).then(r=>{if(!r.ok)throw new Error(n);return r.json()}))).then(([l,c,s,k])=>{
+  LAW=l;COMIC=c;SIREN=s;KB=k;for(const m of LAW.laws)LAWM[m.key]=m;
+  const cur={};for(const a of LAW.articles){if(a.ver==='current'){a.kind='art';cur[a.law+'-'+a.no]=a;AMAP[a.id]=a;DOCS.push(a)}}
+  /* 시행일이 지난 '시행 예정' 개정은 현행으로 바꿔 보여 줌 (요약도 개정본 것을 씀) */
+  const ymd=x=>{const m=String(x||'').match(/(\d{4})\.\s*(\d+)\.\s*(\d+)/);return m?new Date(+m[1],m[2]-1,+m[3]):null},NOW=new Date();
+  for(const a of LAW.articles){if(a.ver==='future'){const base=cur[a.law+'-'+a.no],eff=ymd(a.future),due=!!eff&&eff<=NOW;
+    if(base){if(due){base.text=a.text;base.title=a.title||base.title;base.sumKey=a.id;base.inForce=a.future}else base.futureVer=a}
+    else{a.kind='art';a.sumKey=a.law+'-'+a.no;if(due){a.inForce=a.future;a.id=a.law+'-'+a.no}else a.title=a.title+' (시행 예정)';AMAP[a.law+'-'+a.no]=a;DOCS.push(a)}}}
+  for(const b of LAW.appendix){const d={id:b.law+'-별표'+b.no,law:b.law,no:b.no,title:b.title,text:b.text,kind:'appx',path:''};APPX[d.id]=d;DOCS.push(d)}
+  for(const d of DOCS){d.nt=norm(d.title);d.nx=norm(d.text);d.np=d.kind==='art'?norm(String(d.path||'').split('>').pop()):''}
+  for(const p of COMIC.pages)p.nx=norm(p.text);
+  for(const b of COMIC.bands)if(!b.cover)for(const a of b.arts)(BANDS_BY[a]=BANDS_BY[a]||[]).push(b);
+  for(const a in BANDS_BY)BANDS_BY[a].sort((x,y)=>(x.cont-y.cont)||(x.p-y.p));
+  const SIDO=['서울','부산','대구','인천','광주','대전','울산','세종','경기','강원','충북','충남','전북','전남','경북','경남','제주','전남광주'];
+  for(const c of SIREN.cases){c.nx=norm([c.desc,c.prev,c.ocr,c.sub,c.type_raw,c.sector].join(' '));if(!c.sido){const f=(c.region||'').split(' ')[0];c.sido=SIDO.includes(f)?f:''}}
+  for(const p of SIREN.pages)p.nx=norm((p.ocr||'')+' '+(p.title||'')+' '+(p.section||''));
+  for(const t of KB.types)TYPES[t.key]=t;
+  $('#hz').innerHTML=KB.types.map(t=>`<button type="button" data-haz="${t.key}" title="${esc(t.label)} 사례·조치"><span class="ic">${t.img?`<img src="${t.img}" alt="">`:t.svg}</span>${esc(t.short)}</button>`).join('');
+  $('#loading').remove();showHello();drawHist();
+  SUMP=fetch(`${BASE}d/sum.json`).then(r=>r.ok?r.json():{}).then(S=>{SUM=S}).catch(()=>{SUM={}});
+  REFP=fetch(`${BASE}d/ref.json`).then(r=>r.json()).then(R=>{REF=R;for(const q of R.qa_sources)QSRC[q.key]=q;for(const s of R.nf_standards)NFSTD[s.code]=s;
+    for(const q of R.qa){const d={id:q.src+'-'+q.no,kind:'qa',law:q.src,no:q.no,title:q.title,path:q.path,q:q.q,a:q.a,cite:q.cite,page:q.page,text:q.q+'\n'+q.a};d.nt=norm(d.title);d.nx=norm(d.text);XMAP[d.id]=d;DOCS.push(d)}
+    for(const n of R.nf){const d={...n,kind:'tech',path:''};d.nt=norm(d.title+' '+((NFSTD[d.std]||{}).name||''));d.nx=norm(d.text);XMAP[d.id]=d;DOCS.push(d)}
+    DF.clear();TDF.clear();OODC.k=''}).catch(()=>{});
+}).catch(err=>{$('#loading').textContent='자료를 불러오지 못했어요. 새로고침해 주세요. ('+err.message+')'});
+}
+</script>
+</body>
+</html>
