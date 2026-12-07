@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T16:25+09:00",
+ "updatedAt": "2026-12-07T16:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "중소기업뉴스",
    "cat": "law",
    "day": "2026-12-07",
-   "count": 10
+   "count": 11
   },
   {
    "id": "fb6dc02c3176",
@@ -43,6 +43,24 @@
    "count": 8
   },
   {
+   "id": "5d95401a638f",
+   "title": "새만금방조제 공사현장서 70대 작업자 바다에 빠져 숨져(종합)",
+   "url": "https://n.news.naver.com/mnews/article/001/0016484797?sid=102",
+   "source": "연합뉴스",
+   "cat": "sev",
+   "day": "2026-12-07",
+   "count": 5
+  },
+  {
+   "id": "3c432c9d15f7",
+   "title": "73년 만에 '근로감독관'→'노동감독관'…지방정부도 사업장 감독",
+   "url": "https://n.news.naver.com/mnews/article/421/0009330893?sid=101",
+   "source": "뉴스1",
+   "cat": "law",
+   "day": "2026-12-07",
+   "count": 5
+  },
+  {
    "id": "bd6e6d8aa2d4",
    "title": "경기도, 중대재해 예방 사각지대 해소 사업 성과공유회 개최",
    "url": "http://www.econonews.co.kr/news/articleView.html?idxno=448305",
@@ -50,27 +68,126 @@
    "cat": "law",
    "day": "2026-12-07",
    "count": 5
-  },
-  {
-   "id": "06595f3fd369",
-   "title": "무안군, 유해인자 노출 근로자 건강관리 강화…직업성 질환 예방",
-   "url": "https://www.joongangenews.com/news/articleView.html?idxno=569381",
-   "source": "joongangenews.com",
-   "cat": "hlt",
-   "day": "2026-12-07",
-   "count": 4
-  },
-  {
-   "id": "61bd9e5ba79e",
-   "title": "진천군, 학교 주변 CCTV 집중 관제…학생 안전 강화",
-   "url": "https://www.newstnt.com/news/articleView.html?idxno=732642",
-   "source": "newstnt.com",
-   "cat": "tech",
-   "day": "2026-12-07",
-   "count": 4
   }
  ],
  "articles": [
+  {
+   "title": "안전 실종 야간작업…30대 환경미화원 참변",
+   "summary": "경찰은 입건 전 조사에 착수했고, 고용노동부 서울서부지청은 산업안전보건법과 중대재해처벌법 위반 여부를 조사하고 있습니다. 지난달부터 환경미화원들의 사망사고가 잇따르고 있습니다. 지난달 청주에서 청소차...",
+   "url": "http://www.newstomato.com/ReadNews.aspx?no=1323263&inflow=N",
+   "orig": "http://www.newstomato.com/ReadNews.aspx?no=1323263&inflow=N",
+   "source": "뉴스토마토",
+   "published": "2026-12-07T16:50+09:00",
+   "cat": "law",
+   "id": "61c68923e5de",
+   "related": [],
+   "day": "2026-12-07",
+   "watch": []
+  },
+  {
+   "title": "현실 세계까지 위협하는 AI…민관 협력해 ‘안전 기준’ 다시 짠다",
+   "summary": "피해가 디지털 공간을 넘어 인명과 산업 전반을 위협할 수 있어서다. 그러나 기존의 부처별 규제와 안전성... 동일한 기술을 적용하더라도 농기계는 농림축산식품부, 건설장비는 국토교통부, 의료로봇은 보건복지부의...",
+   "url": "https://www.etoday.co.kr/news/view/2657859",
+   "orig": "https://www.etoday.co.kr/news/view/2657859",
+   "source": "이투데이",
+   "published": "2026-12-07T16:50+09:00",
+   "cat": "tech",
+   "id": "8d555bae19ec",
+   "related": [],
+   "day": "2026-12-07",
+   "watch": []
+  },
+  {
+   "title": "국토부, 첨단기술·현장 아이디어로 철도사고 예방 나선다",
+   "summary": "본선에서는 사물인터넷(IoT) 기반 스마트 웨어러블 센서를 활용한 작업자 안전 경보, 영업열차에 설치된 카메라 센서 기반 AI 검측시스템 등 첨단기술을 활용한 사고 예방 방안이 발표됐다. 최근 사회적 관심이 높아진...",
+   "url": "http://www.ikld.kr/news/articleView.html?idxno=345540",
+   "orig": "http://www.ikld.kr/news/articleView.html?idxno=345540",
+   "source": "국토일보",
+   "published": "2026-12-07T16:48+09:00",
+   "cat": "tech",
+   "id": "9c8d5f9f7517",
+   "related": [],
+   "day": "2026-12-07",
+   "watch": []
+  },
+  {
+   "title": "급식실 인력난 덜고 조리환경 개선…경기교육청, 배치기준 손본다",
+   "summary": "확대 ▲폐암 산업재해 승인자 소속 학교에 조리실무사 1명 추가 배치 등이다. 먼저 조리종사자 1인당... 백성열 학교급식보건과장은 \"아이들의 밥을 짓는 조리종사자가 건강하고 안전하게 일할 수 있어야 급식의 질이...",
+   "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=723242",
+   "orig": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=723242",
+   "source": "뉴스프리존",
+   "published": "2026-12-07T16:44+09:00",
+   "cat": "hlt",
+   "id": "d20be4594644",
+   "related": [],
+   "day": "2026-12-07",
+   "watch": []
+  },
+  {
+   "title": "현대엔지니어링, 새해 영업정지 8개월 앞두고 집행정지 신청…국내 토목...",
+   "summary": "◆사망사고 제재 내년 강화…안전 인력 늘렸지만 양산서 또 사망 서울시는 같은 사고로 올해 7월 16일 건설산업기본법 제82조 제1항 제7호에 따라 영업정지 3개월 처분을 내렸다. 고용노동부 장관이 중대재해를 이유로...",
+   "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195907",
+   "orig": "https://www.wikileaks-kr.org/news/articleView.html?idxno=195907",
+   "source": "wikileaks-kr.org",
+   "published": "2026-12-07T16:40+09:00",
+   "cat": "law",
+   "id": "2c2ddb17130c",
+   "related": [],
+   "day": "2026-12-07",
+   "watch": []
+  },
+  {
+   "title": "SK온 유럽서 반등 기회 속 커지는 '헝가리 딜레마' : 이용욱 환경·안전...",
+   "summary": "헝가리 정부는 올해 5월 신정부 출범 이후 배터리 생산시설을 비롯한 제조업 사업장의 환경·안전 관리감독을 강화하고 있다. 헝가리 현지 언론에 따르면 가이도시 라슬로 헝가리 환경담당 장관은 4일 배터리산업 관련...",
+   "url": "https://www.huffingtonpost.kr/article/262721",
+   "orig": "https://www.huffingtonpost.kr/article/262721",
+   "source": "허프포스트코리아",
+   "published": "2026-12-07T16:40+09:00",
+   "cat": "law",
+   "id": "fa2b5556c2e3",
+   "related": [],
+   "day": "2026-12-07",
+   "watch": []
+  },
+  {
+   "title": "남부산림청, 산림 안전관리 대상 수상",
+   "summary": "주요 추진 내용은 실무자 중심의 중대재해 대응 가이드라인 제작·배포, 산림사업장 맞춤형 안전보건 교육과 현장점검, 유관기관 협업을 통한 산업재해 예방체계 구축 등이다. 사고 예방부터 발생 이후 신속한 대응까지...",
+   "url": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368587",
+   "orig": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368587",
+   "source": "sisafocus.co.kr",
+   "published": "2026-12-07T16:40+09:00",
+   "cat": "tech",
+   "id": "95c3118d1d21",
+   "related": [],
+   "day": "2026-12-07",
+   "watch": []
+  },
+  {
+   "title": "새만금 신항 진입도로 공사하던 노동자 바다에 빠져 숨져",
+   "summary": "해경과 소방당국은 A 씨가 난간 설치 작업을 하던 중 바다에 빠진 것으로 추정하고 정확한 사고 경위를 조사하고 있다. 해당 공사의 발주처는 해수부인 것으로 알려졌다.",
+   "url": "https://www.newstnt.com/news/articleView.html?idxno=732742",
+   "orig": "https://www.newstnt.com/news/articleView.html?idxno=732742",
+   "source": "newstnt.com",
+   "published": "2026-12-07T16:38+09:00",
+   "cat": "sev",
+   "id": "8d5a10623457",
+   "related": [],
+   "day": "2026-12-07",
+   "watch": []
+  },
+  {
+   "title": "연세대 \"로봇·자율주행 '피지컬 AI' 성공 열쇠는 기초 공학과 안전\"",
+   "summary": "인공지능(AI)이 컴퓨터 모니터 속 챗봇을 넘어 로봇, 자율주행차, 스마트 빌딩 등 현실의 물리적 기기와... 포럼 참석자들은 피지컬 AI가 사람의 생명과 안전에 직결되는 영역에서 쓰이는 만큼, 개별 기술 개발을 넘어...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005615473?sid=102",
+   "orig": "https://www.fnnews.com/news/202612071631227256",
+   "source": "파이낸셜뉴스",
+   "published": "2026-12-07T16:33+09:00",
+   "cat": "tech",
+   "id": "15650244aa05",
+   "related": [],
+   "day": "2026-12-07",
+   "watch": []
+  },
   {
    "title": "안전한 어린이집·학교 만들도록…익산시, 지능형CCTV 확대",
    "summary": "과학기술정보통신부 주관 '스마트빌리지 보급 및 확산사업' 공모 선정으로 추진되는 이번 사업은... 적용 범위를 넓히고 경찰·소방 등과 협력을 강화해 시민이 일상에서 안전을 체감하도록 힘쓰겠다\"고 말했다.",
@@ -132,7 +249,32 @@
    "published": "2026-12-07T16:12+09:00",
    "cat": "sev",
    "id": "5d95401a638f",
-   "related": [],
+   "related": [
+    {
+     "source": "노컷뉴스",
+     "url": "https://n.news.naver.com/mnews/article/079/0004217716?sid=102",
+     "orig": "https://www.nocutnews.co.kr/news/6618185?utm_source=naver&utm_medium=article&utm_campaign=20261207162639",
+     "title": "새만금방조제 공사현장서 추락한 70대 사망"
+    },
+    {
+     "source": "jeollailbo.com",
+     "url": "http://www.jeollailbo.com/news/articleView.html?idxno=819019",
+     "orig": "http://www.jeollailbo.com/news/articleView.html?idxno=819019",
+     "title": "새만금방조제 공사 현장서 작업자 추락해 숨져"
+    },
+    {
+     "source": "디지털타임스",
+     "url": "https://n.news.naver.com/mnews/article/029/0003063223?sid=102",
+     "orig": "https://www.dt.co.kr/article/12099336?ref=naver",
+     "title": "[속보] 새만금방조제 공사현장서 70대, 4m 아래 바다로 추락해 숨져"
+    },
+    {
+     "source": "전북도민일보",
+     "url": "http://www.domin.co.kr/news/articleView.html?idxno=1578171",
+     "orig": "http://www.domin.co.kr/news/articleView.html?idxno=1578171",
+     "title": "새만금방조제 인근 공사 현장 70대 작업자, 해상 추락 사망"
+    }
+   ],
    "day": "2026-12-07",
    "watch": []
   },
@@ -412,7 +554,14 @@
    "published": "2026-12-07T15:20+09:00",
    "cat": "sev",
    "id": "167592ace8e6",
-   "related": [],
+   "related": [
+    {
+     "source": "아이뉴스24",
+     "url": "https://n.news.naver.com/mnews/article/031/0001081873?sid=102",
+     "orig": "http://www.inews24.com/view/2034746",
+     "title": "[속보] 새만금 공사장서 70대 노동자 바다 추락해 사망"
+    }
+   ],
    "day": "2026-12-07",
    "watch": []
   },
@@ -561,6 +710,18 @@
      "url": "https://n.news.naver.com/mnews/article/018/0006421373?sid=102",
      "orig": "https://www.edaily.co.kr/News/Read?newsId=02715846645676224&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "title": "근로감독관 73년 만에 '노동감독관'으로…지자체도 사업장 감독"
+    },
+    {
+     "source": "쿠키뉴스",
+     "url": "https://www.kukinews.com/article/view/kuk202612070184",
+     "orig": "https://www.kukinews.com/article/view/kuk202612070184",
+     "title": "73년 만에 ‘노동감독관’으로…지방정부도 감독 나선다"
+    },
+    {
+     "source": "정책브리핑",
+     "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977383&call_from=naver_news",
+     "orig": "https://www.korea.kr/news/policyNewsView.do?newsId=148977383&call_from=naver_news",
+     "title": "근로감독관, 73년 만에 '노동감독관'으로…지자체도 사업장 감독"
     }
    ],
    "day": "2026-12-07",
@@ -731,6 +892,12 @@
      "url": "https://www.farmnmarket.com/news/article.html?no=28978",
      "orig": "https://www.farmnmarket.com/news/article.html?no=28978",
      "title": "전남광주농기원, 농작업안전관리자 모집"
+    },
+    {
+     "source": "강원일보",
+     "url": "https://n.news.naver.com/mnews/article/087/0001236063?sid=102",
+     "orig": "https://www.kwnews.co.kr/article/20261207501127",
+     "title": "강원도 농업기술원, 2027년 농작업안전관리자 18명 모집"
     }
    ],
    "day": "2026-12-07",
@@ -823,7 +990,14 @@
    "published": "2026-12-07T14:08+09:00",
    "cat": "law",
    "id": "00d8c862c393",
-   "related": [],
+   "related": [
+    {
+     "source": "동양일보",
+     "url": "https://www.dynews.co.kr/news/articleView.html?idxno=877369",
+     "orig": "https://www.dynews.co.kr/news/articleView.html?idxno=877369",
+     "title": "천안시, 21일~ 내년 2월 동절기 건설공사 중지"
+    }
+   ],
    "day": "2026-12-07",
    "watch": []
   },
@@ -977,6 +1151,12 @@
      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092314",
      "orig": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092314",
      "title": "무안군, 유해인자 노출 근로자 특수건강진단 실시"
+    },
+    {
+     "source": "서울경제TV",
+     "url": "https://www.sentv.co.kr/article/view/sentv202612070242",
+     "orig": "https://www.sentv.co.kr/article/view/sentv202612070242",
+     "title": "무안군, 현장 근로자 직업성 질환 예방 나서…유해인자 노출 직원 건강..."
     }
    ],
    "day": "2026-12-07",
@@ -1472,6 +1652,12 @@
      "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1115865",
      "orig": "https://www.ccdn.co.kr/news/articleView.html?idxno=1115865",
      "title": "진천군 학교 주변 CCTV 집중 관제로 학생 안전 지킨다"
+    },
+    {
+     "source": "동양일보",
+     "url": "https://www.dynews.co.kr/news/articleView.html?idxno=877348",
+     "orig": "https://www.dynews.co.kr/news/articleView.html?idxno=877348",
+     "title": "학교 주변 CCTV 집중 관제로 학생 안전 지킨다"
     }
    ],
    "day": "2026-12-07",
@@ -2509,6 +2695,12 @@
      "url": "https://www.s-journal.co.kr/news/articleView.html?idxno=46030",
      "orig": "https://www.s-journal.co.kr/news/articleView.html?idxno=46030",
      "title": "신용보증기금-대한산업보건협회, '안전보건 경영 활성화를 위한 업무협..."
+    },
+    {
+     "source": "updownnews.co.kr",
+     "url": "https://www.updownnews.co.kr/news/articleView.html?idxno=319914",
+     "orig": "https://www.updownnews.co.kr/news/articleView.html?idxno=319914",
+     "title": "신용보증기금, 산업보건협회와 '안전보건 경영 활성화' 협약"
     }
    ],
    "day": "2026-12-07",
@@ -2626,6 +2818,12 @@
      "url": "https://n.news.naver.com/mnews/article/092/0002448511?sid=105",
      "orig": "https://zdnet.co.kr/view/?no=20261207110428",
      "title": "딥핑소스, SK에코플랜트·SK이노베이션과 산업 안전 AI 실증 협약"
+    },
+    {
+     "source": "머니투데이",
+     "url": "https://n.news.naver.com/mnews/article/008/0005451813?sid=101",
+     "orig": "https://www.mt.co.kr/future/2026/12/07/2026120712200123627",
+     "title": "AI로 산업 안전관리…딥핑소스, SK에코플랜트·SK이노와 기술실증"
     }
    ],
    "day": "2026-12-07",
