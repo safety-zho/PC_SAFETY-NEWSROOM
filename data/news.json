@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-07T12:52+09:00",
+ "updatedAt": "2026-12-07T13:12+09:00",
  "categories": [
   {
    "id": "sev",
@@ -43,6 +43,15 @@
    "count": 6
   },
   {
+   "id": "1fd74779a00e",
+   "title": "AI로 17년 정비기록 활용…대전교통공사 철도안전 최우수",
+   "url": "https://n.news.naver.com/mnews/article/014/0005615236?sid=101",
+   "source": "파이낸셜뉴스",
+   "cat": "tech",
+   "day": "2026-12-07",
+   "count": 4
+  },
+  {
    "id": "f3c6e73a6e67",
    "title": "[속보] 여수시 오천동 공장 화재 발생…\"다량 연기 발생\"",
    "url": "https://www.gukjenews.com/news/articleView.html?idxno=3773980",
@@ -59,18 +68,35 @@
    "cat": "tech",
    "day": "2026-12-07",
    "count": 3
-  },
-  {
-   "id": "1fd74779a00e",
-   "title": "AI로 17년 정비기록 활용…대전교통공사 철도안전 최우수",
-   "url": "https://n.news.naver.com/mnews/article/014/0005615236?sid=101",
-   "source": "파이낸셜뉴스",
-   "cat": "tech",
-   "day": "2026-12-07",
-   "count": 3
   }
  ],
  "articles": [
+  {
+   "title": "당진시, '석문산단 현장 점검'... 943개 사업장 화재안전 실태조사",
+   "summary": "이번 현장 점검과 전수 조사는 잇따른 공장 화재로 대규모 인명피해가 반복되는 엄중한 상황 속에서 지난... 사항에 대한 사후관리와 행정지도를 강화해 시민들과 근로자의 안전을 확보할 수 있도록 노력하겠다\"고 말했다.",
+   "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=518161",
+   "orig": "https://www.newsworker.co.kr/news/articleView.html?idxno=518161",
+   "source": "newsworker.co.kr",
+   "published": "2026-12-07T13:10+09:00",
+   "cat": "acc",
+   "id": "df95cc135f8f",
+   "related": [],
+   "day": "2026-12-07",
+   "watch": []
+  },
+  {
+   "title": "민원·안전·금융사기 대응까지…공공 현장 파고든 AI 창업",
+   "summary": "제주 해양기술 창업기업 섬루션은 모듈형 스마트 부표에 AI와 사물인터넷(IoT) 기술, 해양·기상 공공데이터를 접목해 연안 작업자의 실시간 위치 파악과 안전사고 대응을 지원하는 서비스 'SUM:NEX SAFE'를 개발했다....",
+   "url": "https://n.news.naver.com/mnews/article/001/0016484172?sid=105",
+   "orig": "https://www.yna.co.kr/view/AKR20261207039500017?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-07T13:00+09:00",
+   "cat": "tech",
+   "id": "55eb533d7cc4",
+   "related": [],
+   "day": "2026-12-07",
+   "watch": []
+  },
   {
    "title": "경산시, 겨울철 재난·민생안전 대응체계 전면 점검",
    "summary": "경산시가 겨울철 기상재해와 각종 생활안전 사고에 대비해 재난 예방부터 취약계층 지원까지 전반적인... 소상공인과 중소기업의 겨울철 경영 부담을 덜어줄 수 있는 지원정책도 대상자들이 제대로 알 수 있도록 홍보를...",
@@ -249,7 +275,14 @@
    "published": "2026-12-07T11:52+09:00",
    "cat": "law",
    "id": "59d802273a50",
-   "related": [],
+   "related": [
+    {
+     "source": "naeil.com",
+     "url": "https://www.naeil.com/news/read/611378?ref=naver",
+     "orig": "https://www.naeil.com/news/read/611378?ref=naver",
+     "title": "건설 추락사고 예방 아이디어 16건 선정"
+    }
+   ],
    "day": "2026-12-07",
    "watch": []
   },
@@ -340,7 +373,14 @@
    "published": "2026-12-07T11:29+09:00",
    "cat": "hlt",
    "id": "c0cc8c17a1e6",
-   "related": [],
+   "related": [
+    {
+     "source": "naeil.com",
+     "url": "https://www.naeil.com/news/read/611377?ref=naver",
+     "orig": "https://www.naeil.com/news/read/611377?ref=naver",
+     "title": "택배노동자 한랭질환 예방 캠페인"
+    }
+   ],
    "day": "2026-12-07",
    "watch": []
   },
@@ -656,6 +696,12 @@
      "url": "https://www.ajunews.com/view/20261207094419594",
      "orig": "https://www.ajunews.com/view/20261207094419594",
      "title": "17년 정비기록 AI로 활용… 대전교통공사, 철도안전 혁신대회 최우수상"
+    },
+    {
+     "source": "bizwork.co.kr",
+     "url": "https://www.bizwork.co.kr/news/articleView.html?idxno=421513",
+     "orig": "https://www.bizwork.co.kr/news/articleView.html?idxno=421513",
+     "title": "철도안전 혁신대회, 대전교통공사 AI 정비기록 활용 최우수"
     }
    ],
    "day": "2026-12-07",
@@ -735,7 +781,14 @@
    "published": "2026-12-07T10:51+09:00",
    "cat": "law",
    "id": "f20d96c82346",
-   "related": [],
+   "related": [
+    {
+     "source": "대한경제",
+     "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612071248109810241",
+     "orig": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612071248109810241",
+     "title": "주택관리사협회 교육ㆍ안전문화센터, 안전보건교육기관 평가 S등급"
+    }
+   ],
    "day": "2026-12-07",
    "watch": []
   },
@@ -885,7 +938,14 @@
    "published": "2026-12-07T10:10+09:00",
    "cat": "acc",
    "id": "0354c2ec7dc0",
-   "related": [],
+   "related": [
+    {
+     "source": "newstnt.com",
+     "url": "https://www.newstnt.com/news/articleView.html?idxno=732629",
+     "orig": "https://www.newstnt.com/news/articleView.html?idxno=732629",
+     "title": "목포해경, 주말 악천후 속 해양사고 3건·응급환자 4명 긴급 대응"
+    }
+   ],
    "day": "2026-12-07",
    "watch": []
   },
@@ -1768,7 +1828,14 @@
    "published": "2026-12-06T20:04+09:00",
    "cat": "tech",
    "id": "6b6cb1e4e39e",
-   "related": [],
+   "related": [
+    {
+     "source": "안전신문",
+     "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=251982",
+     "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=251982",
+     "title": "건설현장 추락사고 예방 콘텐츠 공모전 수상작 16점 선정"
+    }
+   ],
    "day": "2026-12-06",
    "watch": []
   },
@@ -2202,6 +2269,12 @@
      "url": "http://news.lghellovision.net/news/articleView.html?idxno=564982",
      "orig": "http://news.lghellovision.net/news/articleView.html?idxno=564982",
      "title": "은평서 쓰레기 수거하던 30대 노동자 청소자에 끼여 숨져"
+    },
+    {
+     "source": "MBC",
+     "url": "https://n.news.naver.com/mnews/article/214/0001540355?sid=102",
+     "orig": "https://imnews.imbc.com/replay/2026/nwtoday/article/6871393_37012.html",
+     "title": "쓰레기 수거하던 30대‥청소차 사이 끼여 참변"
     }
    ],
    "day": "2026-12-06",
