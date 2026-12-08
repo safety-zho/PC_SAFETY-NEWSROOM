@@ -490,6 +490,10 @@ function smallTalk(q){const g=String(q).replace(/[\s!?.~,ㅎㅋ^]+/g,'').toLower
 <li class="it"><b>만화</b>: 안전보건규칙 조문을 한국산업안전보건공단 만화로 쉽게 볼 수 있어요</li>
 <li class="it"><b>질의회시</b>: 고용노동부 질의 회신(행정해석)도 함께 찾아 드려요</li></ul>
 <div class="rel">이렇게 물어보세요 ${EXQ.map(x=>`<button type="button" data-ask="${esc(x)}">${esc(x)}</button>`).join('')}</div><p class="note">아래 재해유형 아이콘을 눌러도 바로 볼 수 있어요.</p></div></section>`}
+/* 일반어 '한 단어'만으로는 무엇을 찾을지 알 수 없으므로 조문을 임의로 보여 주지 않고 되묻는다(두 낱말 이상은 '근로자 의무'처럼 정확한 조문이 나오는 질문이 있어 대상 아님) */
+const ASKW=new Set('작업 관리 사용 설비 사람 안전 보건 기준 의무 조치 업무 사업장 근로자 사업주 직원 규정 점검 설치 시간 대상 방법 내용'.split(' '));
+function askBack(q){const w=String(q).replace(/[!?.~,;:"'()\/·ㆍ！？。，ㅋㅎ^]+/g,' ').trim().split(/\s+/).filter(Boolean);if(w.length!==1||!ASKW.has(w[0]))return null;
+  return `<section class="box ans"><h3>조금만 더 구체적으로 알려 주세요<span class="tag">질문 도움</span></h3><div class="in"><p class="ld">‘${esc(w[0])}’만으로는 어떤 법령·기준을 찾아야 할지 알 수 없어요. 무엇에 대해, 어떤 상황인지 함께 적어 주세요.</p><div class="rel">이렇게 물어보세요 ${EXQ.map(x=>`<button type="button" data-ask="${esc(x)}">${esc(x)}</button>`).join('')}</div></div></section>`}
 const FOODQ=/베이커리|빵|제과|제빵|식품|외식|카페|식당|음식점|주방|조리|매장|점포|우리\s*업종/;
 const FOODX=/빵류|제과|제빵|식품|조리|음식|급식|식당|외식|편의점/;
 const CASEW=new Set(['중대재해','사이렌','중대재해사이렌','사례','사고','재해','산업재해','산재','최근','사망','사망사고','관련','목록','전체','모든','요즘','올해','작년','어떤','뭐','뭐가','있어','보기','모음','유형별']);
@@ -507,7 +511,7 @@ async function answer(q,opt={}){
   const cs=opt.haz?[]:cardScore(q);const cards=cs.filter(([s],i)=>s>=5&&(i===0||s>=cs[0][0]*.75)).slice(0,2).map(x=>x[1]).filter(c=>!fac||c.keys.some(([k])=>{const nk=norm(k);return NQ0.includes(nk)&&FACT.test(nk)}));
   const hazFlow=opt.haz||(!fac&&haz.length&&!cards.length&&!dir.length);
   let h='';const B=[];
-  const ST=opt.haz?null:smallTalk(q);const CQ=(opt.haz||ST||haz.length||dir.length)?null:caseQuery(q,toks);
+  const ST=opt.haz?null:(smallTalk(q)||((!cards.length&&!haz.length&&!dir.length)?askBack(q):null));const CQ=(opt.haz||ST||haz.length||dir.length)?null:caseQuery(q,toks);
   if(ST){h+=ST}
   else if(CQ){h+=`<p class="note">${esc(CQ.note)}</p>`+caseBox(CQ.cases,CQ.title);B.push(['case',CQ.cases]);
     if(CQ.types.length)h+=`<div class="rel">재해유형으로 보기 ${CQ.types.map(k=>TYPES[k]).filter(Boolean).map(t=>`<button type="button" data-haz="${t.key}">${esc(t.short)} 사례·조치</button>`).join('')}</div>`}
