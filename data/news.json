@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T08:52+09:00",
+ "updatedAt": "2026-12-08T09:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -43,34 +43,164 @@
    "count": 2
   },
   {
-   "id": "0d3cd1e55270",
-   "title": "서울시, AI 건설안전 강화·지방노동감독 착수 및 주거환경 개선",
-   "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7197722",
-   "source": "한국아이닷컴",
+   "id": "f7139c8bc7e4",
+   "title": "12월 8일 오늘의 안전 상황",
+   "url": "http://fpn119.co.kr/260573",
+   "source": "fpn119.co.kr",
    "cat": "law",
    "day": "2026-12-08",
    "count": 1
   },
   {
-   "id": "7677c1894eab",
-   "title": "경기도, 화학사고 대비체계 전국 평가 최우수상 수상",
-   "url": "https://www.discoverynews.kr/news/articleView.html?idxno=1109025",
-   "source": "discoverynews.kr",
+   "id": "8116a4465e1d",
+   "title": "삼성화재, ESG 경영 성과 인정…국내외 평가서 최고 등급 획득",
+   "url": "https://www.ziksir.com/news/articleView.html?idxno=156126",
+   "source": "직썰",
    "cat": "acc",
    "day": "2026-12-08",
    "count": 1
   },
   {
-   "id": "7cc4967ed738",
-   "title": "근로자 추정제 진전 없이 찬반 논쟁만",
-   "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238127",
-   "source": "매일노동뉴스",
+   "id": "802bf3f6ac3e",
+   "title": "근로복지공단, 산재 결정·요양·보상·사회 복귀 과정 AI 서비스",
+   "url": "https://n.news.naver.com/mnews/article/015/0005363150?sid=101",
+   "source": "한국경제",
    "cat": "hlt",
    "day": "2026-12-08",
    "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "위험 먼저 찾고 점검은 더 집중…화성산업진흥원, 'AI 안전망' 추진",
+   "summary": "센터는 산업안전지킴이의 현장점검 자료와 스마트 안전장비에서 수집한 데이터를 통합·분석하는 역할을... 이를 바탕으로 산업안전 기술의 개발부터 현장 검증, 사업화, 보급과 사후관리까지 연결하는 통합 지원체계를...",
+   "url": "https://n.news.naver.com/mnews/article/030/0003494325?sid=102",
+   "orig": "https://www.etnews.com/20261208000104",
+   "source": "전자신문",
+   "published": "2026-12-08T09:48+09:00",
+   "cat": "tech",
+   "id": "91eb89a3e2ee",
+   "related": [],
+   "day": "2026-12-08",
+   "watch": []
+  },
+  {
+   "title": "우리은행,'통합 AI 거버넌스' 가동…\"AI, 안전하고 책임있게 활용\"",
+   "summary": "이번 시스템 구축으로 규정 정비부터 실무 운영까지 전사 경영관리와 내부통제 체계 안에서 AI를 안전하고 책임 있게 활용하는 완결형 거버넌스를 갖추게 됐다는 자평이다. 우리은행 김윤환 AI전략센터 부장은 \"AI 기본법...",
+   "url": "https://www.getnews.co.kr/news/articleView.html?idxno=889918",
+   "orig": "https://www.getnews.co.kr/news/articleView.html?idxno=889918",
+   "source": "getnews.co.kr",
+   "published": "2026-12-08T09:48+09:00",
+   "cat": "tech",
+   "id": "3ddfe3b0e37e",
+   "related": [],
+   "day": "2026-12-08",
+   "watch": []
+  },
+  {
+   "title": "시흥도시공사, 시흥국민체육센터 등 3개 시설 동절기 안전점검",
+   "summary": "유병욱 시흥도시공사 사장은 \"기후 변화로 인해 예측하기 어려운 기상 상황이 잦아지는 만큼 선제적이고 빈틈없는 현장 점검이 무엇보다 중요하다\"라며 \"앞으로도 시민의 생명과 안전을 최우선 가치로 삼는 ESG 경영...",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2028272",
+   "orig": "https://www.m-i.kr/news/articleView.html?idxno=2028272",
+   "source": "m-i.kr",
+   "published": "2026-12-08T09:38+09:00",
+   "cat": "tech",
+   "id": "4ea02af2240e",
+   "related": [],
+   "day": "2026-12-08",
+   "watch": []
+  },
+  {
+   "title": "한수원, CEO 주관 겨울철 전력수급 대비 원전 안전 점검 시행",
+   "summary": "원전 안전운영 대책을 집중 점검하고 안정적인 전력공급을 다짐했다. ​한수원은 7일 월성원자력본부에서 김회천 사장과 전국 원자력발전소장들이 참여한 가운데 '겨울철 원전 안전운영 회의'를 개최했다고 8일 밝혔다....",
+   "url": "https://n.news.naver.com/mnews/article/119/0003163709?sid=101",
+   "orig": "https://www.dailian.co.kr/news/view/1724400/?sc=Naver",
+   "source": "데일리안",
+   "published": "2026-12-08T09:33+09:00",
+   "cat": "tech",
+   "id": "822498a78753",
+   "related": [],
+   "day": "2026-12-08",
+   "watch": []
+  },
+  {
+   "title": "특별기고/ AI로 만드는 바닷길 안전…섬의 일상을 바꾼다",
+   "summary": "등 안전 절차를 철저히 지켜야 한다. 작은 방심이 큰 사고로 이어질 수 있어서다. 그렇다고 이용객의 불편을 당연하게 여길 수도 없다. 불편이 이용 수요 감소로 이어지면, 영세 선사의 경영과 항로 유지에도 부담이 되고...",
+   "url": "https://www.ksg.co.kr/news/main_newsView.jsp?pNum=148677",
+   "orig": "https://www.ksg.co.kr/news/main_newsView.jsp?pNum=148677",
+   "source": "ksg.co.kr",
+   "published": "2026-12-08T09:26+09:00",
+   "cat": "tech",
+   "id": "c5b4c2073c43",
+   "related": [],
+   "day": "2026-12-08",
+   "watch": []
+  },
+  {
+   "title": "12월 8일 오늘의 안전 상황",
+   "summary": "13:27경/전북 김제시 진봉면/신항만 공사장에서 교량난간설치작업중작업자가해상추락(약3~4m)/사망1명(남, 70대) - (토사유실) 12.7. 14:50경 / 경북 영덕군 남정면 / 회동저수지에서 제방 공사 중 저수지 방수로...",
+   "url": "http://fpn119.co.kr/260573",
+   "orig": "http://fpn119.co.kr/260573",
+   "source": "fpn119.co.kr",
+   "published": "2026-12-08T09:22+09:00",
+   "cat": "law",
+   "id": "f7139c8bc7e4",
+   "related": [],
+   "day": "2026-12-08",
+   "watch": []
+  },
+  {
+   "title": "삼성화재, ESG 경영 성과 인정…국내외 평가서 최고 등급 획득",
+   "summary": "높이는 작업을 추진 중이다. 사회 분야에서는 고객 중심의 상생금융과 인구구조 변화 대응, 임직원 조직문화 개선 등에 주력하고 있다. 사회공헌활동으로는 교통안전문화 확산과 교통사고 유자녀 장학사업, 음악적...",
+   "url": "https://www.ziksir.com/news/articleView.html?idxno=156126",
+   "orig": "https://www.ziksir.com/news/articleView.html?idxno=156126",
+   "source": "직썰",
+   "published": "2026-12-08T09:02+09:00",
+   "cat": "acc",
+   "id": "8116a4465e1d",
+   "related": [],
+   "day": "2026-12-08",
+   "watch": []
+  },
+  {
+   "title": "KT, AI로 위험 선제 예방…협력사까지 함께 보호",
+   "summary": "노사 합동 안전 활동과 산업안전보건위원회, 현장 참여형 위험성평가 등 다양한 제도를 운영하며 구성원이 직접 유해·위험 요인을 찾아 개선에 참여하도록 한다. KT 안전경영의 핵심은 인공지능(AI)과 데이터를 활용한...",
+   "url": "https://n.news.naver.com/mnews/article/015/0005363143?sid=101",
+   "orig": "https://www.hankyung.com/article/2026120733151",
+   "source": "한국경제",
+   "published": "2026-12-08T09:01+09:00",
+   "cat": "tech",
+   "id": "74c20eaad427",
+   "related": [],
+   "day": "2026-12-08",
+   "watch": []
+  },
+  {
+   "title": "근로복지공단, 산재 결정·요양·보상·사회 복귀 과정 AI 서비스",
+   "summary": "최근 산업 구조와 고용 형태 다변화 등으로 산재 신청이 2020년 12만3921건에서 2025년 18만5092건으로 50% 증가하고 업무상 질병은 1만8634건에서 5만946건으로 173% 급증했다. 이에 따라 신속하고 공정한 산재 보상 체계...",
+   "url": "https://n.news.naver.com/mnews/article/015/0005363150?sid=101",
+   "orig": "https://www.hankyung.com/article/2026120733341",
+   "source": "한국경제",
+   "published": "2026-12-08T09:01+09:00",
+   "cat": "hlt",
+   "id": "802bf3f6ac3e",
+   "related": [],
+   "day": "2026-12-08",
+   "watch": []
+  },
+  {
+   "title": "국토부, 철도안전법 하위법령 개정…시설점검·음주단속 강화",
+   "summary": "코레일 직원들이 탈선사고가 발생한 현장에서 복구작업을 하고 있다. 사진은 본 기사와 무관함. (사진... 지난해 국회 국토교통위원회 국정감사 자료에 따르면 2021년부터 지난해 10월까지 근무 중 음주로 내부 징계를 받은...",
+   "url": "https://www.asiatime.co.kr/article/20261208500028",
+   "orig": "https://www.asiatime.co.kr/article/20261208500028",
+   "source": "asiatime.co.kr",
+   "published": "2026-12-08T09:00+09:00",
+   "cat": "law",
+   "id": "f77b71ab1adc",
+   "related": [],
+   "day": "2026-12-08",
+   "watch": []
+  },
   {
    "title": "서울시, AI 건설안전 강화·지방노동감독 착수 및 주거환경 개선",
    "summary": "중앙정부로부터 권한을 위임받아 상시근로자 30인 미만 소규모 취약사업장의 근로조건과 안전관리 실태를... 산업안전보건 분야에서는 총공사금액 30억원 미만 건설현장을 대상으로 동절기 결빙·강설에 따른 추락과...",
@@ -1925,7 +2055,14 @@
    "published": "2026-12-07T14:32+09:00",
    "cat": "tech",
    "id": "94bed1a9c3c7",
-   "related": [],
+   "related": [
+    {
+     "source": "한국경제",
+     "url": "https://magazine.hankyung.com/money/article/202612073612c",
+     "orig": "https://magazine.hankyung.com/money/article/202612073612c",
+     "title": "귀뚜라미환경테크, KOSHA-MS 인증 획득… 기술력에 안전관리 역량 더해"
+    }
+   ],
    "day": "2026-12-07",
    "watch": []
   },
