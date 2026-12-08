@@ -283,6 +283,8 @@ function tokens(q){const raw=q.split(/[\s,.?!~·ㆍ()\/]+/).filter(Boolean);cons
   return [...new Set(out)]}
 function expand(toks){const w=new Map();toks.forEach(t=>{const n=norm(t);w.set(n,1);if(n.length>=4&&/[권법상측]$/.test(n)&&!w.has(n.slice(0,-1)))w.set(n.slice(0,-1),.9)});for(let i=0;i<toks.length-1;i++)w.set(norm(toks[i]+toks[i+1]),1.2);
   for(const g of KB.syn){const ng=g.map(norm);const hit=[...w.keys()].filter(k=>ng.some(s=>k.includes(s)||(k.length>=2&&s.includes(k))));if(hit.length){const full=DOCS.length&&hit.every(k=>df(k)===0);ng.forEach(s=>{if(!w.has(s)||w.get(s)<(full?1:.6))w.set(s,full?1:.6)})}}return w}
+/* 소방시설 이름(누전경보기·비상콘센트·자동화재탐지설비 등)이 들어간 질문은 재해유형(감전·화재 등) 흐름으로 보내지 않고 화재안전기준 검색으로 답한다 */
+const FACS='스프링클러|소화전|자동화재탐지|속보설비|화재알림|감지기|발신기|수신기|비상경보|비상벨|비상방송|누전경보기|가스누설|가스경보기|비상콘센트|연결송수관|연결살수|제연설비|제연구역|무선통신보조|유도등|유도표지|비상조명|피난기구|완강기|인명구조기구|소화수조|저수조|소화용수|송수구|방수구|시각경보|단독경보형|화재안전기준|화재안전성능|화재안전기술|nfpc|nftc|임시소방|소방시설|비상전원수전|피난유도선|방화포|간이소화장치|자동소화장치|소화설비|소화약제|할론|물분무|미분무|고체에어로졸|전기저장|ess',FACT=new RegExp(FACS),FACG=new RegExp(FACS,'g');
 function hazards(q){const nq=norm(q),ws=String(q||'').split(/\s+/).map(norm).filter(Boolean);return KB.types.filter(t=>t.trig.some(w=>{const nw=norm(w);return /\s/.test(w)?nq.includes(nw):ws.some(x=>x.includes(nw))}))}
 function count(h,n){let c=0,i=0;while((i=h.indexOf(n,i))!==-1){c++;i+=n.length;if(c>3)break}return c}
 /* 검색에 쓰지 않는 흔한 말: 질문에 다른 핵심어가 있으면 이 말만 맞는 조문은 보여 주지 않음 */
@@ -301,6 +303,8 @@ const MASKS=[[/소방/,/소방안전관리/g,'소방_관리'],[/휴게/,/휴게�
 function maskSig(){return MASKS.map(m=>m[0].test(QRAW)?'0':'1').join('')}
 function masked(d,sig){if(!/1/.test(sig))return [d.nt,d.nx];d._m=d._m||{};if(!d._m[sig]){let t=d.nt,x=d.nx;MASKS.forEach((m,i)=>{if(sig[i]==='1'){t=t.replace(m[1],m[2]);x=x.replace(m[1],m[2])}});d._m[sig]=[t,x]}return d._m[sig]}
 function searchLaw(w,haz,only){if(ood())return [];const N=DOCS.length,boost=new Set(haz.flatMap(h=>h.arts)),NQ=norm(QRAW),SG=maskSig();const res=[];
+  /* 소방시설 질문에 설비 이름(예: '전기저장장치'→전기저장시설, '할론', '분말소화설비')이 있으면 그 화재안전기준을 주요 기준처럼 보고, 기준 이름도 검색어로 더한다 */
+  const SH=new Set(FACT.test(NQ)?Object.values(NFSTD).filter(x=>(x.stems||[]).some(t=>NQ.includes(t))).map(x=>x.code):[]);if(SH.size){w=new Map(w);SH.forEach(c=>{const n=norm(NFSTD[c].name);if(!NF_MAIN.has(c)&&!(w.get(n)>=1))w.set(n,1)});if(w.has('위치')&&!w.has('장소'))w.set('장소',.9)}
   const needStrong=tokens(QRAW).some(t=>{t=norm(t);return t.length>=2&&!WEAK.has(t)});
   /* 질문 낱말(동의어 포함)이 모두 조문 제목·절 제목에 들어 있으면 가점 (예: '특검 대상' → '특수건강진단 대상업무') */
   const QT=tokens(QRAW).map(norm).filter(t=>t.length>=2).map(t=>[...expand([t]).keys()].filter(k=>k.length>=2));
@@ -311,7 +315,7 @@ function searchLaw(w,haz,only){if(ood())return [];const N=DOCS.length,boost=new 
     if(s>0&&d.nt.length>=3&&NQ.includes(d.nt))s*=w.has(d.nt)?2.2:1.5;
     if(s>0&&/기관/.test(d.title)&&!/기관/.test(QRAW))s*=.4;if(s>0&&/건설업|건설공사|건설현장/.test(d.title)&&!/건설|공사|산안비|안전관리비|기초안전/.test(QRAW))s*=.5;/* 점포·공장 질문에 건설업 전용 조문이 앞서지 않게 *//* 'OO기관 지정·평가' 같은 행정 조문은 질문에 '기관'이 없으면 뒤로 */
     if(s>0&&boost.has(d.id))s+=4;if(s>0&&DEMOTE.test(d.path||'')&&!DEMOTE.test(QRAW))s*=.35;
-    if(s>0&&d.kind==='qa')s*=.8;if(s>0&&d.kind==='tech')s*=(NF_MAIN.has(d.std)||QRAW.includes((NFSTD[d.std]||{}).name||'@@')?.6:.25);
+    if(s>0&&d.kind==='qa')s*=.8;if(s>0&&d.kind==='tech')s*=(NF_MAIN.has(d.std)||QRAW.includes((NFSTD[d.std]||{}).name||'@@')||SH.has(d.std)?.6:.25);
     if(s>0&&only&&!only(d))continue;if(s>0)res.push([s,d])}
   res.sort((a,b)=>b[0]-a[0]);if(!res.length)return [];const top=res[0][0];const ok=res.filter(r=>r[0]>=top*.35&&r[0]>2);
   if(only)return ok.slice(0,6).map(r=>r[1]);
@@ -420,9 +424,15 @@ function bandsFor(refs,haz){const nos=[];for(const r of refs){const id=r.split('
   return out.slice(0,10)}
 
 /* ---------- 쉬운 말 요약 ---------- */
+/* 여러 문장이 한 줄로 붙은 요약은 문장마다 줄을 나눈다(굵게 표시 ** 짝이 깨지지 않게) */
+function sents(l){const ps=l.replace(/([^\s\d]\.(?:\*\*)?|별표\s?\d+(?:의\d+)?\.|\d\.\d+\.)\s+(?=[가-힣「(①-⑳*“"'A-Z])/g,'$1\u0001').split('\u0001');const o=[];let c='';
+  for(const p of ps){c=c?c+' '+p:p;if(((c.match(/\*\*/g)||[]).length%2)===0){o.push(c);c=''}}if(c)o.push(c);return o}
 function sumText(t){const ls=t.split('\n').map(x=>x.trim()).filter(Boolean);let h='',ul=[];
   const flush=()=>{if(ul.length){h+=`<ul>${ul.map(x=>`<li>${bold(x)}</li>`).join('')}</ul>`;ul=[]}};
-  for(const l of ls){const m=l.match(/^[·\-•]\s*(.*)$/);if(m)ul.push(m[1]);else{flush();h+=`<p>${bold(l)}</p>`}}flush();return h}
+  for(const l of ls){const m=l.match(/^[·\-•]\s*(.*)$/);if(m){ul.push(m[1]);continue}
+    const ss=sents(l);if(ss.length<2){flush();h+=`<p>${bold(l)}</p>`;continue}
+    const last=/:$/.test(ss[ss.length-1])?ss.pop():null;flush();ss.forEach(x=>ul.push(x));if(last){flush();h+=`<p>${bold(last)}</p>`}}
+  flush();return h}
 function sumOf(d){if(!SUM||!d)return '';return d.sumKey?(SUM[d.sumKey]||''):(SUM[d.id]||'')}
 function sumBlock(d,head=true){const t=sumOf(d);if(!t)return '';
   return `<div class="sumb">${head?'<span class="sumh">쉬운 말 요약</span>':''}${sumText(t)}${d.futureVer?`<p class="sfut">※ ${esc(d.futureVer.future)} 시행 예정 개정이 있어요. 원문에서 바뀌는 내용을 확인하세요.</p>`:''}</div>`}
@@ -485,9 +495,9 @@ async function answer(q,opt={}){
   const log=$('#log');const wrap=document.createElement('section');wrap.className='qa';wrap.id='qa'+(++QN);
   const me=document.createElement('div');me.className='me';me.textContent=q;const bot=document.createElement('div');bot.className='bot';wrap.append(me,bot);log.appendChild(wrap);
   QRAW=q;LIVE.set(q,wrap.id);pushHist(q);
-  const toks=tokens(q),w=expand(toks);const haz=opt.haz?[opt.haz]:hazards(q);const dir=opt.haz?[]:direct(q);
-  const cs=opt.haz?[]:cardScore(q);const cards=cs.filter(([s],i)=>s>=5&&(i===0||s>=cs[0][0]*.75)).slice(0,2).map(x=>x[1]);
-  const hazFlow=opt.haz||(haz.length&&!cards.length&&!dir.length);
+  const toks=tokens(q),w=expand(toks);const NQ0=norm(q),fac=!opt.haz&&FACT.test(NQ0);const haz=opt.haz?[opt.haz]:fac?[]:hazards(q);const dir=opt.haz?[]:direct(q);
+  const cs=opt.haz?[]:cardScore(q);const cards=cs.filter(([s],i)=>s>=5&&(i===0||s>=cs[0][0]*.75)).slice(0,2).map(x=>x[1]).filter(c=>!fac||c.keys.some(([k])=>{const nk=norm(k);return NQ0.includes(nk)&&FACT.test(nk)}));
+  const hazFlow=opt.haz||(!fac&&haz.length&&!cards.length&&!dir.length);
   let h='';const B=[];
   const ST=opt.haz?null:smallTalk(q);const CQ=(opt.haz||ST||haz.length||dir.length)?null:caseQuery(q,toks);
   if(ST){h+=ST}
@@ -583,7 +593,7 @@ Promise.all(['laws','comic','siren','kb'].map(n=>fetch(`${BASE}d/${n}.json`).the
   $('#hz').innerHTML=KB.types.map(t=>`<button type="button" data-haz="${t.key}" title="${esc(t.label)} 사례·조치"><span class="ic">${t.img?`<img src="${t.img}" alt="">`:t.svg}</span>${esc(t.short)}</button>`).join('');
   $('#loading').remove();showHello();drawHist();
   SUMP=fetch(`${BASE}d/sum.json`).then(r=>r.ok?r.json():{}).then(S=>{SUM=S}).catch(()=>{SUM={}});
-  REFP=fetch(`${BASE}d/ref.json`).then(r=>r.json()).then(R=>{REF=R;for(const q of R.qa_sources)QSRC[q.key]=q;for(const s of R.nf_standards)NFSTD[s.code]=s;
+  REFP=fetch(`${BASE}d/ref.json`).then(r=>r.json()).then(R=>{REF=R;for(const q of R.qa_sources)QSRC[q.key]=q;for(const s of R.nf_standards){const n=norm(s.name);s.stems=[...new Set([n,...n.split('및').flatMap(p=>[p.replace(/(소화설비|설비|시설|기구|장치)$/,''),p.replace(/^도로/,'')])])].filter(x=>x.length>=2&&x!=='소화');if(s.code==='607')s.stems.push('ess');if(s.code==='107A')s.stems.push('청정소화약제');NFSTD[s.code]=s}
     for(const q of R.qa){const d={id:q.src+'-'+q.no,kind:'qa',law:q.src,no:q.no,title:q.title,path:q.path,q:q.q,a:q.a,cite:q.cite,page:q.page,text:q.q+'\n'+q.a};d.nt=norm(d.title);d.nx=norm(d.text);XMAP[d.id]=d;DOCS.push(d)}
     for(const n of R.nf){const d={...n,kind:'tech',path:''};d.nt=norm(d.title+' '+((NFSTD[d.std]||{}).name||''));d.nx=norm(d.text);XMAP[d.id]=d;DOCS.push(d)}
     DF.clear();TDF.clear();OODC.k=''}).catch(()=>{});
