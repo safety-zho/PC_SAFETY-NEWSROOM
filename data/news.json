@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-08T16:52+09:00",
+ "updatedAt": "2026-12-08T17:09+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "bizwork.co.kr",
    "cat": "tech",
    "day": "2026-12-08",
-   "count": 26
+   "count": 28
   },
   {
    "id": "b17e1826eeee",
@@ -71,6 +71,97 @@
   }
  ],
  "articles": [
+  {
+   "title": "한국가스기술공사, AI로 가스배관망 안전관리 혁신…국산 NPU 생태계 육...",
+   "summary": "AI 영상분석 기술을 사물인터넷(IoT), 디지털트윈, 지리정보시스템 등과 연계하면 위험요인 탐지부터 사고 예방, 현장 대응, 시설물 유지관리까지 연결하는 종합적인 스마트 안전관리체계로 발전할 수 있을 것으로...",
+   "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205934",
+   "orig": "https://www.energydaily.co.kr/news/articleView.html?idxno=205934",
+   "source": "energydaily.co.kr",
+   "published": "2026-12-08T17:08+09:00",
+   "cat": "tech",
+   "id": "2c5c2220e365",
+   "related": [],
+   "day": "2026-12-08",
+   "watch": []
+  },
+  {
+   "title": "'중대재해처벌법 1호' 무죄의 역설…총수들, 등기 대신 '그림자 경영'",
+   "summary": "사망사고가 나면 경영책임자에게 1년 이상 징역형을 물릴 수 있는 중대재해처벌법에 이어, 지난해 개정된 상법이 이사의 충실의무를 주주로 넓히면서 등기이사의 소송 부담까지 커졌다는 것이다. 대표이사나 등기이사...",
+   "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081333360770421",
+   "orig": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612081333360770421",
+   "source": "대한경제",
+   "published": "2026-12-08T17:02+09:00",
+   "cat": "sev",
+   "id": "10e689a57a1f",
+   "related": [],
+   "day": "2026-12-08",
+   "watch": []
+  },
+  {
+   "title": "인천환경공단, 전 사업소 안전관리 실적 정밀 진단…내년 무재해 로드맵...",
+   "summary": "밀폐공간 작업과 대형 기계·전기 설비가 상존하는 환경기초시설의 특성상 서류 중심의 형식적 규정을 넘어 실제 작업 현장에서 빈틈없이 작동하는 안전보건 체계를 뿌리내리겠다는 취지다. 실제로 공단은 올해 세...",
+   "url": "https://www.joongdo.co.kr/web/view.php?key=20261208010002770",
+   "orig": "https://www.joongdo.co.kr/web/view.php?key=20261208010002770",
+   "source": "중도일보",
+   "published": "2026-12-08T17:02+09:00",
+   "cat": "tech",
+   "id": "dc06c44c75a0",
+   "related": [],
+   "day": "2026-12-08",
+   "watch": []
+  },
+  {
+   "title": "[KG스틸 리스크] 日 도금강판 관세 38% 발효… 중고차 사업 확장",
+   "summary": "이 사고로 작업자 1명이 사망하고 1명이 부상을 입었다. 고용노동부는 두 사업장을 대상으로 중대재해 감독을 실시했다. 감독 결과 당진공장에서 49건, 인천공장에서 6건의 산업안전보건법 위반사항이 확인됐다....",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085957",
+   "orig": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3085957",
+   "source": "뉴스클레임",
+   "published": "2026-12-08T16:58+09:00",
+   "cat": "law",
+   "id": "d0abd0d64335",
+   "related": [],
+   "day": "2026-12-08",
+   "watch": []
+  },
+  {
+   "title": "배민, 서울 CU 3000여곳에 라이더 쉼터 운영…겨울철 안전 지원",
+   "summary": "이와 함께 안전·보건 전문가로 구성된 '라이더 안전경영위원회'와 주유·보험 등 라이더 전용 혜택을 제공하는 '월간 배-네핏'을 운영하고 있다. 우아한청년들 관계자는 \"2024년 서울에서 처음 시작한 편의점 쉼터가...",
+   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=634462",
+   "orig": "https://www.cbci.co.kr/news/articleView.html?idxno=634462",
+   "source": "cbci.co.kr",
+   "published": "2026-12-08T16:54+09:00",
+   "cat": "tech",
+   "id": "57b26bc94cc0",
+   "related": [],
+   "day": "2026-12-08",
+   "watch": []
+  },
+  {
+   "title": "조국혁신당 부산시당, 반얀트리 참사 1심 불구속 비판…인허가 규명 촉...",
+   "summary": "앞서 부산지법 동부지원 형사2부는 이날 중대재해처벌법 위반과 소방시설공사업법 위반 교사, 업무상과실치사 등 혐의로 기소된 박정오 삼정기업 회장과 박상천 삼정이엔씨 대표에게 각각 징역 7년을 선고했다. 함께...",
+   "url": "https://www.thepowernews.co.kr/view.php?ud=20261208162707983361d72a7352_7",
+   "orig": "https://www.thepowernews.co.kr/view.php?ud=20261208162707983361d72a7352_7",
+   "source": "thepowernews.co.kr",
+   "published": "2026-12-08T16:52+09:00",
+   "cat": "sev",
+   "id": "ec9c29321cbb",
+   "related": [],
+   "day": "2026-12-08",
+   "watch": []
+  },
+  {
+   "title": "경기도, 지방노동감독관 9명 첫 임명… 내년 상반기까지 170명 확보 추진",
+   "summary": "절단·끼임 사고를 방지하기 위한 안전장치 설치 여부를 집중적으로 확인했다. 경기도는 사업장 안전관리 과정에서 파악한 정보를 소방 등 관계기관과 공유해 노동자 보호뿐 아니라 화재 예방과 지역사회 안전관리에도...",
+   "url": "https://www.lawissue.co.kr/view.php?ud=202612081635533198d94aa4ada6_12",
+   "orig": "https://www.lawissue.co.kr/view.php?ud=202612081635533198d94aa4ada6_12",
+   "source": "로이슈",
+   "published": "2026-12-08T16:52+09:00",
+   "cat": "law",
+   "id": "7281903ec7b6",
+   "related": [],
+   "day": "2026-12-08",
+   "watch": []
+  },
   {
    "title": "“AI 활용 안전사고 예측하고 통제”",
    "summary": "또한 한국산업안전보건공단 나민오 연구개발정책팀장은 ‘산업현장의 AI 전환에 맞춘 산업안전보건 연구개발 방향’을 소개했으며, 한국해양방위산업협동조합 전도흠 이사는 ‘함정 유지·보수·정비(MRO)를 통합관리해...",
@@ -2680,6 +2771,18 @@
      "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7197859",
      "orig": "https://weekly.hankooki.com/news/articleView.html?idxno=7197859",
      "title": "반도건설, 협력사·외국인 근로자와 안전 소통…체험형 안전교육 확대"
+    },
+    {
+     "source": "뉴스투데이",
+     "url": "https://www.news2day.co.kr/article/20261208500250",
+     "orig": "https://www.news2day.co.kr/article/20261208500250",
+     "title": "반도건설, 외국인 근로자 간담회·안전문화체험교육 실시"
+    },
+    {
+     "source": "1conomynews.co.kr",
+     "url": "https://www.1conomynews.co.kr/news/articleView.html?idxno=51931",
+     "orig": "https://www.1conomynews.co.kr/news/articleView.html?idxno=51931",
+     "title": "반도건설, 외국인 근로자 소통·협력사 안전교육 실시"
     }
    ],
    "day": "2026-12-08",
