@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T15:52+09:00",
+ "updatedAt": "2026-12-09T16:40+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "연합뉴스",
    "cat": "tech",
    "day": "2026-12-09",
-   "count": 15
+   "count": 16
   },
   {
    "id": "b7710bf128a7",
@@ -49,7 +49,7 @@
    "source": "머니투데이",
    "cat": "tech",
    "day": "2026-12-09",
-   "count": 5
+   "count": 6
   },
   {
    "id": "8caf88eaa75e",
@@ -61,16 +61,237 @@
    "count": 5
   },
   {
-   "id": "98482569f120",
-   "title": "먹는 임신중지약 도입에 의료계 \"입법공백 여전…환자안전 우려\"",
-   "url": "https://n.news.naver.com/mnews/article/001/0016488844?sid=102",
-   "source": "연합뉴스",
-   "cat": "law",
+   "id": "36016918f56b",
+   "title": "서부발전, 충남 직업계고 산업안전교육 성과 공유… 청년 산업재해 예방...",
+   "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205965",
+   "source": "energydaily.co.kr",
+   "cat": "tech",
    "day": "2026-12-09",
    "count": 4
   }
  ],
  "articles": [
+  {
+   "title": "화학연, 서울대-용인대와 손잡고 화학안전 전문가 키운다",
+   "summary": "환경보건 분야 연구도 활성화될 전망이다. 신석민 화학연 원장은 \"이번 협약은 화학연이 보유한 AI 기반 위해성 평가 기술과 분석 인프라를 대학원 교육에 연결해 산업현장이 필요로 하는 화학안전 전문인력을 키우는...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009335974?sid=102",
+   "orig": "https://www.news1.kr/local/daejeon-chungnam/6381488",
+   "source": "뉴스1",
+   "published": "2026-12-09T16:35+09:00",
+   "cat": "tech",
+   "id": "f34311de552c",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "\"승강기안전공단, 승강기 안전관리에 AI를 책임 있게 활용한다\"",
+   "summary": "국민 안전에 영향이 큰 '고영향 AI'는 위험평가와 사람의 관리·감독을 의무화했다. 공단은 이달 예정된 인공지능경영시스템 국제표준 인증 심사 등을 통해 AI 관리체계를 고도화하고 국민이 신뢰할 수 있는 AI 기반...",
+   "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=205978",
+   "orig": "https://www.energydaily.co.kr/news/articleView.html?idxno=205978",
+   "source": "energydaily.co.kr",
+   "published": "2026-12-09T16:34+09:00",
+   "cat": "tech",
+   "id": "fe5e61c6cd7d",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "한전, '안전문화 정착 공로' 행정안전부 장관 표창 수상",
+   "summary": "한전은 '안전 최우선 경영' 원칙 아래 현장의 생생한 목소리를 정책에 즉각 반영하고 협력사와의 긴밀한 동반성장을 통해 현장의 안전 의식을 끌어올린 점을 높이 평가받았다. 가장 눈에 띄는 점은 현장 근로자의 자발적인...",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1433913",
+   "orig": "https://daily.hankooki.com/news/articleView.html?idxno=1433913",
+   "source": "한국아이닷컴",
+   "published": "2026-12-09T16:32+09:00",
+   "cat": "tech",
+   "id": "8ff479c4017b",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "울산시설공단, 시민 편의·안전 높인 적극행정 사례 선정",
+   "summary": "이번 경진대회에서는 경영정보 관리부터 주차 서비스와 어린이 놀이시설 안전, 계약 절차 개선, 소방안전 체계에 이르기까지 다양한 분야의 적극행정 사례가 선정됐다. 공단은 우수사례를 공유해 시민 편의와 안전을 높인...",
+   "url": "https://www.cnbnews.com/news/articleView.html?idxno=1027376",
+   "orig": "https://www.cnbnews.com/news/articleView.html?idxno=1027376",
+   "source": "cnbnews.com",
+   "published": "2026-12-09T16:28+09:00",
+   "cat": "tech",
+   "id": "2a30be5bb506",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "한국식품안전관리인증원, 헌혈증 기부",
+   "summary": "해썹인증원 주권일 안전경영지원팀장과(왼쪽에서 세번째) 충북대학교병원 정한진 대외협력실장이(오른쪽에서 세번째) 직원들과 기념촬영을 하고 있다 해썹인증원 임직원들이 헌혈증을 기부하고 지역 환자들의 치료에...",
+   "url": "http://www.bokuennews.com/news/article.html?no=288434",
+   "orig": "http://www.bokuennews.com/news/article.html?no=288434",
+   "source": "bokuennews.com",
+   "published": "2026-12-09T16:26+09:00",
+   "cat": "tech",
+   "id": "b630fbedeb1c",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "대구·경북 직업병 안심센터, 직업성 질환 예방 위한 기관협의체 회의 ...",
+   "summary": "대구·경북 직업병 안심센터는 최근 계명대학교 동산병원에서 고용노동부와 안전보건공단 등 관계기관 담당자 12명이 참석한 가운데 '2026년 하반기 기관협의체 회의'를 개최했다. 동산병원 제공 대구·경북 직업병...",
+   "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=567812",
+   "orig": "https://www.idaegu.co.kr/news/articleView.html?idxno=567812",
+   "source": "idaegu.co.kr",
+   "published": "2026-12-09T16:24+09:00",
+   "cat": "tech",
+   "id": "1ad1105b409e",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "부평구 수거 권역조정에 청소노동자 해고 현실화… 노조 연좌농성",
+   "summary": "폐기물 대행업체 중 한 곳인 부원산업은 이날 노동자 8명에게 정리해고를 통보했다. 해고 통보를 받은... 1인당 작업량이 늘어나면 안전사고 위험도 커질 수밖에 없다”고 했다. 이에 대해 부평구 자원순환과 관계자는...",
+   "url": "https://www.kyeongin.com/article/1776321",
+   "orig": "https://www.kyeongin.com/article/1776321",
+   "source": "경인일보",
+   "published": "2026-12-09T16:22+09:00",
+   "cat": "law",
+   "id": "4e896fdc4d2e",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "한국승강기안전공단, AI 윤리 기반 승강기 안전관리 강화",
+   "summary": "공단은 이달 예정된 인공지능경영시스템 국제표준 인증 심사 등을 통해 AI 관리체계를 한층 강화할 방침이다. 고성균 한국승강기안전공단 이사장은 \"노사가 함께 선언한 AI 윤리원칙을 직원들이 배우고 실천해 준 덕분...",
+   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=252036",
+   "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=252036",
+   "source": "안전신문",
+   "published": "2026-12-09T16:20+09:00",
+   "cat": "tech",
+   "id": "e8ab2be86e50",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "부산도시가스, 원격 피복탐사 장비 개발… 안전관리 역량 강화",
+   "summary": "활동 중 하나다. 기존 피복탐사 업무는 탐사 장비 운용과 살수, 차량 운행, 교통통제 등을 위해 다수의... 이를 통해 도로상에서 작업자가 직접 수행하던 일부 작업을 원격으로 대체함으로써 작업자의교통사고 위험 노출을...",
+   "url": "https://www.todayenergy.kr/news/articleView.html?idxno=306738",
+   "orig": "https://www.todayenergy.kr/news/articleView.html?idxno=306738",
+   "source": "투데이에너지",
+   "published": "2026-12-09T16:14+09:00",
+   "cat": "tech",
+   "id": "9cea2a868ab3",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "먹는 임신중지약 7년 만에 허가…\"여성 선택권 보장\" vs \"환자 안전 대책...",
+   "summary": "그러나 형법과 모자보건법 등 관련 법령 정비가 마무리되지 않으면서 약물 도입에 따른 구체적인 의료현장... 대한산부인과학회 등이 참여하는 '안전한임신중절위원회' 간사인 김희선 국민건강보험공단 일산병원 산부인과...",
+   "url": "https://n.news.naver.com/mnews/article/654/0000216079?sid=102",
+   "orig": "https://www.kado.net/news/articleView.html?idxno=2090282",
+   "source": "강원도민일보",
+   "published": "2026-12-09T16:13+09:00",
+   "cat": "law",
+   "id": "cd8837c95c8a",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "무허가 시너에 시야 잃은 소방관 순직…소방청, 부천 화재 지휘관 문책...",
+   "summary": "조사단은 사고 당일 10월 16일 오전 8시 37분쯤 부천시 오정구의 5층짜리 공장 건물 4층에서 작업자가 시너로 세척한 금속부품을 옮기는 과정에서 정전기로 유증기에 불이 붙은 것으로 추정했다. 해당 공장은 지정수량...",
+   "url": "https://n.news.naver.com/mnews/article/081/0003707443?sid=102",
+   "orig": "https://www.seoul.co.kr/news/society/2026/12/09/20261209500216?wlog_tag3=naver",
+   "source": "서울신문",
+   "published": "2026-12-09T16:10+09:00",
+   "cat": "sev",
+   "id": "57333660908f",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "\"반도체 공장 폐수 유해물질 환경·건강 파괴한다\"",
+   "summary": "반도체 제조 과정에서 사용되는 유해화학물질이 노동자와 지역 주민의 건강은 물론 주변 환경에도 영향을 미칠 수 있다는 우려가 제기됐다. '반도체산업의 정의로운 전환을 위한 공동행동' 등은 9일 서울 중구...",
+   "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248405",
+   "orig": "https://www.safetimes.co.kr/news/articleView.html?idxno=248405",
+   "source": "세이프타임즈",
+   "published": "2026-12-09T16:08+09:00",
+   "cat": "hlt",
+   "id": "39891804b376",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "회삿돈으로 200억 집 사고 세금까지 회피…韓총리 \"부당이익 끝까지 과...",
+   "summary": "2026.12.9 사진=연합뉴스 ◆ 법인 고가주택 10채 중 4채 사적 사용…다주택 규제도 회피 국세청이 올해... 국세청이 종합부동산세 고지서 발송을 시작한 26일 서울 강남우체국에서 관계자가 종부세 고지서 분류 작업을 하고...",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1433873",
+   "orig": "https://daily.hankooki.com/news/articleView.html?idxno=1433873",
+   "source": "한국아이닷컴",
+   "published": "2026-12-09T16:02+09:00",
+   "cat": "acc",
+   "id": "a23ba0fe07af",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "SMR 상용화 속도 내는데…안전 심사 인력은 '턱없이 부족'",
+   "summary": "계속운전 심사 대상 원전 중 3기가 승인을 받았지만 여전히 7기가 대기 중이고 사고관리계획서 심사 등도... 올해 계속운전 승인을 받은 고리 3·4호기는 현재 설비 개선 작업을 진행 중이다. 원안위는 설비 개선이...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009335828?sid=105",
+   "orig": "https://www.news1.kr/it-science/general-science/6381283",
+   "source": "뉴스1",
+   "published": "2026-12-09T16:00+09:00",
+   "cat": "law",
+   "id": "b0b2df0c27ef",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "군장대, 산업안전보건 한국어 통역사 3급 응시자 전원 합격",
+   "summary": "특히 한국어능력시험(TOPIK) 2급 이상을 보유한 군장대 외국인 유학생 23명이 산업안전 기초, 관련 법령, 산업보건 및 응급대응 등 산업안전 분야의 전문지식을 바탕으로 응시했다. 군장대는 앞으로 외국인 유학생의...",
+   "url": "http://www.domin.co.kr/news/articleView.html?idxno=1578354",
+   "orig": "http://www.domin.co.kr/news/articleView.html?idxno=1578354",
+   "source": "전북도민일보",
+   "published": "2026-12-09T16:00+09:00",
+   "cat": "hlt",
+   "id": "91f909a256bd",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "국민건강보험공단, 안전보건 우수사례 19건 선정·포상",
+   "summary": "건보공단은 평소 안전보건교육을 통해 익힌 응급처치 지식이 실제 위기 상황에서 신속하고 적절한 대응으로 이어졌다고 설명했다. 정재욱 국민건강보험공단 총무상임이사는 \"이번 공모를 통해 전파된 우수사례가...",
+   "url": "https://www.ngetnews.com/news/articleView.html?idxno=556837",
+   "orig": "https://www.ngetnews.com/news/articleView.html?idxno=556837",
+   "source": "뉴스저널리즘",
+   "published": "2026-12-09T15:58+09:00",
+   "cat": "tech",
+   "id": "53c23d191777",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "안전은 비용이 아니라 생명에 대한 약속이다",
+   "summary": "건설·산업현장에서는 추락과 끼임 사고, 기본적인 안전수칙 미준수로 소중한 생명이 희생되고 있으며... 셋째, 현장 노동자의 목소리를 안전정책에 반영해야 한다. 현장 노동자는 작업환경과 위험요인을 잘 안다. 급박한...",
+   "url": "https://www.ccdailynews.com/news/articleView.html?idxno=2455780",
+   "orig": "https://www.ccdailynews.com/news/articleView.html?idxno=2455780",
+   "source": "충청일보",
+   "published": "2026-12-09T15:52+09:00",
+   "cat": "law",
+   "id": "5f00d595fac0",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
   {
    "title": "군장대, 외국인 유학생 산업안전 전문인력 양성 성과",
    "summary": "학생들은 산업안전 관련 법령과 산업보건, 응급대응 등 현장 중심의 전문지식을 쌓으며 직무 수행 역량을 높였다. 이진숙 총장은 이번 자격 취득이 유학생들의 취업 기회 확대와 산업현장 안전을 책임지는 전문인력으로...",
@@ -288,7 +509,14 @@
    "published": "2026-12-09T15:14+09:00",
    "cat": "law",
    "id": "e51be14b9d17",
-   "related": [],
+   "related": [
+    {
+     "source": "cctimes.kr",
+     "url": "http://www.cctimes.kr/news/articleView.html?idxno=941533",
+     "orig": "http://www.cctimes.kr/news/articleView.html?idxno=941533",
+     "title": "충남교육청, 안전을 배우고 취업의 미래를 열다"
+    }
+   ],
    "day": "2026-12-09",
    "watch": []
   },
@@ -698,6 +926,12 @@
      "url": "https://www.newstnt.com/news/articleView.html?idxno=733303",
      "orig": "https://www.newstnt.com/news/articleView.html?idxno=733303",
      "title": "충남교육청, 직업계고 산업안전교육 성과 공유"
+    },
+    {
+     "source": "한국아이닷컴",
+     "url": "https://daily.hankooki.com/news/articleView.html?idxno=1433905",
+     "orig": "https://daily.hankooki.com/news/articleView.html?idxno=1433905",
+     "title": "서부발전-충남교육청-대전노동청, 직업계고 산업안전교육 성과 결산"
     }
    ],
    "day": "2026-12-09",
@@ -938,6 +1172,12 @@
      "url": "https://www.greened.kr/news/articleView.html?idxno=356948",
      "orig": "https://www.greened.kr/news/articleView.html?idxno=356948",
      "title": "한전, '안전문화 확산 유공' 단체유공 행안부 장관 표창"
+    },
+    {
+     "source": "서울경제TV",
+     "url": "https://www.sentv.co.kr/article/view/sentv202612090240",
+     "orig": "https://www.sentv.co.kr/article/view/sentv202612090240",
+     "title": "한전, 안전문화 확산 유공 행안부 장관 표창"
     }
    ],
    "day": "2026-12-09",
@@ -1050,7 +1290,14 @@
    "published": "2026-12-09T12:49+09:00",
    "cat": "sev",
    "id": "1076e96533f6",
-   "related": [],
+   "related": [
+    {
+     "source": "경기신문",
+     "url": "https://www.kgnews.co.kr/news/article.html?no=923160",
+     "orig": "https://www.kgnews.co.kr/news/article.html?no=923160",
+     "title": "부천 공장 화재에 소방관 순직…무허가 시너·불법 증축이 구조 막았다"
+    }
+   ],
    "day": "2026-12-09",
    "watch": []
   },
@@ -1143,6 +1390,19 @@
      "title": "경총, 산재보험법 환노위 소위 통과에 '판정체계 혼란 초래' 우려"
     }
    ],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "소방청 “부천 소방관 순직사고, 무허가 위험물 사용·불법 증축·현장...",
+   "summary": "소방청은 부천 오정구 도장공장 화재 당시 소방관 순직 사고와 관련해 이런 내용을 골자로 한... 조사 결과, 화재는 이날 오전 8시37분쯤 지상 5층 공장 건물 4층의 금속부품 도장공장 세척실에서 발생했다. 불은 작업자가...",
+   "url": "https://n.news.naver.com/mnews/article/032/0003487921?sid=102",
+   "orig": "https://www.khan.co.kr/article/202612091205001",
+   "source": "경향신문",
+   "published": "2026-12-09T12:05+09:00",
+   "cat": "sev",
+   "id": "8e95b0338512",
+   "related": [],
    "day": "2026-12-09",
    "watch": []
   },
@@ -1474,6 +1734,12 @@
      "url": "https://n.news.naver.com/mnews/article/001/0016488699?sid=102",
      "orig": "https://www.yna.co.kr/view/AKR20261209092500530?input=1195m",
      "title": "소방청 \"부천 공장화재 순직 원인은 무허가 시너·불법 증축\""
+    },
+    {
+     "source": "kyeonggi.com",
+     "url": "https://n.news.naver.com/mnews/article/666/0000135880?sid=102",
+     "orig": "https://www.kyeonggi.com/article/20261209580440",
+     "title": "소방청 “부천 공장화재 순직 원인은 무허가 시너·불법 증축”"
     }
    ],
    "day": "2026-12-09",
@@ -1788,7 +2054,14 @@
    "published": "2026-12-09T10:46+09:00",
    "cat": "hlt",
    "id": "06c6f52f9e08",
-   "related": [],
+   "related": [
+    {
+     "source": "뉴시스",
+     "url": "https://n.news.naver.com/mnews/article/003/0014373491?sid=101",
+     "orig": "https://www.newsis.com/view/NISX20261209_0003902344",
+     "title": "산재 '질병 추정의 원칙' 도입안에 경영계 \"판정체계 혼란 초래할 것\" 우..."
+    }
+   ],
    "day": "2026-12-09",
    "watch": []
   },
@@ -1984,6 +2257,12 @@
      "url": "http://www.beyondpost.co.kr/view.php?ud=202612091410432338205868f676_30",
      "orig": "http://www.beyondpost.co.kr/view.php?ud=202612091410432338205868f676_30",
      "title": "CJ대한통운 건설부문, 현장·협력사 안전관리 강화로 KOSHA-MS 인증 획득"
+    },
+    {
+     "source": "뉴스핌",
+     "url": "https://www.newspim.com/news/view/20261209001037",
+     "orig": "https://www.newspim.com/news/view/20261209001037",
+     "title": "CJ대한통운 건설부문, 'KOSHA-MS' 인증 획득…안전경영 최우수상도 수상"
     }
    ],
    "day": "2026-12-09",
@@ -2115,6 +2394,12 @@
      "url": "https://www.geconomy.co.kr/news/article.html?no=326777",
      "orig": "https://www.geconomy.co.kr/news/article.html?no=326777",
      "title": "KLPGA, 스포츠이벤트 안전경영시스템 인증 획득"
+    },
+    {
+     "source": "아주경제",
+     "url": "https://www.ajunews.com/view/20261209162430668",
+     "orig": "https://www.ajunews.com/view/20261209162430668",
+     "title": "KLPGA, 스포츠이벤트 안전경영시스템 인증 획득…골프 단체 최초"
     }
    ],
    "day": "2026-12-09",
@@ -3067,7 +3352,14 @@
    "published": "2026-12-08T21:00+09:00",
    "cat": "law",
    "id": "cd77b16238c4",
-   "related": [],
+   "related": [
+    {
+     "source": "biztribune.co.kr",
+     "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364051",
+     "orig": "http://www.biztribune.co.kr/news/articleView.html?idxno=364051",
+     "title": "반도건설, 협력사·외국인 근로자 소통 강화… 현장 안전관리 고도화"
+    }
+   ],
    "day": "2026-12-08",
    "watch": []
   },
