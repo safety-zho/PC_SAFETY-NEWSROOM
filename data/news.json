@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T16:53+09:00",
+ "updatedAt": "2026-12-09T17:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -40,7 +40,7 @@
    "source": "조선일보",
    "cat": "tech",
    "day": "2026-12-09",
-   "count": 12
+   "count": 13
   },
   {
    "id": "1c72b983dcc9",
@@ -49,7 +49,7 @@
    "source": "머니투데이",
    "cat": "tech",
    "day": "2026-12-09",
-   "count": 6
+   "count": 7
   },
   {
    "id": "8caf88eaa75e",
@@ -72,6 +72,279 @@
  ],
  "articles": [
   {
+   "title": "[HD현대중공업 리스크] 이상균·조민수 각자대표 체제… 잇단 사망사고...",
+   "summary": "옮겨졌으나 사망했다. 노동부는 8월 30일 HD현대중공업 사업장 내 A형 사다리에 대한 부분 작업중지 명령을 내렸다. HD현대중공업은 8월 31일 한우리회관 사고의 산업안전보건법상 중대재해 해당 여부가 확정되지...",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086165",
+   "orig": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086165",
+   "source": "뉴스클레임",
+   "published": "2026-12-09T17:44+09:00",
+   "cat": "sev",
+   "id": "9cae35f769c5",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "'작업자 사망' 정자 붕괴 사고…후속 대응에 유족 항의",
+   "summary": "[사망 피해자 유족 : \"(남원시 측에)사고 정황이라든지, 어떤 공사였는지에 대해 설명해달라고 하니까 그건 '못... 고용노동부 전주지청은 산업안전보건법과 중대재해처벌법 위반 여부 조사에 나섰습니다. 경찰이 사고...",
+   "url": "http://news.lghellovision.net/news/articleView.html?idxno=565405",
+   "orig": "http://news.lghellovision.net/news/articleView.html?idxno=565405",
+   "source": "lghellovision.net",
+   "published": "2026-12-09T17:42+09:00",
+   "cat": "sev",
+   "id": "07fdb4d11057",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "경상국립대 약학대학, 약학교육 평가 5년 인증 획득",
+   "summary": "경상국립대 약학대학은 이론교육과 현장 중심의 실무실습교육을 연계하고 있다. 신약개발 연구와 체험 프로그램 등 다양한 교육 프로그램도 운영하며 미래 보건의료와 제약·바이오산업을 이끌 약학인재를 양성하고 있다.",
+   "url": "https://www.newsgn.com/news/articleView.html?idxno=591092",
+   "orig": "https://www.newsgn.com/news/articleView.html?idxno=591092",
+   "source": "newsgn.com",
+   "published": "2026-12-09T17:42+09:00",
+   "cat": "tech",
+   "id": "e33e39d30ef7",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "[로보틱스·안전] ‘AI 두뇌’ 못 믿는 유럽, 로봇 안전센서 2028년 심사",
+   "summary": "작업자와 충돌하기 전에 동력을 차단하는 안전 센서는 AI 두뇌와 별개로 작동해야 하기 때문이다.업계 전문가들은 기업마다 제각각인 자율 기준만으로는 사고 때 책임을 가리기 어렵다며 통일된 안전 규정이 필요하다고...",
+   "url": "http://coinreaders.com/277351",
+   "orig": "http://coinreaders.com/277351",
+   "source": "coinreaders.com",
+   "published": "2026-12-09T17:40+09:00",
+   "cat": "tech",
+   "id": "b9db4570bc1a",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "소방관 순직한 '부천 화재' 조사 결과 나왔다... 무허가 위험물 사용 등...",
+   "summary": "9일 소방청은 부천 도장공장 위험물 화재 순직사고에 대한 소방합동조사단의 조사 결과와 이를 바탕으로 한... 5층 공장 건물 4층의 금속부품 도장공장 세척실에서 시작됐다. 작업자가 시너로 금속부품을 세척한 뒤...",
+   "url": "https://www.insight.co.kr/news/585481",
+   "orig": "https://www.insight.co.kr/news/585481",
+   "source": "인사이트",
+   "published": "2026-12-09T17:38+09:00",
+   "cat": "sev",
+   "id": "bbe2868124cb",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "폐암 막겠다며 환기설비 키웠는데… 정작 급식실선 끄고 조리",
+   "summary": "한국산업안전보건공단도 2023년 8월 개정한 '단체급식시설 환기에 관한 기술지침'에 소음·진동 방지조치와 풍량 조절장치 설치 권고, 배기량에 따른 급기시설 설치 기준 등을 명시했다. 부산교육청 관계자는 \"좀 아쉬웠던...",
+   "url": "https://pk.newdaily.co.kr/site/data/html/2026/12/09/2026120950394.html",
+   "orig": "https://pk.newdaily.co.kr/site/data/html/2026/12/09/2026120950394.html",
+   "source": "뉴데일리",
+   "published": "2026-12-09T17:38+09:00",
+   "cat": "tech",
+   "id": "f7b231bdaffc",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "거제대 산학협력단, 거제외국인노동자지원센터 수탁기관 재선정",
+   "summary": "(VR) 산업안전 체험교육 등을 연계할 계획이다. 센터가 상담과 사업장 방문을 통해 교육 수요를 파악하고, 대학이 현장에 필요한 교육과 훈련으로 연결하는 방식이다. 센터는 거제시와 지역 기업, 복지·보건기관 등과...",
+   "url": "https://news.unn.net/news/articleView.html?idxno=602259",
+   "orig": "https://news.unn.net/news/articleView.html?idxno=602259",
+   "source": "unn.net",
+   "published": "2026-12-09T17:30+09:00",
+   "cat": "tech",
+   "id": "342780c5da46",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "쿠팡은 4236억, 듀오는 12억?…같은 유출 사고에도 과도한 과징금 논란",
+   "summary": "전체 과징금 중 약 4236억 원은 이 같은 안전조치 의무 위반에 대해 부과됐다. 유출 관련 과징금만 놓고 봐도... 김대종 세종대 경영학부 교수는 지난달 30일 YTN 라디오 인터뷰에서 개인정보 유출로 기업이 매출 이익을...",
+   "url": "https://www.sisaon.co.kr/news/articleView.html?idxno=206830",
+   "orig": "https://www.sisaon.co.kr/news/articleView.html?idxno=206830",
+   "source": "시사온",
+   "published": "2026-12-09T17:28+09:00",
+   "cat": "acc",
+   "id": "b4c87232eea2",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "논산시, 산업재해 예방 해법 현장서 찾는다",
+   "summary": "이번 포럼은 논산시 산업안전 관련 사업 추진상황 보고와 고용노동부 주요 정책 소개, 산업안전 분야 전문가 주제 발표 순으로 진행됐다. 전문가들은 명예산업감독관 제도의 직무와 역할, 실제 산업재해 사례 분석을 통한...",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2029152",
+   "orig": "https://www.m-i.kr/news/articleView.html?idxno=2029152",
+   "source": "m-i.kr",
+   "published": "2026-12-09T17:24+09:00",
+   "cat": "law",
+   "id": "ace2ef349c2e",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "가스안전공사, 재난발생 예방·대비·대응·복구 성과 인정 받아",
+   "summary": "기반 스마트 재난관제 ▲선제적 안전점검 활동 ▲신속하고 정확한 산불·집중호우 대응 ▲가스업계와의... 대응할 수 있도록 첨단기술과 지능형 재난관리시스템을 활용해 빈틈없는 가스안전망을 구축하겠다\"고 말했다.",
+   "url": "http://www.e-platform.net/news/articleView.html?idxno=107745",
+   "orig": "http://www.e-platform.net/news/articleView.html?idxno=107745",
+   "source": "e-platform.net",
+   "published": "2026-12-09T17:18+09:00",
+   "cat": "tech",
+   "id": "40524b344391",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "새만금서 노동자 추락사…노조 \"원청은 유족에게 사과하라\"",
+   "summary": "앞서 지난 7일 김제시 진봉면 새만금 신항 진입도로 등 개설공사 현장에서 가교 보수를 위한 작업 발판을 설치하던 70대 노동자가 바다로 추락해 숨졌다. 그가 근무하던 하청업체는 상시 근로자 5인 이상으로, 중대재해...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016489839?sid=102",
+   "orig": "https://www.yna.co.kr/view/AKR20261209158800055?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-09T17:15+09:00",
+   "cat": "sev",
+   "id": "406a9189b061",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "경기 광주시, 어르신 건강관리 디지털 전환…생명존중 안전망도 강화",
+   "summary": "디지털 기술을 활용해 어르신의 건강한 생활습관 형성을 돕고, 행정과 관계기관의 협력을 강화해 시민의 생명과 안전을 보호한다는 구상이다. ■ 어르신 건강관리, 일상 속 실천으로 변화 광주시보건소는 9일 올해...",
+   "url": "https://www.joongdo.co.kr/web/view.php?key=20261209010003206",
+   "orig": "https://www.joongdo.co.kr/web/view.php?key=20261209010003206",
+   "source": "중도일보",
+   "published": "2026-12-09T17:14+09:00",
+   "cat": "tech",
+   "id": "2a977a6689ca",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "이호동 디지털노동문화복지센터 이사장, 제4회 한국ESG대상 수상",
+   "summary": "최근에는 서울과학종합대학원대 석좌교수로 노동인권, 산업안전보건, 노사관계 관련 교육과 연구를 하고 있다. 이 이사장은 노동자의 안전과 인권을 노사 공동의 경영 과제로 다루는 '노사 공동 ESG' 모델을 강조해 왔다....",
+   "url": "https://www.kyosu.net/news/articleView.html?idxno=213449",
+   "orig": "https://www.kyosu.net/news/articleView.html?idxno=213449",
+   "source": "kyosu.net",
+   "published": "2026-12-09T17:12+09:00",
+   "cat": "tech",
+   "id": "d77d2e81152a",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "서부발전, 직업계고 산업재해 예방교육 전개…위험 대응력 선제적 배양",
+   "summary": "마성균 대전지방고용노동청장은 \"직업계고 학생들이 산업안전교육과 현장 체험을 통해 일터의 위험을 살피는 감각을 키웠다는 점에서 의미가 있다\"라며 \"고용노동부는 이런 교육이 더 많은 학생에게 이어지도록 관계...",
+   "url": "http://www.e-platform.net/news/articleView.html?idxno=107743",
+   "orig": "http://www.e-platform.net/news/articleView.html?idxno=107743",
+   "source": "e-platform.net",
+   "published": "2026-12-09T17:10+09:00",
+   "cat": "tech",
+   "id": "c28e18ce3519",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "코레일은 '비상수송' 한수원은 '디지털 안전'…공기업, ESG 핵심 '안전 경...",
+   "summary": "공공기관의 ESG(환경·사회·지배구조) 경영 평가에서 '안전관리 책무'와 '국민 편익 보호' 등 사회적 책임(S)의 비중이 갈수록 커지는 가운데, 국가 핵심 기간산업을 담당하는 공기업들이 선제적인 위기 대응과 디지털...",
+   "url": "http://www.popcornnews.net/news/articleView.html?idxno=143468",
+   "orig": "http://www.popcornnews.net/news/articleView.html?idxno=143468",
+   "source": "popcornnews.net",
+   "published": "2026-12-09T17:08+09:00",
+   "cat": "tech",
+   "id": "4a619e5308fc",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "스마트 기술로 산업단지 안전 지킨다…구미시, 행안부장관상 수상",
+   "summary": "▲ 구미시는 스마트 기술로 산업단지 안전지키는 경진대회에서 행안부장관상을 수상했다. 구미시는 12월 3일 천안 신라스테이에서 기후에너지환경부와 행정안전부에서 주관으로 열린 지역화학사고대비체계 우수사례...",
+   "url": "https://www.dkilbo.com/news/articleView.html?idxno=563965",
+   "orig": "https://www.dkilbo.com/news/articleView.html?idxno=563965",
+   "source": "dkilbo.com",
+   "published": "2026-12-09T17:06+09:00",
+   "cat": "tech",
+   "id": "b732fdea0db2",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "한돈연구소, 「양돈농가 산업안전·중대재해 대응 매뉴얼」 발간·배포",
+   "summary": "먼저 기본 이해 부문에서는 양돈농가의 산업안전 대비 필요성과 산업재해·중대재해에 대한 개념을 설명하고, 축산 사업장 사망사고 판결 사례와 농업분야 산업재해의 특이사항을 함께 다뤘다. 공통 적용 의무...",
+   "url": "https://www.farminsight.net/news/articleView.html?idxno=17353",
+   "orig": "https://www.farminsight.net/news/articleView.html?idxno=17353",
+   "source": "farminsight.net",
+   "published": "2026-12-09T17:02+09:00",
+   "cat": "hlt",
+   "id": "3d5fd0399b15",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "[그때 그 사건] 막차 지나기 전 선로 들어간 작업자들…공항철도 열차에...",
+   "summary": "인천사업소장은 교육 여부를 확인하지 않은 혐의를 받았다. 이 사고는 선로 작업의 승인, 관제실 통보, 열차 운행 통제, 현장 감독 등 안전관리 체계 중 하나라도 어긋나면 참사로 이어질 수 있다는 사실을 다시 일깨웠다.",
+   "url": "https://www.ngetnews.com/news/articleView.html?idxno=556832",
+   "orig": "https://www.ngetnews.com/news/articleView.html?idxno=556832",
+   "source": "뉴스저널리즘",
+   "published": "2026-12-09T17:02+09:00",
+   "cat": "law",
+   "id": "ac830f7221e0",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "[기고] 피지컬 AI로 만드는 더 안전한 수돗물",
+   "summary": "2022년 화성정수장에 세계 최초로 AI 기반 스마트정수장을 도입한 이후 현재 한강유역본부 13개 광역정수장... 수돗물은 안전한 일터와 빈틈없는 시설관리에서 비롯된다. K-water는 현장 경험과 첨단 기술이 조화를 이루는...",
+   "url": "https://n.news.naver.com/mnews/article/666/0000135896?sid=110",
+   "orig": "https://www.kyeonggi.com/article/20261209580408",
+   "source": "kyeonggi.com",
+   "published": "2026-12-09T17:02+09:00",
+   "cat": "tech",
+   "id": "d98c733a1c93",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "세종시노사민정협의회, '2026 산업안전 포럼' 개최",
+   "summary": "포럼은 대전지방고용노동청 광역산재예방감독과 윤수혁 팀장의 '산업안전보건법 개정안 관련 및 산업재해... 요구권·신고포상금·반복 사망사고 과징금 등 주요 법령 개정 사항과 안전관리자의 현장 준비 방안을 상세히...",
+   "url": "https://www.abcn.kr/news/articleView.html?idxno=95525",
+   "orig": "https://www.abcn.kr/news/articleView.html?idxno=95525",
+   "source": "abcn.kr",
+   "published": "2026-12-09T17:00+09:00",
+   "cat": "law",
+   "id": "71ee5f47a2a6",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "폭염 속 지하서 작업하다 숨진 근로자…법원 \"업무상 재해\"",
+   "summary": "1시간가량 작업을 마친 A씨는 같은 층 휴게실에서 휴식을 취하던 중 급성 심장사로 숨졌다. 사고 당일 청주에는 폭염경보가 발효됐으며 낮 최고기온은 35.8도까지 치솟았다. 당시 A씨가 이용한 작업장과 휴게실에는...",
+   "url": "https://www.jbnews.com/news/articleView.html?idxno=1517996",
+   "orig": "https://www.jbnews.com/news/articleView.html?idxno=1517996",
+   "source": "중부매일",
+   "published": "2026-12-09T16:56+09:00",
+   "cat": "sev",
+   "id": "3dd493f91e44",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
    "title": "대전교통공사 재난관리평가 대통령표창…AI·IoT 안전관리 등 호평",
    "summary": "이광축 사장은 \"시민안전을 경영의 최우선 가치로 삼고 전 임직원이 현장에서 함께 노력해 이뤄낸 성과\"라며 \"앞으로도 급변하는 재난환경에 선제적으로 대응할 수 있도록 관리체계를 고도화해 안전한 도시철도를 만들어...",
    "url": "https://n.news.naver.com/mnews/article/002/0002469721?sid=102",
@@ -93,7 +366,14 @@
    "published": "2026-12-09T16:40+09:00",
    "cat": "hlt",
    "id": "962e32db1cb5",
-   "related": [],
+   "related": [
+    {
+     "source": "amenews.kr",
+     "url": "http://amenews.kr/news/view.php?idx=69033",
+     "orig": "http://amenews.kr/news/view.php?idx=69033",
+     "title": "화학硏, 산업현장 맞춤형 화학안전 전문인력 양성"
+    }
+   ],
    "day": "2026-12-09",
    "watch": []
   },
@@ -314,7 +594,14 @@
    "published": "2026-12-09T15:58+09:00",
    "cat": "tech",
    "id": "53c23d191777",
-   "related": [],
+   "related": [
+    {
+     "source": "bokuennews.com",
+     "url": "http://www.bokuennews.com/news/article.html?no=288447",
+     "orig": "http://www.bokuennews.com/news/article.html?no=288447",
+     "title": "건보공단, '안전보건 미담 사례' 19건 선정·포상"
+    }
+   ],
    "day": "2026-12-09",
    "watch": []
   },
@@ -595,7 +882,14 @@
    "published": "2026-12-09T15:07+09:00",
    "cat": "sev",
    "id": "75ab132d194a",
-   "related": [],
+   "related": [
+    {
+     "source": "뉴스1",
+     "url": "https://n.news.naver.com/mnews/article/421/0009336021?sid=102",
+     "orig": "https://www.news1.kr/local/sejong-chungbuk/6381519",
+     "title": "냉방시설 없는 지하 작업장서 숨진 노동자…법원 \"업무상 재해\""
+    }
+   ],
    "day": "2026-12-09",
    "watch": []
   },
@@ -771,6 +1065,12 @@
      "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7198024",
      "orig": "https://weekly.hankooki.com/news/articleView.html?idxno=7198024",
      "title": "충남교육청, 산업안전교육 성과공유회 개최…직업계고 10곳 270명 참여"
+    },
+    {
+     "source": "newsworker.co.kr",
+     "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=518831",
+     "orig": "https://www.newsworker.co.kr/news/articleView.html?idxno=518831",
+     "title": "충남교육청, 한국서부발전·고용노동청과 산업안전교육 성과공유회 개최"
     }
    ],
    "day": "2026-12-09",
@@ -798,7 +1098,14 @@
    "published": "2026-12-09T14:35+09:00",
    "cat": "law",
    "id": "a179ff8cecd6",
-   "related": [],
+   "related": [
+    {
+     "source": "뉴스1",
+     "url": "https://n.news.naver.com/mnews/article/421/0009336024?sid=101",
+     "orig": "https://www.news1.kr/economy/employment-labor/6381516",
+     "title": "육아휴직 중 싱가포르 유학 한준호…\"급여 반환해야\" 노동부에 신고 접..."
+    }
+   ],
    "day": "2026-12-09",
    "watch": []
   },
@@ -811,7 +1118,14 @@
    "published": "2026-12-09T14:30+09:00",
    "cat": "law",
    "id": "f2668838664c",
-   "related": [],
+   "related": [
+    {
+     "source": "goodnews1.com",
+     "url": "https://www.goodnews1.com/news/articleView.html?idxno=467244",
+     "orig": "https://www.goodnews1.com/news/articleView.html?idxno=467244",
+     "title": "반차 쓰고 4시간 근무하면 바로 퇴근…10일부터 휴게시간 선택"
+    }
+   ],
    "day": "2026-12-09",
    "watch": []
   },
@@ -999,7 +1313,14 @@
    "published": "2026-12-09T13:50+09:00",
    "cat": "law",
    "id": "7678f93b690f",
-   "related": [],
+   "related": [
+    {
+     "source": "이뉴스투데이",
+     "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502585",
+     "orig": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2502585",
+     "title": "한전, 현장 중심 안전경영 성과 인정···행안부 장관 표창"
+    }
+   ],
    "day": "2026-12-09",
    "watch": []
   },
@@ -1122,6 +1443,12 @@
      "url": "https://n.news.naver.com/mnews/article/003/0014372971?sid=102",
      "orig": "https://www.newsis.com/view/NISX20261209_0003902092",
      "title": "[인천소식]제물포구, 중대재해 예방 안전보건회의 등"
+    },
+    {
+     "source": "newstnt.com",
+     "url": "https://www.newstnt.com/news/articleView.html?idxno=733349",
+     "orig": "https://www.newstnt.com/news/articleView.html?idxno=733349",
+     "title": "인천 제물포구, 중대재해 예방 대책회의…건설공사·도급사업 안전관리..."
     }
    ],
    "day": "2026-12-09",
@@ -1231,6 +1558,12 @@
      "url": "https://www.sentv.co.kr/article/view/sentv202612090240",
      "orig": "https://www.sentv.co.kr/article/view/sentv202612090240",
      "title": "한전, 안전문화 확산 유공 행안부 장관 표창"
+    },
+    {
+     "source": "e-platform.net",
+     "url": "http://www.e-platform.net/news/articleView.html?idxno=107741",
+     "orig": "http://www.e-platform.net/news/articleView.html?idxno=107741",
+     "title": "한전, 행안부 장관 표창 영예…안전문화 확산 공로"
     }
    ],
    "day": "2026-12-09",
@@ -1665,7 +1998,14 @@
    "published": "2026-12-09T11:32+09:00",
    "cat": "law",
    "id": "bbcfa8846d2d",
-   "related": [],
+   "related": [
+    {
+     "source": "대한경제",
+     "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091330165030618",
+     "orig": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612091330165030618",
+     "title": "1848번의 현장 점검…서울 학교 건설현장 10개월째 ‘중대재해 제로’"
+    }
+   ],
    "day": "2026-12-09",
    "watch": []
   },
@@ -2688,6 +3028,12 @@
      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=305940",
      "orig": "https://www.financialpost.co.kr/news/articleView.html?idxno=305940",
      "title": "CJ대한통운 건설부문, 현장 안전관리 체계 개편…KOSHA-MS 인증 취득"
+    },
+    {
+     "source": "m-i.kr",
+     "url": "https://www.m-i.kr/news/articleView.html?idxno=2029153",
+     "orig": "https://www.m-i.kr/news/articleView.html?idxno=2029153",
+     "title": "[건설 레이더] CJ대한통운 건설부문, 안전보건경영시스템 인증 취득"
     }
    ],
    "day": "2026-12-09",
@@ -2825,7 +3171,14 @@
    "published": "2026-12-09T08:48+09:00",
    "cat": "tech",
    "id": "ed3782a9b09f",
-   "related": [],
+   "related": [
+    {
+     "source": "jeonmae.co.kr",
+     "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1320777",
+     "orig": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1320777",
+     "title": "화성특례시, 화성서부경찰서 시민 안전 협력체계 강화"
+    }
+   ],
    "day": "2026-12-09",
    "watch": []
   },
