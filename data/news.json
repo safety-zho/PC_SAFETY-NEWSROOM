@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T09:52+09:00",
+ "updatedAt": "2026-12-09T10:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,22 +25,40 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
+   "id": "b7710bf128a7",
+   "title": "CJ대한통운 건설부문, 안전보건경영시스템 인증 취득",
+   "url": "https://n.news.naver.com/mnews/article/366/0001210366?sid=101",
+   "source": "조선일보",
+   "cat": "tech",
+   "day": "2026-12-09",
+   "count": 8
+  },
+  {
+   "id": "beebcb80226c",
+   "title": "KLPGA, 스포츠이벤트 안전경영시스템 인증 획득",
+   "url": "https://www.yna.co.kr/view/AKR20261209057500007?input=1195m",
+   "source": "연합뉴스",
+   "cat": "tech",
+   "day": "2026-12-09",
+   "count": 6
+  },
+  {
    "id": "ea007328d594",
    "title": "중진공, 안전보건·재난 대응 경영시스템 국제 통합인증 획득",
    "url": "https://n.news.naver.com/mnews/article/001/0016487944?sid=102",
    "source": "연합뉴스",
    "cat": "tech",
    "day": "2026-12-09",
-   "count": 2
+   "count": 4
   },
   {
-   "id": "f392f72b30eb",
-   "title": "부산 정비업체서 지게차에 깔려 40대 작업자 사망",
-   "url": "https://n.news.naver.com/mnews/article/421/0009334180?sid=102",
-   "source": "뉴스1",
-   "cat": "sev",
+   "id": "7bf001f52e05",
+   "title": "중진공, ‘ISO 45001’ 인증등…안전관리 체계 구축 ‘인정’",
+   "url": "https://www.metroseoul.co.kr/article/20261209500038",
+   "source": "metroseoul.co.kr",
+   "cat": "tech",
    "day": "2026-12-09",
-   "count": 2
+   "count": 3
   },
   {
    "id": "8caf88eaa75e",
@@ -49,10 +67,386 @@
    "source": "연합뉴스",
    "cat": "acc",
    "day": "2026-12-09",
-   "count": 2
+   "count": 3
   }
  ],
  "articles": [
+  {
+   "title": "박서아 경운대 간호학과 교수, 우수논문상·학술지 편집자상 수상",
+   "summary": "여성 제조업 근로자의 건강관리와 산업현장 안전보건체계 개선을 위한 기초자료를 제시했다. 박 교수는 인공지능(AI) 튜터를 활용한 분만간호 시뮬레이션 교육 프로그램의 개발과 효과를 검증한 논문으로 학술지...",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1433680",
+   "orig": "https://daily.hankooki.com/news/articleView.html?idxno=1433680",
+   "source": "한국아이닷컴",
+   "published": "2026-12-09T10:48+09:00",
+   "cat": "tech",
+   "id": "02ee4a2007a8",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "경영계, 산재 '추정의 원칙' 법제화에 우려…\"판정체계 혼란\"",
+   "summary": "국회가 업무상 질병에 대한 '추정의 원칙'을 법제화하는 것을 두고 경영계가 반발하고 나섰다. 업무상 질병 추정을 뒤집을 수 있는 반증 절차가 법률에 명시되지 않아 산재 판정체계에 혼란을 초래할 수 있다는 이유에서다....",
+   "url": "https://n.news.naver.com/mnews/article/277/0005853985?sid=101",
+   "orig": "https://view.asiae.co.kr/article/2026120910460695868",
+   "source": "아시아경제",
+   "published": "2026-12-09T10:46+09:00",
+   "cat": "hlt",
+   "id": "06c6f52f9e08",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "경총, 산재 ‘업무상 질병 추정제’ 법안에 우려…과학적·객관적 판정...",
+   "summary": "이투데이=손희정 기자 | 산재보험법 개정안 8일 국회 고용노동법안소위 통과 경영계 “현행 추정 기준 과학적 검증·이해관계자 의견 수렴 필요” 한국경영자총협회는 산업재해보상보험법 개정안에 업무상 질병이라는...",
+   "url": "https://www.etoday.co.kr/news/view/2658726",
+   "orig": "https://www.etoday.co.kr/news/view/2658726",
+   "source": "이투데이",
+   "published": "2026-12-09T10:42+09:00",
+   "cat": "law",
+   "id": "5f3949fc28df",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "서울 학교 공사장 10개월째 중대재해 ‘0’…장관 불시점검서 안전조치...",
+   "summary": "서울 지역 학교 건설현장에서 지난 2월 사망사고 이후 약 10개월간 중대재해가 발생하지 않은 것으로 나타났다. 다만 김영훈 고용노동부 장관이 9일 불시점검한 서울 동대문구의 한 초등학교 개축공사 현장에서는 추락...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002734513?sid=101",
+   "orig": "https://biz.heraldcorp.com/article/10963668?ref=naver",
+   "source": "헤럴드경제",
+   "published": "2026-12-09T10:40+09:00",
+   "cat": "law",
+   "id": "55a3b7418af4",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "[9일 화성시] 화성서부경찰서와 시민 안전 위한 협력 강화 등",
+   "summary": "화성시가 8일 김기범 화성서부경찰서장이 AI혁신센터를 방문해 지역 안전에 기여한 공무직 관제요원 2명에게... 또한, 지난 2020년부터 스마트도시 통합플랫폼을 운영해 경찰서, 소방서, 법무부, 경기도, 재난 담당 부서...",
+   "url": "https://www.asiatime.co.kr/article/20261209500127",
+   "orig": "https://www.asiatime.co.kr/article/20261209500127",
+   "source": "asiatime.co.kr",
+   "published": "2026-12-09T10:38+09:00",
+   "cat": "tech",
+   "id": "72f9687a1535",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "구미시, 연말 잇단 수상…시민의 마음·건강·안전 지킨 행정 빛났다",
+   "summary": "파고든 보건행정이 좋은 평가를 받았다. 특히 상대적으로 건강관리에 소홀하기 쉬운 청장년층을 대상으로 예방 활동을 강화해 시민 스스로 건강을 관리하는 생활습관을 형성하도록 유도한 점이 주목받았다. 산업도시...",
+   "url": "https://n.news.naver.com/mnews/article/629/0000559813?sid=102",
+   "orig": "https://news.tf.co.kr/read/national/2398696.htm",
+   "source": "tf.co.kr",
+   "published": "2026-12-09T10:37+09:00",
+   "cat": "tech",
+   "id": "5cbc8d55e3cc",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "경총 “반증 절차 없는 산재 추정, 판정체계 혼란 초래할 것”",
+   "summary": "입거나 사망한 경우 업무상 재해로 추정한다. 업무상 재해로 추정하는 질병의 종류는 대통령령으로 정한다. 구체적인 질병의 명칭과 유해·위험요인 등은 고용노동부 장관이 정하도록 했다. 경총은 산재보상을 신속히...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002734510?sid=101",
+   "orig": "https://biz.heraldcorp.com/article/10963660?ref=naver",
+   "source": "헤럴드경제",
+   "published": "2026-12-09T10:36+09:00",
+   "cat": "law",
+   "id": "9144123633ac",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "경총, '업무상 질병 추정제' 국회 상임위 소위 통과 우려",
+   "summary": "\"산재 판정체계 혼란 초래 소지 매우 커\" 경영계가 '업무상 질병 추정제'를 담은 산업재해보상보험법 일부개정안이 국회 상임위 법안심사소위를 통과한 것에 대해 우려의 목소리를 냈다. 한국경영자총협회(경총)는 9일...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016488323?sid=102",
+   "orig": "https://www.yna.co.kr/view/AKR20261209068100003?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-09T10:34+09:00",
+   "cat": "law",
+   "id": "adbd2d8b39ea",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "부산 강서구서 지게차 하차 작업 중 40대 운전자 숨져",
+   "summary": "부산시 강서구에서 화물차에 실린 지게차를 내리던 40대 운전자가 지게차에 깔려 숨지는 사고가 발생했다.... A씨는 수리를 위해 7.5톤 화물차에 싣고 온 3톤 지게차를 내리는 과정에서 사고를 당한 것으로 파악됐다....",
+   "url": "https://n.news.naver.com/mnews/article/629/0000559804?sid=102",
+   "orig": "https://news.tf.co.kr/read/national/2398685.htm",
+   "source": "tf.co.kr",
+   "published": "2026-12-09T10:30+09:00",
+   "cat": "sev",
+   "id": "db425be1c5a0",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "안전보건공단 대구본부, 오승환과 손잡고 산재 예방 캠페인",
+   "summary": "영상은 계절적 특성과 산업현장의 주요 사망사고 유형을 고려해 3가지 핵심 주제(동절기, 화재·폭발, 추락... 안원환 안전보건공단 대구광역본부장은 \"바쁜 일정 속에서도 산재예방이라는 공익적 가치 실현을 위해 동참해...",
+   "url": "https://n.news.naver.com/mnews/article/088/0001044824?sid=101",
+   "orig": "https://www.imaeil.com/page/view/2026120910283678213",
+   "source": "매일신문",
+   "published": "2026-12-09T10:29+09:00",
+   "cat": "tech",
+   "id": "8bf6e4ffe531",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "농협 축산경제, 지게차 안전장치 시연회 개최",
+   "summary": "지문과 안전띠 인식을 통해 작업자가 안전띠 착용 시에만 운전할 수 있어 효과적인 사고 예방 방안으로 주목받고 있다. 경주축협 TMR공장은 이 같은 시스템이 적용된 지게차 안전장치 설치 1호 사업장이다. 하상욱...",
+   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=333291",
+   "orig": "https://www.aflnews.co.kr/news/articleView.html?idxno=333291",
+   "source": "aflnews.co.kr",
+   "published": "2026-12-09T10:28+09:00",
+   "cat": "tech",
+   "id": "b1477a645adf",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "초광역 특구법 전면 폐기가 답",
+   "summary": "장시간 노동과 과로사를 부르고 비정규직 고용을 고착시킨다. 수천 종 유해물질을 다루는 반도체 산업의... 결국 지난 12월 1일 노동부는 실무협의체에서 노사정 합의가 되었다 발표했다. 합의가 아니었다고 강변할 것이...",
+   "url": "https://newscham.net/130278/",
+   "orig": "https://newscham.net/130278/",
+   "source": "newscham.net",
+   "published": "2026-12-09T10:26+09:00",
+   "cat": "hlt",
+   "id": "9c657e114341",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "비알인포텍-위트콘, AI 공공안전 기술제휴 \"지역 맞춤형 자율관제로 국...",
+   "summary": "해외 스마트시티 및 공공·재난·산업안전 프로젝트를 공동 발굴할 계획이다. 오상록 비알인포텍 대표는 \"당사의 제조·시공 역량 및 친환경·고신뢰 보안 인프라에 위트콘의 차별화된 AI 영상관제 기술을 더해 국민이...",
+   "url": "https://www.boannews.com/news/articleView.html?idxno=147862",
+   "orig": "https://www.boannews.com/news/articleView.html?idxno=147862",
+   "source": "boannews.com",
+   "published": "2026-12-09T10:26+09:00",
+   "cat": "tech",
+   "id": "c12d89d563fe",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "고교축구 전국대회 3개, 안전경영 인증…아마축구 최초",
+   "summary": "대한축구협회가 주최하는 추계 전국고등축구대회, 대통령금배 전국고등학교 축구대회, 전국고등축구리그 왕중왕전이 스포츠안전재단의 스포츠이벤트 안전경영시스템 인증을 받았다고 축구협회가 9일 밝혔다. 축구협회...",
+   "url": "https://www.yna.co.kr/view/AKR20261209059200007?input=1195m",
+   "orig": "https://www.yna.co.kr/view/AKR20261209059200007?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-09T10:19+09:00",
+   "cat": "tech",
+   "id": "9cd6a0e5ff8b",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "CJ대한통운 건설부문, KOSHA-MS 인증 획득…안전경영 강화",
+   "summary": "안전보건경영시스템 인증서.(사진=CJ대한통운 건설부문) CJ대한통운 건설부문은 한국산업안전보건공단으로부터 안전보건경영시스템(KOSHA-MS) 인증을 취득했다고 9일 밝혔다. KOSHA-MS는 국제표준 ISO 45001에 국내...",
+   "url": "https://www.asiatime.co.kr/article/20261209500111",
+   "orig": "https://www.asiatime.co.kr/article/20261209500111",
+   "source": "asiatime.co.kr",
+   "published": "2026-12-09T10:18+09:00",
+   "cat": "tech",
+   "id": "d5806f000929",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "6G 시장주도권은 누가?…통신3사 ‘6G 비전 페스트’서 기술경쟁",
+   "summary": "SK인천석유화학 공장에서 실증한 산업안전 순찰로봇이 대표적인 사례다. 폐쇄회로(CC)TV가 화재나 작업자가... 향후 자율주행차의 주변 환경 인식이나 산업 현장의 안전사고 예방 등에 활용할 수 있는 기술이다....",
+   "url": "https://www.newstree.kr/article/view/ntr202612090005",
+   "orig": "https://www.newstree.kr/article/view/ntr202612090005",
+   "source": "newstree.kr",
+   "published": "2026-12-09T10:16+09:00",
+   "cat": "tech",
+   "id": "794b0ada2d18",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "대한항공, 연말 맞아 아동 안전·장애인 지원 등 나눔 활동",
+   "summary": "배지는 강서구 내 우리동네키움센터와 지역아동센터 등 아동 돌봄시설에 전달돼 어린이 안전을 위해 사용된다. 스마트 배지는 근거리무선통신(NFC) 기술을 적용한 실종 예방 물품이다. 보호자가 전용 앱에 정보를...",
+   "url": "https://www.cnbizm.com/news/articleView.html?idxno=324232",
+   "orig": "https://www.cnbizm.com/news/articleView.html?idxno=324232",
+   "source": "cnbizm.com",
+   "published": "2026-12-09T10:16+09:00",
+   "cat": "tech",
+   "id": "843f65621278",
+   "related": [
+    {
+     "source": "데일리안",
+     "url": "https://n.news.naver.com/mnews/article/119/0003164263?sid=101",
+     "orig": "https://www.dailian.co.kr/news/view/1724966/?sc=Naver",
+     "title": "대한항공, 아동 안전 지원·장애인 돌봄·환우 위로…연말 나눔 활동"
+    }
+   ],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "KLPGA, 스포츠이벤트 안전경영시스템 인증 획득",
+   "summary": "한국여자프로골프협회(KLPGA)는 스포츠안전재단이 주는 스포츠이벤트 안전경영시스템(KSSF20211) 인증을 획득했다고 9일 밝혔다. 스포츠이벤트 안전경영시스템은 안전관리 체계 및 운영 수준을 높이기 위해...",
+   "url": "https://www.yna.co.kr/view/AKR20261209057500007?input=1195m",
+   "orig": "https://www.yna.co.kr/view/AKR20261209057500007?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-09T10:09+09:00",
+   "cat": "tech",
+   "id": "beebcb80226c",
+   "related": [
+    {
+     "source": "topstarnews.net",
+     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16297105",
+     "orig": "https://www.topstarnews.net/news/articleView.html?idxno=16297105",
+     "title": "KLPGA, 스포츠이벤트 안전경영시스템 KSSF20211 인증 획득"
+    },
+    {
+     "source": "SBS",
+     "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008884410&plink=ORI&cooper=NAVER",
+     "orig": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008884410&plink=ORI&cooper=NAVER",
+     "title": "KLPGA, 스포츠이벤트 안전경영시스템 인증 획득"
+    },
+    {
+     "source": "헤럴드경제",
+     "url": "https://biz.heraldcorp.com/article/10963666?ref=naver",
+     "orig": "https://biz.heraldcorp.com/article/10963666?ref=naver",
+     "title": "KLPGA, 스포츠이벤트 안전경영시스템 인증 획득"
+    },
+    {
+     "source": "아시아경제",
+     "url": "https://view.asiae.co.kr/article/2026120910462698319",
+     "orig": "https://view.asiae.co.kr/article/2026120910462698319",
+     "title": "KLPGA, 골프 단체 최초 스포츠이벤트 안전경영시스템 인증 획득"
+    },
+    {
+     "source": "뉴스1",
+     "url": "https://www.news1.kr/sports/golf/6380929",
+     "orig": "https://www.news1.kr/sports/golf/6380929",
+     "title": "KLPGA, 골프 단체 최초 스포츠이벤트 안전경영 인증 획득"
+    }
+   ],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "[기획] 정명근 화성시장, 서해안 관광벨트 구축…역사교육·AI 안전망 강...",
+   "summary": "CCTV 1만 3780대·AI 기술 활용…도시안전 대응체계 강화 관광·문화 인프라 확충과 함께 시민의 일상 속 위험에 대응하기 위한 스마트 안전관리체계도 고도화하고 있다. 지난 8일 김기범 화성서부경찰서장은 화성시...",
+   "url": "https://www.g-enews.com/view.php?ud=202612090951552668d6b0ab7f1c_1",
+   "orig": "https://www.g-enews.com/view.php?ud=202612090951552668d6b0ab7f1c_1",
+   "source": "글로벌이코노믹",
+   "published": "2026-12-09T10:08+09:00",
+   "cat": "tech",
+   "id": "c499a6c9884b",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "구미시, 청소년 마음건강부터 시민 생명·산업현장 안전까지...촘촘한 지...",
+   "summary": "심뇌혈관질환 예방관리 2년 연속 우수기관·화학사고 대응체계 선도기관 선정 청소년의 마음건강을 살피는 상담실부터 시민들의 생명을 지키는 보건소, 대형 산업단지의 화학사고를 감시하는 안전관제 현장까지 구미시의...",
+   "url": "https://n.news.naver.com/mnews/article/002/0002469603?sid=102",
+   "orig": "https://www.pressian.com/pages/articles/2026120909313525942?utm_source=naver&utm_medium=search",
+   "source": "프레시안",
+   "published": "2026-12-09T10:06+09:00",
+   "cat": "tech",
+   "id": "7ce645db3f37",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "\"AI끼리 인간 모를 언어로 대화\"…MS, 안전 규제 법제화 촉구",
+   "summary": "마이크로소프트(MS)가 인공지능(AI)의 급격한 발전에 따른 위험을 경고하며 미국 의회에 포괄적인 안전법... 트럼프 정부는 규제 반대…업계 책임론도 이번 주장은 지난 9월 다리오 아모데이 앤트로픽 최고경영자와 샘...",
+   "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000091435",
+   "orig": "https://www.jnilbo.com/news/articleView.html?idxno=90000091435",
+   "source": "전남일보",
+   "published": "2026-12-09T10:02+09:00",
+   "cat": "tech",
+   "id": "9f2972164847",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "정우식 원자력연 신임 원장 “원자력 안전 숫자로 증명해야”",
+   "summary": "원자력 안전성 평가의 역사적 사례를 바탕으로 연구원의 향후 과제를 제시했다. 정 원장은 ‘계획은 명확하게, 연구는 자율적으로, 성과는 국민과 함께’라는 3대 경영 원칙을 발표하고 소형모듈원자로(SMR) 개발을...",
+   "url": "https://www.kukinews.com/article/view/kuk202612080228?mtm_campaign=naver",
+   "orig": "https://www.kukinews.com/article/view/kuk202612080228?mtm_campaign=naver",
+   "source": "쿠키뉴스",
+   "published": "2026-12-09T10:02+09:00",
+   "cat": "tech",
+   "id": "19b2d9f6bf5f",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "“AI로 화학물질 위험 예측”…화학硏·서울대·용인대, 전문인력 양성...",
+   "summary": "신규 공동연구 과제 발굴을 통한 환경보건 분야 연구 활성화와 화학안전 기술의 산업현장 확산에도 기여할 것으로 기대된다. 신석민 화학연 원장은 “이번 협약은 화학연이 보유한 AI 기반 위해성 평가 기술과 분석...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002734460?sid=105",
+   "orig": "https://biz.heraldcorp.com/article/10963560?ref=naver",
+   "source": "헤럴드경제",
+   "published": "2026-12-09T10:00+09:00",
+   "cat": "hlt",
+   "id": "5b4960d9e74e",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "LG전자 'LG 퓨로텍', 농림축산식품부장관 표창 수상···\"위생, 안전 향...",
+   "summary": "제29회 농림축산식품 과학기술대상 시상식은 지난 7일 서울 양재 aT센터에서 개최됐다. LG 퓨로텍은 농림축산식품 분야의 위생·안전 향상에 기여한 공로를 인정받았다. LG전자에 따르면 LG 퓨로텍은 4㎛ 미세 균일...",
+   "url": "https://www.ngonews.kr/news/articleView.html?idxno=245516",
+   "orig": "https://www.ngonews.kr/news/articleView.html?idxno=245516",
+   "source": "ngonews.kr",
+   "published": "2026-12-09T10:00+09:00",
+   "cat": "tech",
+   "id": "45f05ece613f",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "대한산업안전협회, 전국 단위 '지게차 사고 예방 캠페인' 진행",
+   "summary": "안전사고를 예방하기 위해 지난 4일 '지게차 사고 예방 캠페인'을 실시했다. 이날 캠페인에는 KISA 임직원을... 협회 관계자는 \"지게차로 인한 부딪힘·끼임 등의 중대재해는 현장의 기본적인 안전수칙 준수만으로도 충분히...",
+   "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074745",
+   "orig": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1074745",
+   "source": "경상일보",
+   "published": "2026-12-09T09:56+09:00",
+   "cat": "tech",
+   "id": "f8c60a18b2de",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "영덕 회동저수지 구조물 전도 사고…토사 유실 원인과 공정별 시공 책임...",
+   "summary": "사고 이전에는 준설 작업으로 저수지에 물이 거의 없는 상태였으며 강우 예보에 따라 공사 현장에도 침수에 대비하도록 당부했다는 설명이다. 저수지에 유입된 물이 물넘이를 거쳐 방수로를 통해 하천으로 흘러가도록...",
+   "url": "https://www.metroseoul.co.kr/article/20261208501372",
+   "orig": "https://www.metroseoul.co.kr/article/20261208501372",
+   "source": "metroseoul.co.kr",
+   "published": "2026-12-09T09:56+09:00",
+   "cat": "acc",
+   "id": "0c68c20b71bd",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
   {
    "title": "서울물재생시설공단, 지하 공동구 스마트안전관리체계 구축",
    "summary": "발표하여, 스마트 안전관리 기술의 우수성과 현장 적용 사례를 공유하고 기술 성과 확산의 기반을 마련했다. 진재섭 서울물재생시설공단 이사장은 \"레일로봇 도입은 작업자 안전과 기·전설비 관리를 통합한 스마트...",
@@ -88,7 +482,50 @@
    "published": "2026-12-09T09:35+09:00",
    "cat": "tech",
    "id": "b7710bf128a7",
-   "related": [],
+   "related": [
+    {
+     "source": "뉴시스",
+     "url": "https://n.news.naver.com/mnews/article/003/0014371747?sid=101",
+     "orig": "https://www.newsis.com/view/NISX20261209_0003901444",
+     "title": "CJ대한통운 건설부문, 안전보건경영시스템 인증 획득"
+    },
+    {
+     "source": "아주경제",
+     "url": "https://www.ajunews.com/view/20261209093744765",
+     "orig": "https://www.ajunews.com/view/20261209093744765",
+     "title": "CJ대한통운 건설부문, 안전보건경영시스템 인증 취득"
+    },
+    {
+     "source": "연합뉴스",
+     "url": "https://n.news.naver.com/mnews/article/001/0016488208?sid=101",
+     "orig": "https://www.yna.co.kr/view/AKR20261209057200003?input=1195m",
+     "title": "[게시판] CJ대한통운 건설부문, 안전보건경영시스템 인증 취득"
+    },
+    {
+     "source": "이데일리",
+     "url": "https://n.news.naver.com/mnews/article/018/0006422574?sid=101",
+     "orig": "https://www.edaily.co.kr/News/Read?newsId=02466566645676880&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "title": "CJ대한통운 건설부문, 안전보건경영시스템 인증 취득…안전경영 역량 입..."
+    },
+    {
+     "source": "파이낸셜뉴스",
+     "url": "https://n.news.naver.com/mnews/article/014/0005616453?sid=101",
+     "orig": "https://www.fnnews.com/news/202612090950004932",
+     "title": "CJ대한통운 건설부문, 안전보건경영시스템 인증 취득"
+    },
+    {
+     "source": "bizwork.co.kr",
+     "url": "https://www.bizwork.co.kr/news/articleView.html?idxno=421604",
+     "orig": "https://www.bizwork.co.kr/news/articleView.html?idxno=421604",
+     "title": "CJ대한통운 건설부문,'안전보건경영시스템 인증' 취득"
+    },
+    {
+     "source": "inthenews.co.kr",
+     "url": "https://www.inthenews.co.kr/news/article.html?no=95670",
+     "orig": "https://www.inthenews.co.kr/news/article.html?no=95670",
+     "title": "CJ대한통운 건설부문, 안전보건경영시스템 인증·안전경영대상 최우수상"
+    }
+   ],
    "day": "2026-12-09",
    "watch": []
   },
@@ -185,6 +622,18 @@
      "url": "https://n.news.naver.com/mnews/article/366/0001210349?sid=101",
      "orig": "https://biz.chosun.com/industry/business-venture/2026/12/09/6B3GVMBOH5GIJOIH6EBFDCJMRM/?utm_source=naver&utm_medium=original&utm_campaign=biz",
      "title": "중진공, 재난 대응·안전보건 경영시스템 통합인증 획득"
+    },
+    {
+     "source": "이투데이",
+     "url": "https://www.etoday.co.kr/news/view/2658680",
+     "orig": "https://www.etoday.co.kr/news/view/2658680",
+     "title": "중진공, ‘ISO 45001·22301 통합인증’ 획득...\"재난 대응·안전보건 역..."
+    },
+    {
+     "source": "핀포인트뉴스",
+     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512429",
+     "orig": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=512429",
+     "title": "중진공, 재난 대응·안전보건 국제표준 통합인증 획득"
     }
    ],
    "day": "2026-12-09",
@@ -277,7 +726,20 @@
    "published": "2026-12-09T08:32+09:00",
    "cat": "tech",
    "id": "7bf001f52e05",
-   "related": [],
+   "related": [
+    {
+     "source": "cnbnews.com",
+     "url": "https://www.cnbnews.com/news/articleView.html?idxno=1027277",
+     "orig": "https://www.cnbnews.com/news/articleView.html?idxno=1027277",
+     "title": "중진공, ISO 45001·22301 통합인증…안전보건·재난 대응체계 인정"
+    },
+    {
+     "source": "shinailbo.co.kr",
+     "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092896",
+     "orig": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5092896",
+     "title": "중진공, 'ISO 45001·22301' 통합인증 획득…재난·안전관리 역량 강화"
+    }
+   ],
    "day": "2026-12-09",
    "watch": []
   },
@@ -368,6 +830,12 @@
      "url": "https://n.news.naver.com/mnews/article/421/0009334269?sid=102",
      "orig": "https://www.news1.kr/local/gyeonggi/6380593",
      "title": "여주 가남읍 자원순환시설서 60대 근로자 추락해 중상"
+    },
+    {
+     "source": "OBS",
+     "url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546471",
+     "orig": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546471",
+     "title": "여주 자원순환시설서 60대 근로자 추락"
     }
    ],
    "day": "2026-12-09",
@@ -1167,6 +1635,19 @@
    "watch": []
   },
   {
+   "title": "[최혁준 서부발전 공주건설본부장] 공주천연가스발전소, 연료전환 발전...",
+   "summary": "최초 AI를 통한 위험성평가, 안전서류 전산화, 원·하청 합동 안전관리, 현장 순찰과 작업중지권을 통한 즉각 시정 체계를 철저히 이행해 왔다. 최혁준 공주건설본부장이 현장점검을 하고 있다. 최혁준 건설본부장은...",
+   "url": "http://www.epj.co.kr/news/articleView.html?idxno=39980",
+   "orig": "http://www.epj.co.kr/news/articleView.html?idxno=39980",
+   "source": "epj.co.kr",
+   "published": "2026-12-08T17:26+09:00",
+   "cat": "tech",
+   "id": "cf2d6747cd13",
+   "related": [],
+   "day": "2026-12-08",
+   "watch": []
+  },
+  {
    "title": "포항제철소 주요 공정에 스마트기술 도입…안전·조업 효율↑",
    "summary": "포스코 포항제철소가 쇳물의 불순물을 제거하고 쇳물을 굳힌 뒤 마감하는 주요 공정에 스마트 기술을... 포항제철소는 데이터 기반으로 제강·연주 공정을 하나의 시스템에서 실시간으로 통합 제어함으로써 안전과 조업...",
    "url": "https://n.news.naver.com/mnews/article/001/0016487354?sid=101",
@@ -1748,7 +2229,14 @@
    "published": "2026-12-08T15:53+09:00",
    "cat": "acc",
    "id": "29ae9d96dc84",
-   "related": [],
+   "related": [
+    {
+     "source": "newslock.co.kr",
+     "url": "http://www.newslock.co.kr/news/articleView.html?idxno=142073",
+     "orig": "http://www.newslock.co.kr/news/articleView.html?idxno=142073",
+     "title": "삼성전자 평택캠퍼스서 하청업체 노동자 추락 사고"
+    }
+   ],
    "day": "2026-12-08",
    "watch": []
   },
@@ -2428,6 +2916,12 @@
      "url": "https://www.nspna.com/news/?mode=view&newsid=839591",
      "orig": "https://www.nspna.com/news/?mode=view&newsid=839591",
      "title": "[현장에 답이 있다]경기도, 지방노동감독관 9명 출범…화성 제조업 안전..."
+    },
+    {
+     "source": "아이뉴스24",
+     "url": "https://n.news.naver.com/mnews/article/031/0001082405?sid=102",
+     "orig": "http://www.inews24.com/view/2035414",
+     "title": "\"지방노동감독 시대\" 추미애, 감독관 9명 임명하고 현장 점검"
     }
    ],
    "day": "2026-12-08",
