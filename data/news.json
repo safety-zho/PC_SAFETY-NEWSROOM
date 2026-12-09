@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T11:52+09:00",
+ "updatedAt": "2026-12-09T12:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "연합뉴스",
    "cat": "tech",
    "day": "2026-12-09",
-   "count": 11
+   "count": 12
   },
   {
    "id": "b7710bf128a7",
@@ -71,6 +71,202 @@
   }
  ],
  "articles": [
+  {
+   "title": "소방관 1명 숨진 부천 공장…무허가 시너·불법 증축이 피해 키웠다",
+   "summary": "조사단은 30명 규모로 구성돼 지난 10월 20일부터 지난달 18일까지 화재 원인과 순직 사고 경위를 분석했다. 불은 지난 10월 16일 오전 8시 37분쯤 지상 5층 공장 건물의 4층 금속부품 도장공장 세척실에서 시작됐다. 작업자...",
+   "url": "https://n.news.naver.com/mnews/article/025/0003571247?sid=102",
+   "orig": "https://www.joongang.co.kr/article/25485980",
+   "source": "중앙일보",
+   "published": "2026-12-09T12:49+09:00",
+   "cat": "sev",
+   "id": "1076e96533f6",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "日여대생, 중국인에 선로밀려 사망…JR, 홈도어설치 앞당긴다",
+   "summary": "사고가 난 바쿠로초역은 당초 계획보다 몇 달 빨리 설치할 수 있을 것으로 전망된다. 사건은 지난달 30일... 열차와 승객이 다니는 시간에는 공사하기 어려워 작업도 대부분 밤 중에 이뤄진다. 기존에는 바닥재를...",
+   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261209010003621",
+   "orig": "https://www.asiatoday.co.kr/kn/view.php?key=20261209010003621",
+   "source": "아시아투데이",
+   "published": "2026-12-09T12:48+09:00",
+   "cat": "sev",
+   "id": "aac21e2b2fc7",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "MS, 위험한 AI 출시 막는 정부 권한 제안…한국 안전제도와 차이는",
+   "summary": "작업 권한과 데이터 접근 권한을 별도로 부여하도록 제안했다. 예를 들어 문서 열람 권한이 있다고 해서 외부 전송까지 허용하지 않으면 AI가 잘못 판단하거나 공격받더라도 피해 범위를 줄일 수 있다. 중대한 사고의 의무...",
+   "url": "https://www.dailyt.co.kr/newsView/dlt202612090021",
+   "orig": "https://www.dailyt.co.kr/newsView/dlt202612090021",
+   "source": "dailyt.co.kr",
+   "published": "2026-12-09T12:44+09:00",
+   "cat": "tech",
+   "id": "a99c8847a2f6",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "기후변화, 폭염·대기오염 넘어 정신건강·영양까지 위협",
+   "summary": "만성질환자, 야외 노동자가 특히 취약하다. 공기의 질을 통한 피해 경로도 더 구체적으로 드러났다.... 한국의 온열질환 감시자료에서도 피해 양상을 한 가지 숫자로만 판단하기 어렵다는 점이 드러난다. 질병관리청에...",
+   "url": "https://www.dailyt.co.kr/newsView/dlt202612090018",
+   "orig": "https://www.dailyt.co.kr/newsView/dlt202612090018",
+   "source": "dailyt.co.kr",
+   "published": "2026-12-09T12:44+09:00",
+   "cat": "hlt",
+   "id": "b919463ec394",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "서울시, 어린이 통학로에 스마트폴 26기 추가 설치…안전 인프라 확충",
+   "summary": "스마트폴은 가로등·신호등·CCTV 등 기존 도로시설물을 하나의 지주에 통합하고 교통안전, 방범, 공공와이파이, 사물인터넷(IoT) 센서 등 정보통신기술(ICT)을 결합한 서울형 안전인프라다. 특히 올해 설치된 26기에는...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002734684?sid=102",
+   "orig": "https://biz.heraldcorp.com/article/10963956?ref=naver",
+   "source": "헤럴드경제",
+   "published": "2026-12-09T12:24+09:00",
+   "cat": "tech",
+   "id": "afe3b61a249b",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "‘스마트폴’ 설치했더니 스쿨존 교통사고 14% 감소…서울 내 1091기 구축",
+   "summary": "인공지능(AI)과 사물인터넷 등 최신 기술을 접목해 위험 상황 자동 감지와 실시간 안전 안내 등의 기능도 강화할 방침이다. 정영준 서울시 디지털도시국장은 “앞으로도 현장 맞춤형 스마트폴을 지속 확충해 어린이가...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004691022?sid=102",
+   "orig": "https://www.sedaily.com/article/20124600?ref=naver",
+   "source": "서울경제",
+   "published": "2026-12-09T12:20+09:00",
+   "cat": "tech",
+   "id": "302fac35ef6b",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "경총, 산재보험법 개정안 소위 통과에 우려…\"판정체계 공정성 훼손\"",
+   "summary": "경영계가 업무상 질병에 대한 '추정의 원칙'을 법제화하는 산업재해보상보험법 개정안의 국회 소위원회 통과에 우려를 표명했다. 과학적·객관적 인과관계 검증과 반증 절차 없이 법제화가 이뤄질 경우 산재 판정체계의...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005616551?sid=101",
+   "orig": "https://www.fnnews.com/news/202612091202548856",
+   "source": "파이낸셜뉴스",
+   "published": "2026-12-09T12:07+09:00",
+   "cat": "law",
+   "id": "535e8d926a67",
+   "related": [
+    {
+     "source": "seoulfn.com",
+     "url": "https://www.seoulfn.com/news/articleView.html?idxno=645337",
+     "orig": "https://www.seoulfn.com/news/articleView.html?idxno=645337",
+     "title": "경총, 산재보험법 환노위 소위 통과에 '판정체계 혼란 초래' 우려"
+    }
+   ],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "\"직원 안전부터 구민 생명까지\" 제물포구, 중대재해 대응체계 점검",
+   "summary": "우선 건설공사에서는 산업안전보건관리비가 적정하게 계상되도록 하고, 현업근로자에게는 작업 여건에 맞는 보호장구 착용을 철저히 하도록 요청했다. 야외행사를 진행할 때는 관람객 이동 동선과 작업구역을 분리해...",
+   "url": "https://www.wikitree.co.kr/articles/1181692",
+   "orig": "https://www.wikitree.co.kr/articles/1181692",
+   "source": "위키트리",
+   "published": "2026-12-09T12:04+09:00",
+   "cat": "hlt",
+   "id": "3a6113ae714e",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "부천 소방관 순직사고, 무허가 ‘시너’·현장 대응 미흡 원인… 공장 ...",
+   "summary": "소방청은 9일 이 같은 내용의 부천 도장공장 위험물 화재 순직사고 소방합동조사단 조사 결과와 재발 방지... 5층 공장 건물 4층에 있는 금속부품 도장공장 세척실에서 불이 났다. 작업자가 시너로 금속부품을 세척한 뒤...",
+   "url": "https://n.news.naver.com/mnews/article/366/0001210451?sid=102",
+   "orig": "https://biz.chosun.com/topics/topics_social/2026/12/09/ICJEU66CKVFFTBLM2TJYMMZNKI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "source": "조선일보",
+   "published": "2026-12-09T12:03+09:00",
+   "cat": "sev",
+   "id": "f82bed8b9bd6",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "반차 ‘30분 휴식’ 의무 사라진다…내일부터 4시간 일하고 바로 퇴근",
+   "summary": "다만 근로자가 미사용을 요청하더라도 사업장 여건이나 업무 특성, 근로자의 안전ㆍ보건 확보, 산업재해 예방 등을 고려해 사용자가 기존처럼 휴게시간을 부여할 수 있다. 김영훈 노동부 장관은 \"이번 법 개정으로 반차...",
+   "url": "http://www.worklaw.co.kr/view/view.asp?accessSite=Naver&accessMethod=Search&accessMenu=News&in_cate=123&in_cate2=0&gopage=1&bi_pidx=39809",
+   "orig": "http://www.worklaw.co.kr/view/view.asp?accessSite=Naver&accessMethod=Search&accessMenu=News&in_cate=123&in_cate2=0&gopage=1&bi_pidx=39809",
+   "source": "worklaw.co.kr",
+   "published": "2026-12-09T12:02+09:00",
+   "cat": "law",
+   "id": "bf2b64c8622b",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "4시간 근무, ‘의무휴게 30분’ 없이 바로 퇴근 가능해진다",
+   "summary": "고용노동부는 이러한 내용을 담은 개정 근로기준법이 10일부터 시행된다고 9일 밝혔다. 현행법상 사용자는... 다만, 노동자의 요청이 있더라도 사업장 여건이나 업무 특성, 안전·보건 확보 및 산업재해 예방 등을 고려해...",
+   "url": "https://n.news.naver.com/mnews/article/028/0002836039?sid=102",
+   "orig": "https://www.hani.co.kr/arti/society/labor/1291175.html",
+   "source": "한겨레",
+   "published": "2026-12-09T12:02+09:00",
+   "cat": "law",
+   "id": "25d4f98875dd",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "'AI 로봇 3만대' 쏟아지는데... 노동자들 어디로? [소셜 코리아]",
+   "summary": "최근에는 산업구조 변화 속 노동권 보호와 지속가능한 노사관계 구축 방안을 살펴보고 있습니다. 주요 연구보고서 및 논문으로는 <택배노동자의 노동 및 안전보건>, <인공지능과 노동>, <플랜트건설의 노사관계...",
+   "url": "https://n.news.naver.com/mnews/article/047/0002538890?sid=102",
+   "orig": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003291973&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+   "source": "오마이뉴스",
+   "published": "2026-12-09T12:01+09:00",
+   "cat": "tech",
+   "id": "58072eefdc3f",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "\"30분 안 쉬고 갈게요\"…내일부터 반차 후 바로 퇴근한다",
+   "summary": "제조업 생산라인에서 산업재해 예방을 위해 공정을 일시적으로 중단하는 경우나 폭염작업 시 산업안전보건 관련 규정에 따라 휴식시간을 부여하는 경우 등이 대표적이다. 김영훈 노동부 장관은 \"이번 법 개정으로 반차...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014372271?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261209_0003901203",
+   "source": "뉴시스",
+   "published": "2026-12-09T12:00+09:00",
+   "cat": "law",
+   "id": "e6b78fc25917",
+   "related": [
+    {
+     "source": "조선일보",
+     "url": "https://n.news.naver.com/mnews/article/023/0004014325?sid=102",
+     "orig": "https://www.chosun.com/national/labor/2026/12/09/7KJSKEK62JDKBLJMXNJ6M4BNKU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "title": "내일부터 반차 쓰면 30분 휴식 없이 바로 퇴근"
+    }
+   ],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "근로자가 요청하면 4시간 일하고 휴게시간 없이 퇴근 가능",
+   "summary": "또 근로자가 요청하더라도 사업장 여건이나 업무 특성, 근로자의 안전·보건 확보, 산업재해 예방 등을 고려해 기존처럼 휴게시간을 부여하는 것도 가능하다. 당일 실제 근로시간이 4시간을 초과한다면 개정 규정이...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016488680?sid=102",
+   "orig": "https://www.yna.co.kr/view/AKR20261209083100530?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-09T12:00+09:00",
+   "cat": "law",
+   "id": "61986685c974",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
   {
    "title": "대한민국부사관정책발전협의회, 국가안보·사회안전 통합 대응체계 발전...",
    "summary": "유채현 국제사이버대학교 ESG복지경영학과 특임교수, 이순영 화성서부경찰서 학부모폴리스연합단 고문, 임현아 한국청년국제정세분석연구소 국가안전연구부 연구원, 한귀환 신안보대응전략연구회 부회장도...",
@@ -268,6 +464,12 @@
      "url": "https://n.news.naver.com/mnews/article/021/0002838768?sid=102",
      "orig": "https://www.munhwa.com/article/11637408?ref=naver",
      "title": "소방청 “부천 도장공장 순직사고 원인은 무허가 위험물 사용 및 현장 ..."
+    },
+    {
+     "source": "연합뉴스",
+     "url": "https://n.news.naver.com/mnews/article/001/0016488699?sid=102",
+     "orig": "https://www.yna.co.kr/view/AKR20261209092500530?input=1195m",
+     "title": "소방청 \"부천 공장화재 순직 원인은 무허가 시너·불법 증축\""
     }
    ],
    "day": "2026-12-09",
@@ -666,7 +868,14 @@
    "published": "2026-12-09T10:30+09:00",
    "cat": "sev",
    "id": "db425be1c5a0",
-   "related": [],
+   "related": [
+    {
+     "source": "동아일보",
+     "url": "https://n.news.naver.com/mnews/article/382/0001309299?sid=102",
+     "orig": "https://sports.donga.com/region/article/all/20261209/135167948/1",
+     "title": "부산 강서구 지사동서 지게차 하차 작업 중 전도… 40대 화물차 운전자..."
+    }
+   ],
    "day": "2026-12-09",
    "watch": []
   },
@@ -857,6 +1066,12 @@
      "url": "http://www.newsprime.co.kr/news/article.html?no=758396",
      "orig": "http://www.newsprime.co.kr/news/article.html?no=758396",
      "title": "한국여자프로골프협회, 스포츠이벤트 안전경영시스템 인증 획득"
+    },
+    {
+     "source": "뉴시스",
+     "url": "https://www.newsis.com/view/NISX20261209_0003901818",
+     "orig": "https://www.newsis.com/view/NISX20261209_0003901818",
+     "title": "KLPGA, 스포츠이벤트 안전경영시스템 인증 획득"
     }
    ],
    "day": "2026-12-09",
