@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T16:40+09:00",
+ "updatedAt": "2026-12-09T16:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "연합뉴스",
    "cat": "tech",
    "day": "2026-12-09",
-   "count": 16
+   "count": 17
   },
   {
    "id": "b7710bf128a7",
@@ -40,7 +40,7 @@
    "source": "조선일보",
    "cat": "tech",
    "day": "2026-12-09",
-   "count": 11
+   "count": 12
   },
   {
    "id": "1c72b983dcc9",
@@ -71,6 +71,45 @@
   }
  ],
  "articles": [
+  {
+   "title": "대전교통공사 재난관리평가 대통령표창…AI·IoT 안전관리 등 호평",
+   "summary": "이광축 사장은 \"시민안전을 경영의 최우선 가치로 삼고 전 임직원이 현장에서 함께 노력해 이뤄낸 성과\"라며 \"앞으로도 급변하는 재난환경에 선제적으로 대응할 수 있도록 관리체계를 고도화해 안전한 도시철도를 만들어...",
+   "url": "https://n.news.naver.com/mnews/article/002/0002469721?sid=102",
+   "orig": "https://www.pressian.com/pages/articles/2026120916165773391?utm_source=naver&utm_medium=search",
+   "source": "프레시안",
+   "published": "2026-12-09T16:43+09:00",
+   "cat": "tech",
+   "id": "ce9cb09324bc",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "화학연, 화학안전 전문인력 양성 나선다",
+   "summary": "서울대 보건대학원과 용인대 AI바이오융합대학이 공동 운영하는 대학원이다. 세 기관은 화학물질 AI 및 동물실험을 대체하거나 줄이는 신규접근방법(NAMs) 기반 화학물질 유해성·위해성 평가 공동연구, 산업현장 수요 기반...",
+   "url": "https://www.ggilbo.com/news/articleView.html?idxno=1198530",
+   "orig": "https://www.ggilbo.com/news/articleView.html?idxno=1198530",
+   "source": "금강일보",
+   "published": "2026-12-09T16:40+09:00",
+   "cat": "hlt",
+   "id": "962e32db1cb5",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "AI와 로봇이 만드는 안전하고 스마트한 건설 현장 속으로",
+   "summary": "스마트 건설 안전 기술 스마트 안전관리 전시 공간으로 발걸음을 옮겼다. (본인 촬영) 가장 먼저 발걸음을 옮긴 곳은 스마트 안전관리 전시 공간이다. 건설 현장은 높은 곳에서 작업하거나 무거운 자재와 대형 장비를...",
+   "url": "https://www.korea.kr/news/reporterView.do?newsId=148976975&call_from=naver_news",
+   "orig": "https://www.korea.kr/news/reporterView.do?newsId=148976975&call_from=naver_news",
+   "source": "정책브리핑",
+   "published": "2026-12-09T16:39+09:00",
+   "cat": "tech",
+   "id": "0ebf5fcbe613",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
   {
    "title": "화학연, 서울대-용인대와 손잡고 화학안전 전문가 키운다",
    "summary": "환경보건 분야 연구도 활성화될 전망이다. 신석민 화학연 원장은 \"이번 협약은 화학연이 보유한 AI 기반 위해성 평가 기술과 분석 인프라를 대학원 교육에 연결해 산업현장이 필요로 하는 화학안전 전문인력을 키우는...",
@@ -353,7 +392,14 @@
    "published": "2026-12-09T15:42+09:00",
    "cat": "law",
    "id": "05ae2b66b069",
-   "related": [],
+   "related": [
+    {
+     "source": "kbsm.net",
+     "url": "https://www.kbsm.net/news/view.php?idx=545333",
+     "orig": "https://www.kbsm.net/news/view.php?idx=545333",
+     "title": "포항시, 4분기 산업안전보건위원회 정기회의 개최"
+    }
+   ],
    "day": "2026-12-09",
    "watch": []
   },
@@ -496,7 +542,14 @@
    "published": "2026-12-09T15:16+09:00",
    "cat": "law",
    "id": "98888acd3a7c",
-   "related": [],
+   "related": [
+    {
+     "source": "newstnt.com",
+     "url": "https://www.newstnt.com/news/articleView.html?idxno=733249",
+     "orig": "https://www.newstnt.com/news/articleView.html?idxno=733249",
+     "title": "성동구 산업안전기동대, 소규모 사업장 846곳 점검…5998건 개선 지도"
+    }
+   ],
    "day": "2026-12-09",
    "watch": []
   },
@@ -2060,6 +2113,12 @@
      "url": "https://n.news.naver.com/mnews/article/003/0014373491?sid=101",
      "orig": "https://www.newsis.com/view/NISX20261209_0003902344",
      "title": "산재 '질병 추정의 원칙' 도입안에 경영계 \"판정체계 혼란 초래할 것\" 우..."
+    },
+    {
+     "source": "srtimes.kr",
+     "url": "http://www.srtimes.kr/news/articleView.html?idxno=219901",
+     "orig": "http://www.srtimes.kr/news/articleView.html?idxno=219901",
+     "title": "경총, 산재 추정 법제화에 판정체계 혼란 우려"
     }
    ],
    "day": "2026-12-09",
@@ -2400,6 +2459,12 @@
      "url": "https://www.ajunews.com/view/20261209162430668",
      "orig": "https://www.ajunews.com/view/20261209162430668",
      "title": "KLPGA, 스포츠이벤트 안전경영시스템 인증 획득…골프 단체 최초"
+    },
+    {
+     "source": "mhnse.com",
+     "url": "https://mhnse.com/news/articleView.html?idxno=1730806",
+     "orig": "https://mhnse.com/news/articleView.html?idxno=1730806",
+     "title": "KLPGA, 골프 단체 최초 스포츠이벤트 안전경영시스템 인증 획득…스포츠..."
     }
    ],
    "day": "2026-12-09",
@@ -2617,6 +2682,12 @@
      "url": "https://n.news.naver.com/mnews/article/629/0000560039?sid=101",
      "orig": "https://news.tf.co.kr/read/economy/2398977.htm",
      "title": "CJ대한통운 건설부문, 안전보건경영시스템 인증 취득"
+    },
+    {
+     "source": "financialpost.co.kr",
+     "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=305940",
+     "orig": "https://www.financialpost.co.kr/news/articleView.html?idxno=305940",
+     "title": "CJ대한통운 건설부문, 현장 안전관리 체계 개편…KOSHA-MS 인증 취득"
     }
    ],
    "day": "2026-12-09",
