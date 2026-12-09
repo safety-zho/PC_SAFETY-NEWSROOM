@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T18:53+09:00",
+ "updatedAt": "2026-12-09T19:44+09:00",
  "categories": [
   {
    "id": "sev",
@@ -71,6 +71,45 @@
   }
  ],
  "articles": [
+  {
+   "title": "청소노동자 사망 뒤에도 ‘3인 1조’ 안 지킨 은평구",
+   "summary": "사망 사고지점 인근의 폐기물 배출장소에서, 3인 1조 원칙을 지키지 않은 채 폐기물 수거 작업이 이뤄진... 숨지는 사고가 발생했다. 앞에 선 5톤 청소차에 쓰레기를 싣던 중 뒤에 있던 1톤 청소차가 앞으로 밀렸다....",
+   "url": "https://newscham.net/130282/",
+   "orig": "https://newscham.net/130282/",
+   "source": "newscham.net",
+   "published": "2026-12-09T19:38+09:00",
+   "cat": "sev",
+   "id": "a855fa331600",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "거짓·과장 의혹만 20건…“거짓말 장관에게 안전 맡길 수 없다”",
+   "summary": "거짓말 장관에 대한민국 안전을 맡길 수 있나. 내일 최대 쟁점인 거짓말 의혹, '태권도 3단'을 포함해 오늘도... 보유했다\"며 \"경영에 참여한 사실이 없다\"고 밝혔습니다. 한 후보자에게 제기된 과장 또는 거짓 발언 의혹만...",
+   "url": "https://n.news.naver.com/mnews/article/449/0000370186?sid=100",
+   "orig": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000563725",
+   "source": "채널A",
+   "published": "2026-12-09T19:16+09:00",
+   "cat": "tech",
+   "id": "b7bd78e7caab",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "[줌업] 금융 '사각지대' 안전한가... 직접통제 힘든 유관기관 비상등",
+   "summary": "금융당국이 잇따른 해킹 사고에 금융회사의 내부통제와 경영진 책임을 강화하고 나선 가운데 금융... 보안 사고에 대한 경영진의 책임도 엄정하게 묻겠다는 방침이다. 당시 금융위 집계에 따르면 지난 9월 30일부터 11월...",
+   "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=821438",
+   "orig": "https://www.startuptoday.co.kr/news/articleView.html?idxno=821438",
+   "source": "startuptoday.co.kr",
+   "published": "2026-12-09T19:00+09:00",
+   "cat": "tech",
+   "id": "e16d3c4f7065",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
   {
    "title": "서울시, 스쿨존에 '통합안전 스마트폴' 26기 추가…과속·불법주정차 잡...",
    "summary": "서울시는 인공지능 기술과 연계해 위험 상황을 자동으로 감지하는 기능도 강화할 방침이다. 정영준 서울시 디지털도시국장은 \"현장 맞춤형 스마트폴을 계속 늘려 어린이가 안전한 통학로를 만들겠다\"고 말했습니다.",
@@ -575,7 +614,14 @@
    "published": "2026-12-09T16:35+09:00",
    "cat": "tech",
    "id": "f34311de552c",
-   "related": [],
+   "related": [
+    {
+     "source": "hellodd.com",
+     "url": "http://www.hellodd.com/news/articleView.html?idxno=114175",
+     "orig": "http://www.hellodd.com/news/articleView.html?idxno=114175",
+     "title": "화학안전 전문가 키운다···화학연·서울대·용인대 '맞손'"
+    }
+   ],
    "day": "2026-12-09",
    "watch": []
   },
