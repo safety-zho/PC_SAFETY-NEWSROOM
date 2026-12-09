@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T10:52+09:00",
+ "updatedAt": "2026-12-09T11:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,22 +25,22 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
-   "id": "b7710bf128a7",
-   "title": "CJ대한통운 건설부문, 안전보건경영시스템 인증 취득",
-   "url": "https://n.news.naver.com/mnews/article/366/0001210366?sid=101",
-   "source": "조선일보",
-   "cat": "tech",
-   "day": "2026-12-09",
-   "count": 8
-  },
-  {
    "id": "beebcb80226c",
    "title": "KLPGA, 스포츠이벤트 안전경영시스템 인증 획득",
    "url": "https://www.yna.co.kr/view/AKR20261209057500007?input=1195m",
    "source": "연합뉴스",
    "cat": "tech",
    "day": "2026-12-09",
-   "count": 6
+   "count": 11
+  },
+  {
+   "id": "b7710bf128a7",
+   "title": "CJ대한통운 건설부문, 안전보건경영시스템 인증 취득",
+   "url": "https://n.news.naver.com/mnews/article/366/0001210366?sid=101",
+   "source": "조선일보",
+   "cat": "tech",
+   "day": "2026-12-09",
+   "count": 10
   },
   {
    "id": "ea007328d594",
@@ -52,25 +52,507 @@
    "count": 4
   },
   {
-   "id": "7bf001f52e05",
-   "title": "중진공, ‘ISO 45001’ 인증등…안전관리 체계 구축 ‘인정’",
-   "url": "https://www.metroseoul.co.kr/article/20261209500038",
-   "source": "metroseoul.co.kr",
-   "cat": "tech",
-   "day": "2026-12-09",
-   "count": 3
-  },
-  {
    "id": "8caf88eaa75e",
    "title": "여주 자원순환시설 60대 근로자 집게차서 추락해 중상",
    "url": "https://n.news.naver.com/mnews/article/001/0016487792?sid=102",
    "source": "연합뉴스",
    "cat": "acc",
    "day": "2026-12-09",
+   "count": 4
+  },
+  {
+   "id": "2ec68848b785",
+   "title": "무허가 위험물에 현장지휘 미흡까지… 소방관 순직 불렀다",
+   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=252026",
+   "source": "안전신문",
+   "cat": "sev",
+   "day": "2026-12-09",
    "count": 3
   }
  ],
  "articles": [
+  {
+   "title": "대한민국부사관정책발전협의회, 국가안보·사회안전 통합 대응체계 발전...",
+   "summary": "유채현 국제사이버대학교 ESG복지경영학과 특임교수, 이순영 화성서부경찰서 학부모폴리스연합단 고문, 임현아 한국청년국제정세분석연구소 국가안전연구부 연구원, 한귀환 신안보대응전략연구회 부회장도...",
+   "url": "https://www.thepublic.kr/news/articleView.html?idxno=330641",
+   "orig": "https://www.thepublic.kr/news/articleView.html?idxno=330641",
+   "source": "더퍼블릭",
+   "published": "2026-12-09T11:46+09:00",
+   "cat": "tech",
+   "id": "4b8b36171e0f",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "'부천 소방관 순직' 재발 막는다…위험물 공장 전수조사",
+   "summary": "소방청은 지난 10월 16일 경기 부천시 오정구 도장공장 화재 현장에서 발생한 순직사고와 관련해... 도장공장 세척실에서 발생했다. 작업자가 시너로 부품을 씻고 옮기는 과정에서 정전기로 유증기에 불이 붙은 것으로...",
+   "url": "https://n.news.naver.com/mnews/article/079/0004218443?sid=103",
+   "orig": "https://www.nocutnews.co.kr/news/6619226?utm_source=naver&utm_medium=article&utm_campaign=20261209114500",
+   "source": "노컷뉴스",
+   "published": "2026-12-09T11:45+09:00",
+   "cat": "sev",
+   "id": "4a5cedd715f8",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "추미애 경기도지사, 지방노동감독 첫발…첨단농업 경쟁력 강화도 현장서...",
+   "summary": "추미애 경기도지사가 지방노동감독 체계를 가동하며 노동자의 권익 보호와 산업재해 예방에 나서는 한편... 절단·끼임 사고 위험 요인, 안전장치 설치 여부 등을 살폈다. 추 지사는 \"어제와 오늘 안전했다고 해서 내일의...",
+   "url": "https://www.joongdo.co.kr/web/view.php?key=20261209010003061",
+   "orig": "https://www.joongdo.co.kr/web/view.php?key=20261209010003061",
+   "source": "중도일보",
+   "published": "2026-12-09T11:44+09:00",
+   "cat": "law",
+   "id": "7561b36e8c87",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "삼성전자, AI 통신망 활용해 공장 안전 관제·선박 용접 검증",
+   "summary": "삼성전자 AI 네트워크를 활용한 로봇이 정기 순찰 중에 안전모 미착용 근로자를 감지하고 있다. [사진... 공장 내 순찰 로봇과 이동형 CCTV에서 수집한 영상은 통신망을 통해 서버로 전달된다. AI가 영상 속 화재나...",
+   "url": "https://www.discoverynews.kr/news/articleView.html?idxno=1109149",
+   "orig": "https://www.discoverynews.kr/news/articleView.html?idxno=1109149",
+   "source": "discoverynews.kr",
+   "published": "2026-12-09T11:38+09:00",
+   "cat": "tech",
+   "id": "f9430655b71a",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "‘잠겨 있는 수유실·안전관리비 부실 정산’… 인천교통공사 종합감사...",
+   "summary": "역사 수유시설 95% 잠금·직원 탈의실 사용 퇴직자까지 업무용 패스 사용… 17건 처분 산업안전관리비·폐기물... 관리·감독을 철저히 하라”고 인천교통공사에 요구했다. 인천교통공사는 즉각 시정 조치했다고 인천시에...",
+   "url": "https://www.kyeongin.com/article/1776300",
+   "orig": "https://www.kyeongin.com/article/1776300",
+   "source": "경인일보",
+   "published": "2026-12-09T11:38+09:00",
+   "cat": "law",
+   "id": "8c8f0484e5c4",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "[단독] 한준호 '육아휴직 수급' 의혹…노동부에 '반환 신고서' 접수[영상...",
+   "summary": "한준호 행정안전부 장관 후보자가 과거 육아휴직 중 싱가포르 유학을 다녀온 사실이 알려진 가운데, 당시... 그러나 이 기간 중 4개월 동안은 싱가포르 경영대학교 교환학생 프로그램에 참여한 사실이 알려지며 논란이...",
+   "url": "https://n.news.naver.com/mnews/article/079/0004218432?sid=102",
+   "orig": "https://www.nocutnews.co.kr/news/6619214?utm_source=naver&utm_medium=article&utm_campaign=20261209113800",
+   "source": "노컷뉴스",
+   "published": "2026-12-09T11:38+09:00",
+   "cat": "law",
+   "id": "04d9df05d9b3",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "1848회 현장점검 결실… 서울 학교 건설현장 10개월째 중대재해 '제로'",
+   "summary": "10개월째 중대재해가 발생하지 않은 것으로 나타났다. 고용노동부는 지난 2월 서울 관악구 소재 중학교 내진보강공사 현장에서 인양 중이던 H빔이 떨어져 노동자 1명이 사망한 이후 서울지역 학교 건설현장을 대상으로...",
+   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=252028",
+   "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=252028",
+   "source": "안전신문",
+   "published": "2026-12-09T11:32+09:00",
+   "cat": "law",
+   "id": "bbcfa8846d2d",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "서울 초교 찾은 김영훈 장관 \"학교 건설현장 안전관리 사각지대 줄일 것...",
+   "summary": "지난 달 말 기준 총 1848회의 패트롤·점검을 실시했으며, 지난 2월 사망사고 이후 서울지역 학교 건설현장에서는 중대재해가 발생하지 않고 있다. 김 장관은 현장의 위험요인을 살피며 추락·낙하물 방지조치, 가설구조물...",
+   "url": "https://www.ajunews.com/view/20261209112651388",
+   "orig": "https://www.ajunews.com/view/20261209112651388",
+   "source": "아주경제",
+   "published": "2026-12-09T11:30+09:00",
+   "cat": "law",
+   "id": "9fe5ba8f7d0d",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "'농림식품기술기획평가원' K-ESG대상 국회 농해수위원장 표창 수상",
+   "summary": "사회(S) 부문에서는 산업안전 강화와 농식품 중소기업의 실질적 성장을 이끈 동반성장 행보가 높은 점수를 받았다. 농기평은 고용노동부 안전보건경영시스템(KOSHA-MS) 인증을 3년 연속 유지하고 체계적인 위험성...",
+   "url": "https://n.news.naver.com/mnews/article/586/0000143934?sid=101",
+   "orig": "https://www.sisajournal.com/news/articleView.html?idxno=396279",
+   "source": "시사저널",
+   "published": "2026-12-09T11:30+09:00",
+   "cat": "tech",
+   "id": "3dde48e46561",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "[기고-신유림]안전이라 쓰고 심리라고 읽는다",
+   "summary": "수많은 안전교육을 실시하고 작업절차를 정비하며 관리감독을 강화해도 산업재해는 좀처럼 줄어들지 않는다. 현장 곳곳에 안전수칙이 게시돼 있고 보호구와 안전시설이 갖춰져 있어도 사고는 반복된다. 이는 안전...",
+   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=252027",
+   "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=252027",
+   "source": "안전신문",
+   "published": "2026-12-09T11:28+09:00",
+   "cat": "law",
+   "id": "08b540758964",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "부산 지게차 정비업체서 하역 중 사고…40대 화물차 기사 사망",
+   "summary": "(사진= 부산경찰청 제공) 부산 강서구의 한 지게차 정비업체에서 하역 작업을 하던 40대 화물차 기사가 지게차에 눌려 숨지는 사고가 발생했다. 사고는 8일 오후 8시 13분경 강서구 지사동에 위치한 지게차 정비업체에서...",
+   "url": "https://idsn.co.kr/news/view/1065579794684459",
+   "orig": "https://idsn.co.kr/news/view/1065579794684459",
+   "source": "idsn.co.kr",
+   "published": "2026-12-09T11:26+09:00",
+   "cat": "sev",
+   "id": "d9ff32b15a3a",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "중대재해 10개월째 '0'…노동장관, 초교 공사장 찾아 안전 점검",
+   "summary": "서울 지역 학교 건설 현장에서는 지난 2월 사망사고가 발생한 이후 10개월째 중대재해가 발생하지 않고 있다. 고용노동부는 김 장관이 9일 서울 동대문구의 한 초등학교 개축공사 현장을 불시 방문해 안전관리 실태를...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009334860?sid=101",
+   "orig": "https://www.news1.kr/economy/employment-labor/6380989",
+   "source": "뉴스1",
+   "published": "2026-12-09T11:17+09:00",
+   "cat": "law",
+   "id": "870626ea0e0c",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "무허가 위험물에 현장지휘 미흡까지… 소방관 순직 불렀다",
+   "summary": "순직사고 발생 경위, 현장 대응 및 안전관리상 문제점 등을 조사했다. 조사단은 지난 10월 16일 부천시 오정구 소재 공장 건물 4층에서 발생한 화재가 작업자가 시너로 세척한 금속부품을 옮기는 과정에서 정전기에 의해...",
+   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=252026",
+   "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=252026",
+   "source": "안전신문",
+   "published": "2026-12-09T11:16+09:00",
+   "cat": "sev",
+   "id": "2ec68848b785",
+   "related": [
+    {
+     "source": "뉴스1",
+     "url": "https://n.news.naver.com/mnews/article/421/0009334888?sid=102",
+     "orig": "https://www.news1.kr/society/general-society/6381034",
+     "title": "부천 소방관 순직사고, 무허가 위험물에 현장 대응 미흡…공장 전수조사"
+    },
+    {
+     "source": "SBS",
+     "url": "https://n.news.naver.com/mnews/article/055/0001409204?sid=102",
+     "orig": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008884648&plink=ORI&cooper=NAVER",
+     "title": "부천 도장공장 소방관 순직 사고…무허가 위험물 사용·현장 지휘 미흡"
+    }
+   ],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "부천 도장공장 순직사고 원인은 ‘무허가 시너·불법 증축’…현장 인력...",
+   "summary": "경기 부천의 한 도장공장 화재 현장에서 진압 작전 중 순직한 고(故) 김진석 소방위 사고의 근본 원인이... 도장공장 세척실에서 시작됐다. 작업자가 시너로 금속부품을 세척한 뒤 옮기는 과정에서 정전기에 의해...",
+   "url": "https://n.news.naver.com/mnews/article/277/0005854031?sid=102",
+   "orig": "https://view.asiae.co.kr/article/2026120911134679269",
+   "source": "아시아경제",
+   "published": "2026-12-09T11:13+09:00",
+   "cat": "sev",
+   "id": "50332ffbae86",
+   "related": [
+    {
+     "source": "문화일보",
+     "url": "https://n.news.naver.com/mnews/article/021/0002838768?sid=102",
+     "orig": "https://www.munhwa.com/article/11637408?ref=naver",
+     "title": "소방청 “부천 도장공장 순직사고 원인은 무허가 위험물 사용 및 현장 ..."
+    }
+   ],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "다치면 쉬쉬하던 사람이 있기에... 산재도시 기록합니다",
+   "summary": "▲ 선체 블록이 적치된 현대중공업 야외 작업장의 모습 ⓒ 울산산재사망노동자 디지털기록관 추진위원회... '비정규직'과 '중대재해'가 넘쳐나는 도시 그로부터 20년이 흐른 지금은 얼마나 나아졌을까. 올해 울산광역시의...",
+   "url": "https://n.news.naver.com/mnews/article/047/0002538871?sid=102",
+   "orig": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003292730&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+   "source": "오마이뉴스",
+   "published": "2026-12-09T11:11+09:00",
+   "cat": "hlt",
+   "id": "2a219b7bcca9",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "[단독] “결혼 앞둔 아들, 쓰레기더미서 사망”…동료도 안전바도 없었...",
+   "summary": "‘이미 사망한 상태로 구조가 됐다’고….” 수화기 너머로 떨리던 A씨의 목소리가 먹먹하게 잠겼다. 이내... 사건을 맡은 경기북부경찰청 중대재해수사팀은 사고 발생 당시 다른 근로자가 현장에 있었는지를 비롯해...",
+   "url": "https://n.news.naver.com/mnews/article/025/0003571202?sid=102",
+   "orig": "https://www.joongang.co.kr/article/25485931",
+   "source": "중앙일보",
+   "published": "2026-12-09T11:10+09:00",
+   "cat": "sev",
+   "id": "f29e4c49e728",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "AI·IoT 접목 아이디어 한자리…현장 적용되도록 노력 [철도안전 혁신대...",
+   "summary": "우수상은 국민부문의 '선로 작업자 이동경로 최신판 전원 재확인 세계', 기관부문의 '데이터 기반 혼잡대응 철도안전관리 강화(서울교통공사)'가 받았다. 또 장려상은 국민부문의 '보고되지 않은 승객사고 114건, 보험·119...",
+   "url": "https://www.redaily.co.kr/news/articleView.html?idxno=18484",
+   "orig": "https://www.redaily.co.kr/news/articleView.html?idxno=18484",
+   "source": "redaily.co.kr",
+   "published": "2026-12-09T11:10+09:00",
+   "cat": "tech",
+   "id": "9c058274bc17",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "[천안-사건사고-12월 9일]",
+   "summary": "△천안 직산읍 공장서 70대 작업자 추락 충남 천안시 서북구 직산읍 한 공장에서 지난 8일 작업 중이던 A씨가 2층에서 추락했다. 이 사고로 A씨가 양쪽 발목과 오른쪽 손목 등에 통증을 호소해 출동한 119구급대에 의해...",
+   "url": "https://www.ccdailynews.com/news/articleView.html?idxno=2455696",
+   "orig": "https://www.ccdailynews.com/news/articleView.html?idxno=2455696",
+   "source": "충청일보",
+   "published": "2026-12-09T11:04+09:00",
+   "cat": "acc",
+   "id": "ac28e1cf22ec",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "경총 \"안전보건 공시 대상서 업무상 질병 제외해야\"",
+   "summary": "노동부가 마련한 가이드안은 근로복지공단의 산재 승인 통계를 기준으로 업무상 사고와 질병에 따른 부상자·질병이환자·사망자 수를 공개토록 하고 있다. 경총은 과거 작업환경에 기인한 업무상 질병까지 공시 대상에...",
+   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=252019",
+   "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=252019",
+   "source": "안전신문",
+   "published": "2026-12-09T11:02+09:00",
+   "cat": "hlt",
+   "id": "9f46cc6d81f3",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "경총, 산재 공시 기준 개선 건의…“기업 규모 등 고려해야”",
+   "summary": "경총은 근로복지공단의 산재 승인 통계를 기준으로 업무상 사고와 질병에 따른 부상·질병·사망자 수를 모두 공시하도록 한 가이드안이 기업의 현재 안전보건 관리 수준을 왜곡할 수 있다고 지적했다. 가령 20~30년 전...",
+   "url": "https://www.sentv.co.kr/article/view/sentv202612090011",
+   "orig": "https://www.sentv.co.kr/article/view/sentv202612090011",
+   "source": "서울경제TV",
+   "published": "2026-12-09T11:02+09:00",
+   "cat": "law",
+   "id": "a1315a06864a",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "경영계 “산재 공시, 기업 안전관리 왜곡 유발⋯합리적 조정바라”",
+   "summary": "우선 산재로 승인된 업무상 질병을 모두 공시 대상에 포함하면 과거 작업환경에서 발생한 질병까지 현재... 이에 경총은 업무상 질병이환·사망자 수를 공시 대상에서 제외하고, 공시단위를 재해율(%)을 공개하도록...",
+   "url": "https://www.viva100.com/article/20261209500168",
+   "orig": "https://www.viva100.com/article/20261209500168",
+   "source": "브릿지경제",
+   "published": "2026-12-09T11:02+09:00",
+   "cat": "hlt",
+   "id": "4b3d0b945298",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "“대기업일수록 불리” 경총, 산재 공시 가이드안에 반발",
+   "summary": "사고사망 재발방지 대책에 정부 재해조사보고서 링크를 연결하겠다는 방침도 철회를 요구했다. 기업이 작성한 대책과 보고서 내용이 다를 수 있고, 중대재해 수사가 길어지면 공시 시점과도 크게 어긋난다는 것이다....",
+   "url": "https://n.news.naver.com/mnews/article/011/0004690990?sid=101",
+   "orig": "https://www.sedaily.com/article/20124551?ref=naver",
+   "source": "서울경제",
+   "published": "2026-12-09T11:01+09:00",
+   "cat": "law",
+   "id": "2e336f0d4279",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "\"30년 전 산재까지 공시하라니\"…경총, 안전보건 공시제 개선 촉구",
+   "summary": "가령 20~30년 전 퇴직한 근로자가 올해 소음성 난청으로 산재 승인을 받으면 해당 기업은 이미 자동화 설비... 이에 경총은 업무상 질병으로 인한 재해자와 사망자 수를 공시 대상에서 제외하고, 이를 제외하기 어렵다면...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005616502?sid=101",
+   "orig": "https://www.fnnews.com/news/202612090944171219",
+   "source": "파이낸셜뉴스",
+   "published": "2026-12-09T11:01+09:00",
+   "cat": "hlt",
+   "id": "82355b221185",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "경총 “산재 공시, 기업 규모 고려 없으면 안전보건 수준 왜곡”",
+   "summary": "가이드안은 근로복지공단의 ‘산재 승인 통계’를 기준으로 소속 근로자의 질병이환자·사망자 수와 사고부상·사망자 수를 공시하도록 하고 있다. 경총은 “근로자 보호 취지로 폭넓게 산재로 인정되는 ‘업무상 질병’...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002734533?sid=101",
+   "orig": "https://biz.heraldcorp.com/article/10963255?ref=naver",
+   "source": "헤럴드경제",
+   "published": "2026-12-09T11:01+09:00",
+   "cat": "hlt",
+   "id": "435d4c4d8fff",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "\"30년 전 퇴직자 산재도 공시?\"…경총, 안전보건 공시 개선 건의",
+   "summary": "정부가 마련한 가이드안은 근로복지공단의 산재 승인 통계를 기준으로 업무상 질병이환자·사망자 수와 사고부상자·사망자 수를 공시하도록 했다. 경총은 업무상 질병의 경우 과거 작업환경을 이유로 산재 승인이...",
+   "url": "https://n.news.naver.com/mnews/article/119/0003164294?sid=101",
+   "orig": "https://www.dailian.co.kr/news/view/1724943/?sc=Naver",
+   "source": "데일리안",
+   "published": "2026-12-09T11:01+09:00",
+   "cat": "hlt",
+   "id": "ea012982c5ed",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "경총 “산재 공시서 업무상 질병 빼고 재해자 수 대신 재해율 공개해야...",
+   "summary": "고용노동부 가이드안은 근로복지공단의 산재 승인 통계를 기준으로 업무상 질병 이환자·사망자 수와 사고 부상자·사망자 수를 공시하도록 했다. 경총은 과거 작업환경에서 비롯된 질병이 산재로 승인되면 작업환경을...",
+   "url": "https://www.etoday.co.kr/news/view/2658446",
+   "orig": "https://www.etoday.co.kr/news/view/2658446",
+   "source": "이투데이",
+   "published": "2026-12-09T11:00+09:00",
+   "cat": "acc",
+   "id": "46583d004362",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "경총 \"수십년 전 퇴직자 업무상 질병까지 산재 공시…왜곡 우려\"",
+   "summary": "경총은 또 건설 일용직과 같이 여러 기업에서 장기간 근무하면서 발생한 업무상 질병도 최종 근무 기업의 산재로 집계돼 불합리한 공시 의무가 발생한다고 지적했다. 경총은 \"기업 규모에 대한 고려 없이 부상자·사망자...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016488408?sid=101",
+   "orig": "https://www.yna.co.kr/view/AKR20261208182500003?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-09T11:00+09:00",
+   "cat": "hlt",
+   "id": "c4f5c5bed165",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "\"30년 일해 생긴 병, 3일 근무 기업 책임?…산재 공시 개선 필요\"",
+   "summary": "정부의 가이드안에 따르면 기업은 근로복지공단의 산재 승인 통계를 기준으로 업무상 질병 및 사고로 인한 부상자·환자·사망자 수를 공시해야 한다. 경총은 근로복지공단의 산재 적용 기업 판단 기준에 따라 여러...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009334752?sid=101",
+   "orig": "https://www.news1.kr/industry/general-industry/6380879",
+   "source": "뉴스1",
+   "published": "2026-12-09T11:00+09:00",
+   "cat": "hlt",
+   "id": "113f91b81fad",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "\"30년 전 퇴직자 난청까지 공시?\"… 경총 \"업무상 질병 제외해야\"",
+   "summary": "가이드안은 근로복지공단의 '산재 승인 통계'를 기준으로 소속 근로자의 질병이환자·사망자 수와 사고부상·사망자 수를 공시하도록 규정하고 있다. 경총은 산재로 승인되려면 신청 상병과 업무 간 관련성이 입증돼야...",
+   "url": "https://n.news.naver.com/mnews/article/277/0005854010?sid=101",
+   "orig": "https://view.asiae.co.kr/article/2026120908563183323",
+   "source": "아시아경제",
+   "published": "2026-12-09T11:00+09:00",
+   "cat": "hlt",
+   "id": "ee33fa636394",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "인천 제물포구, 중대재해 판결 사례와 정부 정책 동향 공유하며 실효성...",
+   "summary": "구는 각 부서에 건설공사 산업안전보건관리비 적정 계상과 현업근로자의 보호장구 착용, 야외행사 개최 시 관람객 동선과 작업구역 분리 등 사업별 특성을 고려한 안전관리를 당부했다. 겨울철 한파에 대비해 옥외...",
+   "url": "https://www.kmaeil.com/news/articleView.html?idxno=661483",
+   "orig": "https://www.kmaeil.com/news/articleView.html?idxno=661483",
+   "source": "경인매일",
+   "published": "2026-12-09T11:00+09:00",
+   "cat": "sev",
+   "id": "4d381711b469",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "노동장관, 초등학교 공사현장 불시점검…추락·감전 위험 개선 지시",
+   "summary": "지난달 말까지 긴급자동차 패트롤 244회, 지킴이 점검 1604회 등 총 1848회의 패트롤·점검을 실시했으며 지난 2월 사망사고 이후 서울지역 학교 건설현장에서는 중대재해가 발생하지 않고 있다. 노동부는 내년에도...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014372019?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261209_0003901628",
+   "source": "뉴시스",
+   "published": "2026-12-09T10:59+09:00",
+   "cat": "acc",
+   "id": "18d7c71a5b59",
+   "related": [
+    {
+     "source": "연합뉴스",
+     "url": "https://n.news.naver.com/mnews/article/001/0016488426?sid=102",
+     "orig": "https://www.yna.co.kr/view/AKR20261209079100530?input=1195m",
+     "title": "노동장관, 학교 공사현장 불시점검…추락·이례적 폭우 대비"
+    }
+   ],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "학교 건설현장서 6년간 71명 사망…김영훈 장관 \"점검·감독 강화\"",
+   "summary": "건설현장에서 사망사고가 발생한 이후 지난달 말까지 1848회의 패트롤점검을 실시하는 등 학교 건설현장에 대한 산재예방활동을 집중했고, 이후 서울 지역 학교 건설현장에서는 중대재해가 발생하지 않았다. 김 장관은...",
+   "url": "https://www.newspim.com/news/view/20261209000531",
+   "orig": "https://www.newspim.com/news/view/20261209000531",
+   "source": "뉴스핌",
+   "published": "2026-12-09T10:59+09:00",
+   "cat": "sev",
+   "id": "f479c425c1ed",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "재계 \"업무상 질병 추정제, 산재 판정 체계 혼란 우려\"",
+   "summary": "국회 소관 상임위 소위원회를 통과한 '업무상 질병 추정제'에 대해 재계가 우려의 목소리를 냈다. 지난 8일 국회 기후에너지환경노동위원회 고용노동법안심사소위원회는 근로자의 질병 종류와 업무상 유해·위험요인 노출...",
+   "url": "https://n.news.naver.com/mnews/article/008/0005452782?sid=101",
+   "orig": "https://www.mt.co.kr/industry/2026/12/09/2026120910533516638",
+   "source": "머니투데이",
+   "published": "2026-12-09T10:59+09:00",
+   "cat": "hlt",
+   "id": "fecc3afe5205",
+   "related": [
+    {
+     "source": "뉴스1",
+     "url": "https://n.news.naver.com/mnews/article/421/0009334761?sid=101",
+     "orig": "https://www.news1.kr/industry/general-industry/6380909",
+     "title": "경제계, '업무상 질병 추정제' 소위 통과에 \"판정체계 혼란 초래\""
+    },
+    {
+     "source": "서울경제",
+     "url": "https://n.news.naver.com/mnews/article/011/0004690981?sid=101",
+     "orig": "https://www.sedaily.com/article/20124562?ref=naver",
+     "title": "경영계 “업무상 질병 추정제, 산재 판정에 혼란 초래”"
+    }
+   ],
+   "day": "2026-12-09",
+   "watch": []
+  },
+  {
+   "title": "여주시·라오스, 계절근로자 확대 앞두고 안전관리 협의",
+   "summary": "폭염에 대응하고 작업 중 사고를 예방하기 위한 교육을 강화하는 방안도 논의했다. 라오스 측은 입·출국 인솔 인력 지원과 안전사고 예방교육 강화에 협조하기로 했다. 통역사 인건비는 내부 검토를 거쳐 지원 방안을...",
+   "url": "https://www.farmnmarket.com/news/article.html?no=29000",
+   "orig": "https://www.farmnmarket.com/news/article.html?no=29000",
+   "source": "farmnmarket.com",
+   "published": "2026-12-09T10:54+09:00",
+   "cat": "tech",
+   "id": "24dc0355a692",
+   "related": [],
+   "day": "2026-12-09",
+   "watch": []
+  },
   {
    "title": "박서아 경운대 간호학과 교수, 우수논문상·학술지 편집자상 수상",
    "summary": "여성 제조업 근로자의 건강관리와 산업현장 안전보건체계 개선을 위한 기초자료를 제시했다. 박 교수는 인공지능(AI) 튜터를 활용한 분만간호 시뮬레이션 교육 프로그램의 개발과 효과를 검증한 논문으로 학술지...",
@@ -249,7 +731,14 @@
    "published": "2026-12-09T10:19+09:00",
    "cat": "tech",
    "id": "9cd6a0e5ff8b",
-   "related": [],
+   "related": [
+    {
+     "source": "이투데이",
+     "url": "https://www.etoday.co.kr/news/view/2658748",
+     "orig": "https://www.etoday.co.kr/news/view/2658748",
+     "title": "축구협회, 고교 전국대회 3개 안전경영시스템 인증…아마추어 축구 최초"
+    }
+   ],
    "day": "2026-12-09",
    "watch": []
   },
@@ -338,6 +827,36 @@
      "url": "https://www.news1.kr/sports/golf/6380929",
      "orig": "https://www.news1.kr/sports/golf/6380929",
      "title": "KLPGA, 골프 단체 최초 스포츠이벤트 안전경영 인증 획득"
+    },
+    {
+     "source": "chungnamilbo.co.kr",
+     "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=925772",
+     "orig": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=925772",
+     "title": "한국여자프로골프협회, 골프 단체 최초 스포츠이벤트 안전경영시스템 ..."
+    },
+    {
+     "source": "서울신문",
+     "url": "https://www.seoul.co.kr/news/sport/golf/2026/12/09/20261209500083?wlog_tag3=naver",
+     "orig": "https://www.seoul.co.kr/news/sport/golf/2026/12/09/20261209500083?wlog_tag3=naver",
+     "title": "KLPGA, 스포츠이벤트 안전경영시스템 인증 받아"
+    },
+    {
+     "source": "스포츠서울",
+     "url": "https://www.sportsseoul.com/news/read/1655411?ref=naver",
+     "orig": "https://www.sportsseoul.com/news/read/1655411?ref=naver",
+     "title": "안전한 KLPGA 투어 공인! 골프 단체 최초 ‘안전경영시스템’ 인증"
+    },
+    {
+     "source": "maniareport.com",
+     "url": "https://www.maniareport.com/view.php?ud=20261209110332363018ef25b590_19",
+     "orig": "https://www.maniareport.com/view.php?ud=20261209110332363018ef25b590_19",
+     "title": "KLPGA, 골프 단체 최초 스포츠이벤트 안전경영시스템 인증 획득"
+    },
+    {
+     "source": "프라임경제",
+     "url": "http://www.newsprime.co.kr/news/article.html?no=758396",
+     "orig": "http://www.newsprime.co.kr/news/article.html?no=758396",
+     "title": "한국여자프로골프협회, 스포츠이벤트 안전경영시스템 인증 획득"
     }
    ],
    "day": "2026-12-09",
@@ -430,7 +949,14 @@
    "published": "2026-12-09T09:56+09:00",
    "cat": "tech",
    "id": "f8c60a18b2de",
-   "related": [],
+   "related": [
+    {
+     "source": "siminilbo.co.kr",
+     "url": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160272543300816",
+     "orig": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160272543300816",
+     "title": "대한산업안전협회, 유관기관과 ‘지게차 사고 예방 캠페인’ 전개"
+    }
+   ],
    "day": "2026-12-09",
    "watch": []
   },
@@ -524,6 +1050,18 @@
      "url": "https://www.inthenews.co.kr/news/article.html?no=95670",
      "orig": "https://www.inthenews.co.kr/news/article.html?no=95670",
      "title": "CJ대한통운 건설부문, 안전보건경영시스템 인증·안전경영대상 최우수상"
+    },
+    {
+     "source": "머니투데이",
+     "url": "https://n.news.naver.com/mnews/article/008/0005452789?sid=101",
+     "orig": "https://www.mt.co.kr/estate/2026/12/09/2026120910521257735",
+     "title": "CJ대한통운 건설부문, 안전보건경영시스템 인증 획득"
+    },
+    {
+     "source": "paxetv.com",
+     "url": "http://www.paxetv.com/news/articleView.html?idxno=289014",
+     "orig": "http://www.paxetv.com/news/articleView.html?idxno=289014",
+     "title": "CJ대한통운 건설부문, 한국산업안전보건공단 'KOSHA-MS' 인증 취득"
     }
    ],
    "day": "2026-12-09",
@@ -785,7 +1323,14 @@
    "published": "2026-12-09T08:17+09:00",
    "cat": "tech",
    "id": "eff509c8cbc5",
-   "related": [],
+   "related": [
+    {
+     "source": "아주경제",
+     "url": "https://www.ajunews.com/view/20261209105139191",
+     "orig": "https://www.ajunews.com/view/20261209105139191",
+     "title": "중진공, 재난 대응·안전보건 역량 국제 기준 인정...통합인증 획득"
+    }
+   ],
    "day": "2026-12-09",
    "watch": []
   },
@@ -836,6 +1381,12 @@
      "url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546471",
      "orig": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546471",
      "title": "여주 자원순환시설서 60대 근로자 추락"
+    },
+    {
+     "source": "idsn.co.kr",
+     "url": "https://idsn.co.kr/news/view/1065579977233232",
+     "orig": "https://idsn.co.kr/news/view/1065579977233232",
+     "title": "여주 자원순환시설서 집게차 조종석 오르던 근로자 추락…60대 중상"
     }
    ],
    "day": "2026-12-09",
@@ -3796,6 +4347,12 @@
      "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1320502",
      "orig": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1320502",
      "title": "성동구, 산업안전기동대 소규모 사업장 산업재해 예방 '효과 톡톡'"
+    },
+    {
+     "source": "국제뉴스",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3776505",
+     "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3776505",
+     "title": "성동구, '산업안전기동대' 운영 1주년... 소규모 사업장 846곳 점검"
     }
    ],
    "day": "2026-12-08",
