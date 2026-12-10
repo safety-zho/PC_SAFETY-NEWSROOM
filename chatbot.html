@@ -302,6 +302,21 @@ const DF=new Map();function df(t){if(!DF.has(t))DF.set(t,DOCS.filter(d=>d.nx.inc
 const MASKS=[[/소방/,/소방안전관리/g,'소방_관리'],[/휴게/,/휴게시/g,'휴_시']];
 function maskSig(){return MASKS.map(m=>m[0].test(QRAW)?'0':'1').join('')}
 function masked(d,sig){if(!/1/.test(sig))return [d.nt,d.nx];d._m=d._m||{};if(!d._m[sig]){let t=d.nt,x=d.nx;MASKS.forEach((m,i)=>{if(sig[i]==='1'){t=t.replace(m[1],m[2]);x=x.replace(m[1],m[2])}});d._m[sig]=[t,x]}return d._m[sig]}
+/* 벌칙·과태료 조문은 법마다 제목이 같아('과태료') '안전검사 과태료' 같은 산안법 질문에 화재예방법·산재보험법 과태료가 앞서 나옴
+   → 질문에 그 분야(소방·산재보험·중처법)를 가리키는 말이 없으면 그 분야의 벌칙·과태료 조문은 뒤로.
+   잘못 밀면 맞는 답(소방·다중이용업소 과태료)이 사라지므로 애매하면 밀지 않음: 분야 낱말(PENG)이 있거나
+   질문 핵심어가 그 분야 조문 제목·절 제목에 있으면('방염'·'영업장'·'내부구획'·'자체점검') 밀지 않음.
+   소방은 매장 업종 질문('제과점·카페·학원 과태료')이 많아 더 좁게: 핵심어가 모두 산안 쪽 조문 제목에 있을 때만 밈 */
+const PENT=/벌칙|과태료|양벌/,PENW=/^(과태료|벌칙|양벌|양벌규정|벌금|처벌|부과|부과기준|금액|위반|미설치|미실시|미이행|취급|금지|보관|비치|운영|산재|차이|종류|비교)$/,/* 분야를 가리지 못하는 말('산재'는 현장에서 대개 산업재해) */
+  PENG={'소방':/소방|화재|화기|소화|피난|방화|다중이용|위험물(?!질)|불꽃|용접|불을|pc방|피시방|노래방|노래연습|찜질|고시원|휴게음식|일반음식|완비|매장|점포|가게/,
+    '산재보험':/산재보험|산재신청|산재처리|산재승인|산재급여|산재보상|산업재해보상|보험급여|보험료|요양|급여|보상|근로복지공단|유족|장해급여|장해등급|장해보상|진료/,
+    '중대재해처벌':/중대재해|중처|경영책임자|중대시민/};
+const grpOf=d=>d.kind==='tech'?'소방':(LAWM[d.law]||{}).group;
+const PGT=new Map();function grpTitle(g,t){const k=g+'|'+t;if(!PGT.has(k))PGT.set(k,DOCS.some(d=>(d.kind==='art'||d.kind==='appx')&&grpOf(d)===g&&(d.nt.includes(t)||(!!d.np&&d.np.includes(t)))));return PGT.get(k)}
+const PENQ={k:null,v:null};function penKeep(){if(PENQ.k===QRAW)return PENQ.v;const nq=norm(QRAW),S=tokens(QRAW).map(norm).filter(t=>t.length>=2&&!WEAK.has(t)&&!PENW.test(t)),v={};
+  for(const g in PENG)v[g]=PENG[g].test(nq)||(g==='소방'&&FACT.test(nq))||S.some(t=>grpTitle(g,t));
+  if(S.some(t=>!/(면|때|요|까|니|다)$/.test(t)&&!grpTitle('산업안전보건',t)&&!Object.values(PENG).some(r=>r.test(t))))v['소방']=true;PENQ.k=QRAW;PENQ.v=v;return v}
+function penOther(d){if(!PENT.test(d.title||''))return false;const g=grpOf(d);return g in PENG&&!penKeep()[g]}
 function searchLaw(w,haz,only){if(ood())return [];const N=DOCS.length,boost=new Set(haz.flatMap(h=>h.arts)),NQ=norm(QRAW),SG=maskSig();const res=[];
   /* 소방시설 질문에 설비 이름(예: '전기저장장치'→전기저장시설, '할론', '분말소화설비')이 있으면 그 화재안전기준을 주요 기준처럼 보고, 기준 이름도 검색어로 더한다 */
   const SH=new Set(FACT.test(NQ)?Object.values(NFSTD).filter(x=>(x.stems||[]).some(t=>NQ.includes(t))).map(x=>x.code):[]);if(SH.size){w=new Map(w);SH.forEach(c=>{const n=norm(NFSTD[c].name);if(!NF_MAIN.has(c)&&!(w.get(n)>=1))w.set(n,1)});if(w.has('위치')&&!w.has('장소'))w.set('장소',.9)}
@@ -314,7 +329,7 @@ function searchLaw(w,haz,only){if(ood())return [];const N=DOCS.length,boost=new 
     if(s>0&&(d.kind==='qa'||d.kind==='tech')&&!tHit&&hits<2)continue;
     if(s>0&&d.nt.length>=3&&NQ.includes(d.nt))s*=w.has(d.nt)?2.2:1.5;
     if(s>0&&/기관/.test(d.title)&&!/기관/.test(QRAW))s*=.4;if(s>0&&/건설업|건설공사|건설현장/.test(d.title)&&!/건설|공사|산안비|안전관리비|기초안전/.test(QRAW))s*=.5;/* 점포·공장 질문에 건설업 전용 조문이 앞서지 않게 *//* 'OO기관 지정·평가' 같은 행정 조문은 질문에 '기관'이 없으면 뒤로 */
-    if(s>0&&boost.has(d.id))s+=4;if(s>0&&DEMOTE.test(d.path||'')&&!DEMOTE.test(QRAW))s*=.35;
+    if(s>0&&boost.has(d.id))s+=4;if(s>0&&DEMOTE.test(d.path||'')&&!DEMOTE.test(QRAW))s*=.35;if(s>0&&penOther(d))s*=.3;
     if(s>0&&d.kind==='qa')s*=.8;if(s>0&&d.kind==='tech')s*=(NF_MAIN.has(d.std)||QRAW.includes((NFSTD[d.std]||{}).name||'@@')||SH.has(d.std)?.6:.25);
     if(s>0&&only&&!only(d))continue;if(s>0)res.push([s,d])}
   res.sort((a,b)=>b[0]-a[0]);if(!res.length)return [];const top=res[0][0];const ok=res.filter(r=>r[0]>=top*.35&&r[0]>2);
