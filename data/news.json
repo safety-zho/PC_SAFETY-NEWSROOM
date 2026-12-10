@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T16:52+09:00",
+ "updatedAt": "2026-12-10T17:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "newsdream.kr",
    "cat": "law",
    "day": "2026-12-10",
-   "count": 22
+   "count": 23
   },
   {
    "id": "e27e46b6871f",
@@ -52,6 +52,15 @@
    "count": 10
   },
   {
+   "id": "f851f9872057",
+   "title": "경기도, 소방관 안전·처우개선 53개 과제 추진…화재진압 로봇 등 도입",
+   "url": "https://n.news.naver.com/mnews/article/277/0005854610?sid=102",
+   "source": "아시아경제",
+   "cat": "acc",
+   "day": "2026-12-10",
+   "count": 8
+  },
+  {
    "id": "d80da33d62a0",
    "title": "영종구, 스태츠칩팩코리아와 근로자 건강증진 협약…2027년 사업 추진",
    "url": "https://www.thepowernews.co.kr/view.php?ud=2026121010580215493dfcd109a8_7",
@@ -59,18 +68,464 @@
    "cat": "hlt",
    "day": "2026-12-10",
    "count": 7
-  },
-  {
-   "id": "f851f9872057",
-   "title": "경기도, 소방관 안전·처우개선 53개 과제 추진…화재진압 로봇 등 도입",
-   "url": "https://n.news.naver.com/mnews/article/277/0005854610?sid=102",
-   "source": "아시아경제",
-   "cat": "acc",
-   "day": "2026-12-10",
-   "count": 7
   }
  ],
  "articles": [
+  {
+   "title": "대구 산재 사망자 63% 급감…고용부 중대재해 예방 평가 '최고 등급'",
+   "summary": "대구시 제공 대구지역 산업현장의 사고 사망자가 1년 새 60% 이상 줄어들며 고용노동부의 중대재해 예방사업 성과평가에서 최고 등급인 A등급을 받았다. 대구시는 10일 열린 고용노동부 성과평가회에서 중대재해 예방 분야...",
+   "url": "https://www.dkilbo.com/news/articleView.html?idxno=564032",
+   "orig": "https://www.dkilbo.com/news/articleView.html?idxno=564032",
+   "source": "dkilbo.com",
+   "published": "2026-12-10T17:46+09:00",
+   "cat": "sev",
+   "id": "68c4f5d6bfb1",
+   "related": [],
+   "day": "2026-12-10",
+   "watch": []
+  },
+  {
+   "title": "현대엔지니어링 안성 교량 붕괴로 받은 8개월 영업정지 효력 정지 : 수주...",
+   "summary": "이 사고로 작업 중이던 근로자 10명이 추락해 4명이 숨지고 6명이 다쳤다. 국토교통부는 사고 책임을 물어 11월10일 현대엔지니어링에 토목건축공사업 8개월 영업정지 처분을 내렸다. 당초 영업정지 기간은 2027년...",
+   "url": "https://www.huffingtonpost.kr/article/262837",
+   "orig": "https://www.huffingtonpost.kr/article/262837",
+   "source": "허프포스트코리아",
+   "published": "2026-12-10T17:36+09:00",
+   "cat": "acc",
+   "id": "ce941862ea98",
+   "related": [],
+   "day": "2026-12-10",
+   "watch": []
+  },
+  {
+   "title": "우아한청년들, 라이더 도로안전 제보 9653건…전년比 58% 증가",
+   "summary": "배달의민족 물류서비스를 담당하는 우아한청년들은 한국교통안전공단(TS)과 서울 중구 한국프레스센터에서... 우아한청년들은 이 밖에도 라이더 안전교육시설 '배민라이더스쿨'과 안전·보건 전문가 협의체인 '라이더...",
+   "url": "https://www.thepublic.kr/news/articleView.html?idxno=330933",
+   "orig": "https://www.thepublic.kr/news/articleView.html?idxno=330933",
+   "source": "더퍼블릭",
+   "published": "2026-12-10T17:36+09:00",
+   "cat": "tech",
+   "id": "409844d109fa",
+   "related": [],
+   "day": "2026-12-10",
+   "watch": []
+  },
+  {
+   "title": "5천만명 붕괴 5년 늦췄지만 … 생산인구 10년뒤 381만명↓",
+   "summary": "3600만명대 추락 출산율 반등과 외국인 유입 확대로 인해 총인구가 5000만명을 밑도는 시점이 기존... 외국인 근로자와 유학생 유입 확대도 한몫했다. 2030년 국제순유입 인구 전망치는 기존 6만5000명에서...",
+   "url": "https://n.news.naver.com/mnews/article/009/0005776264?sid=101",
+   "orig": "https://www.mk.co.kr/article/12231240",
+   "source": "매일경제",
+   "published": "2026-12-10T17:34+09:00",
+   "cat": "acc",
+   "id": "5d0625d87f83",
+   "related": [],
+   "day": "2026-12-10",
+   "watch": []
+  },
+  {
+   "title": "한국수자원공사, 스마트 안전장비로 협력사 '안전 사각지대' 줄인다",
+   "summary": "산업현장에서 유해가스 노출과 추락은 근로자의 생명을 위협하는 대표적인 위험요소다. 스마트 가스 측정기는 작업환경의 위험 신호를 파악하는 데 활용되며 추락 감지 에어백은 추락 상황을 감지해 충격을 줄이도록...",
+   "url": "https://www.e-science.co.kr/news/articleView.html?idxno=142028",
+   "orig": "https://www.e-science.co.kr/news/articleView.html?idxno=142028",
+   "source": "e-science.co.kr",
+   "published": "2026-12-10T17:30+09:00",
+   "cat": "hlt",
+   "id": "b2f3d720a24a",
+   "related": [],
+   "day": "2026-12-10",
+   "watch": []
+  },
+  {
+   "title": "18톤까지 전동으로…HD현대사이트솔루션, 디젤 지게차 텃밭 뚫는다",
+   "summary": "HD현대사이트솔루션은 국내에서 연간 1500대 수준의 전동지게차를 판매하고 있으며, 지난 4월 3.5톤 이하 소형 전동지게차 17개 모델에 대해 한국산업안전보건공단의 안전인증(S마크)을 받았다. 다만 전동화가 모든...",
+   "url": "https://www.ceoscoredaily.com/page/view/2026121010103905204",
+   "orig": "https://www.ceoscoredaily.com/page/view/2026121010103905204",
+   "source": "ceoscoredaily.com",
+   "published": "2026-12-10T17:30+09:00",
+   "cat": "tech",
+   "id": "b74041391dc3",
+   "related": [],
+   "day": "2026-12-10",
+   "watch": []
+  },
+  {
+   "title": "수자원공사, 위험요소 2455건 제거... 중대재해 0건 유지",
+   "summary": "조끼형 추락 감지 에어백 등 맞춤형 안전장비도 무상으로 대여했다. 양 사장은 사고 예방을 위한 지출을 비용이 아닌 투자로 인식해야 한다고 강조하며 협력사 근로자에게도 충분한 휴식 시간과 공간이 제공될 수 있도록...",
+   "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=926172",
+   "orig": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=926172",
+   "source": "chungnamilbo.co.kr",
+   "published": "2026-12-10T17:28+09:00",
+   "cat": "tech",
+   "id": "b0bae2c8ee8f",
+   "related": [],
+   "day": "2026-12-10",
+   "watch": []
+  },
+  {
+   "title": "우아한청년들·한국교통안전공단, '2026 라이더 도로안전 시민점검단 시...",
+   "summary": "이와 함께 고용노동부·국토교통부·경찰청이 참여하는 '배달 플랫폼 종사자의 안전하고 건강한 일터... 외부 전문가 거버넌스 '라이더 안전경영위원회' 운영을 통해 배달 산업 전반의 안전 표준을 정립해 나가고 있다.",
+   "url": "http://www.ttlnews.com/news/articleView.html?idxno=3171334",
+   "orig": "http://www.ttlnews.com/news/articleView.html?idxno=3171334",
+   "source": "ttlnews.com",
+   "published": "2026-12-10T17:28+09:00",
+   "cat": "law",
+   "id": "5d4c4a73b01d",
+   "related": [],
+   "day": "2026-12-10",
+   "watch": []
+  },
+  {
+   "title": "울산 산업안전 기업 세이프, 청년 일경험 우수사례 공모전 장관상",
+   "summary": "울산의 산업안전 기업 ㈜세이프(대표 이상범)는 10일 서울 JW메리어트 동대문 스퀘어에서 열린 '내일을 여는 청년의 날' 행사에서 고용노동부의 '2026년 미래내일 일경험 우수사례 공모전' 기업수기 부문 우수상(장관상)을...",
+   "url": "https://www.iusm.co.kr/news/articleView.html?idxno=1071562",
+   "orig": "https://www.iusm.co.kr/news/articleView.html?idxno=1071562",
+   "source": "울산매일",
+   "published": "2026-12-10T17:26+09:00",
+   "cat": "law",
+   "id": "ea22b19a72eb",
+   "related": [],
+   "day": "2026-12-10",
+   "watch": []
+  },
+  {
+   "title": "휴온스, 현장 위험요인 사전 발굴...산업안전보건 우수기업 인증",
+   "summary": "휴온스는 지난 9일 제천시가 주관하는 '2026 산업안전보건 우수기업'에 선정돼 인증 현판을 받았다. 제천시가 올해 처음 도입한 해당 제도는 관내 기업의 안전보건 체계 구축과 안전문화 확산을 위해 마련됐다. 휴온스는...",
+   "url": "https://www.e-science.co.kr/news/articleView.html?idxno=142002",
+   "orig": "https://www.e-science.co.kr/news/articleView.html?idxno=142002",
+   "source": "e-science.co.kr",
+   "published": "2026-12-10T17:26+09:00",
+   "cat": "hlt",
+   "id": "40f03ba15c10",
+   "related": [],
+   "day": "2026-12-10",
+   "watch": []
+  },
+  {
+   "title": "박홍배, 대리운전 노동자 증언대회 개최…대리운전법 제정 시사",
+   "summary": "이밖에도 산업안전보건법상 전속성 요건에 따른 안전보건 사각지대도 지적됐다. 참석자들은 주요 제도 개선 과제로 △수수료 상한제 도입 및 우회 징수 금지 △표준계약서 사용 의무화 △보수 산정 체계 투명성 확보...",
+   "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196126",
+   "orig": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196126",
+   "source": "wikileaks-kr.org",
+   "published": "2026-12-10T17:22+09:00",
+   "cat": "hlt",
+   "id": "0dc32b9426cd",
+   "related": [],
+   "day": "2026-12-10",
+   "watch": []
+  },
+  {
+   "title": "인천시설공단, 국무총리 표창…안전문화 확산 유공 공로",
+   "summary": "공단은 전사적인 노력을 통해 올해 안전보건경영시스템(ISO 45001)과 재해경감 우수기업 인증을 획득하기도 했다. 인공지능(AI) 안전관리 대상, 저탄소 대상, 대한민국 ESG(환경·사회·지배구조) 대상 등을 받았으며 전국...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014376370?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261210_0003904263",
+   "source": "뉴시스",
+   "published": "2026-12-10T17:21+09:00",
+   "cat": "tech",
+   "id": "ecf923d7259a",
+   "related": [],
+   "day": "2026-12-10",
+   "watch": []
+  },
+  {
+   "title": "코레일네트웍스, 위험은 미리 찾고 안전은 함께 지킨다 [PS]",
+   "summary": "사업장 내 유해·위험요인 관리와 산업재해 예방 활동 등 안전보건경영 전반이 심사 대상이다. 코레일네트웍스는 2021년 12월 처음으로 ISO 45001 인증을 획득했다. 이후 본사와 주차장, 광역·여객철도 역사 운영 및...",
+   "url": "https://n.news.naver.com/mnews/article/382/0001309648?sid=101",
+   "orig": "https://sports.donga.com/economy/article/all/20261210/135178921/1",
+   "source": "동아일보",
+   "published": "2026-12-10T17:20+09:00",
+   "cat": "tech",
+   "id": "d32a47f90f7a",
+   "related": [],
+   "day": "2026-12-10",
+   "watch": []
+  },
+  {
+   "title": "함께 만드는 일터의 안전…CJ푸드빌, 협력사와 맞손",
+   "summary": "김재형 숭실대 안전융합대학원 교수가 산업안전 관련 법령을 주제로 특강을 진행했다. CJ푸드빌... 안전보건경영시스템(ISO45001) 인증을 취득했다. 비상상황 대응훈련과 전기시설 특별진단 등 사고 예방 활동도 실시하고...",
+   "url": "https://n.news.naver.com/mnews/article/031/0001083029?sid=101",
+   "orig": "http://www.inews24.com/view/2036166",
+   "source": "아이뉴스24",
+   "published": "2026-12-10T17:19+09:00",
+   "cat": "tech",
+   "id": "8ed9c86dafa3",
+   "related": [],
+   "day": "2026-12-10",
+   "watch": []
+  },
+  {
+   "title": "대구시의회 고병수 의원, 건설현장 재해 줄인다…안전관리 지원 조례 개...",
+   "summary": "건설산업 재해자·사망자 각각 전체 산업재해의 25% 차지 건설근로자 재해예방 사업 지속 추진·행정·재정적... 고 의원에 따르면 대구시는 올해 정부의 중대재해 근절 기조에 맞춰 제조업과 광업, 건설업 등을 대상으로...",
+   "url": "https://www.eroun.net/news/articleView.html?idxno=98545",
+   "orig": "https://www.eroun.net/news/articleView.html?idxno=98545",
+   "source": "eroun.net",
+   "published": "2026-12-10T17:18+09:00",
+   "cat": "law",
+   "id": "112b97a4b05d",
+   "related": [],
+   "day": "2026-12-10",
+   "watch": []
+  },
+  {
+   "title": "전북 소기업에 20억 투입했더니…매출 17% 늘고 일자리 89개 창출",
+   "summary": "참석자들은 산업재해 예방과 안전한 작업환경 조성을 위해 산업안전보건법 및 중대재해처벌법 관련 교육을 받았다. 전북도는 이번 사업의 성과가 개별 기업의 성장에 그치지 않고 도내 제조업 전반의 경쟁력 강화로...",
+   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892847",
+   "orig": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892847",
+   "source": "한스경제",
+   "published": "2026-12-10T17:18+09:00",
+   "cat": "hlt",
+   "id": "8bfe127a85de",
+   "related": [],
+   "day": "2026-12-10",
+   "watch": []
+  },
+  {
+   "title": "[속보] 음성 한 공장서 H빔 구조물 낙하⋯50대 기사 1명 숨져",
+   "summary": "충북 음성 한 공장에서 50대 운전기사가 사망하는 사고가 발생했다. 10일 충북소방본부 등에 따르면 이날... B씨를 상대로 정확한 사건 경위를 조사하는 한편, 사업주의 중대재해처벌법 위반 여부 또한 들여다 보고 있다.",
+   "url": "https://n.news.naver.com/mnews/article/031/0001083026?sid=102",
+   "orig": "http://www.inews24.com/view/2036178",
+   "source": "아이뉴스24",
+   "published": "2026-12-10T17:10+09:00",
+   "cat": "sev",
+   "id": "8ec22a27abc1",
+   "related": [],
+   "day": "2026-12-10",
+   "watch": []
+  },
+  {
+   "title": "[김태열의 보훈 칼럼] 가평 출신 독립운동 영웅, 산재 조병세 선생",
+   "summary": "결국 다음날인 12월1일 사망했다. 이 소식을 들은 고종은 최고의 예우를 갖춰 장례를 치를 것을 지시하고, 충정(忠正)이라는 시호를 내렸다. 고종과 국민들에게 각각 유서를 남겼으며, 이는 ‘대한매일신보’에 전문이...",
+   "url": "https://n.news.naver.com/mnews/article/666/0000136093?sid=110",
+   "orig": "https://www.kyeonggi.com/article/20261210580100",
+   "source": "kyeonggi.com",
+   "published": "2026-12-10T17:10+09:00",
+   "cat": "law",
+   "id": "15de606ab2bc",
+   "related": [],
+   "day": "2026-12-10",
+   "watch": []
+  },
+  {
+   "title": "SH, 건설현장 8곳·노후 임대단지 동절기 특별안전점검",
+   "summary": "황 사장은 현장에서 콘크리트 보온 양생 과정 중 발생할 수 있는 화재·질식 사고와 강설·결빙에 따른 미끄러짐·추락 사고 예방 대책을 중점 확인했다. 이와 함께 현장 근로자에게 방한용품이 적정하게 지급되고...",
+   "url": "http://www.srtimes.kr/news/articleView.html?idxno=220022",
+   "orig": "http://www.srtimes.kr/news/articleView.html?idxno=220022",
+   "source": "srtimes.kr",
+   "published": "2026-12-10T17:10+09:00",
+   "cat": "law",
+   "id": "b0c5f7b178f6",
+   "related": [],
+   "day": "2026-12-10",
+   "watch": []
+  },
+  {
+   "title": "12시간 교대근무 뒤 숨진 '부산항 청원경찰' 산재 인정",
+   "summary": "교대근무를 마치고 퇴근한 지 1시간 만에 숨진 부산항보안공사 청원경찰의 사망을 업무상 재해로 봐야... 유족은 만성적인 과로와 업무상 부담이 사망에 영향을 줬다며 유족급여와 장의비를 청구했다. 근로복지공단은...",
+   "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248464",
+   "orig": "https://www.safetimes.co.kr/news/articleView.html?idxno=248464",
+   "source": "세이프타임즈",
+   "published": "2026-12-10T17:08+09:00",
+   "cat": "sev",
+   "id": "40858f6518d3",
+   "related": [],
+   "day": "2026-12-10",
+   "watch": []
+  },
+  {
+   "title": "반차 날 4시간 근무, 요청하면 휴게시간 없이 바로 퇴근…10일 시행",
+   "summary": "고용노동부는 휴게시간 규정을 고친 개정 근로기준법 제54조가 10일부터 시행된다고 밝혔다. 1일 근로시간이... 고용노동부는 사업장 여건이나 업무 특성, 근로자의 안전·보건 확보와 산업재해 예방 등을 고려해 기존처럼...",
+   "url": "http://www.dailypop.kr/news/articleView.html?idxno=105622",
+   "orig": "http://www.dailypop.kr/news/articleView.html?idxno=105622",
+   "source": "dailypop.kr",
+   "published": "2026-12-10T17:06+09:00",
+   "cat": "law",
+   "id": "b37adc6186b1",
+   "related": [],
+   "day": "2026-12-10",
+   "watch": []
+  },
+  {
+   "title": "철도노조 총파업은 피했지만…안전인력 확충은 여전히 '숙제'",
+   "summary": "공공기관 경영정보 공개시스템 알리오에 따르면 올해 9월 말까지 코레일의 채용 인원은 1630명으로 지난해 같은 기간(1933명)보다 303명(15.7%) 감소했다. 안전 분야에 국한된 것이 아닌 전체 채용 인원이지만, 철도 운영...",
+   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261210010004468",
+   "orig": "https://www.asiatoday.co.kr/kn/view.php?key=20261210010004468",
+   "source": "아시아투데이",
+   "published": "2026-12-10T17:06+09:00",
+   "cat": "tech",
+   "id": "aeed108a1757",
+   "related": [],
+   "day": "2026-12-10",
+   "watch": []
+  },
+  {
+   "title": "\"당진에 특수가스공장 지어 공급 확대할 것\"",
+   "summary": "기술과 경영 경험을 바탕으로 반도체를 비롯한 첨단 제조 산업에 필요한 고부가가치 특수가스 분야의... 가스 충전·혼합·제조, 운송, 저장설비 시공, 안전관리 등 가스 엔지니어링도 담당한다. 인천에 있는 본사 격인...",
+   "url": "https://n.news.naver.com/mnews/article/009/0005776202?sid=101",
+   "orig": "https://www.mk.co.kr/article/12231155",
+   "source": "매일경제",
+   "published": "2026-12-10T17:04+09:00",
+   "cat": "tech",
+   "id": "87a1e63db3e4",
+   "related": [],
+   "day": "2026-12-10",
+   "watch": []
+  },
+  {
+   "title": "양승조 수자원공사 사장 \"안전관리 매월 직접 챙기겠다\"",
+   "summary": "조끼형 추락 감지 에어백 등 맞춤형 안전장비를 무상 대여하는 등 안전관리 격차 해소에도 힘쓰고 있다. 양 사장은 이날 사고 예방을 위한 지출은 비용이 아닌 투자라는 경영 원칙을 강조했다. 아울러 협력사 근로자에...",
+   "url": "https://www.newspim.com/news/view/20261210001194",
+   "orig": "https://www.newspim.com/news/view/20261210001194",
+   "source": "뉴스핌",
+   "published": "2026-12-10T17:02+09:00",
+   "cat": "tech",
+   "id": "663cd579c982",
+   "related": [
+    {
+     "source": "직썰",
+     "url": "https://www.ziksir.com/news/articleView.html?idxno=156574",
+     "orig": "https://www.ziksir.com/news/articleView.html?idxno=156574",
+     "title": "양승조 한국수자원공사 사장, 매월 안전관리 직접 점검…협력사 근로자..."
+    }
+   ],
+   "day": "2026-12-10",
+   "watch": []
+  },
+  {
+   "title": "경기도, 소방관 안전 확보와 대응체계 개선...무인 소방차 도입 등 53개...",
+   "summary": "또한 지방노동감독관이 산업안전감독 과정에서 확인한 위험물 정보를 관할 소방서에 제공하는 위험정보 공유체계를 마련한다. ■ 재난현장 영상과 드론 관제 시스템 통합 구축 재난현장 영상과 드론 관제를 하나의...",
+   "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890303",
+   "orig": "https://www.getnews.co.kr/news/articleView.html?idxno=890303",
+   "source": "getnews.co.kr",
+   "published": "2026-12-10T17:02+09:00",
+   "cat": "law",
+   "id": "228e649bcce8",
+   "related": [],
+   "day": "2026-12-10",
+   "watch": []
+  },
+  {
+   "title": "김용균 8주기, 빗속 노동자들 \"일하다 죽지 않기를\"",
+   "summary": "지난해 9월 김충현 씨의 사망 100일을 맞아 발전소 정문 앞 김용균 추모 조형물 곁에 김충현 씨의 추모비가... 일하다 숨지는 노동자가 더는 나오지 않도록 산재 유가족들과 함께하겠다는 뜻도 밝혔다. 마지막 발언에 나선...",
+   "url": "https://n.news.naver.com/mnews/article/047/0002539093?sid=102",
+   "orig": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293275&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+   "source": "오마이뉴스",
+   "published": "2026-12-10T17:01+09:00",
+   "cat": "law",
+   "id": "c965a3d10940",
+   "related": [],
+   "day": "2026-12-10",
+   "watch": []
+  },
+  {
+   "title": "경진원, 올해 도내 소기업 공정개선 48곳 지원…매출 17% 늘었다",
+   "summary": "특별강연에서는 고용노동부 출신 산업안전 전문가인 공인노무사가 '산업안전보건법 및 중대재해처벌법 대응 실무 특강'을 했다. 안전관리가 상대적으로 취약한 소기업이 현장에서 바로 쓸 수 있는 산재 예방 수칙과...",
+   "url": "http://www.jeonmin.co.kr/news/articleView.html?idxno=452097",
+   "orig": "http://www.jeonmin.co.kr/news/articleView.html?idxno=452097",
+   "source": "jeonmin.co.kr",
+   "published": "2026-12-10T17:00+09:00",
+   "cat": "law",
+   "id": "4bd365ae4a74",
+   "related": [],
+   "day": "2026-12-10",
+   "watch": []
+  },
+  {
+   "title": "수자원공사, 전사 안전보건활동 점검 회의 개최",
+   "summary": "소규모 협력사에는 스마트 가스 측정기와 조끼형 추락 감지 에어백 등을 무상 대여했다. 양 사장은 협력사 근로자에게 충분한 휴식 시간·공간을 제공할 기준을 마련하도록 당부했다. 회의에서는 겨울철 호우에 따른 댐...",
+   "url": "https://www.bizwork.co.kr/news/articleView.html?idxno=421679",
+   "orig": "https://www.bizwork.co.kr/news/articleView.html?idxno=421679",
+   "source": "bizwork.co.kr",
+   "published": "2026-12-10T16:58+09:00",
+   "cat": "tech",
+   "id": "c76ab72d8119",
+   "related": [],
+   "day": "2026-12-10",
+   "watch": []
+  },
+  {
+   "title": "대구광역시, 산업재해 사망자 63% 감소...중대재해 예방사업 A등급",
+   "summary": "사진제공=대구시청 박희준 대구시 재난안전실장은 대구광역시가 산업재해 사고사망자가 전년 3분기(재해조사대상 기준) 대비 63% 감소하는 등, 고용노동부가 실시한 중대재해 예방사업 성과평가에서 최고등급인 A등급을...",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3778315",
+   "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3778315",
+   "source": "국제뉴스",
+   "published": "2026-12-10T16:56+09:00",
+   "cat": "sev",
+   "id": "fe078b4d6698",
+   "related": [],
+   "day": "2026-12-10",
+   "watch": []
+  },
+  {
+   "title": "\"내년에도 '중대재해 Zero' 이어간다\"…수자원공사, 안전관리 강화",
+   "summary": "자금과 인력이 부족한 협력사 사업장에 스마트 가스 측정기와 조끼형 추락 감지 에어백 등 맞춤형 스마트 안전장비를 무상 대여해 근로자의 안전한 작업환경 조성을 지원했다. 회의를 주재한 양 사장은 사고 예방을 위한...",
+   "url": "https://www.electimes.com/news/articleView.html?idxno=375943",
+   "orig": "https://www.electimes.com/news/articleView.html?idxno=375943",
+   "source": "electimes.com",
+   "published": "2026-12-10T16:54+09:00",
+   "cat": "tech",
+   "id": "dbcbe6987347",
+   "related": [],
+   "day": "2026-12-10",
+   "watch": []
+  },
+  {
+   "title": "한국수자원공사, 협력사 안전관리 강화…산업현장 안전격차 해소 추진",
+   "summary": "한국수자원공사가 산업재해 예방과 협력업체 근로자의 안전한 작업환경 조성을 위해 경영진 중심의 현장... 조끼형 추락 감지 에어백 등 작업환경에 적합한 안전장비를 무상 대여하며 산업재해 예방을 지원했다. 이러한...",
+   "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206035",
+   "orig": "https://www.energydaily.co.kr/news/articleView.html?idxno=206035",
+   "source": "energydaily.co.kr",
+   "published": "2026-12-10T16:54+09:00",
+   "cat": "tech",
+   "id": "c99f6470900c",
+   "related": [],
+   "day": "2026-12-10",
+   "watch": []
+  },
+  {
+   "title": "부영그룹, 겨울철 안전사고 예방 특별점검 실시",
+   "summary": "대비 안전보건관리 특별점검’을 실시한다고 10일 밝혔다. 이번 점검은 고용노동부의 ‘한파 취약사업장... 및 안전보건경영시스템 운영 현황 등의 확인이 이뤄졌다. 부영그룹은 지난 2019년 한국산업안전보건공단으로...",
+   "url": "https://www.viva100.com/article/20261210501081",
+   "orig": "https://www.viva100.com/article/20261210501081",
+   "source": "브릿지경제",
+   "published": "2026-12-10T16:54+09:00",
+   "cat": "tech",
+   "id": "f1a4d4944238",
+   "related": [],
+   "day": "2026-12-10",
+   "watch": []
+  },
+  {
+   "title": "수자원공사 사장 \"일터 안전은 타협 불가\"…상생으로 '중대재해 Zero'",
+   "summary": "한국수자원공사는 이들 사업장에 스마트 가스 측정기와 조끼형 추락 감지 에어백 등 맞춤형 스마트 안전 장비를 무상으로 대여하며 근로자들의 안전한 작업환경을 조성하는 데 집중했다. 회의를 주재한 양 사장은 사고...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009338605?sid=102",
+   "orig": "https://www.news1.kr/local/daejeon-chungnam/6383023",
+   "source": "뉴스1",
+   "published": "2026-12-10T16:52+09:00",
+   "cat": "tech",
+   "id": "cbac362b81dd",
+   "related": [
+    {
+     "source": "위키트리",
+     "url": "https://www.wikitree.co.kr/articles/1182197",
+     "orig": "https://www.wikitree.co.kr/articles/1182197",
+     "title": "한국수자원공사, 내년에도 ‘중대재해 Zero’ 도전"
+    },
+    {
+     "source": "dailysmart.co.kr",
+     "url": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133981",
+     "orig": "http://www.dailysmart.co.kr/news/articleView.html?idxno=133981",
+     "title": "\"현장 안전은 타협 불가\"… 양승조 한국수자원공사 사장, 상생으로 '중대..."
+    },
+    {
+     "source": "ccdn.co.kr",
+     "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1116939",
+     "orig": "https://www.ccdn.co.kr/news/articleView.html?idxno=1116939",
+     "title": "양승조 한국수자원공사 사장 \"일터 안전은 타협 불가\"…상생으로 '중대..."
+    }
+   ],
+   "day": "2026-12-10",
+   "watch": []
+  },
   {
    "title": "[국경 없는 마약의 습격, 우리는 안전한가?] ③ 전문가 인터뷰",
    "summary": "국경 없는 마약의 습격, 우리는 안전한가?① 전 세계는 마약과의 전쟁 중 ② 마약 청정국 한국도 비상경고등... 농촌과 산업체에서 외국인 근로자 고용이 늘어나며 이들이 들여온 마약류도 유통되고 있다. 외국인들이...",
@@ -132,7 +587,14 @@
    "published": "2026-12-10T16:46+09:00",
    "cat": "acc",
    "id": "2dffcc7d74a0",
-   "related": [],
+   "related": [
+    {
+     "source": "조선일보",
+     "url": "https://n.news.naver.com/mnews/article/366/0001210862?sid=101",
+     "orig": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/10/HHTLPF6CUBCOZOM2ZWVBQBIAFI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "title": "‘교량 붕괴’ 현대ENG, 8개월 영업정지 피했다"
+    }
+   ],
    "day": "2026-12-10",
    "watch": []
   },
@@ -236,7 +698,14 @@
    "published": "2026-12-10T16:30+09:00",
    "cat": "tech",
    "id": "2040e45e7a1c",
-   "related": [],
+   "related": [
+    {
+     "source": "동양일보",
+     "url": "https://www.dynews.co.kr/news/articleView.html?idxno=878068",
+     "orig": "https://www.dynews.co.kr/news/articleView.html?idxno=878068",
+     "title": "안전보건공단 충북지역본부, 도내 근로자 건강증진활동 우수사업장 선정"
+    }
+   ],
    "day": "2026-12-10",
    "watch": []
   },
@@ -522,7 +991,14 @@
    "published": "2026-12-10T15:48+09:00",
    "cat": "law",
    "id": "6a5b6098572a",
-   "related": [],
+   "related": [
+    {
+     "source": "노컷뉴스",
+     "url": "https://n.news.naver.com/mnews/article/079/0004219134?sid=102",
+     "orig": "https://www.nocutnews.co.kr/news/6620235?utm_source=naver&utm_medium=article&utm_campaign=20261210174615",
+     "title": "'일하다 죽지 않는 세상'…故 김용균 노동자 8주기 추모제"
+    }
+   ],
    "day": "2026-12-10",
    "watch": []
   },
@@ -1036,6 +1512,12 @@
      "url": "https://n.news.naver.com/mnews/article/002/0002469919?sid=102",
      "orig": "https://www.pressian.com/pages/articles/2026121015330449777?utm_source=naver&utm_medium=search",
      "title": "대구교통공사, 올해 임금협약 무분규 타결...노사 안전 공동선언도"
+    },
+    {
+     "source": "브레이크뉴스",
+     "url": "http://www.breaknews.com/1258748",
+     "orig": "http://www.breaknews.com/1258748",
+     "title": "대구교통공사, 2026년 임금협약 타결…노사 안전 공동선언도 채택"
     }
    ],
    "day": "2026-12-10",
@@ -1398,6 +1880,12 @@
      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892816",
      "orig": "http://www.hansbiz.co.kr/news/articleView.html?idxno=892816",
      "title": "부영그룹, 전국 5개 건설현장 동절기 안전점검"
+    },
+    {
+     "source": "wolyo.co.kr",
+     "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=321935",
+     "orig": "https://www.wolyo.co.kr/news/articleView.html?idxno=321935",
+     "title": "부영그룹, 건설현장 5곳 동절기 대비 안전보건관리 특별점검"
     }
    ],
    "day": "2026-12-10",
@@ -2369,6 +2857,12 @@
      "url": "https://n.news.naver.com/mnews/article/008/0005453698?sid=102",
      "orig": "https://www.mt.co.kr/policy/2026/12/10/2026121015451447516",
      "title": "\"소방관 안전도 경기도가 지킨다\"…위험물·처우 개선 53개 과제 추진"
+    },
+    {
+     "source": "뉴스1",
+     "url": "https://n.news.naver.com/mnews/article/421/0009338686?sid=102",
+     "orig": "https://www.news1.kr/local/gyeonggi/6383082",
+     "title": "경기도, 소방관 안전·처우개선 53개 과제 추진…359억 예산 편성"
     }
    ],
    "day": "2026-12-10",
@@ -2402,6 +2896,12 @@
      "url": "http://www.queen.co.kr/news/articleView.html?idxno=467725",
      "orig": "http://www.queen.co.kr/news/articleView.html?idxno=467725",
      "title": "한국환경공단, 공공기관 혁신사례 경진대회 특별상 수상…화학안전 관..."
+    },
+    {
+     "source": "한국아이닷컴",
+     "url": "https://daily.hankooki.com/news/articleView.html?idxno=1434409",
+     "orig": "https://daily.hankooki.com/news/articleView.html?idxno=1434409",
+     "title": "환경공단, 행정학회 주관 혁신사례 경진대회서 특별상 수상"
     }
    ],
    "day": "2026-12-10",
@@ -2643,6 +3143,12 @@
      "url": "https://n.news.naver.com/mnews/article/030/0003495582?sid=101",
      "orig": "https://www.etnews.com/20261210000373",
      "title": "한국승강기안전공단 김봉섭 안전관리이사, 대통령 표창 수상"
+    },
+    {
+     "source": "cnbnews.com",
+     "url": "https://www.cnbnews.com/news/articleView.html?idxno=1027643",
+     "orig": "https://www.cnbnews.com/news/articleView.html?idxno=1027643",
+     "title": "승강기안전공단 김봉섭 이사, 승강기 안전관리 공로 대통령 표창"
     }
    ],
    "day": "2026-12-10",
@@ -3122,6 +3628,12 @@
      "url": "https://www.sentv.co.kr/article/view/sentv202612100244",
      "orig": "https://www.sentv.co.kr/article/view/sentv202612100244",
      "title": "힘펠, 화성시 산업평화대상 수상…“안전한 일터 조성”"
+    },
+    {
+     "source": "머니투데이",
+     "url": "https://n.news.naver.com/mnews/article/008/0005453773?sid=101",
+     "orig": "https://www.mt.co.kr/industry/2026/12/10/2026121012160236179",
+     "title": "힘펠, 제3회 화성시 산업평화대상 '안전한 일터 조성' 부문 수상"
     }
    ],
    "day": "2026-12-10",
@@ -3148,6 +3660,12 @@
      "url": "http://www.bizwnews.com/news/articleView.html?idxno=154765",
      "orig": "http://www.bizwnews.com/news/articleView.html?idxno=154765",
      "title": "CJ푸드빌, '협력사 안전 협의회'로 사고 예방 총력…ESG 경영 전면 강화"
+    },
+    {
+     "source": "kfenews.co.kr",
+     "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=669794",
+     "orig": "https://www.kfenews.co.kr/news/articleView.html?idxno=669794",
+     "title": "CJ푸드빌, 협력사 17곳과 안전 협의회 개최"
     }
    ],
    "day": "2026-12-10",
