@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T11:52+09:00",
+ "updatedAt": "2026-12-10T12:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,16 @@
    "source": "newsdream.kr",
    "cat": "tech",
    "day": "2026-12-10",
-   "count": 13
+   "count": 14
+  },
+  {
+   "id": "d80da33d62a0",
+   "title": "영종구, 스태츠칩팩코리아와 근로자 건강증진 협약…2027년 사업 추진",
+   "url": "https://www.thepowernews.co.kr/view.php?ud=2026121010580215493dfcd109a8_7",
+   "source": "thepowernews.co.kr",
+   "cat": "hlt",
+   "day": "2026-12-10",
+   "count": 3
   },
   {
    "id": "51287571b39d",
@@ -59,18 +68,74 @@
    "cat": "tech",
    "day": "2026-12-10",
    "count": 3
-  },
-  {
-   "id": "d80da33d62a0",
-   "title": "영종구, 스태츠칩팩코리아와 근로자 건강증진 협약…2027년 사업 추진",
-   "url": "https://www.thepowernews.co.kr/view.php?ud=2026121010580215493dfcd109a8_7",
-   "source": "thepowernews.co.kr",
-   "cat": "hlt",
-   "day": "2026-12-10",
-   "count": 2
   }
  ],
  "articles": [
+  {
+   "title": "에이아이트릭스 \"바이탈케어 고시 위반 아니다\" 반박",
+   "summary": "끝으로 에이아이트릭스는 “고시 문언에 없는 ‘19종 실측’ 요건이 어떤 경로로 생겨나 확산했는지 명확히 확인하겠다”며 “의료 현장에서 환자 안전을 위한 서비스가 차질 없이 제공될 수 있도록 관계 기관과 성실히...",
+   "url": "https://dailymedi.com/news/news_view.php?wr_id=943543",
+   "orig": "https://dailymedi.com/news/news_view.php?wr_id=943543",
+   "source": "dailymedi.com",
+   "published": "2026-12-10T12:32+09:00",
+   "cat": "acc",
+   "id": "f776b3c223df",
+   "related": [],
+   "day": "2026-12-10",
+   "watch": []
+  },
+  {
+   "title": "경기도, 고위험 화재현장에 AI 화재진압 로봇 투입한다",
+   "summary": "또한 지방노동감독관이 산업안전감독 과정에서 확인한 위험물 정보를 관할 소방서에 제공하는 위험정보 공유체계를 마련한다. 중장기적으로는 기관별로 분산된 위험물 정보를 통합한 인공지능(AI) 기반 위험물 통합정보...",
+   "url": "https://n.news.naver.com/mnews/article/081/0003707726?sid=102",
+   "orig": "https://www.seoul.co.kr/news/publicnews/local_govern/2026/12/10/20261210500111?wlog_tag3=naver",
+   "source": "서울신문",
+   "published": "2026-12-10T12:28+09:00",
+   "cat": "tech",
+   "id": "0376bcf48e23",
+   "related": [],
+   "day": "2026-12-10",
+   "watch": []
+  },
+  {
+   "title": "부천 화재 후속대책 문답…경기도 \"위험물 사각지대 내년 6월까지 조사...",
+   "summary": "▲ AI 현장 지휘 시스템으로 소방대원의 안전을 어떻게 관리하나. 진압로봇과 무인 진압차량 도입 시기는 정해졌나. - 홍장표 경기도 소방재난본부장. 스마트워치로 현장 대원의 위치와 체온, 맥박을 실시간으로 파악하고...",
+   "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733193",
+   "orig": "http://www.the-biz.co.kr/news/articleView.html?idxno=733193",
+   "source": "the-biz.co.kr",
+   "published": "2026-12-10T12:12+09:00",
+   "cat": "tech",
+   "id": "fa5ab74891b6",
+   "related": [],
+   "day": "2026-12-10",
+   "watch": []
+  },
+  {
+   "title": "노동감독 넘겨받은 서울시… 첫 감독 대상 '경비노동자'",
+   "summary": "이에 시는 감시적 근로자에 대한 근로시간 등 적용 제외 승인 여부, 실질적인 휴게시간 보장 여부, 임금체불... 10여개 사업장을 감독할 예정으로 동절기 결빙·강설에 따른 추락·넘어짐, 해빙기 지반 약화에 따른 붕괴...",
+   "url": "https://n.news.naver.com/mnews/article/277/0005854674?sid=102",
+   "orig": "https://view.asiae.co.kr/article/2026121008372651959",
+   "source": "아시아경제",
+   "published": "2026-12-10T12:00+09:00",
+   "cat": "law",
+   "id": "dd1e471cd428",
+   "related": [],
+   "day": "2026-12-10",
+   "watch": []
+  },
+  {
+   "title": "건보공단 임직원 안전교육 성과 확인",
+   "summary": "국민건강보험공단 임직원들이 평소 익힌 응급처치 지식을 활용해 지사 방문객과 동료 직원의 위기상황에 대응한 사례가 안전보건 우수사례로 선정됐다. 건보공단은 지난해 1월부터 올해 10월까지 임직원이 수행한...",
+   "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3018609",
+   "orig": "https://www.bosa.co.kr/news/articleView.html?idxno=3018609",
+   "source": "bosa.co.kr",
+   "published": "2026-12-10T11:58+09:00",
+   "cat": "tech",
+   "id": "5f4cd54a93e8",
+   "related": [],
+   "day": "2026-12-10",
+   "watch": []
+  },
   {
    "title": "국비 빠진 울산시 '노동안전감독과' 신설… 시 재정 부담 가중",
    "summary": "노동안전감독과를 출범시킨다. 이곳에 배치된 지방노동감독관들은 내년 2월부터 8주간 고용노동부 주관... 울산시는 소규모 사업장의 산업재해 예방과 노동권 보호를 위해 우선 자체 재원을 투입해 부서를 출범시키되...",
@@ -275,7 +340,14 @@
    "published": "2026-12-10T11:18+09:00",
    "cat": "law",
    "id": "8f7a72f588ad",
-   "related": [],
+   "related": [
+    {
+     "source": "국제뉴스",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3777889",
+     "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3777889",
+     "title": "경기도, 부천 공장화재 계기 위험물 관리 등 53개 과제 추진"
+    }
+   ],
    "day": "2026-12-10",
    "watch": []
   },
@@ -307,6 +379,12 @@
      "url": "https://www.ngonews.kr/news/articleView.html?idxno=245674",
      "orig": "https://www.ngonews.kr/news/articleView.html?idxno=245674",
      "title": "인천 영종구, 스태츠칩팩코리아와 근로자 건강증진 협력"
+    },
+    {
+     "source": "discoverynews.kr",
+     "url": "https://www.discoverynews.kr/news/articleView.html?idxno=1109314",
+     "orig": "https://www.discoverynews.kr/news/articleView.html?idxno=1109314",
+     "title": "영종구, 스태츠칩팩코리아와 근로자 건강관리 협약 체결"
     }
    ],
    "day": "2026-12-10",
@@ -517,7 +595,14 @@
    "published": "2026-12-10T10:48+09:00",
    "cat": "law",
    "id": "192e9bb107d6",
-   "related": [],
+   "related": [
+    {
+     "source": "노컷뉴스",
+     "url": "https://n.news.naver.com/mnews/article/079/0004218953?sid=102",
+     "orig": "https://www.nocutnews.co.kr/news/6619939?utm_source=naver&utm_medium=article&utm_campaign=20261210123813",
+     "title": "부천 소방관 순직 계기…경기도, 소방안전 종합대책 마련"
+    }
+   ],
    "day": "2026-12-10",
    "watch": []
   },
@@ -705,6 +790,19 @@
    "watch": []
   },
   {
+   "title": "골다공증 주사 '데노수맙' 맞았다면 … 발치는 5~7개월 후가 안전",
+   "summary": "환자의 안전한 발치 시기 근거를 최초로 대규모 코호트 연구로 제시했다. 6개월 간격으로 투여하는... 연구팀은 국민건강보험공단 데이터를 활용해 2010~2022년 데노수맙 처방 후 발치한 65세 이상 골다공증 환자...",
+   "url": "https://www.100ssd.co.kr/news/articleView.html?idxno=215246",
+   "orig": "https://www.100ssd.co.kr/news/articleView.html?idxno=215246",
+   "source": "100ssd.co.kr",
+   "published": "2026-12-10T10:10+09:00",
+   "cat": "tech",
+   "id": "2a7e4c91922a",
+   "related": [],
+   "day": "2026-12-10",
+   "watch": []
+  },
+  {
    "title": "광해광업공단, 내년 995억 원 투입…국내 핵심광물 탐사·광산 안전 지원",
    "summary": "추락 방지시설을 확충한다. 법정 의무 안전교육과 재해 예방 활동도 이어간다. 신규 사업이나 설비 투자에 자금이 필요한 광산업체와 광산물·석재 가공업체에는 융자를 지원하고, 광업계 인력난에 대응해 외국인 근로자...",
    "url": "https://www.sentv.co.kr/article/view/sentv202612100073",
@@ -818,6 +916,12 @@
      "url": "http://www.sisacast.kr/news/articleView.html?idxno=103031",
      "orig": "http://www.sisacast.kr/news/articleView.html?idxno=103031",
      "title": "제천시, 휴온스에 산업안전보건 우수기업 인증 부여"
+    },
+    {
+     "source": "popcornnews.net",
+     "url": "http://www.popcornnews.net/news/articleView.html?idxno=143606",
+     "orig": "http://www.popcornnews.net/news/articleView.html?idxno=143606",
+     "title": "휴온스, 제천시 '산업안전보건 우수기업' 인증"
     }
    ],
    "day": "2026-12-10",
@@ -1026,6 +1130,12 @@
      "source": "전자신문",
      "url": "https://n.news.naver.com/mnews/article/030/0003495410?sid=105",
      "orig": "https://www.etnews.com/20261210000193",
+     "title": "힘펠, 화성시 산업평화대상 '안전한 일터 조성' 부문 수상"
+    },
+    {
+     "source": "투데이에너지",
+     "url": "https://www.todayenergy.kr/news/articleView.html?idxno=306757",
+     "orig": "https://www.todayenergy.kr/news/articleView.html?idxno=306757",
      "title": "힘펠, 화성시 산업평화대상 '안전한 일터 조성' 부문 수상"
     }
    ],
