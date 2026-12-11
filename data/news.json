@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T23:33+09:00",
+ "updatedAt": "2026-12-12T08:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,52 +25,193 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
-   "id": "f9a4a03d4ecb",
-   "title": "동아쏘시오그룹, 안전보건협의체 'D-SHIELD' 개최",
-   "url": "http://www.medisobizanews.com/news/articleView.html?idxno=145408",
-   "source": "medisobizanews.com",
-   "cat": "tech",
-   "day": "2026-12-11",
-   "count": 24
-  },
-  {
-   "id": "b1f161aa87c3",
-   "title": "현대차 울산공장서 50대 관리자 기계에 끼여 의식불명",
-   "url": "https://n.news.naver.com/mnews/article/001/0016494702?sid=102",
-   "source": "연합뉴스",
+   "id": "19364f6d8428",
+   "title": "美 대형 퇴직연금 업체 사이버 사고…9일째 고객 계좌 접속 차질",
+   "url": "https://n.news.naver.com/mnews/article/374/0000548961?sid=101",
+   "source": "SBS",
    "cat": "acc",
-   "day": "2026-12-11",
-   "count": 7
+   "day": "2026-12-12",
+   "count": 2
   },
   {
-   "id": "84db818fbf5b",
-   "title": "인천시, 제44회 인천광역시 문화상 시상식 개최...8개 부문 수상자 선정",
-   "url": "https://www.kmaeil.com/news/articleView.html?idxno=661934",
-   "source": "경인매일",
+   "id": "2df344480f82",
+   "title": "YGPA \"함께 성장하는 배후단지 만든다\"..안전컨설팅 등 지원사업 추진",
+   "url": "https://kpenews.com/View.aspx?No=4355208",
+   "source": "kpenews.com",
    "cat": "tech",
-   "day": "2026-12-11",
-   "count": 7
+   "day": "2026-12-12",
+   "count": 1
   },
   {
-   "id": "fdd02a5714b9",
-   "title": "동아쏘시오그룹, 계열사 안전관리 역량 한데 모은다···제4회 안전보건...",
-   "url": "https://www.greened.kr/news/articleView.html?idxno=357170",
-   "source": "greened.kr",
-   "cat": "tech",
-   "day": "2026-12-11",
-   "count": 6
+   "id": "56d19b0e5308",
+   "title": "새 스테인리스 냄비·주전자, 바로 써도 될까… 첫 사용 전 세척법",
+   "url": "https://news.hidoc.co.kr/news/articleView.html?idxno=71225",
+   "source": "hidoc.co.kr",
+   "cat": "hlt",
+   "day": "2026-12-12",
+   "count": 1
   },
   {
-   "id": "b818281e9770",
-   "title": "포스코그룹, 임원인사·조직개편 단행…안전담당 임원 유임·사업 전문...",
-   "url": "https://www.ziksir.com/news/articleView.html?idxno=156736",
-   "source": "직썰",
-   "cat": "tech",
-   "day": "2026-12-11",
-   "count": 4
+   "id": "597c0f2aa003",
+   "title": "특정 질병 걸리면 '자동 산재'…비상 걸린 기업들",
+   "url": "https://n.news.naver.com/mnews/article/015/0005364948?sid=101",
+   "source": "한국경제",
+   "cat": "law",
+   "day": "2026-12-12",
+   "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "YGPA \"함께 성장하는 배후단지 만든다\"..안전컨설팅 등 지원사업 추진",
+   "summary": "com [한국정경신문(광양)=최창윤 기자] \"유관기관과 협력해 입주기업이 안심하며 사업에 전념할 수 있도록 하겠다\"여수광양항만공사(사장 최관호, YGPA)는 경영방침에 따라 광양항 항만 배후단지를 '안전한 배후단지, 함께...",
+   "url": "https://kpenews.com/View.aspx?No=4355208",
+   "orig": "https://kpenews.com/View.aspx?No=4355208",
+   "source": "kpenews.com",
+   "published": "2026-12-12T08:08+09:00",
+   "cat": "tech",
+   "id": "2df344480f82",
+   "related": [],
+   "day": "2026-12-12",
+   "watch": []
+  },
+  {
+   "title": "美 대형 퇴직연금 업체 사이버 사고…9일째 고객 계좌 접속 차질",
+   "summary": "자산이 안전하게 유지·운용되고 있으며 핵심 거래 및 자산관리 기능도 정상 가동되고 있다고... 미국의 대형 향신료 업체 매코믹은 직원들의 퇴직연금 계좌 내 자사주 거래가 제한됨에 따라 경영진과 이사진의 자사주...",
+   "url": "https://n.news.naver.com/mnews/article/374/0000548961?sid=101",
+   "orig": "https://biz.sbs.co.kr/article_hub/20000352344?division=NAVER",
+   "source": "SBS",
+   "published": "2026-12-12T08:04+09:00",
+   "cat": "acc",
+   "id": "19364f6d8428",
+   "related": [
+    {
+     "source": "매일경제",
+     "url": "https://n.news.naver.com/mnews/article/009/0005776873?sid=101",
+     "orig": "https://www.mk.co.kr/article/12232508",
+     "title": "“내 연급 어쩌나”…美 대형 퇴직연금 업체 사이버 사고"
+    }
+   ],
+   "day": "2026-12-12",
+   "watch": []
+  },
+  {
+   "title": "새 스테인리스 냄비·주전자, 바로 써도 될까… 첫 사용 전 세척법",
+   "summary": "미국 국립산업안전보건연구원(NIOSH)은 이 물질의 가루를 들이마시면 눈·피부·상기도가 자극되고 기침이 날 수 있다고 본다. 고농도 분진에 반복 노출되면 진폐증 같은 만성 폐질환이 생길 수 있다는 안전 자료도 있다....",
+   "url": "https://news.hidoc.co.kr/news/articleView.html?idxno=71225",
+   "orig": "https://news.hidoc.co.kr/news/articleView.html?idxno=71225",
+   "source": "hidoc.co.kr",
+   "published": "2026-12-12T07:00+09:00",
+   "cat": "hlt",
+   "id": "56d19b0e5308",
+   "related": [],
+   "day": "2026-12-12",
+   "watch": []
+  },
+  {
+   "title": "“강추위 속 시민 안전 최우선” 서울시가 내놓은 한파 대책은?",
+   "summary": "12일 서울시에 따르면 야외 한파쉼터 ‘온기소’ 15개소를 순차 운영하는 한편 온열의자·방풍텐트 등... 이번 대책은 ▷한파 취약계층 맞춤형 보호 강화 ▷한파 대피 공간 확충과 운영 내실화 ▷이동·야외노동자...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002736029?sid=102",
+   "orig": "https://biz.heraldcorp.com/article/10965986?ref=naver",
+   "source": "헤럴드경제",
+   "published": "2026-12-12T06:46+09:00",
+   "cat": "hlt",
+   "id": "b11c93a07e42",
+   "related": [],
+   "day": "2026-12-12",
+   "watch": []
+  },
+  {
+   "title": "AI가 흔드는 금융 신뢰⋯“은행 예금도 안전하지 않다”",
+   "summary": "최고경영자(CEO)는 AI 발전에 따라 “금융 분야의 사이버 위험이 10배로 커졌다”고 밝혔다. 미국 국가안보국(NSA)과 주요 AI 기업도 이달 최신 AI 모델이 금융 분야에서 사용하는 암호체계의 안전성을 약화할 수 있는...",
+   "url": "https://www.etoday.co.kr/news/view/2659508",
+   "orig": "https://www.etoday.co.kr/news/view/2659508",
+   "source": "이투데이",
+   "published": "2026-12-12T06:02+09:00",
+   "cat": "tech",
+   "id": "0453c6f0c690",
+   "related": [],
+   "day": "2026-12-12",
+   "watch": []
+  },
+  {
+   "title": "특정 질병 걸리면 '자동 산재'…비상 걸린 기업들",
+   "summary": "사고 재해자는 1.4% 증가하는 데 그쳤고, 산재 사망자는 9.9% 줄었다. 산재 보상 범위를 넓게 인정하면서 질병 산재만 큰 폭으로 늘어난 것이다. 경영계는 산재 추정제가 한층 강화된 내용으로 법제화되면 B씨 같은 사례가...",
+   "url": "https://n.news.naver.com/mnews/article/015/0005364948?sid=101",
+   "orig": "https://www.hankyung.com/article/2026121151001",
+   "source": "한국경제",
+   "published": "2026-12-12T06:01+09:00",
+   "cat": "law",
+   "id": "597c0f2aa003",
+   "related": [],
+   "day": "2026-12-12",
+   "watch": []
+  },
+  {
+   "title": "[2026 핫이슈! 방산 분야 ①] 한화 폭발사고 6개월, 책임지는 사람이 없...",
+   "summary": "2018년과 2019년 잇따른 폭발사고 이후 정부는 관련 법령을 개정하고 안전관리 제도를 강화했다. 그런데도... 사고 이후 고용노동부의 특별감독에서 산업안전보건법 위반 사항이 473건이나 적발됐다는 사실은 더욱 심각하다....",
+   "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=457597",
+   "orig": "https://www.goodmorningcc.com/news/articleView.html?idxno=457597",
+   "source": "goodmorningcc.com",
+   "published": "2026-12-12T05:52+09:00",
+   "cat": "acc",
+   "id": "84d302898e3d",
+   "related": [],
+   "day": "2026-12-12",
+   "watch": []
+  },
+  {
+   "title": "[단독] 삼성전자 테일러 공장서 협력업체 작업 중단…\"근로자\" 부상 안...",
+   "summary": "반면 사망·중대재해 조사 대상으로 분류된 원클래스엔지니어링에 대한 조사는 9월 초까지 계속됐고 최종 결과는 공개되지 않았다. 벌금 5만8920달러 전액 협력업체…삼성전자 직접 시정명령은 없다 OSHA가 테일러...",
+   "url": "https://www.the-today.com/news/articleView.html?idxno=94968",
+   "orig": "https://www.the-today.com/news/articleView.html?idxno=94968",
+   "source": "the-today.com",
+   "published": "2026-12-12T04:44+09:00",
+   "cat": "tech",
+   "id": "4bd2b3693387",
+   "related": [],
+   "day": "2026-12-12",
+   "watch": []
+  },
+  {
+   "title": "강박·내성·금단현상…중독 여부 가르는 3종 세트",
+   "summary": "이준이의 ‘게임 중독’은 세계보건기구(WHO)가 2022년부터 질병 코드를 부여해 ‘게임 이용 장애’로... 질병 코드 부여 시 국내 e스포츠 산업 위축도 우려된다. 우리나라는 아직 질병코드 부여 여부를 결정하지 않고 있다....",
+   "url": "https://n.news.naver.com/mnews/article/353/0000057600?sid=102",
+   "orig": "https://www.joongang.co.kr/article/25486898",
+   "source": "중앙일보",
+   "published": "2026-12-12T01:31+09:00",
+   "cat": "hlt",
+   "id": "02e730a46563",
+   "related": [],
+   "day": "2026-12-12",
+   "watch": []
+  },
+  {
+   "title": "앤트로픽, 차세대 AI 모델 개발 일정 연기…클로드 안전성 확보에 총력",
+   "summary": "다리오 아모데이 앤트로픽 최고경영자(CEO)는 인공지능의 복잡성과 예측하기 어려운 특성을 고려한 안전 중심의 개발 문화가 필요하다는 입장을 강조해 왔다. 회사는 모델의 핵심 정보를 보호하기 위한 접근 제한형...",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=851320",
+   "orig": "https://www.jemin.com/news/articleView.html?idxno=851320",
+   "source": "jemin.com",
+   "published": "2026-12-12T00:14+09:00",
+   "cat": "tech",
+   "id": "7f4ddc75c28c",
+   "related": [],
+   "day": "2026-12-12",
+   "watch": []
+  },
+  {
+   "title": "폐배터리 폭발·화재, '에코디자인'으로 막자",
+   "summary": "작업자 2명이 종이류를 골라내는 작업을 마치자, 나머지 재활용품은 상승 컨베이어 벨트를 타고 3층으로... 배터리를 제거하지 못한 채 전자폐기물을 보관하거나 파쇄해, 폭발과 화재 사고로 이어지기 쉽다. 익명을...",
+   "url": "https://www.danbinews.com/news/articleView.html?idxno=34345",
+   "orig": "https://www.danbinews.com/news/articleView.html?idxno=34345",
+   "source": "danbinews.com",
+   "published": "2026-12-12T00:04+09:00",
+   "cat": "acc",
+   "id": "28bbf60757f9",
+   "related": [],
+   "day": "2026-12-12",
+   "watch": []
+  },
   {
    "title": "농진청, 농촌 안전망 '더 촘촘히'··· 농작업안전관리자 200명 투입",
    "summary": "농촌진흥청(청장 이승돈)은 농업인의 작업 중 사고와 재해를 줄이고 안전한 영농 여건을 마련하기 위해 2027년 농작업안전관리자 인력과 안전 컨설팅 지원 규모를 크게 늘린다고 밝혔다. 우선 농작업 안전재해예방...",
@@ -93,7 +234,14 @@
    "published": "2026-12-11T22:46+09:00",
    "cat": "tech",
    "id": "dc29ba896b4b",
-   "related": [],
+   "related": [
+    {
+     "source": "jeonmin.co.kr",
+     "url": "http://www.jeonmin.co.kr/news/articleView.html?idxno=452162",
+     "orig": "http://www.jeonmin.co.kr/news/articleView.html?idxno=452162",
+     "title": "한국특장차협회, 중대재해 대응 세미나…전북IT산업협회와 맞손"
+    }
+   ],
    "day": "2026-12-11",
    "watch": []
   },
@@ -637,6 +785,12 @@
      "url": "https://n.news.naver.com/mnews/article/660/0000123423?sid=102",
      "orig": "https://www.ikbc.co.kr/article/view/kbc202612110068",
      "title": "현대차 울산공장서 50대 관리자 기계에 끼여 '의식불명'"
+    },
+    {
+     "source": "국민일보",
+     "url": "https://n.news.naver.com/mnews/article/005/0001890754?sid=102",
+     "orig": "https://www.kmib.co.kr/article/20261211500643",
+     "title": "현대차 울산공장서 50대 관리자 기계에 끼여 병원으로 옮겨져"
     }
    ],
    "day": "2026-12-11",
@@ -2951,6 +3105,19 @@
    "watch": []
   },
   {
+   "title": "식약처 루테인 실책 현삼에서도…영유아 시장도 '안전 비상'[10조 시대,...",
+   "summary": "뒤늦게 개정된 식품안전나라 개별인정형 및 고시형 원료 기준에 따르면 루테인을 주성분으로 하는... 공중보건 침해”라며 “식약처와 공정거래위원회는 즉시 ‘섭취 주의’ 원료가 들어간 키즈 제품과 가짜 집중력...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006423890?sid=101",
+   "orig": "https://www.edaily.co.kr/News/Read?newsId=02200886645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "source": "이데일리",
+   "published": "2026-12-11T10:02+09:00",
+   "cat": "law",
+   "id": "76998d85980f",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
    "title": "대전 대덕구, '전국 4위' 지역자율방재단... 119안전체험관서 실전 교육",
    "summary": "이날 교육에 참여한 방재단원들은 지진과 태풍 등 예측이 어려운 자연재난을 비롯해 교통사고와 실내 화재... 복구 작업에 힘을 보태는 등 관내를 넘어 인근 지역의 재난 극복까지 함께하며 실천 중심의 방재 활동을...",
    "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=519129",
@@ -3350,6 +3517,24 @@
      "url": "https://www.todayeconomic.com/news/article.html?no=33236",
      "orig": "https://www.todayeconomic.com/news/article.html?no=33236",
      "title": "동아쏘시오그룹, 안전보건협의체 개최…계열사 교차점검 결과 공유"
+    },
+    {
+     "source": "asiatime.co.kr",
+     "url": "https://www.asiatime.co.kr/article/20261211500058",
+     "orig": "https://www.asiatime.co.kr/article/20261211500058",
+     "title": "동아쏘시오그룹, 안전보건협의체 'D-SHIELD' 개최"
+    },
+    {
+     "source": "nbntv.co.kr",
+     "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028858",
+     "orig": "https://www.nbntv.co.kr/news/articleView.html?idxno=4028858",
+     "title": "동아쏘시오그룹, 제4회 안전보건협의체 D-SHIELD 개최"
+    },
+    {
+     "source": "브레이크뉴스",
+     "url": "http://www.breaknews.com/1259350",
+     "orig": "http://www.breaknews.com/1259350",
+     "title": "동아쏘시오그룹, 제4회 안전보건협의체 'D-SHIELD' 개최"
     }
    ],
    "day": "2026-12-11",
@@ -196272,21 +196457,6 @@
     "SPC그룹"
    ],
    "orig": "https://www.sisajournal.com/news/articleView.html?idxno=386671"
-  },
-  {
-   "title": "명지 파리바게뜨 공사장서 비산물 떨어져…본사 현장관리는?",
-   "summary": "부산 강서구 명지동의 파리바게뜨 입점 공사 현장에서 작업 중 발생한 것으로 보이는 비산물이 아래로 떨어졌다는 제보가 나왔다. 사람이 오가는 상가 앞에서 2층 높이 작업이 진행됐지만, 보행자 안전조치가 충분했는지는...",
-   "url": "https://www.mhns.co.kr/news/articleView.html?idxno=760097",
-   "orig": "https://www.mhns.co.kr/news/articleView.html?idxno=760097",
-   "source": "더쎈뉴스",
-   "published": "2026-09-12T13:54+09:00",
-   "cat": "acc",
-   "id": "3ae604ca882b",
-   "related": [],
-   "day": "2026-09-12",
-   "watch": [
-    "파리바게뜨"
-   ]
   }
  ]
 }
