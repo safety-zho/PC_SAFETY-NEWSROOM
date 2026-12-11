@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T17:52+09:00",
+ "updatedAt": "2026-12-11T18:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -52,6 +52,15 @@
    "count": 5
   },
   {
+   "id": "b1f161aa87c3",
+   "title": "현대차 울산공장서 50대 관리자 기계에 끼여 의식불명",
+   "url": "https://n.news.naver.com/mnews/article/001/0016494702?sid=102",
+   "source": "연합뉴스",
+   "cat": "acc",
+   "day": "2026-12-11",
+   "count": 4
+  },
+  {
    "id": "b818281e9770",
    "title": "포스코그룹, 임원인사·조직개편 단행…안전담당 임원 유임·사업 전문...",
    "url": "https://www.ziksir.com/news/articleView.html?idxno=156736",
@@ -59,18 +68,100 @@
    "cat": "tech",
    "day": "2026-12-11",
    "count": 4
-  },
-  {
-   "id": "5c1ad1242ab1",
-   "title": "안전보건공단, 2026 공공기관 감사인대회서 ‘청렴 리더십’ 인정",
-   "url": "https://www.ekn.kr/web/view.php?key=20261211020552120",
-   "source": "에너지경제",
-   "cat": "tech",
-   "day": "2026-12-11",
-   "count": 4
   }
  ],
  "articles": [
+  {
+   "title": "충남테크노파크, 서천 해양바이오 기업 정주여건 안내·안전교육 실시…...",
+   "summary": "'를 주제로 특강을 진행했으며, 제조 현장에서 빈번히 발생할 수 있는 끼임·넘어짐 등 주요 산업재해 사례를 중심으로 사고 원인과 예방법, 작업장 위험요인 파악 및 기계·설비 안전수칙 등 현장에서 즉각 실천할 수 있는...",
+   "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=519316",
+   "orig": "https://www.newsworker.co.kr/news/articleView.html?idxno=519316",
+   "source": "newsworker.co.kr",
+   "published": "2026-12-11T18:36+09:00",
+   "cat": "tech",
+   "id": "c136fbcc23c2",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "안전보건공단, 반부패 실천·윤리경영 성과 인정",
+   "summary": "정혜선 안전보건공단 상임감사(오른쪽 세번째)가 2026 한국공공기관 감사인대회에서 '청백리상'을 수상 후 기념촬영을 하고 있다.(사진제공 : 안전보건공단) 한국산업안전보건공단이 투명한 감사행정 정착과 현장 중심의...",
+   "url": "http://www.ikld.kr/news/articleView.html?idxno=345842",
+   "orig": "http://www.ikld.kr/news/articleView.html?idxno=345842",
+   "source": "국토일보",
+   "published": "2026-12-11T18:34+09:00",
+   "cat": "tech",
+   "id": "4262d3510aea",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "현대차 울산공장 관리자 끼임 사고…병원 이송 후 의식 못 찾아",
+   "summary": "11일 오전 8시 27분쯤 울산 북구 현대차 울산 4공장 1라인에서 관리자 A씨의 가슴 부위가 기계에 끼이는 사고... 다른 작업자가 A씨를 보지 못한 채 기계를 가동한 것으로 전해졌다. 사고가 발생한 공정은 현재 가동이...",
+   "url": "https://n.news.naver.com/mnews/article/025/0003571951?sid=102",
+   "orig": "https://www.joongang.co.kr/article/25486821",
+   "source": "중앙일보",
+   "published": "2026-12-11T18:31+09:00",
+   "cat": "acc",
+   "id": "df7bb8e6358d",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "[법률 톡톡] 산업 재해가 발생하면 근로자는 무엇을 보상받을 수 있을까...",
+   "summary": "더욱 안타까운 것은 일하다 다쳤음에도 산재 보험 신청을 망설이는 근로자들이 있다는 사실이다. 회사에... 산업 재해란 무엇인가 산업재해보상보험법은 업무상의 사유에 따른 근로자의 부상·질병·장해 또는 사망을...",
+   "url": "http://www.popcornnews.net/news/articleView.html?idxno=143859",
+   "orig": "http://www.popcornnews.net/news/articleView.html?idxno=143859",
+   "source": "popcornnews.net",
+   "published": "2026-12-11T18:26+09:00",
+   "cat": "hlt",
+   "id": "05c2d451b199",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "울산 용잠동 하천에 유해물질 '스티렌 모노머' 유출… 방재 작업 중",
+   "summary": "회수 작업에 나섰다. 울산소방본부에 따르면 이날 오후 2시 59분께 남구 용잠동 일대 하천 주변에서 이상한... 이 사고로 인한 인명 피해는 발생하지 않은 것으로 나타났다. 당국은 배관을 통해 새어 나온 물질이...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009340999?sid=102",
+   "orig": "https://www.news1.kr/local/ulsan/6384508",
+   "source": "뉴스1",
+   "published": "2026-12-11T18:19+09:00",
+   "cat": "hlt",
+   "id": "1114718bfe59",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "승강기안전공단, 최고감사인상·내부감사 최우수상 수상",
+   "summary": "더욱 신뢰할 수 있는 승강기 안전 확보에 기여하겠다\"고 밝혔다. 한편 공단은 예방 중심 감사체계를 바탕으로 내부감사의 실효성을 높이고 청렴한 조직문화 정착을 위한 다양한 감사·윤리경영 활동을 체계적으로 추진한다.",
+   "url": "https://www.cnbnews.com/news/articleView.html?idxno=1027889",
+   "orig": "https://www.cnbnews.com/news/articleView.html?idxno=1027889",
+   "source": "cnbnews.com",
+   "published": "2026-12-11T18:00+09:00",
+   "cat": "tech",
+   "id": "a4461cb47a14",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "[앵커 선도대학을 가다/순천제일대학교] 산학연 현장교육부터 재난 대응...",
+   "summary": "순천제일대가 전공 이론을 맡고 한국산업안전보건공단이 안전교육을 담당하며, 계열별 전공 특성에 따라 (사)전남여수산학융합원과 지역 산업체가 현장교육을 분담한다. 산업체 일정에 맞춘 단기 참여형 수업에서...",
+   "url": "https://news.unn.net/news/articleView.html?idxno=602229",
+   "orig": "https://news.unn.net/news/articleView.html?idxno=602229",
+   "source": "unn.net",
+   "published": "2026-12-11T17:54+09:00",
+   "cat": "tech",
+   "id": "c90aa70a63ee",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
   {
    "title": "“안전감시단 발령해 퇴사 압박…1년간 반성문 강요도”",
    "summary": "이후 격주로 안전 관련 시험을 실시하고 경고장을 발부하거나 인사 평가에서 일괄적으로 최하 등급을 부여하는 방식으로 자진 퇴사를 유도했다는 게 노조 측 주장이다. 경영진의 폭언과 보직 해임, 퇴사 강요에 관한...",
@@ -106,7 +197,14 @@
    "published": "2026-12-11T17:44+09:00",
    "cat": "sev",
    "id": "a725a982037e",
-   "related": [],
+   "related": [
+    {
+     "source": "뉴스1",
+     "url": "https://n.news.naver.com/mnews/article/421/0009340996?sid=102",
+     "orig": "https://www.news1.kr/local/gyeonggi/6384506",
+     "title": "여주 자원순환시설서 추락한 60대 근로자, 하루 만에 숨져"
+    }
+   ],
    "day": "2026-12-11",
    "watch": []
   },
@@ -145,6 +243,19 @@
    "published": "2026-12-11T17:35+09:00",
    "cat": "acc",
    "id": "504ba1e7544b",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "“AI가 대신 건 전화상담, 과도하면 끊을 수 있다”…정부, 이달 말 기준...",
+   "summary": "과학기술정보통신부·행정안전부·고용노동부·개인정보보호위원회·국민권익위원회 등 관계부처와 회의를... 일상생활은 물론 기업의 서비스 제공 방식과 산업 생태계 전반을 바꿀 것으로 예상되지만, 기존 서비스 운영...",
+   "url": "https://n.news.naver.com/mnews/article/028/0002836509?sid=100",
+   "orig": "https://www.hani.co.kr/arti/politics/bluehouse/1291657.html",
+   "source": "한겨레",
+   "published": "2026-12-11T17:34+09:00",
+   "cat": "law",
+   "id": "f8c828210b0b",
    "related": [],
    "day": "2026-12-11",
    "watch": []
@@ -242,6 +353,18 @@
      "url": "https://n.news.naver.com/mnews/article/422/0000935416?sid=102",
      "orig": "http://www.yonhapnewstv.co.kr/news/AKR20261211174954HTr",
      "title": "현대차 울산공장서 50대 관리자 끼임 사고"
+    },
+    {
+     "source": "delighti.co.kr",
+     "url": "https://www.delighti.co.kr/news/articleView.html?idxno=126688",
+     "orig": "https://www.delighti.co.kr/news/articleView.html?idxno=126688",
+     "title": "현대차 울산공장서 50대 관리자 기계에 끼는 사고로 의식불명"
+    },
+    {
+     "source": "포쓰저널",
+     "url": "http://www.4th.kr/news/articleView.html?idxno=2124025",
+     "orig": "http://www.4th.kr/news/articleView.html?idxno=2124025",
+     "title": "현대차 울산 4공장서 끼임 사고…50대 관리자 의식불명"
     }
    ],
    "day": "2026-12-11",
@@ -340,6 +463,12 @@
      "url": "https://www.cnbnews.com/news/articleView.html?idxno=1027876",
      "orig": "https://www.cnbnews.com/news/articleView.html?idxno=1027876",
      "title": "울산시설공단, 안전보건경영시스템 ISO45001 인증 획득"
+    },
+    {
+     "source": "metroseoul.co.kr",
+     "url": "https://www.metroseoul.co.kr/article/20261211500382",
+     "orig": "https://www.metroseoul.co.kr/article/20261211500382",
+     "title": "울산시설공단, 안전보건경영시스템 인증 유지"
     }
    ],
    "day": "2026-12-11",
@@ -1401,6 +1530,12 @@
      "url": "https://n.news.naver.com/mnews/article/629/0000560942?sid=102",
      "orig": "https://news.tf.co.kr/read/national/2400115.htm",
      "title": "광주대표도서관 붕괴 참사 1주기…유족들 \"책임 있는 후속 조치 촉구\""
+    },
+    {
+     "source": "TV조선",
+     "url": "https://n.news.naver.com/mnews/article/448/0000656881?sid=102",
+     "orig": "https://news.tvchosun.com/site/data/html_dir/2026/12/11/2026121190262.html",
+     "title": "광주대표도서관 붕괴 참사 1주기…유족들 \"책임자 사과·후속 조치해야..."
     }
    ],
    "day": "2026-12-11",
@@ -2067,6 +2202,19 @@
    "published": "2026-12-11T11:04+09:00",
    "cat": "tech",
    "id": "3f17ca9ac630",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "[경제소식] 삼성화재, 김해공항·광명역에도 긴급출동 거점 마련",
+   "summary": "성과공유회에서는 AI·빅데이터, 바이오·헬스케어 등 미래 유망산업 분야 청년 창업기업의 사업 진행... 고용노동부와 중소벤처기업부가 선정한 '청년일자리 강소기업'에는 퇴직연금 운용관리 수수료와 자산관리...",
+   "url": "http://www.4th.kr/news/articleView.html?idxno=2123955",
+   "orig": "http://www.4th.kr/news/articleView.html?idxno=2123955",
+   "source": "포쓰저널",
+   "published": "2026-12-11T10:56+09:00",
+   "cat": "acc",
+   "id": "4c13e297fe4a",
    "related": [],
    "day": "2026-12-11",
    "watch": []
