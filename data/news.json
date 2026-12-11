@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T16:53+09:00",
+ "updatedAt": "2026-12-11T17:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,22 +31,22 @@
    "source": "medisobizanews.com",
    "cat": "tech",
    "day": "2026-12-11",
-   "count": 23
-  },
-  {
-   "id": "84db818fbf5b",
-   "title": "인천시, 제44회 인천광역시 문화상 시상식 개최...8개 부문 수상자 선정",
-   "url": "https://www.kmaeil.com/news/articleView.html?idxno=661934",
-   "source": "경인매일",
-   "cat": "tech",
-   "day": "2026-12-11",
-   "count": 5
+   "count": 24
   },
   {
    "id": "fdd02a5714b9",
    "title": "동아쏘시오그룹, 계열사 안전관리 역량 한데 모은다···제4회 안전보건...",
    "url": "https://www.greened.kr/news/articleView.html?idxno=357170",
    "source": "greened.kr",
+   "cat": "tech",
+   "day": "2026-12-11",
+   "count": 6
+  },
+  {
+   "id": "84db818fbf5b",
+   "title": "인천시, 제44회 인천광역시 문화상 시상식 개최...8개 부문 수상자 선정",
+   "url": "https://www.kmaeil.com/news/articleView.html?idxno=661934",
+   "source": "경인매일",
    "cat": "tech",
    "day": "2026-12-11",
    "count": 5
@@ -61,16 +61,290 @@
    "count": 4
   },
   {
-   "id": "dfc3f2d55808",
-   "title": "한국도로공사, 터널 화재 '1분 내 진압' 추진…기대 효과는?",
-   "url": "http://www.choicenews.co.kr/news/articleView.html?idxno=173966",
-   "source": "choicenews.co.kr",
-   "cat": "acc",
+   "id": "5c1ad1242ab1",
+   "title": "안전보건공단, 2026 공공기관 감사인대회서 ‘청렴 리더십’ 인정",
+   "url": "https://www.ekn.kr/web/view.php?key=20261211020552120",
+   "source": "에너지경제",
+   "cat": "tech",
    "day": "2026-12-11",
    "count": 4
   }
  ],
  "articles": [
+  {
+   "title": "“안전감시단 발령해 퇴사 압박…1년간 반성문 강요도”",
+   "summary": "이후 격주로 안전 관련 시험을 실시하고 경고장을 발부하거나 인사 평가에서 일괄적으로 최하 등급을 부여하는 방식으로 자진 퇴사를 유도했다는 게 노조 측 주장이다. 경영진의 폭언과 보직 해임, 퇴사 강요에 관한...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004691988?sid=102",
+   "orig": "https://www.sedaily.com/article/20125754?ref=naver",
+   "source": "서울경제",
+   "published": "2026-12-11T17:51+09:00",
+   "cat": "tech",
+   "id": "f6ab49a98433",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "BPA, 부산항 겨울철 특별 안전 점검…인권경영 8년 연속 인증",
+   "summary": "BPA 건설본부는 산업안전보건관리비 규모가 작은 소규모 현장을 집중적으로 살피고 따뜻한 작업복 착용과 쉼터·물 제공, 작업 시간대 조정, 응급상황 발생 시 신고 등 한파 대비 안전수칙을 안내한다는 방침이다....",
+   "url": "https://n.news.naver.com/mnews/article/629/0000561019?sid=102",
+   "orig": "https://news.tf.co.kr/read/national/2400225.htm",
+   "source": "tf.co.kr",
+   "published": "2026-12-11T17:48+09:00",
+   "cat": "tech",
+   "id": "cf7d7e8258f1",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "여주 자원순환시설 집게차서 추락한 60대 근로자 사망",
+   "summary": "또한 A씨가 숨짐에 따라 해당 사건을 여주경찰서에서 경기남부경찰청 중대재해수사팀으로 이관할 예정이다. 경찰은 산업재해로 사망자가 1명 이상 발생하거나 6개월 이상 치료가 필요한 부상자가 2명 이상 발생할 경우...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016494741?sid=102",
+   "orig": "https://www.yna.co.kr/view/AKR20261211157500061?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-11T17:44+09:00",
+   "cat": "sev",
+   "id": "a725a982037e",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "대법 “전기안전공사 성과급ㆍ수당, 퇴직금에 포함해야”…보상휴가는...",
+   "summary": "대법원은 \"사업기여성과급 재원의 기반이 되는 전기안전진단은 공사 본연의 주요 업무이고, 사업기여성과급이 본부별 평균매출액과 개인별 업무실적에 따라 차등 지급됐다면 경영 성과 분배가 아닌 근로 성과에 대한...",
+   "url": "http://www.worklaw.co.kr/view/view.asp?accessSite=Naver&accessMethod=Search&accessMenu=News&in_cate=122&in_cate2=0&gopage=1&bi_pidx=39817",
+   "orig": "http://www.worklaw.co.kr/view/view.asp?accessSite=Naver&accessMethod=Search&accessMenu=News&in_cate=122&in_cate2=0&gopage=1&bi_pidx=39817",
+   "source": "worklaw.co.kr",
+   "published": "2026-12-11T17:44+09:00",
+   "cat": "tech",
+   "id": "9ba5b9b48ae6",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "\"안전 빙자한 현대판 유배지\"…DL이앤씨 노조 폭로 봤더니",
+   "summary": "한 계열사 직원은 고위험 작업을 감독하던 중 신체 노출을 우려해 바디캠을 끄고 화장실에 다녀왔다가 약... 회장 일가 사적 업무에 직원을 동원하고 회장 차량 사고를 직원이 낸 것처럼 보험 처리하도록 했다는 의혹도...",
+   "url": "https://n.news.naver.com/mnews/article/015/0005364825?sid=102",
+   "orig": "https://www.hankyung.com/article/2026121145267",
+   "source": "한국경제",
+   "published": "2026-12-11T17:42+09:00",
+   "cat": "tech",
+   "id": "937e1b8e9616",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "현대차 울산공장서 50대 직원 끼임 사고…병원 치료 중",
+   "summary": "끼이는 사고가 발생했습니다. 해당 직원은 응급조치를 받은 뒤 병원으로 이송됐으며, 현대차는 CT... 현대차는 사고가 발생한 공정의 가동을 중단하고 정확한 사고 경위를 파악하고 있습니다. [사진 출처 : 연합뉴스...",
+   "url": "https://n.news.naver.com/mnews/article/056/0012311655?sid=102",
+   "orig": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8736593&ref=A",
+   "source": "KBS",
+   "published": "2026-12-11T17:35+09:00",
+   "cat": "acc",
+   "id": "504ba1e7544b",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "[초점] DL이앤씨 갑질 제보 46건 봇물…박상신의 사과, 이해욱은 침묵",
+   "summary": "개입, 산업재해·건강 피해, 회장 일가 사적 업무 동원 등 11개 유형으로 구분됐다. 응답자들이 가장 많은... 현장 안전을 관리할 수는 없다\"고 지적했다. DL이앤씨 관계자는 이날 노조 기자간담회에 대해 \"현재 고용노동부...",
+   "url": "http://www.newswatch.kr/news/articleView.html?idxno=82329",
+   "orig": "http://www.newswatch.kr/news/articleView.html?idxno=82329",
+   "source": "newswatch.kr",
+   "published": "2026-12-11T17:32+09:00",
+   "cat": "law",
+   "id": "16c4bc430669",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "작은 사업장도 안전하게…경남, 중대재해 예방 지원 확대",
+   "summary": "경남도가 안전관리 인력과 재정 여력이 부족한 소규모 사업장의 중대재해 예방을 위해 현장 지원을... 올해 3분기 기준 도내 재해조사 대상 사고사망자는 35명으로 지난해 같은 기간 42명보다 16.7% 감소했다. 사고사망자...",
+   "url": "https://www.newswhoplus.com/news/articleView.html?idxno=76824",
+   "orig": "https://www.newswhoplus.com/news/articleView.html?idxno=76824",
+   "source": "newswhoplus.com",
+   "published": "2026-12-11T17:30+09:00",
+   "cat": "law",
+   "id": "65897bac5068",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "승강기안전공단, 공공기관감사인대회 4년 연속 수상",
+   "summary": "한국승강기안전공단이 경영 견제와 청렴문화 확산, 예방 중심 감사 성과로 한국공공기관감사인대회에서 4년 연속 수상했다. 승강기안전공단은 11일 서울 그랜드힐 컨벤션에서 열린 '2026 한국공공기관감사인대회'에서...",
+   "url": "https://www.bizwork.co.kr/news/articleView.html?idxno=421727",
+   "orig": "https://www.bizwork.co.kr/news/articleView.html?idxno=421727",
+   "source": "bizwork.co.kr",
+   "published": "2026-12-11T17:26+09:00",
+   "cat": "tech",
+   "id": "dca2138749ec",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "[현장] \"AI 글라스·피지컬 AI가 새 돌파구\"… 메타버스를 벗어난 '가상...",
+   "summary": "(LBE) 산업안전 VR 교육을 구현했다\"고 힘줘 말했다. 그는 \"실제 현장 사진 기반의 고화질 그래픽으로 지난 7월 안전보건공단 실증(1000명 체험)에서 5점 만점에 4.8점을 기록했고, 물리적 세트장을 대체해 소나무 4만...",
+   "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91364",
+   "orig": "https://www.industrynews.co.kr/news/articleView.html?idxno=91364",
+   "source": "industrynews.co.kr",
+   "published": "2026-12-11T17:24+09:00",
+   "cat": "tech",
+   "id": "7d22f132d58f",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "'중대재해 0건' 한국수자원공사, 내년에도 안전 고삐 조인다",
+   "summary": "조끼형 추락 감지 에어백 등 맞춤형 안전 장비를 무상 대여해 안전한 작업 환경을 조성했다. 양 사장은 사고 예방을 위한 지출이 '투자'임을 분명히 하는 한편, 현장에서 함께하는 협력사 근로자의 안전까지 철저히...",
+   "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=131618",
+   "orig": "https://www.ntoday.co.kr/news/articleView.html?idxno=131618",
+   "source": "시사오늘",
+   "published": "2026-12-11T17:20+09:00",
+   "cat": "tech",
+   "id": "615529f80a63",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "최병찬 농심 지점장, '사회공헌 공공리더십 특별상'…AI 안전경영 주목",
+   "summary": "본사 안전팀의 정기점검과 산업안전보건협의체의 자율점검을 병행하고, 관리감독자가 매일 작업장을 순회하며 유해·위험요인을 확인하도록 했다. 대한산업안전협회 등 외부 전문기관의 점검을 통해 안전관리 상태를...",
+   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893189",
+   "orig": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893189",
+   "source": "한스경제",
+   "published": "2026-12-11T17:20+09:00",
+   "cat": "tech",
+   "id": "7e80932dcb84",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "현대차 울산공장서 50대 관리자 기계에 끼여 의식불명",
+   "summary": "11일 오전 8시 27분께 울산 북구 현대자동차 울산 4공장 1라인에서 50대 관리자 A씨가 가슴 부위를 기계에... 다른 작업자가 보지 못하고 기계를 가동하면서 발생한 것으로 파악됐다. 사고가 발생한 공정은 현재 가동...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016494702?sid=102",
+   "orig": "https://www.yna.co.kr/view/AKR20261211152800057?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-11T17:19+09:00",
+   "cat": "acc",
+   "id": "b1f161aa87c3",
+   "related": [
+    {
+     "source": "yonhapnewstv.co.kr",
+     "url": "https://n.news.naver.com/mnews/article/422/0000935416?sid=102",
+     "orig": "http://www.yonhapnewstv.co.kr/news/AKR20261211174954HTr",
+     "title": "현대차 울산공장서 50대 관리자 끼임 사고"
+    }
+   ],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "이해욱 DL그룹 회장 갑질 사태…DL이앤씨 노조 추가 피해 공개",
+   "summary": "대표적인 사례로 지목된 것은 SP(Safety Patrol·안전감시단) 제도다. 노조에 따르면 회사는 지난해 9월 중대재해... 고용노동부 근로감독과 이사회 감사위원회 조사, 외부 전문가 검토에도 협조하고 업무 지시와 보고, 회의 및...",
+   "url": "https://www.newsway.co.kr/news/view?ud=2026121116335871258",
+   "orig": "https://www.newsway.co.kr/news/view?ud=2026121116335871258",
+   "source": "뉴스웨이",
+   "published": "2026-12-11T17:06+09:00",
+   "cat": "law",
+   "id": "5578cbe657ac",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "中저장성서 공장 화재…3명 사망·33명 부상",
+   "summary": "더예테크놀로지의 작업장에서 불이 났다. 불길은 인근 포장재 업체인 닝보 루이눠 공장에도 번졌다. 화재... 부상자들은 병원에서 치료받고 있다. 당국은 관련 업체 관계자들의 신병을 확보하고 정확한 화재 원인을...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014378878?sid=104",
+   "orig": "https://www.newsis.com/view/NISX20261211_0003905799",
+   "source": "뉴시스",
+   "published": "2026-12-11T17:03+09:00",
+   "cat": "sev",
+   "id": "c031a01ae945",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "차량서 '펑' 소리... 엔진룸 폭발에도 계속 진화나선 경찰",
+   "summary": "진화가 한창 진행되던 중 차량에서 갑자기 '펑' 하는 폭발음과 함께 불꽃이 터져 나왔다. 위험천만한 순간이었지만 경찰관들은 진화 작업을 멈추지 않고 계속해서 불길과 맞섰다. 이후 현장에 도착한 소방대가 마무리 진화...",
+   "url": "https://www.insight.co.kr/news/585838",
+   "orig": "https://www.insight.co.kr/news/585838",
+   "source": "인사이트",
+   "published": "2026-12-11T16:58+09:00",
+   "cat": "acc",
+   "id": "5bd6917277b0",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "인천시, 학술부터 언론까지 8개 분야 문화상 시상… 누적 수상자 239명",
+   "summary": "학술·연구 분야에서는 정재수 안전연구소 정재수 대표가 수상의 영예를 안았다. 예술 분야 수상자로는 문학... 지역 문화산업과 관련된 문화콘텐츠 부문은 김다민 영화감독, 관광 부문은 개항로인절미 이유정 대표가...",
+   "url": "https://www.lawissue.co.kr/view.php?ud=202612111559462192d94aa4ada6_12",
+   "orig": "https://www.lawissue.co.kr/view.php?ud=202612111559462192d94aa4ada6_12",
+   "source": "로이슈",
+   "published": "2026-12-11T16:58+09:00",
+   "cat": "law",
+   "id": "398a4eb9edfc",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "[진단] 붕괴 기억 딛고 2년 연속 4조 원 넘어…IPARK현대, 신뢰 회복 어...",
+   "summary": "붕괴사고로 추락한 신뢰… 경영 책임 논란도 IPARK현대산업개발의 위기는 2021년 6월 광주 학동4구역 재개발... 이어 2022년 1월11일 광주 화정 아이파크 신축 현장에서도 붕괴사고가 발생해 작업자 6명이 숨지고 1명이...",
+   "url": "https://www.economytalk.kr/news/articleView.html?idxno=425845",
+   "orig": "https://www.economytalk.kr/news/articleView.html?idxno=425845",
+   "source": "economytalk.kr",
+   "published": "2026-12-11T16:56+09:00",
+   "cat": "acc",
+   "id": "3c4b95f81f0b",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "인천TP, 중대재해 예방사업 성과 인정…고용부 평가 ‘A등급’",
+   "summary": "산소 결핍과 유해가스 노출 등 밀폐공간 사고뿐 아니라 직업병 예방까지 연계해 현장 밀착형 안전관리 체계를 강화한다는 구상이다. 인천TP 관계자는 “지역 소규모 사업장에 잠재된 위험요인을 현장에서 찾아 개선한...",
+   "url": "https://www.viva100.com/article/20261211500658",
+   "orig": "https://www.viva100.com/article/20261211500658",
+   "source": "브릿지경제",
+   "published": "2026-12-11T16:54+09:00",
+   "cat": "hlt",
+   "id": "6d98fc50117a",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "[울산소식]시설공단, 안전보건경영시스템 심사서 '적합' 등",
+   "summary": "공단은 안전보건경영시스템의 지속적인 유지·개선을 위해 체계적인 안전보건 활동을 추진해 왔다. 또 이번 사후관리 심사에서 시스템 운영의 적정성을 인정받아 '적합' 판정을 받았다. ◇S-OIL, 취약계층 위해 난방비...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014378841?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261211_0003905862",
+   "source": "뉴시스",
+   "published": "2026-12-11T16:53+09:00",
+   "cat": "tech",
+   "id": "6144328992de",
+   "related": [
+    {
+     "source": "cnbnews.com",
+     "url": "https://www.cnbnews.com/news/articleView.html?idxno=1027876",
+     "orig": "https://www.cnbnews.com/news/articleView.html?idxno=1027876",
+     "title": "울산시설공단, 안전보건경영시스템 ISO45001 인증 획득"
+    }
+   ],
+   "day": "2026-12-11",
+   "watch": []
+  },
   {
    "title": "靑, 'AI에이전트 확산' 범정부 대응 논의…전화상담 기준 등 이달 말 마...",
    "summary": "행정안전부, 고용노동부, 개인정보보호위원회, 국민권익위원회 등 관계부처가 참석한 가운데 AI 에이전트... 청와대는 \"정부는 앞으로도 AI 에이전트가 가져올 사회·경제적 변화에 선제적으로 대응하고, 산업 혁신과...",
@@ -158,7 +432,14 @@
    "published": "2026-12-11T16:32+09:00",
    "cat": "acc",
    "id": "2b05c6821f8a",
-   "related": [],
+   "related": [
+    {
+     "source": "뉴스1",
+     "url": "https://n.news.naver.com/mnews/article/421/0009340957?sid=102",
+     "orig": "https://www.news1.kr/local/ulsan/6384449",
+     "title": "현대차 울산공장서 50대 작업자 생산설비에 끼임 사고…의식불명"
+    }
+   ],
    "day": "2026-12-11",
    "watch": []
   },
@@ -274,6 +555,12 @@
      "url": "https://n.news.naver.com/mnews/article/081/0003708221?sid=101",
      "orig": "https://www.seoul.co.kr/news/economy/industry/2026/12/11/20261211500221?wlog_tag3=naver",
      "title": "포스코, 회장 선임 앞두고 실무 임원 인사…안전 유지·AI 강화"
+    },
+    {
+     "source": "중앙일보",
+     "url": "https://n.news.naver.com/mnews/article/025/0003571944?sid=101",
+     "orig": "https://www.joongang.co.kr/article/25486813",
+     "title": "포스코그룹, 회장 선출 전 임원 인사…안전조직·AX 강화"
     }
    ],
    "day": "2026-12-11",
@@ -352,6 +639,12 @@
      "url": "https://www.todayenergy.kr/news/articleView.html?idxno=306875",
      "orig": "https://www.todayenergy.kr/news/articleView.html?idxno=306875",
      "title": "안전보건공단, 청렴 리더십 · 감사 전문성 공식 인정"
+    },
+    {
+     "source": "비욘드포스트",
+     "url": "http://www.beyondpost.co.kr/view.php?ud=202612111734164945be44c0aacd_30",
+     "orig": "http://www.beyondpost.co.kr/view.php?ud=202612111734164945be44c0aacd_30",
+     "title": "안전보건공단, 공공기관 감사인대회 2관왕…청렴·감사 성과 인정"
     }
    ],
    "day": "2026-12-11",
@@ -444,6 +737,12 @@
      "url": "https://www.ccdailynews.com/news/articleView.html?idxno=2456157",
      "orig": "https://www.ccdailynews.com/news/articleView.html?idxno=2456157",
      "title": "대전도시공사 AI 안전비서 행정혁신…학계서도 성과 인정"
+    },
+    {
+     "source": "뉴데일리",
+     "url": "https://cc.newdaily.co.kr/site/data/html/2026/12/11/2026121150268.html",
+     "orig": "https://cc.newdaily.co.kr/site/data/html/2026/12/11/2026121150268.html",
+     "title": "대전도시공사 'AI 안전비서 앱' 무상 보급…한국행정학회 공공기관 혁신..."
     }
    ],
    "day": "2026-12-11",
@@ -497,7 +796,14 @@
    "published": "2026-12-11T15:43+09:00",
    "cat": "tech",
    "id": "cd4afe6f7322",
-   "related": [],
+   "related": [
+    {
+     "source": "thetracker.co.kr",
+     "url": "https://thetracker.co.kr/View.aspx?No=4354671",
+     "orig": "https://thetracker.co.kr/View.aspx?No=4354671",
+     "title": "동서식품, 소비자중심경영 사업자 3회 연속 지정…품질·안전 관리 성과..."
+    }
+   ],
    "day": "2026-12-11",
    "watch": []
   },
@@ -510,7 +816,14 @@
    "published": "2026-12-11T15:40+09:00",
    "cat": "law",
    "id": "95ae50919abb",
-   "related": [],
+   "related": [
+    {
+     "source": "뉴스핌",
+     "url": "https://www.newspim.com/news/view/20261211000988",
+     "orig": "https://www.newspim.com/news/view/20261211000988",
+     "title": "경남도, 소규모 사업장 중대재해 예방 지원 성과…사고 사망자 감소"
+    }
+   ],
    "day": "2026-12-11",
    "watch": []
   },
@@ -1550,6 +1863,19 @@
    "watch": []
   },
   {
+   "title": "전 직원 송년회, 2차 노래방 사고...근로시간, 산재 인정될까?",
+   "summary": "비용도 직원들이 각출해서 낸 부서 신년회에서 귀가하시다가 사망한 사건에 대해서는 아까 말씀드린 회사와 연관성, 업무 관련성이 적다는 이유로 산재 불인정이 난 사건들이 있었습니다. ◆ 박귀빈 : 송년회 자리에 간...",
+   "url": "https://n.news.naver.com/mnews/article/052/0002445541?sid=102",
+   "orig": "https://www.ytn.co.kr/_ln/0103_202612111203030580",
+   "source": "YTN",
+   "published": "2026-12-11T12:03+09:00",
+   "cat": "acc",
+   "id": "63b9b3da3e32",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
    "title": "6명 숨진 부산 리조트 화재, 시공사 경영진 1심 불복 항소",
    "summary": "11일 법조계에 따르면 중대재해처벌등에관한법률(산업재해치사) 위반 등 혐의로 기소된 삼정기업 박정오... 부산 반얀트리 복합리조트 화재는 지난해 2월14일 발생, 현장에서 6명이 사망하고 4명이 다쳤다. 사건 발생 약...",
    "url": "https://n.news.naver.com/mnews/article/003/0014378022?sid=102",
@@ -1558,7 +1884,14 @@
    "published": "2026-12-11T12:02+09:00",
    "cat": "sev",
    "id": "d9627bba1caa",
-   "related": [],
+   "related": [
+    {
+     "source": "연합뉴스",
+     "url": "https://n.news.naver.com/mnews/article/001/0016494726?sid=102",
+     "orig": "https://www.yna.co.kr/view/AKR20261211156000051?input=1195m",
+     "title": "부산 리조트 화재 '징역 7년' 시공사 경영진, 1심 불복 항소"
+    }
+   ],
    "day": "2026-12-11",
    "watch": []
   },
@@ -1907,6 +2240,12 @@
      "url": "https://www.e-science.co.kr/news/articleView.html?idxno=142124",
      "orig": "https://www.e-science.co.kr/news/articleView.html?idxno=142124",
      "title": "동아쏘시오그룹, 계열사 안전보건 협력 강화…사업장 안전관리 체계 점..."
+    },
+    {
+     "source": "finomy.com",
+     "url": "http://www.finomy.com/news/articleView.html?idxno=269729",
+     "orig": "http://www.finomy.com/news/articleView.html?idxno=269729",
+     "title": "동아쏘시오그룹, 계열사 안전보건 협력체계 강화"
     }
    ],
    "day": "2026-12-11",
@@ -2560,6 +2899,12 @@
      "url": "https://n.news.naver.com/mnews/article/117/0004132535?sid=102",
      "orig": "https://www.mydaily.co.kr/page/view/2026121116401475686",
      "title": "동아쏘시오그룹, 안전보건협의체 개최…중대재해 예방 협력 강화"
+    },
+    {
+     "source": "todayeconomic.com",
+     "url": "https://www.todayeconomic.com/news/article.html?no=33236",
+     "orig": "https://www.todayeconomic.com/news/article.html?no=33236",
+     "title": "동아쏘시오그룹, 안전보건협의체 개최…계열사 교차점검 결과 공유"
     }
    ],
    "day": "2026-12-11",
