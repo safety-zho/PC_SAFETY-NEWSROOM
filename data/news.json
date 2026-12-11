@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T09:52+09:00",
+ "updatedAt": "2026-12-11T10:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,46 +31,379 @@
    "source": "medisobizanews.com",
    "cat": "tech",
    "day": "2026-12-11",
-   "count": 7
+   "count": 13
   },
   {
-   "id": "3ac30953691b",
-   "title": "[경남은 오늘] 사천시·남해군·하동군",
-   "url": "http://www.iminju.net/news/articleView.html?idxno=173949",
-   "source": "iminju.net",
+   "id": "e735559b040d",
+   "title": "에어프레미아, 안전문화 개선 워크숍…현장 의견 적극 반영",
+   "url": "https://www.etoday.co.kr/news/view/2659726",
+   "source": "이투데이",
+   "cat": "tech",
+   "day": "2026-12-11",
+   "count": 4
+  },
+  {
+   "id": "a9d7feabb9c4",
+   "title": "조폐공사, 노·사·협력사 안전관리 협력체계 강화",
+   "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=926222",
+   "source": "chungnamilbo.co.kr",
    "cat": "hlt",
    "day": "2026-12-11",
-   "count": 1
-  },
-  {
-   "id": "642edd9806cb",
-   "title": "동아쏘시오그룹, 중대재해 예방 공동 대응...안전관리 우수사례 공유",
-   "url": "https://www.womentimes.co.kr/news/articleView.html?idxno=108734",
-   "source": "womentimes.co.kr",
-   "cat": "sev",
-   "day": "2026-12-11",
-   "count": 1
-  },
-  {
-   "id": "47d7f9133626",
-   "title": "희귀질환자 비급여 약값·특수식 부담…정부가 실태 파악 추진",
-   "url": "https://medicalworldnews.co.kr/news/view.php?idx=1510978830",
-   "source": "medicalworldnews.co.kr",
-   "cat": "law",
-   "day": "2026-12-11",
-   "count": 1
-  },
-  {
-   "id": "5528308c55ab",
-   "title": "[안전상황실·11일] 평택 독곡동 아파트서 불 … 주민 7명 경상",
-   "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248236",
-   "source": "세이프타임즈",
-   "cat": "acc",
-   "day": "2026-12-11",
-   "count": 1
+   "count": 2
   }
  ],
  "articles": [
+  {
+   "title": "한국도로공사, 터널 화재 '1분 내 진압' 추진…기대 효과는?",
+   "summary": "높이 있는 방음판을 해체하고 설치하는 작업에는 이동식 작업대를 도입해 작업자가 시공 지점에 더 가까이 접근하고 추락 위험을 줄이도록 했다. 공기업 관계자는 \"이번 시범사업에서는 실제 차량이 통행하는 터널에서...",
+   "url": "http://www.choicenews.co.kr/news/articleView.html?idxno=173966",
+   "orig": "http://www.choicenews.co.kr/news/articleView.html?idxno=173966",
+   "source": "choicenews.co.kr",
+   "published": "2026-12-11T10:50+09:00",
+   "cat": "acc",
+   "id": "dfc3f2d55808",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "산학연 컨소시엄, 광양 현장서 AI 기반 산업안전 실증 기반 구축 나서",
+   "summary": "RIST의 위치인식 기술과 영남대의 가스 센싱 연구를 바탕으로 현장 정보를 확보하고, UNIST는 작업자와 장비의 움직임 및 가스 흐름의 물리 특성을 반영한 사고예측 모델을 연구한다. 주관기관인 코너스톤앤컴퍼니는 서로...",
+   "url": "https://www.itbiznews.com/news/articleView.html?idxno=234489",
+   "orig": "https://www.itbiznews.com/news/articleView.html?idxno=234489",
+   "source": "itbiznews.com",
+   "published": "2026-12-11T10:50+09:00",
+   "cat": "tech",
+   "id": "ea2052042b17",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "동아쏘시오그룹, 계열사 간 중대재해 예방 협력체계 구축",
+   "summary": "올해 8월 개정 산업안전보건법 시행으로 안전보건 현황 공시제가 도입되면서 기업의 안전보건 관리 중요성도 커지고 있다. 상시근로자 500명 이상 기업과 연간 건설공사 금액 1200억 원 이상 건설사업주는 내년 4월30일까지...",
+   "url": "http://www.consumernews.co.kr/news/articleView.html?idxno=770283",
+   "orig": "http://www.consumernews.co.kr/news/articleView.html?idxno=770283",
+   "source": "소비자가만드는신문",
+   "published": "2026-12-11T10:50+09:00",
+   "cat": "tech",
+   "id": "d2702de817f0",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "휴온스, 예방형 안전관리체계로 ‘산업안전보건 우수기업’",
+   "summary": "휴온스(대표 송수영)가 12월 9일 제천시의 ‘2026 산업안전보건 우수기업’에 선정돼 우수기업 인증 현판을 받았다. 산업안전보건 우수기업은 제천시가 지역 내 사업장의 안전보건체계 구축과 안전문화 확산을 위해 올해...",
+   "url": "https://n.news.naver.com/mnews/article/025/0003571851?sid=101",
+   "orig": "https://www.joongang.co.kr/article/25486696",
+   "source": "중앙일보",
+   "published": "2026-12-11T10:50+09:00",
+   "cat": "tech",
+   "id": "50ed493caa7f",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "도로공사, 터널 화재 진압시간 15분→1분 단축 기술 도입",
+   "summary": "도로공사 관계자는 “스마트 원격진압설비는 인력 접근이 어려운 터널 화재에 1분 이내 초기 대처를 가능하게 하는 핵심 안전 기술”이라며 “이번 시범 운영을 통해 현장 신뢰성을 충분히 검증한 뒤 방음터널과...",
+   "url": "https://www.g-enews.com/view.php?ud=202612111041593417ea13369bfa_1",
+   "orig": "https://www.g-enews.com/view.php?ud=202612111041593417ea13369bfa_1",
+   "source": "글로벌이코노믹",
+   "published": "2026-12-11T10:48+09:00",
+   "cat": "tech",
+   "id": "ebe993861b75",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "'추위 녹이고 안전 챙기고'…배민, 라이더 위해 '온기충전 커피트럭' 운...",
+   "summary": "우아한청년들은 라이더 안전교육시설인 '배민라이더스쿨'과 안전·보건 전문가로 구성된 '라이더 안전경영위원회'도 운영하고 있다. 전국 이동노동자쉼터 위치 안내와 주유·보험 관련 혜택 제공 등 배달현장 지원...",
+   "url": "https://n.news.naver.com/mnews/article/123/0002395962?sid=101",
+   "orig": "http://www.joseilbo.com/news/news_read.php?uid=581604&class=17&grp=",
+   "source": "joseilbo.com",
+   "published": "2026-12-11T10:47+09:00",
+   "cat": "tech",
+   "id": "e8c528b5ecab",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "동아쏘시오그룹, 계열사 안전관리 역량 한데 모은다···제4회 안전보건...",
+   "summary": "D-SHIELD는 동아쏘시오그룹의 안전보건 경영 비전을 공유하고 중대재해 예방 및 실무 대응 역량을 높이기 위해 상·하반기 정례적으로 운영하는 그룹 차원의 소통 협의체다. 이번 협의체에는 동아제약을 비롯해 동아에스티...",
+   "url": "https://www.greened.kr/news/articleView.html?idxno=357170",
+   "orig": "https://www.greened.kr/news/articleView.html?idxno=357170",
+   "source": "greened.kr",
+   "published": "2026-12-11T10:46+09:00",
+   "cat": "tech",
+   "id": "fdd02a5714b9",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "이수진 의원, 산재급여 확정 전 국민연금 감액 방지법 발의",
+   "summary": "특히 유족연금의 절반만 지급받다가 산재 불승인 결정 등으로 나머지 급여를 지급받기까지 최장 64개월이 소요된 사례도 있었다. 이 의원은 지난 10월 국회 보건복지위원회 국정감사에서 이 같은 문제를 지적하며 제도...",
+   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093967",
+   "orig": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5093967",
+   "source": "shinailbo.co.kr",
+   "published": "2026-12-11T10:44+09:00",
+   "cat": "law",
+   "id": "001ea852733b",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "조폐공사, 안전 관리 문화 확산 위한 위험성 평가 경진대회 개최",
+   "summary": "한국조폐공사는 지난 8일 전사적 안전문화 정착과 산업재해 예방을 위해 노동조합·경영진·협력사가 함께... 안전보건 활동 사례를 발표했다. 특히 올해 대회에서는 조폐공사 자회사가 처음으로 본선에 진출해 자체적으로...",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1434656",
+   "orig": "https://daily.hankooki.com/news/articleView.html?idxno=1434656",
+   "source": "한국아이닷컴",
+   "published": "2026-12-11T10:44+09:00",
+   "cat": "tech",
+   "id": "7a5010d01ef9",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "[총수家] 샘 올트먼 오픈AI CEO ③ㅣ 글로벌 협력 확대…AI 혁신과 안전...",
+   "summary": "애나 웩슬러 펜실베이니아대 보건정책 조교수는 뉴럴링크 같은 기업이 병원을 거치지 않고 소비자에게... 또한 오픈AI는 필수 서비스 산업 분야의 적격 고객에게 기업당 5만달러씩 총 2500만달러 규모의 AWS 이용...",
+   "url": "https://www.cbci.co.kr/news/articleView.html?idxno=635396",
+   "orig": "https://www.cbci.co.kr/news/articleView.html?idxno=635396",
+   "source": "cbci.co.kr",
+   "published": "2026-12-11T10:40+09:00",
+   "cat": "tech",
+   "id": "32f342452d31",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "제주도약, \"비대면진료 안전장치 흔들기 안돼\"",
+   "summary": "환자 안전을 위한 실효성 있는 관리·감독 체계를 확립하라. 보건복지부는 대면진료 원칙과 재진 중심이라는 입법 취지를 확고히 견지해야 한다. 또한 규제합리화위원회는 관련 업계의 주장이나 산업적 이해관계가 아닌...",
+   "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551235",
+   "orig": "https://www.kpanews.co.kr/news/articleView.html?idxno=551235",
+   "source": "kpanews.co.kr",
+   "published": "2026-12-11T10:34+09:00",
+   "cat": "law",
+   "id": "037ed718c0fb",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "동아제약 2027년 안전보건 핵심 안건 논의",
+   "summary": "D-SHIELD는 동아쏘시오그룹의 안전보건 경영 비전을 공유하고 중대재해 예방과 실무 대응 역량을 높이려고 상·하반기에 정례적으로 운영하는 그룹 차원의 소통 협의체입니다. 협의체에는 동아제약, 동아에스티...",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086511",
+   "orig": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086511",
+   "source": "뉴스클레임",
+   "published": "2026-12-11T10:32+09:00",
+   "cat": "tech",
+   "id": "5a715b3bfc1f",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "해양환경공단, 대설 대비 동해지역 사업장 안전관리 점검",
+   "summary": "해양환경공단은 지난 9일부터 이틀간 김원성 안전경영본부장이 동해지사 관할 사업장을 방문해 선박과 작업장의 안전관리 실태를 점검했다고 11일 밝혔다. 이번 점검은 겨울철 기상 악화에 따른 현장 위험요인을 사전에...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014377588?sid=101",
+   "orig": "https://www.newsis.com/view/NISX20261211_0003904943",
+   "source": "뉴시스",
+   "published": "2026-12-11T10:32+09:00",
+   "cat": "tech",
+   "id": "9b29bc32e191",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "\"고속도로 터널 화재 초기 대응 1분만에\"",
+   "summary": "한국도로공사 관계자는 “스마트 원격진압설비는 인력 접근이 어려운 터널 화재에 1분 이내 초기 대처를 가능하게 하는 핵심 안전 기술”이라며 “이번 시범 운영을 통해 현장 신뢰성을 충분히 검증한 뒤 향후...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006423921?sid=101",
+   "orig": "https://www.edaily.co.kr/News/Read?newsId=02341926645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "source": "이데일리",
+   "published": "2026-12-11T10:30+09:00",
+   "cat": "acc",
+   "id": "8dc788f5859b",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "동아쏘시오, 안전보건협의체 개최...산업계 '안전경영' 확산",
+   "summary": "KT는 지난 10월 한국산업안전보건공단과 안전문화 확산 및 안전격차 해소를 위한 업무협약을 체결했다. 통신업 특화 체험교육장을 운영하고 협력업체와 단기 노동자의 재해 예방을 지원하는 한편, 안전 홍보 활동을 통해...",
+   "url": "http://www.choicenews.co.kr/news/articleView.html?idxno=173965",
+   "orig": "http://www.choicenews.co.kr/news/articleView.html?idxno=173965",
+   "source": "choicenews.co.kr",
+   "published": "2026-12-11T10:28+09:00",
+   "cat": "tech",
+   "id": "9c3b3c093aa0",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "서울시설공단, AI·스마트 기술 활용 겨울철 시민안전 대응 강화",
+   "summary": "서울시설공단이 본격적인 겨울철 한파와 폭설에 대비해 AI와 스마트기술을 활용한 시민안전 종합대책을 추진한다. 공단은 시민 모두가 건강하고 안전하게 겨울을 날 수 있도록 제설·한파·안전·생활 등 4대 분야를...",
+   "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1321464",
+   "orig": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1321464",
+   "source": "jeonmae.co.kr",
+   "published": "2026-12-11T10:26+09:00",
+   "cat": "tech",
+   "id": "f59dd9d2d97f",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "터널 화재대응, 15분→1분 ‘초스피드 단축’…도로공사, 원격진압설비...",
+   "summary": "한국도로공사 관계자는 “스마트 원격진압설비는 인력 접근이 어려운 터널 화재에 1분 이내 초기 대처를 가능하게 하는 핵심 안전 기술”이라며 “이번 시범운영을 통해 현장 신뢰성을 충분히 검증한 뒤 향후...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002735687?sid=101",
+   "orig": "https://biz.heraldcorp.com/article/10966518?ref=naver",
+   "source": "헤럴드경제",
+   "published": "2026-12-11T10:24+09:00",
+   "cat": "acc",
+   "id": "44c689466fee",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "[CEO리더십] 4. 이선주 LG생활건강 대표",
+   "summary": "지난달 11일 코카콜라음료 창원물류센터에서 지붕 보수 공사를 하던 외부 업체 소속 근로자가 추락해 숨졌다. LG생활건강은 이튿날 종속회사의 중대재해 발생 사실을 공시했고 고용노동부는 부분 작업중지 명령을...",
+   "url": "http://www.paxetv.com/news/articleView.html?idxno=289186",
+   "orig": "http://www.paxetv.com/news/articleView.html?idxno=289186",
+   "source": "paxetv.com",
+   "published": "2026-12-11T10:22+09:00",
+   "cat": "law",
+   "id": "cc25e2555ce2",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "남양주도시공사, AI 안전관리 혁신으로 장려상 수상",
+   "summary": "활용한 안전관리 혁신 성과를 인정받아 지방공기업 우수사례 경진대회에서 장려상을 수상했다. 남양주도시공사는 한국지방공기업협의회가 주관한 '2026 지방공기업 우수사례 경진대회'에서 'AI 경영혁신과 적극행정이...",
+   "url": "https://www.newspim.com/news/view/20261211000309",
+   "orig": "https://www.newspim.com/news/view/20261211000309",
+   "source": "뉴스핌",
+   "published": "2026-12-11T10:20+09:00",
+   "cat": "tech",
+   "id": "3e7cf34515c1",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "태영건설 현장서 33일 새 3명 사망…새만금 바다로 추락한 노동자",
+   "summary": "사고가 발생할 때마다 재발방지대책을 마련하겠다고 밝혔지만 사망사고가 반복되는 상황이다. 태영건설은 7일 금융감독원 전자공시시스템을 통해 새만금 신항 진입도로 등 개설공사 현장에서 중대재해가 발생했다고...",
+   "url": "https://realty.chosun.com/site/data/html_dir/2026/12/11/2026121100848.html",
+   "orig": "https://realty.chosun.com/site/data/html_dir/2026/12/11/2026121100848.html",
+   "source": "조선일보",
+   "published": "2026-12-11T10:14+09:00",
+   "cat": "sev",
+   "id": "6d5e90cd9e50",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "법무법인 동인, 공공기관 중대재해 예방 자문 강화",
+   "summary": "임 변호사는 “중대산업재해를 예방하기 위해서는 안전보건관리체계를세우고 법령상 의무가 이행되고 있는지 확인하는 것이 중요하다”며 “동인은 공공기관의 안전보건 확보 의무 이행 현황을 분석하고, 법률적...",
+   "url": "https://n.news.naver.com/mnews/article/366/0001210983?sid=102",
+   "orig": "https://biz.chosun.com/topics/law_firm/2026/12/11/M6UEXDWLG5AH3HMZFTF5QPASKA/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "source": "조선일보",
+   "published": "2026-12-11T10:13+09:00",
+   "cat": "tech",
+   "id": "823a8b399b1a",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "서소문 고가 붕괴 후… 우린 '철거 노동자'를 사선에서 구할 수 있을까",
+   "summary": "해체작업에서 발생한 사고는 총 2985건(연평균 597건)이었다. 실제로 지난 5월 서소문고가도로 철거공사 중 구조물이 무너지면서 3명이 사망했다. 지난해 11월에는 울산화력발전소 해체공사 중 보일러타워가 붕괴해...",
+   "url": "https://n.news.naver.com/mnews/article/665/0000008752?sid=102",
+   "orig": "https://www.thescoop.co.kr/news/articleView.html?idxno=312616",
+   "source": "thescoop.co.kr",
+   "published": "2026-12-11T10:09+09:00",
+   "cat": "acc",
+   "id": "b12e65636f82",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "한국조폐공사, '안전한 일터'에서 'AI 윤리'까지",
+   "summary": "한국조폐공사(사장 성창훈)는 최근 근로자 주도의 안전보건 활동 강화와 전사적 인권경영 고도화를... 산업현장의 안전은 경영진의 지시만으로는 완성되기 어렵다. 작업 환경을 가장 잘 아는 현장 근로자가 스스로 위험...",
+   "url": "http://www.ccnnews.co.kr/news/articleView.html?idxno=419309",
+   "orig": "http://www.ccnnews.co.kr/news/articleView.html?idxno=419309",
+   "source": "ccnnews.co.kr",
+   "published": "2026-12-11T10:08+09:00",
+   "cat": "tech",
+   "id": "18712171926b",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "동인, 공공기관 중대재해처벌법 안전보건 의무이행 컨설팅 강화",
+   "summary": "이 가운데 임현 변호사는 고용노동부 산업안전보건 법령 추진반 공익위원과 한국산업안전보건공단 고문변호사로 활동하고 있으며, 사단법인 한국안전위기관리협회 이사도 맡고 있다. 김윤정 변호사는 노동·중대재해...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006423897?sid=102",
+   "orig": "https://www.edaily.co.kr/News/Read?newsId=02223846645677536&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "source": "이데일리",
+   "published": "2026-12-11T10:05+09:00",
+   "cat": "law",
+   "id": "cc87fd79f927",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "서왕진 의원 \"처벌 회피 위한 안전책임자 허용하지 않을 것\"",
+   "summary": "현행 중대재해처벌법은 안전 및 보건 확보의무의 주체인 '경영책임자등'을 '사업을 대표하고 사업을... 무죄가 선고된 바 있다. 서 의원은 \"현행법에 규정된 '경영책임자등'의 요건을 개정해 CSO가 있더라도 CEO의 책임이...",
+   "url": "https://www.aptn.co.kr/news/articleView.html?idxno=113487",
+   "orig": "https://www.aptn.co.kr/news/articleView.html?idxno=113487",
+   "source": "aptn.co.kr",
+   "published": "2026-12-11T10:04+09:00",
+   "cat": "law",
+   "id": "f4393a51f514",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "대전 대덕구, '전국 4위' 지역자율방재단... 119안전체험관서 실전 교육",
+   "summary": "이날 교육에 참여한 방재단원들은 지진과 태풍 등 예측이 어려운 자연재난을 비롯해 교통사고와 실내 화재... 복구 작업에 힘을 보태는 등 관내를 넘어 인근 지역의 재난 극복까지 함께하며 실천 중심의 방재 활동을...",
+   "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=519129",
+   "orig": "https://www.newsworker.co.kr/news/articleView.html?idxno=519129",
+   "source": "newsworker.co.kr",
+   "published": "2026-12-11T09:56+09:00",
+   "cat": "tech",
+   "id": "1096eb4bdf50",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "[권형필 변호사의 판결일지] 사다리 위 관리주임의 추락, 입대의 책임",
+   "summary": "사용자는 근로계약에 따르는 신의칙상 부수의무로서 근로자가 노무를 제공하는 과정에서 생명·신체·건강을 해치지 않도록 물적 환경을 정비하는 등 필요한 조치를 마련할 보호의무를 지고 이를 어겨 근로자가...",
+   "url": "https://www.aptn.co.kr/news/articleView.html?idxno=113479",
+   "orig": "https://www.aptn.co.kr/news/articleView.html?idxno=113479",
+   "source": "aptn.co.kr",
+   "published": "2026-12-11T09:52+09:00",
+   "cat": "acc",
+   "id": "fedb96d0e110",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
   {
    "title": "[경남은 오늘] 사천시·남해군·하동군",
    "summary": "경남 남해군은 지난 10일 2026년 4분기 산업안전보건위원회를 개최하고 근로자의 안전과 건강 보호를 위한 주요안건 3건 을 심의·의결 했다. 주요 의결사항은 2027년 산업재해 예방 및 산업안전보건교육 계획, 혹한 대비...",
@@ -184,7 +517,14 @@
    "published": "2026-12-11T09:20+09:00",
    "cat": "hlt",
    "id": "a9d7feabb9c4",
-   "related": [],
+   "related": [
+    {
+     "source": "kor.theasian.asia",
+     "url": "http://kor.theasian.asia/archives/424787",
+     "orig": "http://kor.theasian.asia/archives/424787",
+     "title": "동아쏘시오그룹, 계열사 안전관리 협력체계 강화"
+    }
+   ],
    "day": "2026-12-11",
    "watch": []
   },
@@ -210,7 +550,26 @@
    "published": "2026-12-11T09:16+09:00",
    "cat": "tech",
    "id": "e735559b040d",
-   "related": [],
+   "related": [
+    {
+     "source": "discoverynews.kr",
+     "url": "https://www.discoverynews.kr/news/articleView.html?idxno=1109429",
+     "orig": "https://www.discoverynews.kr/news/articleView.html?idxno=1109429",
+     "title": "에어프레미아, '안전 및 공정문화 개선 워크숍' 개최… 현장·경영진 소..."
+    },
+    {
+     "source": "bizwork.co.kr",
+     "url": "https://www.bizwork.co.kr/news/articleView.html?idxno=421695",
+     "orig": "https://www.bizwork.co.kr/news/articleView.html?idxno=421695",
+     "title": "에어프레미아, 현장·경영진 함께 안전문화 개선 논의"
+    },
+    {
+     "source": "worktoday.co.kr",
+     "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=93634",
+     "orig": "http://www.worktoday.co.kr/news/articleView.html?idxno=93634",
+     "title": "에어프레미아, 현장·경영진 함께 안전문화 개선 논의"
+    }
+   ],
    "day": "2026-12-11",
    "watch": []
   },
@@ -259,6 +618,42 @@
      "url": "https://www.smarttoday.co.kr/ko-kr/articles/114529",
      "orig": "https://www.smarttoday.co.kr/ko-kr/articles/114529",
      "title": "동아쏘시오그룹, 안전보건협의체 ‘D-SHIELD’ 개최"
+    },
+    {
+     "source": "theviewers.co.kr",
+     "url": "https://theviewers.co.kr/View.aspx?No=4353576",
+     "orig": "https://theviewers.co.kr/View.aspx?No=4353576",
+     "title": "[N-제약Bio] 동아쏘시오그룹, 제4회 안전보건협의체 ‘D-SHIELD’ 개최 外"
+    },
+    {
+     "source": "wsobi.com",
+     "url": "https://www.wsobi.com/news/articleView.html?idxno=400399",
+     "orig": "https://www.wsobi.com/news/articleView.html?idxno=400399",
+     "title": "제약업계, 안전보건협의체 'D-SHIELD' 개최·'스마트 생태공장' 구축 완..."
+    },
+    {
+     "source": "globalepic.co.kr",
+     "url": "https://www.globalepic.co.kr/view.php?ud=2026121110231469924ee4ea3d05_29",
+     "orig": "https://www.globalepic.co.kr/view.php?ud=2026121110231469924ee4ea3d05_29",
+     "title": "동아쏘시오그룹, 제4회 안전보건협의체 ‘D-SHIELD’ 개최"
+    },
+    {
+     "source": "FETV",
+     "url": "https://www.fetv.co.kr/news/articleView.html?idxno=315206",
+     "orig": "https://www.fetv.co.kr/news/articleView.html?idxno=315206",
+     "title": "동아쏘시오그룹, 안전보건협의체 개최로 계열사 협력 강화"
+    },
+    {
+     "source": "한국아이닷컴",
+     "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7198416",
+     "orig": "https://weekly.hankooki.com/news/articleView.html?idxno=7198416",
+     "title": "동아제약, 제4회 안전보건협의체 'D-SHIELD' 개최"
+    },
+    {
+     "source": "dailysmart.co.kr",
+     "url": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134006",
+     "orig": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134006",
+     "title": "동아쏘시오그룹, 안전보건협의체 개최…중대재해 예방 공동 대응"
     }
    ],
    "day": "2026-12-11",
@@ -675,6 +1070,12 @@
      "url": "https://idsn.co.kr/news/view/1065571413029808",
      "orig": "https://idsn.co.kr/news/view/1065571413029808",
      "title": "성남 버스 차고지서 후진 차량에 50대 기사 치여 사망"
+    },
+    {
+     "source": "한국일보",
+     "url": "https://n.news.naver.com/mnews/article/469/0000970802?sid=102",
+     "orig": "https://www.hankookilbo.com/news/article/A2026121109030004901?did=NA",
+     "title": "성남 버스 차고지서 후진하던 버스에 50대 기사 치여 숨져"
     }
    ],
    "day": "2026-12-10",
@@ -1657,6 +2058,12 @@
      "url": "https://www.cstimes.com/news/articleView.html?idxno=731530",
      "orig": "https://www.cstimes.com/news/articleView.html?idxno=731530",
      "title": "양승조 한국수자원공사 사장 \"상생으로 '중대재해 Zero' 굳힌다\"…전사..."
+    },
+    {
+     "source": "cctimes.kr",
+     "url": "http://www.cctimes.kr/news/articleView.html?idxno=941853",
+     "orig": "http://www.cctimes.kr/news/articleView.html?idxno=941853",
+     "title": "수자원공사, 상생으로 '중대재해 Zero' 굳힌다"
     }
    ],
    "day": "2026-12-10",
@@ -1748,6 +2155,12 @@
      "url": "https://n.news.naver.com/mnews/article/003/0014376706?sid=101",
      "orig": "https://www.newsis.com/view/NISX20261210_0003904346",
      "title": "'안성 교량 붕괴' 현대엔지니어링, 8개월 영업정지 피했다"
+    },
+    {
+     "source": "쿠키뉴스",
+     "url": "https://www.kukinews.com/article/view/kuk202612110049?mtm_campaign=naver",
+     "orig": "https://www.kukinews.com/article/view/kuk202612110049?mtm_campaign=naver",
+     "title": "‘안성 교량 붕괴’ 현대엔지니어링, 8개월 영업정지 피해…집행정지 신..."
     }
    ],
    "day": "2026-12-10",
@@ -1788,7 +2201,14 @@
    "published": "2026-12-10T16:44+09:00",
    "cat": "tech",
    "id": "9480af430db5",
-   "related": [],
+   "related": [
+    {
+     "source": "lcnews.co.kr",
+     "url": "https://www.lcnews.co.kr/news/articleView.html?idxno=212915",
+     "orig": "https://www.lcnews.co.kr/news/articleView.html?idxno=212915",
+     "title": "한국수자원공사, '중대재해 제로' 현장 안전 경영·사전컨설팅 4년 연속..."
+    }
+   ],
    "day": "2026-12-10",
    "watch": []
   },
@@ -2047,6 +2467,12 @@
      "url": "https://n.news.naver.com/mnews/article/421/0009339161?sid=102",
      "orig": "https://www.news1.kr/local/daegu-gyeongbuk/6383279",
      "title": "대구 산업재해 사고사망자 63% 감소…중대재해 예방사업 A등급"
+    },
+    {
+     "source": "뉴스클레임",
+     "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086482",
+     "orig": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3086482",
+     "title": "대구시 산업재해 사망자 63% 줄었다"
     }
    ],
    "day": "2026-12-10",
@@ -2113,7 +2539,14 @@
    "published": "2026-12-10T15:58+09:00",
    "cat": "law",
    "id": "f6b1464da460",
-   "related": [],
+   "related": [
+    {
+     "source": "ilyoseoul.co.kr",
+     "url": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526309",
+     "orig": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526309",
+     "title": "부영그룹, 겨울철 건설현장 안전관리 고삐… 114개 항목 집중점검"
+    }
+   ],
    "day": "2026-12-10",
    "watch": []
   },
@@ -3826,7 +4259,14 @@
    "published": "2026-12-10T11:36+09:00",
    "cat": "law",
    "id": "4d1aa2db80fa",
-   "related": [],
+   "related": [
+    {
+     "source": "lghellovision.net",
+     "url": "http://news.lghellovision.net/news/articleView.html?idxno=565677",
+     "orig": "http://news.lghellovision.net/news/articleView.html?idxno=565677",
+     "title": "경기도 소방안전 강화…예산 359억 원"
+    }
+   ],
    "day": "2026-12-10",
    "watch": []
   },
