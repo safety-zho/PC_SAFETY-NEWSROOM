@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T17:52+09:00",
+ "updatedAt": "2026-12-12T18:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "뉴스1",
    "cat": "acc",
    "day": "2026-12-12",
-   "count": 3
+   "count": 4
   },
   {
    "id": "19364f6d8428",
@@ -43,6 +43,24 @@
    "count": 2
   },
   {
+   "id": "563d054458ba",
+   "title": "세르비아 군수공장 연쇄 폭발 참사…부상자 최대 600명 이상 추정",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=851403",
+   "source": "jemin.com",
+   "cat": "sev",
+   "day": "2026-12-12",
+   "count": 1
+  },
+  {
+   "id": "21d02b3bd87f",
+   "title": "증평군, 보육교직원 연수회…온디바이스 AI로 안전한 보육환경 조성",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3780074",
+   "source": "국제뉴스",
+   "cat": "tech",
+   "day": "2026-12-12",
+   "count": 1
+  },
+  {
    "id": "227b3d33b730",
    "title": "출근길 계단서 넘어져 발목 골절됐는데 회사가 \"산재 안 된다\"면?",
    "url": "https://www.gukjenews.com/news/articleView.html?idxno=3780040",
@@ -50,27 +68,87 @@
    "cat": "hlt",
    "day": "2026-12-12",
    "count": 1
-  },
-  {
-   "id": "313bbcc25255",
-   "title": "대전도시공사, 안전 투자 확대·현장 위험관리 강화",
-   "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=926403",
-   "source": "chungnamilbo.co.kr",
-   "cat": "tech",
-   "day": "2026-12-12",
-   "count": 1
-  },
-  {
-   "id": "f10650bb0338",
-   "title": "부산항 청원경찰 종합상황실 근무중 심장질환 사망 2년여 만에 '산재' 인...",
-   "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890484",
-   "source": "getnews.co.kr",
-   "cat": "sev",
-   "day": "2026-12-12",
-   "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "8중 추돌에 전기톱 사고도…주말 강원 교통·산악·안전사고 속출",
+   "summary": "이날 오전 10시 10분쯤 화천군 사내면 한 주택에서 80대 남성이 작업 중 전기톱에 다리를 다치는 사고가 있었고, 같은 날 오전 11시 37분쯤에는 강릉시 구정면 한 주택에서 80대 남성이 나무를 자르다 커터기에...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009341539?sid=102",
+   "orig": "https://www.news1.kr/local/kangwon/6384813",
+   "source": "뉴스1",
+   "published": "2026-12-12T18:33+09:00",
+   "cat": "acc",
+   "id": "e6c4c582d93a",
+   "related": [],
+   "day": "2026-12-12",
+   "watch": []
+  },
+  {
+   "title": "세르비아 군수공장 연쇄 폭발 참사…부상자 최대 600명 이상 추정",
+   "summary": "대규모 산업재해의 원인을 규명하기 위해서는 시설 관리 상태와 안전규정 준수 여부, 사고 당시 작업 환경 등을 종합적으로 살펴야 한다. 다만 현재까지 특정한 안전관리 위반이나 설비 결함이 사고의 직접적인 원인으로...",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=851403",
+   "orig": "https://www.jemin.com/news/articleView.html?idxno=851403",
+   "source": "jemin.com",
+   "published": "2026-12-12T18:24+09:00",
+   "cat": "sev",
+   "id": "563d054458ba",
+   "related": [],
+   "day": "2026-12-12",
+   "watch": []
+  },
+  {
+   "title": "달리던 SUV·폐선박 화재…고속도로 추돌사고 잇따라",
+   "summary": "소방당국은 해체 작업 중 튄 불티로 불이 시작됐을 가능성을 두고 정확한 원인을 조사하고 있습니다. 고속도로 사고 현장 뒤로 차들이 길게 늘어서 있습니다. 낮 12시 27분쯤 영동고속도로 강릉방향 가한교 인근에서...",
+   "url": "https://n.news.naver.com/mnews/article/422/0000935659?sid=102",
+   "orig": "http://www.yonhapnewstv.co.kr/news/MYH20261212181306FMC",
+   "source": "yonhapnewstv.co.kr",
+   "published": "2026-12-12T18:14+09:00",
+   "cat": "acc",
+   "id": "57b2473a6429",
+   "related": [],
+   "day": "2026-12-12",
+   "watch": []
+  },
+  {
+   "title": "증평군, 보육교직원 연수회…온디바이스 AI로 안전한 보육환경 조성",
+   "summary": "군은 사람 중심 돌봄과 스마트 기술을 접목하는 보육환경 개선도 추진하고 있다. 온디바이스 AI를 활용한 어린이집 안전관리체계로 아동 안전을 높이는 동시에 교직원의 업무 부담도 덜겠다는 계획이다. 올해 설치를...",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3780074",
+   "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3780074",
+   "source": "국제뉴스",
+   "published": "2026-12-12T18:14+09:00",
+   "cat": "tech",
+   "id": "21d02b3bd87f",
+   "related": [],
+   "day": "2026-12-12",
+   "watch": []
+  },
+  {
+   "title": "영국, AI 안전 주도권 확보에 총력…G20 앞두고 미·중 협약 중재 나서",
+   "summary": "구축과 사고 보고, 안전성 평가 등에 합의할 것을 제안했다. 영국 정부는 오는 14~15일 미국 마이애미에서... AI의 이상 행동 감시와 AI 연구개발 자동화 현황 공개, 고위험 작업에 대한 사전 평가 등을 담았다. 핵심은...",
+   "url": "https://www.aitimes.com/news/articleView.html?idxno=218375",
+   "orig": "https://www.aitimes.com/news/articleView.html?idxno=218375",
+   "source": "aitimes.com",
+   "published": "2026-12-12T18:06+09:00",
+   "cat": "tech",
+   "id": "a61cb5958d4f",
+   "related": [],
+   "day": "2026-12-12",
+   "watch": []
+  },
+  {
+   "title": "인천시, 문화상 시상부터 공공건축·중대재해 예방까지 분야별 현안 행...",
+   "summary": "최종 수상자 명단에는 학술 부문 정재수(정재수 안전연구소 대표), 문학 부문 박경순(시인), 미술 부문 오영순(전통미술 작가), 전통예술 부문 홍순득(국악인), 문화콘텐츠 부문 김다민(영화감독), 관광 부문 이유정...",
+   "url": "https://www.cstimes.com/news/articleView.html?idxno=731709",
+   "orig": "https://www.cstimes.com/news/articleView.html?idxno=731709",
+   "source": "컨슈머타임스",
+   "published": "2026-12-12T18:06+09:00",
+   "cat": "tech",
+   "id": "a0761fac4690",
+   "related": [],
+   "day": "2026-12-12",
+   "watch": []
+  },
   {
    "title": "하남 공사장서 크레인으로 거푸집 옮기다 추락, 2명 중상",
    "summary": "지난 11일 오전 9시 35분께 경기 하남시 풍산동의 한 공사현장에서 근로자 2명이 추락하는 사고가 발생했다. 이날 사고는 천정 공사를 위한 거푸집을 크레인으로 옮기던 중 고정 장치가 조기 분리돼 발생한 것으로...",
@@ -183,6 +261,12 @@
      "url": "https://n.news.naver.com/mnews/article/666/0000136316?sid=102",
      "orig": "https://www.kyeonggi.com/article/20261212580121",
      "title": "하남 어린이회관 신축 공사장서 노동자 2명 추락…중상"
+    },
+    {
+     "source": "OBS",
+     "url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546924",
+     "orig": "https://www.obsnews.co.kr/news/articleView.html?idxno=1546924",
+     "title": "하남 어린이회관 신축 현장서 근로자 2명 추락 '중상'"
     }
    ],
    "day": "2026-12-12",
