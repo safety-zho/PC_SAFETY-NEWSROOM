@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T16:52+09:00",
+ "updatedAt": "2026-12-12T17:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "뉴스1",
    "cat": "acc",
    "day": "2026-12-12",
-   "count": 2
+   "count": 3
   },
   {
    "id": "19364f6d8428",
@@ -71,6 +71,19 @@
   }
  ],
  "articles": [
+  {
+   "title": "하남 공사장서 크레인으로 거푸집 옮기다 추락, 2명 중상",
+   "summary": "지난 11일 오전 9시 35분께 경기 하남시 풍산동의 한 공사현장에서 근로자 2명이 추락하는 사고가 발생했다. 이날 사고는 천정 공사를 위한 거푸집을 크레인으로 옮기던 중 고정 장치가 조기 분리돼 발생한 것으로...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014379588?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261212_0003906443",
+   "source": "뉴시스",
+   "published": "2026-12-12T17:17+09:00",
+   "cat": "acc",
+   "id": "0b947afa164d",
+   "related": [],
+   "day": "2026-12-12",
+   "watch": []
+  },
   {
    "title": "세르비아 폭발물 공장서 연쇄 폭발…수백명 병원 치료",
    "summary": "이후 연쇄 폭발과 화재가 이어졌으며, 소방당국은 불길이 다량의 폭발물이 보관된 다른 시설로 번지는 것을 막기 위해 진화 작업을 벌이고 있다. 사고가 발생한 프르바 이스크라 공장은 1938년 설립된 폭발물 제조업체로...",
@@ -164,6 +177,12 @@
      "url": "https://n.news.naver.com/mnews/article/052/0002445856?sid=102",
      "orig": "https://www.ytn.co.kr/_ln/0103_202612121612465261",
      "title": "하남 어린이회관 공사 현장에서 노동자 2명 추락"
+    },
+    {
+     "source": "kyeonggi.com",
+     "url": "https://n.news.naver.com/mnews/article/666/0000136316?sid=102",
+     "orig": "https://www.kyeonggi.com/article/20261212580121",
+     "title": "하남 어린이회관 신축 공사장서 노동자 2명 추락…중상"
     }
    ],
    "day": "2026-12-12",
@@ -608,7 +627,14 @@
    "published": "2026-12-11T21:34+09:00",
    "cat": "hlt",
    "id": "0dcdc0aa8b94",
-   "related": [],
+   "related": [
+    {
+     "source": "busanmbc.co.kr",
+     "url": "https://busanmbc.co.kr/01_new/new01_view.asp?idx=291924",
+     "orig": "https://busanmbc.co.kr/01_new/new01_view.asp?idx=291924",
+     "title": "부산항만공사, 혹한기 대비 특별 안전점검 실시"
+    }
+   ],
    "day": "2026-12-11",
    "watch": []
   },
