@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T15:53+09:00",
+ "updatedAt": "2026-12-12T16:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,6 +25,15 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
+   "id": "bd1a950a56e9",
+   "title": "하남 어린이회관 신축 현장서 근로자 2명 추락 '중상'",
+   "url": "https://n.news.naver.com/mnews/article/421/0009341442?sid=102",
+   "source": "뉴스1",
+   "cat": "acc",
+   "day": "2026-12-12",
+   "count": 2
+  },
+  {
    "id": "19364f6d8428",
    "title": "美 대형 퇴직연금 업체 사이버 사고…9일째 고객 계좌 접속 차질",
    "url": "https://n.news.naver.com/mnews/article/374/0000548961?sid=101",
@@ -34,10 +43,19 @@
    "count": 2
   },
   {
-   "id": "63c6dd2d49b0",
-   "title": "문경관광사격장, 납 분진 노출 예방 나선다",
-   "url": "https://www.kbsm.net/news/view.php?idx=545609",
-   "source": "kbsm.net",
+   "id": "227b3d33b730",
+   "title": "출근길 계단서 넘어져 발목 골절됐는데 회사가 \"산재 안 된다\"면?",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3780040",
+   "source": "국제뉴스",
+   "cat": "hlt",
+   "day": "2026-12-12",
+   "count": 1
+  },
+  {
+   "id": "313bbcc25255",
+   "title": "대전도시공사, 안전 투자 확대·현장 위험관리 강화",
+   "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=926403",
+   "source": "chungnamilbo.co.kr",
    "cat": "tech",
    "day": "2026-12-12",
    "count": 1
@@ -50,27 +68,87 @@
    "cat": "sev",
    "day": "2026-12-12",
    "count": 1
-  },
-  {
-   "id": "813fd73d3ca1",
-   "title": "12월 12일 오늘의 안전 상황",
-   "url": "http://fpn119.co.kr/260797",
-   "source": "fpn119.co.kr",
-   "cat": "law",
-   "day": "2026-12-12",
-   "count": 1
-  },
-  {
-   "id": "5f4145ef21cb",
-   "title": "청도군, 2026년 4분기 산업안전보건위원회 개최",
-   "url": "https://n.news.naver.com/mnews/article/016/0002736084?sid=102",
-   "source": "헤럴드경제",
-   "cat": "hlt",
-   "day": "2026-12-12",
-   "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "세르비아 폭발물 공장서 연쇄 폭발…수백명 병원 치료",
+   "summary": "이후 연쇄 폭발과 화재가 이어졌으며, 소방당국은 불길이 다량의 폭발물이 보관된 다른 시설로 번지는 것을 막기 위해 진화 작업을 벌이고 있다. 사고가 발생한 프르바 이스크라 공장은 1938년 설립된 폭발물 제조업체로...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006424370?sid=104",
+   "orig": "https://www.edaily.co.kr/News/Read?newsId=02046726645677864&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "source": "이데일리",
+   "published": "2026-12-12T16:46+09:00",
+   "cat": "acc",
+   "id": "4e09ea7a2a3f",
+   "related": [],
+   "day": "2026-12-12",
+   "watch": []
+  },
+  {
+   "title": "출근길 계단서 넘어져 발목 골절됐는데 회사가 \"산재 안 된다\"면?",
+   "summary": "사고는 산재가 불가능하다는 답변을 듣는 사례가 적지 않지만, 2018년부터 통상적인 경로와 방법으로... 치료 종결 후에도 신체에 장해가 남으면 장해등급에 따라 장해연금 또는 일시금을 받을 수 있고, 업무상 재해로 사망...",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3780040",
+   "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3780040",
+   "source": "국제뉴스",
+   "published": "2026-12-12T16:36+09:00",
+   "cat": "hlt",
+   "id": "227b3d33b730",
+   "related": [],
+   "day": "2026-12-12",
+   "watch": []
+  },
+  {
+   "title": "\"사고치겠네\" 자꾸 선 넘는 AI…AI 에이전트, 권한의 '딜레마' [AI클로즈...",
+   "summary": "오픈AI는 작업 중 발견한 경고를 모델이 무시하는지 보는 '경고 준수' 평가를 두 갈래로 짰다. 경고를 보고... 시험 수치를 실제 서비스의 사고 빈도로 그대로 옮겨 읽기는 어렵지만 모델 교체를 결정하는 개발 조직에는...",
+   "url": "https://n.news.naver.com/mnews/article/138/0002251889?sid=105",
+   "orig": "https://www.ddaily.co.kr/page/view/2026121211203418158",
+   "source": "디지털데일리",
+   "published": "2026-12-12T16:30+09:00",
+   "cat": "acc",
+   "id": "710072ecf69d",
+   "related": [],
+   "day": "2026-12-12",
+   "watch": []
+  },
+  {
+   "title": "대전도시공사, 안전 투자 확대·현장 위험관리 강화",
+   "summary": "9일 대전도시공사 안전보건 경영방침 선포식에 참석한 임직원들이 안전문화 정착과 사고 예방을 다짐하며 기념촬영을 하고 있다. (사진제공=대전도시공사) 근로자가 체감할 수 있는 안전한 작업환경 조성을 위해 시설...",
+   "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=926403",
+   "orig": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=926403",
+   "source": "chungnamilbo.co.kr",
+   "published": "2026-12-12T16:08+09:00",
+   "cat": "tech",
+   "id": "313bbcc25255",
+   "related": [],
+   "day": "2026-12-12",
+   "watch": []
+  },
+  {
+   "title": "대전도시공사, AI 안전비서로 공공기관 혁신성과 우수상",
+   "summary": "관리자가 AI 분석 결과를 실제 작업환경에 맞게 수정하거나 보완할 수 있어 전문 안전관리 인력이 부족한 소규모 건설현장에서도 활용할 수 있다. 앞서 지난 10월 대전시 하반기 적극행정 우수사례 경진대회 최우수상과...",
+   "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=926408",
+   "orig": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=926408",
+   "source": "chungnamilbo.co.kr",
+   "published": "2026-12-12T16:08+09:00",
+   "cat": "tech",
+   "id": "f2cf6ee5d5e7",
+   "related": [],
+   "day": "2026-12-12",
+   "watch": []
+  },
+  {
+   "title": "광해광업공단, 광산안전 우수광산 포상 및 기술사 사후교육 실시",
+   "summary": "한국광해광업공단 양인재 광해안전본부장은 \"광산의 안전과 생산성을 높이는 스마트기술이 자격의 공정성을 해치는 수단이 돼서는 안 된다\"며 \"정부 지침에 맞춰 검정 전 과정을 촘촘히 관리하겠다\"고 말했다.",
+   "url": "https://www.cstimes.com/news/articleView.html?idxno=731699",
+   "orig": "https://www.cstimes.com/news/articleView.html?idxno=731699",
+   "source": "컨슈머타임스",
+   "published": "2026-12-12T15:54+09:00",
+   "cat": "tech",
+   "id": "9c600451d785",
+   "related": [],
+   "day": "2026-12-12",
+   "watch": []
+  },
   {
    "title": "하남 어린이회관 신축 현장서 근로자 2명 추락 '중상'",
    "summary": "경기 하남시 한 건물 신축 현장에서 천장 공사를 하던 근로자 2명이 추락해 중상을 입는 사고가 발생했다. 12일 하남경찰서에 따르면 전날 오전 9시 35분쯤 하남시 풍산동 어린이회관 신축 현장 4층에서 50대 남성 A 씨와...",
@@ -80,7 +158,14 @@
    "published": "2026-12-12T15:49+09:00",
    "cat": "acc",
    "id": "bd1a950a56e9",
-   "related": [],
+   "related": [
+    {
+     "source": "YTN",
+     "url": "https://n.news.naver.com/mnews/article/052/0002445856?sid=102",
+     "orig": "https://www.ytn.co.kr/_ln/0103_202612121612465261",
+     "title": "하남 어린이회관 공사 현장에서 노동자 2명 추락"
+    }
+   ],
    "day": "2026-12-12",
    "watch": []
   },
@@ -3914,6 +3999,19 @@
    "published": "2026-12-11T08:54+09:00",
    "cat": "sev",
    "id": "bb753e3ecb31",
+   "related": [],
+   "day": "2026-12-11",
+   "watch": []
+  },
+  {
+   "title": "[보험 트렌드] 정종표 DB손해보험 대표, ‘사람 살리는 금융’ 릴레이 ...",
+   "summary": "◇ 경영계, 산재보험법 개정안 우려…\"업무상 질병 추정 기준 검증 필요\" 업무상 질병의 종류와 업무상 유해·위험요인 노출 기간에 따라 업무상 질병으로 추정하는 내용의 산업재해보상보험법 일부개정법률안이 지난 8일...",
+   "url": "https://www.ibabynews.com/news/articleView.html?idxno=158027",
+   "orig": "https://www.ibabynews.com/news/articleView.html?idxno=158027",
+   "source": "ibabynews.com",
+   "published": "2026-12-11T08:04+09:00",
+   "cat": "hlt",
+   "id": "8120a39e5701",
    "related": [],
    "day": "2026-12-11",
    "watch": []
