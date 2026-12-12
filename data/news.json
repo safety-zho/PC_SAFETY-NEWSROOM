@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-12T13:52+09:00",
+ "updatedAt": "2026-12-12T14:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -34,11 +34,20 @@
    "count": 2
   },
   {
-   "id": "bf285a122967",
-   "title": "광명통신안전, AI 통합관제 결합한 산악형 수직 발전 스마트 폴 개발 추...",
-   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261212001232319",
-   "source": "아시아투데이",
+   "id": "63c6dd2d49b0",
+   "title": "문경관광사격장, 납 분진 노출 예방 나선다",
+   "url": "https://www.kbsm.net/news/view.php?idx=545609",
+   "source": "kbsm.net",
    "cat": "tech",
+   "day": "2026-12-12",
+   "count": 1
+  },
+  {
+   "id": "f10650bb0338",
+   "title": "부산항 청원경찰 종합상황실 근무중 심장질환 사망 2년여 만에 '산재' 인...",
+   "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890484",
+   "source": "getnews.co.kr",
+   "cat": "sev",
    "day": "2026-12-12",
    "count": 1
   },
@@ -59,18 +68,48 @@
    "cat": "hlt",
    "day": "2026-12-12",
    "count": 1
-  },
-  {
-   "id": "22b62c609dd0",
-   "title": "[신간] 상추 따던 한겨울 비닐하우스에서 숨졌다…소설이 된 이주노동자",
-   "url": "https://www.etoday.co.kr/news/view/2659973",
-   "source": "이투데이",
-   "cat": "sev",
-   "day": "2026-12-12",
-   "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "문경관광사격장, 납 분진 노출 예방 나선다",
+   "summary": "문경관광공사가 운영하는 문경관광사격장이 근로자와 이용객의 건강을 보호하기 위해 납 분진 노출 예방과 작업환경 개선에 나섰다.문경관광사격장은 8일 한국산업안전보건공단과 함께 납 분진 등 유해물질 노출...",
+   "url": "https://www.kbsm.net/news/view.php?idx=545609",
+   "orig": "https://www.kbsm.net/news/view.php?idx=545609",
+   "source": "kbsm.net",
+   "published": "2026-12-12T14:18+09:00",
+   "cat": "tech",
+   "id": "63c6dd2d49b0",
+   "related": [],
+   "day": "2026-12-12",
+   "watch": []
+  },
+  {
+   "title": "문경 관광시설 서비스와 안전, 시민 눈으로 살핀다",
+   "summary": "평가단은 관광시설 현장을 둘러보며 이용객 불편사항을 살피고 관광객의 편의와 안전을 높이기 위한 개선 방안을 논의했다.공사의 새로운 경영 비전인 ‘문경관광의 가치를 높이는 혁신공기업’과 ▲고객중심 ▲안전신뢰...",
+   "url": "https://www.kbsm.net/news/view.php?idx=545608",
+   "orig": "https://www.kbsm.net/news/view.php?idx=545608",
+   "source": "kbsm.net",
+   "published": "2026-12-12T14:18+09:00",
+   "cat": "tech",
+   "id": "1deb430bbf41",
+   "related": [],
+   "day": "2026-12-12",
+   "watch": []
+  },
+  {
+   "title": "부산항 청원경찰 종합상황실 근무중 심장질환 사망 2년여 만에 '산재' 인...",
+   "summary": "종합상황실에서 근무하다 급성심장마비로 사망한 부산항보안공사 소속 청원경찰 A 씨가 2년여 만에 결국... 심장사로 사망했다. 이에 대해 근로복지공단은 업무와 사망 사이의 인과관계를 인정하기 어렵다는 이유로...",
+   "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890484",
+   "orig": "https://www.getnews.co.kr/news/articleView.html?idxno=890484",
+   "source": "getnews.co.kr",
+   "published": "2026-12-12T14:10+09:00",
+   "cat": "sev",
+   "id": "f10650bb0338",
+   "related": [],
+   "day": "2026-12-12",
+   "watch": []
+  },
   {
    "title": "광명통신안전, AI 통합관제 결합한 산악형 수직 발전 스마트 폴 개발 추...",
    "summary": "광명BCN AI 통합발전 스마트 폴은 통신·안전·보안과 에너지 기술을 융합한 차세대 산악형 안전 인프라로서, 향후 국내 산악지역뿐 아니라 해외 전력 취약지역 및 재난안전 시장으로의 진출 가능성도 기대되고 있다.",
