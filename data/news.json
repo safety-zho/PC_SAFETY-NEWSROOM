@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-13T15:52+09:00",
+ "updatedAt": "2026-12-13T16:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,19 +25,19 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
-   "id": "2243c3676c94",
-   "title": "NH농협금융, 산업재해 예방부터 금융사기 피해 보상까지…포용금융 확대",
-   "url": "http://www.srtimes.kr/news/articleView.html?idxno=220164",
-   "source": "srtimes.kr",
-   "cat": "tech",
-   "day": "2026-12-13",
-   "count": 3
-  },
-  {
    "id": "ec87700b7ba7",
    "title": "이찬우 농협금융 회장 \"사회안전망 사각지대 없도록 포용금융 확대\"",
    "url": "https://n.news.naver.com/mnews/article/008/0005454488?sid=101",
    "source": "머니투데이",
+   "cat": "tech",
+   "day": "2026-12-13",
+   "count": 4
+  },
+  {
+   "id": "2243c3676c94",
+   "title": "NH농협금융, 산업재해 예방부터 금융사기 피해 보상까지…포용금융 확대",
+   "url": "http://www.srtimes.kr/news/articleView.html?idxno=220164",
+   "source": "srtimes.kr",
    "cat": "tech",
    "day": "2026-12-13",
    "count": 3
@@ -71,6 +71,58 @@
   }
  ],
  "articles": [
+  {
+   "title": "농림분야 안전대책 발표 6개월…60개 과제 중 55개 정상궤도",
+   "summary": "질식·추락사고가 빈번한 축사시설은 현대화 사업 지침 개정을 통해 지원 농가의 사고 예방조치를... 계절근로자 표준계약서 사용 의무화와 9개 국어로 제작한 질식사고 예방 영상 등을 통해 취약계층의 안전망을...",
+   "url": "https://n.news.naver.com/mnews/article/119/0003165875?sid=101",
+   "orig": "https://www.dailian.co.kr/news/view/1726746/?sc=Naver",
+   "source": "데일리안",
+   "published": "2026-12-13T16:23+09:00",
+   "cat": "law",
+   "id": "27793fd9ea3e",
+   "related": [],
+   "day": "2026-12-13",
+   "watch": []
+  },
+  {
+   "title": "안전보건공단, 감사인대회 잇단 수상…청렴·감사 역량 인정",
+   "summary": "한국산업안전보건공단이 이달 열린 두 차례의 감사인대회에서 잇따라 수상하며 청렴문화 확산과 감사 전문성을 인정받았다. 13일 안전보건공단에 따르면 공단은 지난 11일 한국공공기관감사협회가 주관한 '2026...",
+   "url": "https://n.news.naver.com/mnews/article/277/0005855624?sid=101",
+   "orig": "https://view.asiae.co.kr/article/2026121316223944282",
+   "source": "아시아경제",
+   "published": "2026-12-13T16:22+09:00",
+   "cat": "tech",
+   "id": "cd3a1adfa62e",
+   "related": [],
+   "day": "2026-12-13",
+   "watch": []
+  },
+  {
+   "title": "사람 못 보고 기계 가동…현대차 울산공장 끼임 사고",
+   "summary": "4공장 1라인에서 50대 관리자 A씨가 기계에 끼였다. A씨는 사고 직후 사내 구급차로 병원에 이송돼 수면... 사고는 차체 부품 장착 과정에서 발생한 문제를 해결하기 위해 설비 내부로 들어간 A씨를 다른 작업자가...",
+   "url": "https://www.iusm.co.kr/news/articleView.html?idxno=1071612",
+   "orig": "https://www.iusm.co.kr/news/articleView.html?idxno=1071612",
+   "source": "울산매일",
+   "published": "2026-12-13T16:06+09:00",
+   "cat": "acc",
+   "id": "bbf213a6b1e5",
+   "related": [],
+   "day": "2026-12-13",
+   "watch": []
+  },
+  {
+   "title": "30년 일한 곳 놔두고 1년 일한 곳 기준?… 법원 \"직업병 장해급여 산정...",
+   "summary": "30년 넘게 일한 사업장이 아닌 마지막으로 일한 사업장의 임금을 기준으로 직업병 장해급여를 산정한 것은... 재판부는 대법원 판례를 인용해 \"기준일은 직업병과 상당인과관계가 있는 사업장 중 직업병 진단 확정일에...",
+   "url": "https://n.news.naver.com/mnews/article/469/0000971119?sid=102",
+   "orig": "https://www.hankookilbo.com/news/article/A2026121309510002145?did=NA",
+   "source": "한국일보",
+   "published": "2026-12-13T16:01+09:00",
+   "cat": "hlt",
+   "id": "72a7ba222465",
+   "related": [],
+   "day": "2026-12-13",
+   "watch": []
+  },
   {
    "title": "공사현장 작업자 위치 ±1m까지 추적…'스마트 시공관리' 기준 첫 제정",
    "summary": "이번 개정은 건설현장의 스마트 기술 도입을 뒷받침하고 산업안전보건법·중대재해처벌법의 안전 의무를 건설기준에 반영하기 위해 추진됐다. 신규 제정과 폐지를 포함해 모두 16건의 기준이 손질된다. 새로 제정되는...",
@@ -498,7 +550,14 @@
    "published": "2026-12-13T11:40+09:00",
    "cat": "tech",
    "id": "78cc2ea41d80",
-   "related": [],
+   "related": [
+    {
+     "source": "한스경제",
+     "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893429",
+     "orig": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893429",
+     "title": "용인특례시, AI로 시민 안전·생활편의 강화…미래혁신도시 대상"
+    }
+   ],
    "day": "2026-12-13",
    "watch": []
   },
@@ -726,7 +785,14 @@
    "published": "2026-12-13T10:44+09:00",
    "cat": "hlt",
    "id": "b1cd47cce233",
-   "related": [],
+   "related": [
+    {
+     "source": "경북도민일보",
+     "url": "https://www.hidomin.com/news/articleView.html?idxno=733595",
+     "orig": "https://www.hidomin.com/news/articleView.html?idxno=733595",
+     "title": "청도군, 4분기 산업안전보건위원회 개최"
+    }
+   ],
    "day": "2026-12-13",
    "watch": []
   },
@@ -953,6 +1019,12 @@
      "url": "https://n.news.naver.com/mnews/article/119/0003165818?sid=101",
      "orig": "https://www.dailian.co.kr/news/view/1726661/?sc=Naver",
      "title": "농협금융, ‘사회안전망 사각지대’ 메운다…포용금융 확대"
+    },
+    {
+     "source": "뉴시안",
+     "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103131",
+     "orig": "https://www.newsian.co.kr/news/articleView.html?idxno=103131",
+     "title": "이찬우 \"사회안전망 사각지대까지 포용금융 넓힐 것\""
     }
    ],
    "day": "2026-12-13",
@@ -1115,6 +1187,12 @@
      "url": "https://n.news.naver.com/mnews/article/047/0002539345?sid=104",
      "orig": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003293917&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
      "title": "세르비아 폭약 공장 폭발에 11명 사망·1700여 명 부상"
+    },
+    {
+     "source": "국민일보",
+     "url": "https://n.news.naver.com/mnews/article/005/0001890917?sid=104",
+     "orig": "https://www.kmib.co.kr/article/20261213501031",
+     "title": "[영상] 세르비아 폭약 공장 연쇄 폭발 순간…11명 사망·1772명 부상"
     }
    ],
    "day": "2026-12-12",
