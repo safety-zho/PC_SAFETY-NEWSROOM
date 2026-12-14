@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T18:53+09:00",
+ "updatedAt": "2026-12-14T19:41+09:00",
  "categories": [
   {
    "id": "sev",
@@ -34,6 +34,15 @@
    "count": 21
   },
   {
+   "id": "ef441f57db37",
+   "title": "5명 숨진 HD현대重, 기본 안전조치도 안 해…법 위반 798건",
+   "url": "https://n.news.naver.com/mnews/article/374/0000549193?sid=101",
+   "source": "SBS",
+   "cat": "sev",
+   "day": "2026-12-14",
+   "count": 13
+  },
+  {
    "id": "ee1c996e92dd",
    "title": "아성다이소, 소비자중심경영 5회 연속 지정…AI 고객센터·상품 안전관...",
    "url": "https://thetracker.co.kr/View.aspx?No=4356459",
@@ -41,15 +50,6 @@
    "cat": "tech",
    "day": "2026-12-14",
    "count": 13
-  },
-  {
-   "id": "ef441f57db37",
-   "title": "5명 숨진 HD현대重, 기본 안전조치도 안 해…법 위반 798건",
-   "url": "https://n.news.naver.com/mnews/article/374/0000549193?sid=101",
-   "source": "SBS",
-   "cat": "sev",
-   "day": "2026-12-14",
-   "count": 12
   },
   {
    "id": "771e32d94287",
@@ -71,6 +71,123 @@
   }
  ],
  "articles": [
+  {
+   "title": "中간쑤성 지진 사망자 급증…시진핑 \"전력 구조\"",
+   "summary": "이미 수십명이 사망했고 희생자 수는 더 늘어날 것으로 보이는데요. 미국을 방문 중인 시진핑 중국 국가... 피해 지역이 깊은 골짜기 사이 산재한데다 눈이 내리는 추운 날씨 등 기상 악조건이 겹쳤기 때문입니다. 주요...",
+   "url": "https://n.news.naver.com/mnews/article/422/0000936201?sid=161",
+   "orig": "http://www.yonhapnewstv.co.kr/news/MYH20261214192249hEN",
+   "source": "yonhapnewstv.co.kr",
+   "published": "2026-12-14T19:23+09:00",
+   "cat": "sev",
+   "id": "27cea5229870",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "전남정보문화산업진흥원, 신안 병풍도 스마트 안전 인프라 구축",
+   "summary": "첨단기술을 도입해 주민 생활안전 체계를 강화하는데 목표를 두고 있다. 주요 사업으로는 스마트폴과 지능형 CCTV 등 스마트 안전시설 구축, 디지털 안내시설 설치 등이다. 이를 통해 섬 지역의 안전관리 사각지대를 줄이고...",
+   "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890685",
+   "orig": "https://www.getnews.co.kr/news/articleView.html?idxno=890685",
+   "source": "getnews.co.kr",
+   "published": "2026-12-14T19:20+09:00",
+   "cat": "tech",
+   "id": "8259503bb800",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "현대해상, 실종아동 공익광고 금상…교통안전 협력도 확대",
+   "summary": "위한 안전경영 활동을 확대하고 있다. 14일 현대해상에 따르면 회사는 지난 9일 서울 세빛섬에서 열린 ‘2026 대한민국 디지털 광고 대상(KODAF 2026)’에서 경찰청과 공동 제작한 ‘실종경보문자 확인 캠페인’으로 디지털...",
+   "url": "https://sateconomy.co.kr/news/view/1065599375867123",
+   "orig": "https://sateconomy.co.kr/news/view/1065599375867123",
+   "source": "sateconomy.co.kr",
+   "published": "2026-12-14T19:16+09:00",
+   "cat": "tech",
+   "id": "f379dbdb638e",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "광해광업公, 내년 995억원 투입…국내 핵심광물 확보 지원",
+   "summary": "갱내 통신장비와 긴급대피시설, 추락방지시설 등을 확충하고 법정 의무 안전교육과 광산재해 예방 활동을... 국내 광업계의 인력난 해소를 위한 외국인 근로자 교육지원 사업도 진행한다. 김영석 광해광업공단 지역...",
+   "url": "http://www.snmnews.com/news/articleView.html?idxno=578699",
+   "orig": "http://www.snmnews.com/news/articleView.html?idxno=578699",
+   "source": "snmnews.com",
+   "published": "2026-12-14T19:12+09:00",
+   "cat": "tech",
+   "id": "a03f7ed01c97",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "[현장 이슈] 태영건설 중대재해 논란 재조명",
+   "summary": "이에 따라 해당 공시상 중대재해 사망자 수도 기존 1명에서 0명으로 정정됐다. 그동안 용답동 현장 사고를 포함해 단기간에 발생한 근로자 사망사고와 관련해 태영건설의 안전관리체계에 대한 문제 제기가 이어져 왔다....",
+   "url": "http://www.ikld.kr/news/articleView.html?idxno=345905",
+   "orig": "http://www.ikld.kr/news/articleView.html?idxno=345905",
+   "source": "국토일보",
+   "published": "2026-12-14T19:10+09:00",
+   "cat": "law",
+   "id": "7599b3f76b2f",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "[단독] 금호타이어 신입 직원 사망…고충 ‘조사 생략’ 회사가 판단",
+   "summary": "그러나 광주공장과 서울 본사에서 잇따라 직원 사망 사건이 발생하면서 경영진이 강조해 온 안전·인권경영의 실효성이 검증대에 올랐다. 금호타이어 홍보담당자는 14일 위메이크뉴스의 취재 질의에 “고충처리 절차는...",
+   "url": "https://wemakenews.co.kr/news/view.php?no=27090",
+   "orig": "https://wemakenews.co.kr/news/view.php?no=27090",
+   "source": "wemakenews.co.kr",
+   "published": "2026-12-14T19:06+09:00",
+   "cat": "sev",
+   "id": "f8e2f2ef69c1",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "안전한 겨울 일터 만들기…한랭질환 예방 캠페인",
+   "summary": "한국산업안전보건공단 경기광역본부가 삼성전자 시흥사업장과 함께 '한랭질환 예방 캠페인'을 진행한 뒤 기념촬영을 하고 있다./사진제공=-한국산업안전공단 경기광역본부 한국산업안전보건공단 경기광역본부가...",
+   "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1339348",
+   "orig": "https://www.incheonilbo.com/news/articleView.html?idxno=1339348",
+   "source": "인천일보",
+   "published": "2026-12-14T19:00+09:00",
+   "cat": "tech",
+   "id": "5774c6ba9d62",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "비건 직원 업무용품, 안전화·휴대전화 케이스 소재 확인",
+   "summary": "한국산업안전보건인증원 FAQ는 안전화 재질과 관련해 안전인증기준상 가죽 또는 극세사로 직조한 인조가죽을 사용해야 한다고 안내한다. 산업안전보건기준에 관한 규칙은 물체의 낙하·충격, 끼임, 감전 또는 정전기...",
+   "url": "https://www.vegannews.co.kr/news/article.html?no=422204",
+   "orig": "https://www.vegannews.co.kr/news/article.html?no=422204",
+   "source": "vegannews.co.kr",
+   "published": "2026-12-14T18:58+09:00",
+   "cat": "hlt",
+   "id": "6b056bc31e57",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "조직·인사·안전관리 미흡…울산 북구시설공단, 경영개선명령",
+   "summary": "울산 북구시설관리공단이 행정안전부의 올해 지방공기업 경영평가에서 경영관리에 특별한 대책이 필요하다는 뜻의 '경영개선명령'을 받았다. 공단은 관련 대책을 수립하고 경영 전반에 대한 개선에 나서겠다는 입장이다....",
+   "url": "https://www.iusm.co.kr/news/articleView.html?idxno=1071672",
+   "orig": "https://www.iusm.co.kr/news/articleView.html?idxno=1071672",
+   "source": "울산매일",
+   "published": "2026-12-14T18:56+09:00",
+   "cat": "tech",
+   "id": "d70d8e1c5794",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
   {
    "title": "“안전한 바닷길 조성·해양안전 증진 최선”",
    "summary": "한국해양교통안전공단 목포지사는 관할지역의 해양교통안전 확보를 위해 ▲선박·어선검사 ▲여객선 운항관리 ▲어선원 안전보건 사업 등 다양한 안전관리 업무를 수행하고 있다. 특히 지역 유관기관과의 협력을...",
@@ -209,6 +326,18 @@
      "url": "https://www.mediapen.com/news/view/1144712",
      "orig": "https://www.mediapen.com/news/view/1144712",
      "title": "태영건설 용답동 현장 사망사고, 중대재해 아냐…고용노동부 내사종결"
+    },
+    {
+     "source": "한스경제",
+     "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893940",
+     "orig": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893940",
+     "title": "태영건설, 성동구 현장 사망사고 중대재해 미해당…고용부 조사 종결"
+    },
+    {
+     "source": "asiaa.co.kr",
+     "url": "https://www.asiaa.co.kr/news/articleView.html?idxno=275973",
+     "orig": "https://www.asiaa.co.kr/news/articleView.html?idxno=275973",
+     "title": "태영건설 용답동 사망사고, 중대재해 미대상 종결...40일 만에 공시 정정"
     }
    ],
    "day": "2026-12-14",
@@ -776,7 +905,14 @@
    "published": "2026-12-14T16:26+09:00",
    "cat": "tech",
    "id": "fcbe5fdf25fb",
-   "related": [],
+   "related": [
+    {
+     "source": "e-platform.net",
+     "url": "http://www.e-platform.net/news/articleView.html?idxno=107889",
+     "orig": "http://www.e-platform.net/news/articleView.html?idxno=107889",
+     "title": "한수원, 안전문화 확산 위해 '앞장'…산업안전보건공단과 협력 확대"
+    }
+   ],
    "day": "2026-12-14",
    "watch": []
   },
@@ -2497,6 +2633,12 @@
      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893904",
      "orig": "http://www.hansbiz.co.kr/news/articleView.html?idxno=893904",
      "title": "노동자 5명 숨진 HD현대중공업 조선소서 안전·보건 위반 798건 적발"
+    },
+    {
+     "source": "울산매일",
+     "url": "https://www.iusm.co.kr/news/articleView.html?idxno=1071673",
+     "orig": "https://www.iusm.co.kr/news/articleView.html?idxno=1071673",
+     "title": "5개월간 5명 숨진 HD현대중공업…법 위반 798건 적발"
     }
    ],
    "day": "2026-12-14",
