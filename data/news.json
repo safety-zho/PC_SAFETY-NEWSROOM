@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T12:52+09:00",
+ "updatedAt": "2026-12-14T13:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,6 +25,33 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
+   "id": "ee1c996e92dd",
+   "title": "아성다이소, 소비자중심경영 5회 연속 지정…AI 고객센터·상품 안전관...",
+   "url": "https://thetracker.co.kr/View.aspx?No=4356459",
+   "source": "thetracker.co.kr",
+   "cat": "tech",
+   "day": "2026-12-14",
+   "count": 9
+  },
+  {
+   "id": "ef441f57db37",
+   "title": "5명 숨진 HD현대重, 기본 안전조치도 안 해…법 위반 798건",
+   "url": "https://n.news.naver.com/mnews/article/374/0000549193?sid=101",
+   "source": "SBS",
+   "cat": "sev",
+   "day": "2026-12-14",
+   "count": 8
+  },
+  {
+   "id": "04ea0b09f87c",
+   "title": "HD현대중공업 5명 사망 뒤 특별감독…798건 위반, 493건 사법처리",
+   "url": "https://n.news.naver.com/mnews/article/421/0009343444?sid=101",
+   "source": "뉴스1",
+   "cat": "sev",
+   "day": "2026-12-14",
+   "count": 8
+  },
+  {
    "id": "f538ec45bcb6",
    "title": "가덕도신공항, 설계 단계부터 안전·품질 기술지원 받는다",
    "url": "https://www.bizwork.co.kr/news/articleView.html?idxno=421746",
@@ -41,36 +68,282 @@
    "cat": "tech",
    "day": "2026-12-14",
    "count": 7
-  },
-  {
-   "id": "ee1c996e92dd",
-   "title": "아성다이소, 소비자중심경영 5회 연속 지정…AI 고객센터·상품 안전관...",
-   "url": "https://thetracker.co.kr/View.aspx?No=4356459",
-   "source": "thetracker.co.kr",
-   "cat": "tech",
-   "day": "2026-12-14",
-   "count": 7
-  },
-  {
-   "id": "ef441f57db37",
-   "title": "5명 숨진 HD현대重, 기본 안전조치도 안 해…법 위반 798건",
-   "url": "https://n.news.naver.com/mnews/article/374/0000549193?sid=101",
-   "source": "SBS",
-   "cat": "sev",
-   "day": "2026-12-14",
-   "count": 6
-  },
-  {
-   "id": "04ea0b09f87c",
-   "title": "HD현대중공업 5명 사망 뒤 특별감독…798건 위반, 493건 사법처리",
-   "url": "https://n.news.naver.com/mnews/article/421/0009343444?sid=101",
-   "source": "뉴스1",
-   "cat": "sev",
-   "day": "2026-12-14",
-   "count": 5
   }
  ],
  "articles": [
+  {
+   "title": "제주 어업 현장에 AI 입힌다…선박 안전·외국인 선원 소통 기술 공개",
+   "summary": "이날 포럼에서는 선박 디지털트윈 플랫폼과 통합송수신기, 실시간 다국어 통역 플랫폼, 스마트 라이프재킷 기반 선상 안전 모니터링 시스템 등 4개 기술이 시연된다. 제라호 디지털트윈 플랫폼은 선체와 갑판, 조타실...",
+   "url": "http://www.jejunews.com/news/articleView.html?idxno=2229417",
+   "orig": "http://www.jejunews.com/news/articleView.html?idxno=2229417",
+   "source": "제주일보",
+   "published": "2026-12-14T13:50+09:00",
+   "cat": "tech",
+   "id": "5d01b3d59670",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "제주 해양수산에 AI 접목…선원 안전관리·실시간 통역 기술 개발",
+   "summary": "특히 이날 포럼에서는 △제라호 디지털트윈 플랫폼 △통합송수신기 및 라이프재킷 △실시간 다국어 통역 플랫폼 △스마트 라이프재킷 기반 선상 안전 모니터링 시스템 등 4개 기술을 시연한다. 제라호 디지털트윈...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009343647?sid=102",
+   "orig": "https://www.news1.kr/local/jeju/6385990",
+   "source": "뉴스1",
+   "published": "2026-12-14T13:49+09:00",
+   "cat": "tech",
+   "id": "7cfd280b8d0d",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "[뉴스워커_아성다이소] 24시간 AI 상담부터 상품안전관리까지…소비자중...",
+   "summary": "아성다이소가 지난 11일 롯데호텔 월드에서 열린 '2026년 소비자중심경영(CCM) 사업자 지정확인서 및... 올해 아성다이소는 고객 의견 통합 관리와 AI 고객센터 고도화, 상품 품질·안전관리 강화 등에서 긍정적인 평가를...",
+   "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=519498",
+   "orig": "https://www.newsworker.co.kr/news/articleView.html?idxno=519498",
+   "source": "newsworker.co.kr",
+   "published": "2026-12-14T13:48+09:00",
+   "cat": "tech",
+   "id": "0ded8ce8f2f7",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "[건자재 인사이드] [동화기업] 발목 잡는 '안전·환경' 리스크…ESG 경영...",
+   "summary": "해당 위법 제재 또한 중대재해 사망자가 발생했던 대성목재공업 현장에서 일어났다. 대성목재공업이 연료비와 운영비를 절감하기 위해 합판 폐기물을 섞어 열원으로 사용한 것으로 드러났다. 소각로를 이용하면서...",
+   "url": "https://www.topdaily.kr/articles/113450",
+   "orig": "https://www.topdaily.kr/articles/113450",
+   "source": "topdaily.kr",
+   "published": "2026-12-14T13:45+09:00",
+   "cat": "tech",
+   "id": "95380c176d71",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "인천 계양구, 의료·요양 통합돌봄 추진… 겨울철 안전 강화",
+   "summary": "구는 동 행정복지센터와 보건소, 국민건강보험공단 등과 협력해 돌봄 대상자 발굴부터 개인별 지원계획 수립, 사후관리까지 이어지는 통합돌봄 체계를 운영할 방침이다. 겨울철 주민 안전을 위한 현장 대응도 강화하고...",
+   "url": "https://www.newscj.com/news/articleView.html?idxno=3457315",
+   "orig": "https://www.newscj.com/news/articleView.html?idxno=3457315",
+   "source": "천지일보",
+   "published": "2026-12-14T13:44+09:00",
+   "cat": "tech",
+   "id": "66c3b596e899",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "위험성평가 '든든한 실무 지침서' 배포",
+   "summary": "류현철 고용노동부 산업안전보건본부장은 제도 개편 후 남아있는 과제는 위험성평가의 확산임을 강조하며 \"위험성평가 실시가 익숙한 사업장뿐만 아니라 처음 실시하는 사업장도 제도 개편 사항을 반영해 위험성평가를...",
+   "url": "https://www.koit.co.kr/news/articleView.html?idxno=210423",
+   "orig": "https://www.koit.co.kr/news/articleView.html?idxno=210423",
+   "source": "koit.co.kr",
+   "published": "2026-12-14T13:42+09:00",
+   "cat": "law",
+   "id": "5cb690251002",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "NH농협금융, 사고 예방부터 생계 회복 지원까지...포용금융으로 사회안...",
+   "summary": "우선 NH농협금융지주는 중소·중견기업의 사고 예방과 안전 경영 확산을 돕기 위해 올해 7월 30일 한국산업안전보건공단과 업무협약을 맺었다. 공단이 추천한 안전 경영 우수기업은 NH농협은행에서 대출금리 우대를 받을...",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=306693",
+   "orig": "https://www.financialpost.co.kr/news/articleView.html?idxno=306693",
+   "source": "financialpost.co.kr",
+   "published": "2026-12-14T13:42+09:00",
+   "cat": "tech",
+   "id": "59013da876f8",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "한국교통안전공단, 안전보건 경영 국제표준 인증···김천대와 인력 양...",
+   "summary": "한국교통안전공단이 사업장 안전보건 관리 체계에 관한 국제표준인 ‘ISO 45001’ 인증받았습니다. 공단은 2020년부터 국내 안전보건경영시스템을 운영해 왔으며, 이번 국제표준 인증 심사에서는 사업장의 위험 요인을...",
+   "url": "https://n.news.naver.com/mnews/article/657/0000058504?sid=102",
+   "orig": "https://dgmbc.com/NewsArticle/878665",
+   "source": "dgmbc.com",
+   "published": "2026-12-14T13:39+09:00",
+   "cat": "tech",
+   "id": "dd9f325781c1",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "인천 제물포구, 현장 근로자 150여 명 대상 겨울철 안전보건교육 실시",
+   "summary": "안전사고 예방을 위한 안전보건교육을 실시했다. 제물포구 보건관리자와 안전관리 용역업체 대표가 직접 진행한 이번 교육은 근로자들이 건강 이상 징후를 조기에 인지하고 작업 중 발생할 수 있는 위험 상황에 대응하는...",
+   "url": "https://www.kmaeil.com/news/articleView.html?idxno=662051",
+   "orig": "https://www.kmaeil.com/news/articleView.html?idxno=662051",
+   "source": "경인매일",
+   "published": "2026-12-14T13:38+09:00",
+   "cat": "hlt",
+   "id": "c8355dee8ffc",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "[허종화의 산재 이야기] 노무제공자의 산재보상, 실제 소득보다 평균보...",
+   "summary": "내리다가 추락하는 사고로 크게 다쳤다. 이후 산재 신청을 해 업무상 재해로 인정받았으나, 당초 예상했던 평균보수보다 실제 산정된 평균보수가 낮아 의문을 제기했다. 일반 근로자와 달리 화물차주와 같은...",
+   "url": "http://www.newsprime.co.kr/news/article.html?no=759084",
+   "orig": "http://www.newsprime.co.kr/news/article.html?no=759084",
+   "source": "프라임경제",
+   "published": "2026-12-14T13:36+09:00",
+   "cat": "law",
+   "id": "b8d111e9418f",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "대전혁신센터 투자기업 린솔·코스모비, K-스타트업 수상",
+   "summary": "정밀 음향 기술을 산업안전 분야에 적용해 작업자의 위치를 확인하고 작업환경의 위험을 감지하는 '카랑... 드론이 내는 소리를 분석해 침입을 실시간으로 감지하는 '어쿠스틱 아이(Acoustic Eye)'로 CES 2026 스마트홈...",
+   "url": "http://www.cctimes.kr/news/articleView.html?idxno=942187",
+   "orig": "http://www.cctimes.kr/news/articleView.html?idxno=942187",
+   "source": "cctimes.kr",
+   "published": "2026-12-14T13:28+09:00",
+   "cat": "tech",
+   "id": "174539039247",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "고용부, HD현대重 특별감독서 위반사항 798건 적발...김영훈 \"관리체계 ...",
+   "summary": "4명이 사망했으며 군산조선소에서도 끼임 사고로 노동자 1명이 목숨을 잃었다. 이번 감독에서 적발된 사법처리 대상 위반사항을 유형별로 살펴보면 추락 관련 위반이 161건으로 가장 많았다. 이어 화재·폭발 64건, 감전...",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=570931",
+   "orig": "https://www.joongangenews.com/news/articleView.html?idxno=570931",
+   "source": "joongangenews.com",
+   "published": "2026-12-14T13:26+09:00",
+   "cat": "acc",
+   "id": "75cee56647ec",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "\"3년째 단체교섭 체결해야\"…울산교육공무직노조",
+   "summary": "그러면서 \"방학 중 돌봄 급식이 운영되면 급식실 대청소와 산업안전보건교육을 위한 시간이 부족해질 수 있고 특수교육실무사의 경우 방학 중 특수교육 대상 학생 지원을 홀로 맡게 될 우려가 있다\"며 \"이에 미급식일...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014381684?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261214_0003907806",
+   "source": "뉴시스",
+   "published": "2026-12-14T13:21+09:00",
+   "cat": "hlt",
+   "id": "23ffc028fdf2",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "노동자 5명 숨진 HD현대중공업, 감독서 '기본 안전조치'부터 허술 … 법...",
+   "summary": "◆추락 위험만 161건 … 곤돌라 고정·크레인 안전장치도 빠져 HD현대중공업에서 적발된 산업안전보건기준에... 1명씩 사망했다. 8월에는 울산조선소 보일러 기계실에서 쓰러진 채 발견된 노동자와 트레일러에 부딪힌...",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450143.html",
+   "orig": "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450143.html",
+   "source": "뉴데일리",
+   "published": "2026-12-14T13:16+09:00",
+   "cat": "sev",
+   "id": "1cab986efb3a",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "아성다이소, 고객 의견 반영·상품 안전관리 강화...CCM 5회 연속 지정",
+   "summary": "아성다이소가 고객 의견 관리 및 상품 품질·안전관리 활동 등을 인정받아 소비자중심경영(CCM) 5회 연속 지정을 받았다. [사진=아성다이소] 소비자중심경영(CCM)은 기업의 경영활동이 소비자 관점에서 이뤄지고...",
+   "url": "https://hbnpress.com/news/view/1065586220263963",
+   "orig": "https://hbnpress.com/news/view/1065586220263963",
+   "source": "hbnpress.com",
+   "published": "2026-12-14T13:14+09:00",
+   "cat": "tech",
+   "id": "c5cd9d81b74c",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "산재 예방부터 보이스피싱 피해 보상까지…농협금융, 계열사별 포용금...",
+   "summary": "14일 NH농협금융에 따르면 그룹은 지난 7월30일 한국산업안전보건공단과 중소·중견기업의 사고 예방 및 안전경영 확산을 위한 업무협약을 체결했다. 이에 따라 NH농협은행은 지난 10월 'NH기업성장론(안전경영우수기업)...",
+   "url": "http://www.popcornnews.net/news/articleView.html?idxno=144018",
+   "orig": "http://www.popcornnews.net/news/articleView.html?idxno=144018",
+   "source": "popcornnews.net",
+   "published": "2026-12-14T13:12+09:00",
+   "cat": "tech",
+   "id": "d8c320ed0414",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "[14일 인천 제물포구] 동절기 중대산업재해 예방 총력 등",
+   "summary": "이어진 안전 분야 교육에서는 ‘겨울철 산업재해 사례로 알아보는 안전보건교육’을 주제로 실제 현장에서 발생한 계절성 재해 사례를 분석하고 한파 대비 개인보호구 착용 요령 등 현장에서 실천할 수 있는 구체적인...",
+   "url": "https://www.asiatime.co.kr/article/20261214500168",
+   "orig": "https://www.asiatime.co.kr/article/20261214500168",
+   "source": "asiatime.co.kr",
+   "published": "2026-12-14T13:08+09:00",
+   "cat": "tech",
+   "id": "31797aceddad",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "안전보건공단 경북본부, 축제장부터 식탁까지 '생활 밀착형 안전문화' ...",
+   "summary": "안전보건공단 경북지역본부(본부장 우용하)가 사업장 울타리를 넘어 지역 축제장과 노동자 쉼터, 가정의... 사업장 관계자 250여명과 순찰차 25대가 참여해 추락·끼임·질식 등 3대 사고 근절 결의를 다졌다. 기업들의...",
+   "url": "https://n.news.naver.com/mnews/article/088/0001045702?sid=102",
+   "orig": "https://www.imaeil.com/page/view/2026121409022192608",
+   "source": "매일신문",
+   "published": "2026-12-14T13:06+09:00",
+   "cat": "tech",
+   "id": "8f1ed27980df",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "한국교통안전공단, ISO 45001 인증 취득...자율 안전관리 체계 강화",
+   "summary": "기존 안전보건경영시스템을 국제표준으로 전환하고 전문 심사인력 양성을 통해 사업장 자율 안전관리 체계 강화에 한국교통안전공단(TS)이 나선다. TS는 2020년부터 운영해 온 국내 안전보건경영시스템(KOSHA-MS)을...",
+   "url": "https://www.thepowernews.co.kr/view.php?ud=20261214113554324167191f6c6e_7",
+   "orig": "https://www.thepowernews.co.kr/view.php?ud=20261214113554324167191f6c6e_7",
+   "source": "thepowernews.co.kr",
+   "published": "2026-12-14T13:06+09:00",
+   "cat": "tech",
+   "id": "05b86db9c51f",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "‘5명 사망’ HD현대중공업 조선소, 산안법 위반으로 과태료 6억원",
+   "summary": "이번 감독에서 적발된 안전보건규칙 위반 488건 중 추락 관련 위반이 161건으로 가장 많았다. 화재·폭발... HD현대중공업은 2020년과 2021년에도 특별감독을 받았으나 노동자 사망사고가 끊이지 않고 있다. 노동계는...",
+   "url": "https://n.news.naver.com/mnews/article/032/0003488842?sid=102",
+   "orig": "https://www.khan.co.kr/article/202612141303001",
+   "source": "경향신문",
+   "published": "2026-12-14T13:03+09:00",
+   "cat": "sev",
+   "id": "9e2d9993f5e5",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "금호타이어 등 직장 내 괴롭힘 의혹 사망사고 연이어",
+   "summary": "우리나라 사법부선 직장 내 괴롭힘으로 근로자가 자살한 게 드러나면 산재보험법상 '업무상 재해'로 보고... 올해 호남 지역 한 소방서에서 여성 소방관을 대상으로 한 회식 및 음주 강요 등 자행 결과 사망사고로 이어져...",
+   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=252096",
+   "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=252096",
+   "source": "안전신문",
+   "published": "2026-12-14T13:02+09:00",
+   "cat": "sev",
+   "id": "865c8fbdf16d",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
   {
    "title": "승강기안전공단, '지역사회공헌 인정제' 5년 연속 인정",
    "summary": "한국승강기안전공단이 지역 현안 해결과 승강기 전문성을 활용한 사회공헌 성과로 5년 연속 지역사회공헌 인정기관에 선정되고, 4년 연속 A+등급을 유지했다고 14일 밝혔다. 보건복지부와 한국사회복지협의회가 공동...",
@@ -80,7 +353,20 @@
    "published": "2026-12-14T12:50+09:00",
    "cat": "tech",
    "id": "489017a67c49",
-   "related": [],
+   "related": [
+    {
+     "source": "뉴시스",
+     "url": "https://n.news.naver.com/mnews/article/003/0014381689?sid=102",
+     "orig": "https://www.newsis.com/view/NISX20261214_0003907805",
+     "title": "승강기안전공단, '지역사회공헌 인정제' 4년 연속 A+ 달성"
+    },
+    {
+     "source": "국토일보",
+     "url": "http://www.ikld.kr/news/articleView.html?idxno=345878",
+     "orig": "http://www.ikld.kr/news/articleView.html?idxno=345878",
+     "title": "한국승강기안전공단, '지역사회공헌 인정제' 5년 연속 인정·4년 연속 A..."
+    }
+   ],
    "day": "2026-12-14",
    "watch": []
   },
@@ -223,7 +509,14 @@
    "published": "2026-12-14T12:01+09:00",
    "cat": "acc",
    "id": "4decb3f53dae",
-   "related": [],
+   "related": [
+    {
+     "source": "delighti.co.kr",
+     "url": "https://www.delighti.co.kr/news/articleView.html?idxno=126731",
+     "orig": "https://www.delighti.co.kr/news/articleView.html?idxno=126731",
+     "title": "올해 5명 사망 HD현대중공업 울산·군산 조선소, 안전 위반 798건 적발"
+    }
+   ],
    "day": "2026-12-14",
    "watch": []
   },
@@ -266,6 +559,18 @@
      "url": "https://n.news.naver.com/mnews/article/016/0002736705?sid=101",
      "orig": "https://biz.heraldcorp.com/article/10968517?ref=naver",
      "title": "5개월 새 5명 숨진 HD현대중공업…안전보건 위반 798건 무더기 적발"
+    },
+    {
+     "source": "안전신문",
+     "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=252097",
+     "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=252097",
+     "title": "5명 숨진 HD현대중공업 산안법 위반 798건 적발"
+    },
+    {
+     "source": "financialpost.co.kr",
+     "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=306695",
+     "orig": "https://www.financialpost.co.kr/news/articleView.html?idxno=306695",
+     "title": "5개월간 5명 숨진 HD현대중공업…법 위반 798건 적발"
     }
    ],
    "day": "2026-12-14",
@@ -330,6 +635,24 @@
      "url": "https://n.news.naver.com/mnews/article/028/0002836746?sid=102",
      "orig": "https://www.hani.co.kr/arti/society/labor/1291890.html",
      "title": "5달 새 5명 숨진 HD현대중공업에 ‘특별감독’…493건 사법처리"
+    },
+    {
+     "source": "mediafine.co.kr",
+     "url": "https://www.mediafine.co.kr/news/articleView.html?idxno=96920",
+     "orig": "https://www.mediafine.co.kr/news/articleView.html?idxno=96920",
+     "title": "HD현대중공업, 안전보건 위반 798건 적발…493건 사법처리"
+    },
+    {
+     "source": "lawtv.kr",
+     "url": "https://www.lawtv.kr/news/articleView.html?idxno=61706",
+     "orig": "https://www.lawtv.kr/news/articleView.html?idxno=61706",
+     "title": "'5개월동안 5명 사망' HD현대중공업 특별감독 통해 법 위반 798건 적발"
+    },
+    {
+     "source": "한국아이닷컴",
+     "url": "https://daily.hankooki.com/news/articleView.html?idxno=1435177",
+     "orig": "https://daily.hankooki.com/news/articleView.html?idxno=1435177",
+     "title": "HD현대중공업, 안전보건 위반 798건 적발…493건 사법처리"
     }
    ],
    "day": "2026-12-14",
@@ -356,8 +679,27 @@
      "url": "https://n.news.naver.com/mnews/article/366/0001211485?sid=102",
      "orig": "https://biz.chosun.com/topics/topics_social/2026/12/14/LF2X76OH7ZFVFOTABFXDXMJ3YY/?utm_source=naver&utm_medium=original&utm_campaign=biz",
      "title": "‘올해만 5명 사망’ HD현대중공업, 특별감독서 798건 적발… 과태료 5...."
+    },
+    {
+     "source": "thepowernews.co.kr",
+     "url": "https://www.thepowernews.co.kr/view.php?ud=202612141334468821de3f0aa1be_7",
+     "orig": "https://www.thepowernews.co.kr/view.php?ud=202612141334468821de3f0aa1be_7",
+     "title": "HD현대중공업, 5개월 새 노동자 5명 사망…안전 위반 798건 적발"
     }
    ],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "5명 사망에 안전점검까지 했다더니…HD현대重 무더기 법 위반",
+   "summary": "올해 들어 5명의 노동자가 사망한 HD현대중공업에서 800건에 달하는 산업안전보건 관련 법 위반 사항이... 유형별로는 추락 관련 161건, 화재 폭발 관련 64건 등으로 집계됐다. 끼임과 질식 등 기초적인 안전보건규칙 위반...",
+   "url": "https://n.news.naver.com/mnews/article/215/0001276104?sid=101",
+   "orig": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612140077&t=NN",
+   "source": "한국경제TV",
+   "published": "2026-12-14T12:00+09:00",
+   "cat": "sev",
+   "id": "b5118c77b422",
+   "related": [],
    "day": "2026-12-14",
    "watch": []
   },
@@ -711,7 +1053,14 @@
    "published": "2026-12-14T10:50+09:00",
    "cat": "law",
    "id": "68851d735416",
-   "related": [],
+   "related": [
+    {
+     "source": "cctimes.kr",
+     "url": "http://www.cctimes.kr/news/articleView.html?idxno=942212",
+     "orig": "http://www.cctimes.kr/news/articleView.html?idxno=942212",
+     "title": "조병옥 군수, 가축전염병·동절기 공사 안전관리 강화 주문"
+    }
+   ],
    "day": "2026-12-14",
    "watch": []
   },
@@ -1364,6 +1713,18 @@
      "url": "https://www.seoultimes.news/news/article.html?no=2000103479",
      "orig": "https://www.seoultimes.news/news/article.html?no=2000103479",
      "title": "아성다이소, 소비자중심경영 5회 연속 지정…고객 소통·상품 안전관리..."
+    },
+    {
+     "source": "onews.tv",
+     "url": "https://www.onews.tv/news/articleView.html?idxno=293843",
+     "orig": "https://www.onews.tv/news/articleView.html?idxno=293843",
+     "title": "아성다이소, 소비자중심경영 5회 연속 지정…AI 상담·자체 안전 검증 도..."
+    },
+    {
+     "source": "newsworks.co.kr",
+     "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=906618",
+     "orig": "https://www.newsworks.co.kr/news/articleView.html?idxno=906618",
+     "title": "다이소, 소비자중심경영 5회 연속 인증…AI 고객센터 도입·안전관리 강..."
     }
    ],
    "day": "2026-12-14",
@@ -2536,7 +2897,14 @@
    "published": "2026-12-13T13:48+09:00",
    "cat": "tech",
    "id": "39c54bf3b1a8",
-   "related": [],
+   "related": [
+    {
+     "source": "비즈월드",
+     "url": "http://www.bizwnews.com/news/articleView.html?idxno=155022",
+     "orig": "http://www.bizwnews.com/news/articleView.html?idxno=155022",
+     "title": "NH농협금융, '포용금융 전략'으로 사회안전망 강화"
+    }
+   ],
    "day": "2026-12-13",
    "watch": []
   },
@@ -2672,6 +3040,12 @@
      "url": "https://n.news.naver.com/mnews/article/030/0003496285?sid=100",
      "orig": "https://www.etnews.com/20261212000037",
      "title": "내년부터 위험성평가 의무 위반 시 과태료…노동부, 3년 만에 안내서 전..."
+    },
+    {
+     "source": "헤럴드경제",
+     "url": "https://n.news.naver.com/mnews/article/016/0002736309?sid=101",
+     "orig": "https://biz.heraldcorp.com/article/10967869?ref=naver",
+     "title": "내년부터 위험성평가 의무 위반 땐 과태료…노동부, 사업장 안내서 배포"
     }
    ],
    "day": "2026-12-13",
