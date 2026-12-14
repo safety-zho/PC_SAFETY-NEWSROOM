@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T13:52+09:00",
+ "updatedAt": "2026-12-14T14:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,13 +25,22 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
+   "id": "04ea0b09f87c",
+   "title": "HD현대중공업 5명 사망 뒤 특별감독…798건 위반, 493건 사법처리",
+   "url": "https://n.news.naver.com/mnews/article/421/0009343444?sid=101",
+   "source": "뉴스1",
+   "cat": "sev",
+   "day": "2026-12-14",
+   "count": 14
+  },
+  {
    "id": "ee1c996e92dd",
    "title": "아성다이소, 소비자중심경영 5회 연속 지정…AI 고객센터·상품 안전관...",
    "url": "https://thetracker.co.kr/View.aspx?No=4356459",
    "source": "thetracker.co.kr",
    "cat": "tech",
    "day": "2026-12-14",
-   "count": 9
+   "count": 10
   },
   {
    "id": "ef441f57db37",
@@ -40,16 +49,7 @@
    "source": "SBS",
    "cat": "sev",
    "day": "2026-12-14",
-   "count": 8
-  },
-  {
-   "id": "04ea0b09f87c",
-   "title": "HD현대중공업 5명 사망 뒤 특별감독…798건 위반, 493건 사법처리",
-   "url": "https://n.news.naver.com/mnews/article/421/0009343444?sid=101",
-   "source": "뉴스1",
-   "cat": "sev",
-   "day": "2026-12-14",
-   "count": 8
+   "count": 9
   },
   {
    "id": "f538ec45bcb6",
@@ -71,6 +71,347 @@
   }
  ],
  "articles": [
+  {
+   "title": "오세훈 \"연말연시 시민 안전하게 귀가하도록 챙겨야\"",
+   "summary": "회의에는 대한적십자사 서울지사와 한국산업안전보건공단 서울광역본부, 한국방재협회 등 유관기관 관계자와 재난안전 전문가들이 참석했다. 이날 회의에서는 2027년 서울시 안전관리계획안을 심의하고 겨울철...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005618845?sid=102",
+   "orig": "https://www.fnnews.com/news/202612141442480166",
+   "source": "파이낸셜뉴스",
+   "published": "2026-12-14T14:49+09:00",
+   "cat": "tech",
+   "id": "b9157290bf6d",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "쎌바이오텍, 국제 식품안전 인증…2688억 유산균 수출에 날개",
+   "summary": "쎌바이오텍이 국제 식품안전 인증을 획득하고 유산균 수출 확대에 나선다. 쎌바이오텍은 국제... 건강기능식품 우수제조관리기준(GMP)을 비롯해 품질경영시스템(ISO 9001), 환경경영시스템(ISO 14001), 할랄(HALAL), 코셔...",
+   "url": "https://www.dailypharm.com/user/news/345705?REFERER=NP",
+   "orig": "https://www.dailypharm.com/user/news/345705?REFERER=NP",
+   "source": "데일리팜",
+   "published": "2026-12-14T14:44+09:00",
+   "cat": "tech",
+   "id": "fd816d25a686",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "'5명 사망' HD현대중공업, 과태료 5.8억…\"신속 개선할 것\"(종합)",
+   "summary": "화재로 노동자 1명이 숨진 데 이어 7월에는 울산·군산조선소에서 각각 끼임 사고로 노동자 2명이 사망했다.... 넘어지면서 노동자가 추락할 위험이 있는 것으로 확인됐다. 크레인에 과부하 방지장치를 설치하지 않거나...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014381950?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261214_0003908028",
+   "source": "뉴시스",
+   "published": "2026-12-14T14:41+09:00",
+   "cat": "sev",
+   "id": "c3ddfdc3be47",
+   "related": [
+    {
+     "source": "파이낸셜뉴스",
+     "url": "https://n.news.naver.com/mnews/article/014/0005618833?sid=101",
+     "orig": "https://www.fnnews.com/news/202612141434083940",
+     "title": "'5개월간 5명 사망' HD현대중공업에 5.8억원 과태료, \"안전체계 전면 재..."
+    }
+   ],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "축산환경관리원, '안전보건 관리체계' 국제 표준 인증",
+   "summary": "축산환경관리원(원장 김종훈)은 임직원의 산업재해 예방과 안전한 근무환경 등을 조성하여 국제표준화기구(ISO)의 안전보건경영시스템인 'ISO 45001' 인증을 취득했다고 10일 밝혔다. 최근 공공기관의 안전관리 책임이...",
+   "url": "https://www.todayenergy.kr/news/articleView.html?idxno=306929",
+   "orig": "https://www.todayenergy.kr/news/articleView.html?idxno=306929",
+   "source": "투데이에너지",
+   "published": "2026-12-14T14:38+09:00",
+   "cat": "tech",
+   "id": "0c19812f2dae",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "서울교통공사, 직원 주도 기술혁신… 철도 작업환경 개선",
+   "summary": "그 결과 작업자의 신체적 부담과 끼임 사고 위험을 줄이는 동시에 차체 인양 작업시간을 1회당 30분(약 27%) 단축했다. 이 밖에도 인공지능(AI) 기반 공사 자재 반출 누락 확인 앱, 500g의 경량 안전체인, 이동식 비상대응...",
+   "url": "http://www.ikld.kr/news/articleView.html?idxno=345881",
+   "orig": "http://www.ikld.kr/news/articleView.html?idxno=345881",
+   "source": "국토일보",
+   "published": "2026-12-14T14:34+09:00",
+   "cat": "tech",
+   "id": "bd4a4006e15b",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "한수원 체험형 안전교육 협력사·지역 소규모 사업장으로 확대",
+   "summary": "이번 협약은 한수원이 갖춘 교육시설과 안전보건공단의 산업재해 예방 전문성을 접목해 원청과 협력업체, 대기업과 소규모 사업장 간 안전격차를 줄이기 위해 마련됐다. 한수원 월성본부는 체험형 산업안전교육장을...",
+   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=252106",
+   "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=252106",
+   "source": "안전신문",
+   "published": "2026-12-14T14:34+09:00",
+   "cat": "tech",
+   "id": "77dae5ef19ad",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "추락·감전 사고 VR로 체험…한수원, 협력사·지역 중소기업 안전교육 ...",
+   "summary": "노동자들은 VR 등을 통해 고소작업 중 추락, 기계 끼임, 감전, 가스 누출 등 산업현장에서 발생할 수 있는 다양한 위험 상황을 체험하고 밀폐공간 작업 시 행동요령을 익힐 수 있다. 양 기관은 또 ▷현장 노동자 대상...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002736749?sid=101",
+   "orig": "https://biz.heraldcorp.com/article/10968537?ref=naver",
+   "source": "헤럴드경제",
+   "published": "2026-12-14T14:31+09:00",
+   "cat": "tech",
+   "id": "1886cd82ea66",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "“국산만 손발 묶고 중국산은 우회 공급”… 이동식 에어컨 역차별 논란",
+   "summary": "산업 현장 온열질환 예방 지원 사업을 둘러싸고 국내 제조업체와 중국산 수입 제품 간 제재 형평성 논란이... 고용노동부와 안전보건공단은 2020년부터 여름철 폭염으로부터 근로자를 보호하기 위해 50명 미만 소규모...",
+   "url": "https://n.news.naver.com/mnews/article/469/0000971278?sid=102",
+   "orig": "https://www.hankookilbo.com/news/article/A2026121013590004379?did=NA",
+   "source": "한국일보",
+   "published": "2026-12-14T14:31+09:00",
+   "cat": "tech",
+   "id": "8f216c74ef6f",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "안전보건공단·한수원, 중소사업장 안전체험교육 확대 맞손",
+   "summary": "한국산업안전보건공단과 한국수력원자력(한수원)이 협력업체와 지역 중소사업장 노동자를 대상으로 체험형 안전교육을 확대한다. 안전보건공단은 14일 경북 경주시 한수원 본사에서 안전문화 확산 및 사업장 간 안전격차...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014381875?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261214_0003907762",
+   "source": "뉴시스",
+   "published": "2026-12-14T14:30+09:00",
+   "cat": "tech",
+   "id": "94e4fd01d17e",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "안전보건공단-한수원, 안전문화 확산 업무협약…안전격차 해소 추진",
+   "summary": "한국산업안전보건공단은 한국수력원자력과 안전체험 기반의 안전문화 확산과 안전격차 해소를 위한 업무협약을 14일 체결했다. 협약은 두 기관이 보유한 산업재해 예방 전문성과 안전교육 인프라를 연계해 체험 중심의...",
+   "url": "https://n.news.naver.com/mnews/article/119/0003166165?sid=102",
+   "orig": "https://www.dailian.co.kr/news/view/1727020/?sc=Naver",
+   "source": "데일리안",
+   "published": "2026-12-14T14:30+09:00",
+   "cat": "tech",
+   "id": "1379162ed9e5",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "HD현대중 안전보건 위반 798건…노동부, 사법처리·과태료",
+   "summary": "군산조선소에서는 7월 끼임 사고로 노동자 1명이 사망했다. 노동부는 위반 사항 가운데 493건을 사법처리하기로 했다. 사법처리 대상 중 추락 관련 위반은 161건이었다. 화재·폭발 관련 위반은 64건, 감전 관련은 60건...",
+   "url": "https://n.news.naver.com/mnews/article/586/0000144317?sid=101",
+   "orig": "https://www.sisajournal.com/news/articleView.html?idxno=397460",
+   "source": "시사저널",
+   "published": "2026-12-14T14:27+09:00",
+   "cat": "acc",
+   "id": "f1ae785c3d6f",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "서울교통공사, 안전혁신 우수사례 발굴",
+   "summary": "전기설비 작업 중 발생할 수 있는 감전사고를 예방하기 위한 아이디어도 나왔다. 최우수상을 받은 전기1사업소는 빛과 소리로 감전 위험을 알리는 경보장치를 개발하고, 수시 위험성평가를 연계해 감전사고 예방을 위한...",
+   "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612141404149650192",
+   "orig": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612141404149650192",
+   "source": "대한경제",
+   "published": "2026-12-14T14:22+09:00",
+   "cat": "tech",
+   "id": "da8309981ce6",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "근로자 5명 사망 HD현대重, 안전위반 798건에 과태료 5.8억원",
+   "summary": "노동부는 7월 끼임 사망사고 이후 울산 및 군산조선소에 대해 특별감독에 준하는 감독에 착수했다. 그러나... 곤돌라 및 크레인 작업, 밀폐공간 작업 등 유해·위험 작업을 하는 노동자에게 반드시 실시해야 하는...",
+   "url": "https://n.news.naver.com/mnews/article/020/0003769580?sid=102",
+   "orig": "https://www.donga.com/news/Society/article/all/20261214/135195778/1",
+   "source": "동아일보",
+   "published": "2026-12-14T14:20+09:00",
+   "cat": "sev",
+   "id": "c03bdfec4ea3",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "현장 직원 아이디어로 선로·전력·정비 사고 원천 차단…서울교통공사...",
+   "summary": "여기에 근접센서와 경광등을 활용한 차체 위치 확인 시스템을 접목함으로써 작업자의 근골격계 부담과 끼임 사고 위험을 낮추는 동시에 차체 인양 작업 시간도 1회당 30분(약 27%) 단축하는 성과를 거뒀다. 이 밖에도...",
+   "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97585",
+   "orig": "https://www.thefairnews.co.kr/news/articleView.html?idxno=97585",
+   "source": "더페어",
+   "published": "2026-12-14T14:20+09:00",
+   "cat": "acc",
+   "id": "6143f19b5069",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "조선업 1위 HD현대중공업, '안전 불감증' 심각...대형사고 위험 안전 규...",
+   "summary": "올해만 5명의 노동자들이 작업 중 사망한 국내 조선업계 1위 HD현대중공업이 안전·보건 관련 규칙을 무려 800건 가까이 위반한 것으로 드러났다. 특히 HD현대중공업은 고공 작업 노동자의 추락 위험에 대비하지 않은 것은...",
+   "url": "https://www.livebiz.today/news/articleView.html?idxno=207584",
+   "orig": "https://www.livebiz.today/news/articleView.html?idxno=207584",
+   "source": "livebiz.today",
+   "published": "2026-12-14T14:18+09:00",
+   "cat": "acc",
+   "id": "5f4acdce6265",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "한파 땐 작업시간 조정…안전보건공단, 삼성전자 기흥사업장서 한랭질...",
+   "summary": "옥외근로자 200여 명 대상 한파 대응 5대 수칙 안내 겨울철 질식·빙판길 미끄러짐 사고 예방 병행 한국산업안전보건공단 경기광역본부가 삼성전자 기흥사업장 옥외근로자 200여 명을 대상으로 겨울철 저체온증과 동상 등...",
+   "url": "https://www.kgnews.co.kr/news/article.html?no=923590",
+   "orig": "https://www.kgnews.co.kr/news/article.html?no=923590",
+   "source": "경기신문",
+   "published": "2026-12-14T14:18+09:00",
+   "cat": "tech",
+   "id": "5a198278c588",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "HD현대重 조선소서 노동자 5명 사망… 안전 위반 800건 육박",
+   "summary": "HD현대중공업 울산·군산조선소에서 올해 5개월 동안 노동자 5명이 잇따라 사망한 가운데 안전·보건 규칙... 유형별로는 추락 관련 위반이 161건으로 가장 많았다. 이어 화재·폭발 64건, 감전 60건, 중량물 취급 52건...",
+   "url": "https://www.newscj.com/news/articleView.html?idxno=3457347",
+   "orig": "https://www.newscj.com/news/articleView.html?idxno=3457347",
+   "source": "천지일보",
+   "published": "2026-12-14T14:16+09:00",
+   "cat": "sev",
+   "id": "20825208dc0e",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "가덕도신공항, 2035년 개항 목표… 안전·품질 확보 총력",
+   "summary": "주요 협약 내용은 ▲설계안전성 기술 자문 및 안전·품질 점검 지원 ▲건설참여자의 기술역량 향상을 위한 분야별 전문교육 제공 ▲스마트 안전·품질 관리 인프라 및 체계 구축 협력 등이다. 양 기관은 협약의 효율적인...",
+   "url": "http://www.ikld.kr/news/articleView.html?idxno=345879",
+   "orig": "http://www.ikld.kr/news/articleView.html?idxno=345879",
+   "source": "국토일보",
+   "published": "2026-12-14T14:14+09:00",
+   "cat": "tech",
+   "id": "ac221c2844bf",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "[2026 유통 결산] 설탕·밀가루 담합 '줄소송'에 잇따른 사망사고…신뢰...",
+   "summary": "9월에는 오뚜기 관계사 오뚜기SF 고성공장에서 로봇 설비 점검 중 재가동 사고로 도급 노동자가 사망해 중대재해처벌법 위반 여부 수사가 진행됐다. 잇단 산업재해로 비판을 받아온 SPC그룹(현 상미당홀딩스)은 올해 초...",
+   "url": "https://it.chosun.com/news/articleView.html?idxno=3000000003283",
+   "orig": "https://it.chosun.com/news/articleView.html?idxno=3000000003283",
+   "source": "조선일보",
+   "published": "2026-12-14T14:12+09:00",
+   "cat": "sev",
+   "id": "e10f2ab643ad",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "제물포구, 한파·산업재해 예방…현장 근로자 건강 챙긴다",
+   "summary": "'겨울철 산업재해 사례로 알아보는 안전보건교육'을 주제로 실제 현장에서 발생한 계절성 재해 사례를 살펴보고, 한파에 대비한 개인보호구 착용 요령과 작업 현장에서 실천할 수 있는 안전수칙을 공유했다. 김찬진...",
+   "url": "http://www.newstown.co.kr/news/articleView.html?idxno=725479",
+   "orig": "http://www.newstown.co.kr/news/articleView.html?idxno=725479",
+   "source": "newstown.co.kr",
+   "published": "2026-12-14T14:12+09:00",
+   "cat": "tech",
+   "id": "61149b2a1449",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "건설현장 안전관리 AX 확산…중소 공사장도 AI로 사고 예방",
+   "summary": "현대건설(대표 이한우)은 자체 시공 현장에서 수집한 영상을 토대로 건설장비와 작업자, 불꽃, 연기 등... 쌍용건설(대표 김인수)은 9월 근로자의 위험 행동과 추락·낙하 등 사고 징후를 실시간으로 감지해 현장과...",
+   "url": "http://www.4th.kr/news/articleView.html?idxno=2124106",
+   "orig": "http://www.4th.kr/news/articleView.html?idxno=2124106",
+   "source": "포쓰저널",
+   "published": "2026-12-14T14:10+09:00",
+   "cat": "tech",
+   "id": "8aac965b77a5",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "인천대 안전공학과, 위험성평가 경진대회 5개 팀 입상",
+   "summary": "인천대 안전공학과는 지난해 제11회 대회에서도 대상과 최우수상, 우수상 2건을 수상한 데 이어 올해까지 2년 연속 고용노동부장관상을 배출했다. 특히 올해는 5개 팀이 동시에 입상하며 학과의 연구·교육 성과를...",
+   "url": "https://www.discoverynews.kr/news/articleView.html?idxno=1109680",
+   "orig": "https://www.discoverynews.kr/news/articleView.html?idxno=1109680",
+   "source": "discoverynews.kr",
+   "published": "2026-12-14T14:04+09:00",
+   "cat": "law",
+   "id": "325929e8db3c",
+   "related": [
+    {
+     "source": "ngonews.kr",
+     "url": "https://www.ngonews.kr/news/articleView.html?idxno=245991",
+     "orig": "https://www.ngonews.kr/news/articleView.html?idxno=245991",
+     "title": "인천대 안전공학과, 한국안전학회 '위험성평가 경진대회' 2년 연속 대상"
+    },
+    {
+     "source": "경인매일",
+     "url": "https://www.kmaeil.com/news/articleView.html?idxno=662090",
+     "orig": "https://www.kmaeil.com/news/articleView.html?idxno=662090",
+     "title": "인천대 안전공학과, AI 기반 화재 위험성평가 모델로 대상 등 5개 팀 동..."
+    },
+    {
+     "source": "브릿지경제",
+     "url": "https://www.viva100.com/article/20261214500835",
+     "orig": "https://www.viva100.com/article/20261214500835",
+     "title": "인천대 안전공학과, 위험성평가 경진대회 5개 팀 석권…2년 연속 대상"
+    }
+   ],
+   "day": "2026-12-14",
+   "watch": []
+  },
+  {
+   "title": "식품기업 삼립에 생활가전 전문가…허진수의 달라진 인재 전략",
+   "summary": "14일 금융감독원 전자공시시스템에 따르면 최미로 삼립 미래성장영업본부장(전무)은 지난달 30일부터 이달... 영업과 재무는 물론 안전·준법경영까지 다양한 산업에서 경험을 쌓은 외부 전문가들에게 주요 보직을 맡긴...",
+   "url": "https://www.peoplewatch.co.kr/article/view/ppw202612140013",
+   "orig": "https://www.peoplewatch.co.kr/article/view/ppw202612140013",
+   "source": "peoplewatch.co.kr",
+   "published": "2026-12-14T14:00+09:00",
+   "cat": "law",
+   "id": "45b189b092dd",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": [
+    "삼립",
+    "허진수"
+   ]
+  },
+  {
+   "title": "[안전과 복구]인천 미추홀구 수영장, AI 위험 감지…안전요원 스마트워...",
+   "summary": "이 시스템은 카메라 영상에서 위험 징후를 감지하면 관제화면과 현장 경보장치, 안전요원의 스마트워치로 동시에 알려 현장 확인으로 연결한다. 시스템은 인천광역시 미추홀구가 과학기술정보통신부의 ‘스마트빌리지...",
+   "url": "https://www.nspna.com/news/?mode=view&newsid=840468",
+   "orig": "https://www.nspna.com/news/?mode=view&newsid=840468",
+   "source": "NSP통신",
+   "published": "2026-12-14T14:00+09:00",
+   "cat": "tech",
+   "id": "7bf6a2020a39",
+   "related": [],
+   "day": "2026-12-14",
+   "watch": []
+  },
   {
    "title": "제주 어업 현장에 AI 입힌다…선박 안전·외국인 선원 소통 기술 공개",
    "summary": "이날 포럼에서는 선박 디지털트윈 플랫폼과 통합송수신기, 실시간 다국어 통역 플랫폼, 스마트 라이프재킷 기반 선상 안전 모니터링 시스템 등 4개 기술이 시연된다. 제라호 디지털트윈 플랫폼은 선체와 갑판, 조타실...",
@@ -314,7 +655,14 @@
    "published": "2026-12-14T13:06+09:00",
    "cat": "tech",
    "id": "05b86db9c51f",
-   "related": [],
+   "related": [
+    {
+     "source": "뉴데일리",
+     "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450231.html",
+     "orig": "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450231.html",
+     "title": "안전관리도 국제표준으로 … 교통안전공단, ISO 45001 인증"
+    }
+   ],
    "day": "2026-12-14",
    "watch": []
   },
@@ -405,7 +753,14 @@
    "published": "2026-12-14T12:28+09:00",
    "cat": "tech",
    "id": "5c09835d709c",
-   "related": [],
+   "related": [
+    {
+     "source": "discoverynews.kr",
+     "url": "https://www.discoverynews.kr/news/articleView.html?idxno=1109683",
+     "orig": "https://www.discoverynews.kr/news/articleView.html?idxno=1109683",
+     "title": "오세훈 서울시장, 서울시 안전관리위원회 주재… 내년도 안전관리계획..."
+    }
+   ],
    "day": "2026-12-14",
    "watch": []
   },
@@ -496,7 +851,26 @@
    "published": "2026-12-14T12:01+09:00",
    "cat": "acc",
    "id": "b2e0847a6310",
-   "related": [],
+   "related": [
+    {
+     "source": "뉴시안",
+     "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103178",
+     "orig": "https://www.newsian.co.kr/news/articleView.html?idxno=103178",
+     "title": "노동자 5명 숨지고 안전위반 798건…HD현대중공업, 안전관리 총체적 부..."
+    },
+    {
+     "source": "연합뉴스",
+     "url": "https://n.news.naver.com/mnews/article/001/0016497760?sid=101",
+     "orig": "https://www.yna.co.kr/view/AKR20261214045001530?input=1195m",
+     "title": "노동자 사망반복 HD현대중공업, 안전·보건 규칙위반 798건 적발(종합)"
+    },
+    {
+     "source": "한국일보",
+     "url": "https://n.news.naver.com/mnews/article/469/0000971284?sid=102",
+     "orig": "https://www.hankookilbo.com/news/article/A2026121411170002064?did=NA",
+     "title": "노동자 5명 잇단 사망 HD현대중공업, 안전 위반 798건…\"기본도 안 지켰..."
+    }
+   ],
    "day": "2026-12-14",
    "watch": []
   },
@@ -571,6 +945,12 @@
      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=306695",
      "orig": "https://www.financialpost.co.kr/news/articleView.html?idxno=306695",
      "title": "5개월간 5명 숨진 HD현대중공업…법 위반 798건 적발"
+    },
+    {
+     "source": "MBC",
+     "url": "https://n.news.naver.com/mnews/article/214/0001541972?sid=102",
+     "orig": "https://imnews.imbc.com/news/2026/society/article/10000382_36918.html",
+     "title": "노동자 5명 숨진 HD현대중, 안전·보건 규칙 위반 798건 적발"
     }
    ],
    "day": "2026-12-14",
@@ -653,6 +1033,42 @@
      "url": "https://daily.hankooki.com/news/articleView.html?idxno=1435177",
      "orig": "https://daily.hankooki.com/news/articleView.html?idxno=1435177",
      "title": "HD현대중공업, 안전보건 위반 798건 적발…493건 사법처리"
+    },
+    {
+     "source": "segyebiz.com",
+     "url": "http://www.segyebiz.com/newsView/20261214509596?OutUrl=naver",
+     "orig": "http://www.segyebiz.com/newsView/20261214509596?OutUrl=naver",
+     "title": "‘노동자 5명 사망’ HD현대중공업, 안전·보건 위반 798건"
+    },
+    {
+     "source": "bbsi.co.kr",
+     "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124561",
+     "orig": "https://news.bbsi.co.kr/news/articleView.html?idxno=4124561",
+     "title": "'조선소 5명 사망' HD현대중공업 특별감독… 안전 위반 798건 무더기 적..."
+    },
+    {
+     "source": "ngonews.kr",
+     "url": "https://www.ngonews.kr/news/articleView.html?idxno=245992",
+     "orig": "https://www.ngonews.kr/news/articleView.html?idxno=245992",
+     "title": "HD현대중 특별감독서 798건 위반 적발…사법처리 493건·과태료 5억8천만..."
+    },
+    {
+     "source": "브릿지경제",
+     "url": "https://www.viva100.com/article/20261214500693",
+     "orig": "https://www.viva100.com/article/20261214500693",
+     "title": "HD현대중공업, 안전보건 등 798건 위반"
+    },
+    {
+     "source": "smarttimes.co.kr",
+     "url": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51441",
+     "orig": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51441",
+     "title": "'노동자 5명 사망' HD현대중공업, 안전보건 위반 798건 적발"
+    },
+    {
+     "source": "idsn.co.kr",
+     "url": "https://idsn.co.kr/news/view/1065590225825610",
+     "orig": "https://idsn.co.kr/news/view/1065590225825610",
+     "title": "HD현대중공업 울산·군산조선소 안전보건 위반 798건 적발…493건 사법처..."
     }
    ],
    "day": "2026-12-14",
@@ -685,6 +1101,12 @@
      "url": "https://www.thepowernews.co.kr/view.php?ud=202612141334468821de3f0aa1be_7",
      "orig": "https://www.thepowernews.co.kr/view.php?ud=202612141334468821de3f0aa1be_7",
      "title": "HD현대중공업, 5개월 새 노동자 5명 사망…안전 위반 798건 적발"
+    },
+    {
+     "source": "intn.co.kr",
+     "url": "https://www.intn.co.kr/news/articleView.html?idxno=3000949",
+     "orig": "https://www.intn.co.kr/news/articleView.html?idxno=3000949",
+     "title": "고용노동부 HD현대중공업 특별감독 등 결과 발표"
     }
    ],
    "day": "2026-12-14",
@@ -1119,7 +1541,14 @@
    "published": "2026-12-14T10:46+09:00",
    "cat": "tech",
    "id": "91eb74d84c36",
-   "related": [],
+   "related": [
+    {
+     "source": "metroseoul.co.kr",
+     "url": "https://www.metroseoul.co.kr/article/20261214500555",
+     "orig": "https://www.metroseoul.co.kr/article/20261214500555",
+     "title": "경희사이버대, 건설 안전보건협의회 회원에 수업료 감면"
+    }
+   ],
    "day": "2026-12-14",
    "watch": []
   },
@@ -1158,7 +1587,14 @@
    "published": "2026-12-14T10:40+09:00",
    "cat": "hlt",
    "id": "0af3d2a5bd98",
-   "related": [],
+   "related": [
+    {
+     "source": "newstnt.com",
+     "url": "https://www.newstnt.com/news/articleView.html?idxno=733932",
+     "orig": "https://www.newstnt.com/news/articleView.html?idxno=733932",
+     "title": "홍성군 노사민정협의회, 중대재해 예방·노동안전 강화 공동선언"
+    }
+   ],
    "day": "2026-12-14",
    "watch": []
   },
@@ -1262,7 +1698,14 @@
    "published": "2026-12-14T10:20+09:00",
    "cat": "tech",
    "id": "054c0b1df0d5",
-   "related": [],
+   "related": [
+    {
+     "source": "뉴데일리",
+     "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450205.html",
+     "orig": "https://biz.newdaily.co.kr/site/data/html/2026/12/14/2026121450205.html",
+     "title": "KOMSA, 조직개편 단행 … \"공영항로·AI·현장안전 강화\""
+    }
+   ],
    "day": "2026-12-14",
    "watch": []
   },
@@ -1326,6 +1769,12 @@
      "url": "https://www.newstnt.com/news/articleView.html?idxno=733880",
      "orig": "https://www.newstnt.com/news/articleView.html?idxno=733880",
      "title": "충남도립대 건설안전방재학과, 해양교량 탐방으로 실무역량 강화"
+    },
+    {
+     "source": "포인트데일리",
+     "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329868",
+     "orig": "https://www.pointdaily.co.kr/news/articleView.html?idxno=329868",
+     "title": "충남도립대 건설안전방재학과, 주요 해양교량 현장서 건설기술·안전관..."
     }
    ],
    "day": "2026-12-14",
@@ -1488,6 +1937,12 @@
      "url": "https://www.cnbizm.com/news/articleView.html?idxno=324755",
      "orig": "https://www.cnbizm.com/news/articleView.html?idxno=324755",
      "title": "LG전자, 로봇 피지컬 AI 안전 인증 획득…상용화 기반 강화"
+    },
+    {
+     "source": "joongangenews.com",
+     "url": "https://www.joongangenews.com/news/articleView.html?idxno=570840",
+     "orig": "https://www.joongangenews.com/news/articleView.html?idxno=570840",
+     "title": "LG전자, 세계 최초 UL 피지컬 AI 안전 인증…로봇 상용화 속도"
     }
    ],
    "day": "2026-12-14",
@@ -1502,7 +1957,14 @@
    "published": "2026-12-14T09:42+09:00",
    "cat": "hlt",
    "id": "b9554bee2aff",
-   "related": [],
+   "related": [
+    {
+     "source": "m-i.kr",
+     "url": "https://www.m-i.kr/news/articleView.html?idxno=2030676",
+     "orig": "https://www.m-i.kr/news/articleView.html?idxno=2030676",
+     "title": "농촌진흥청, 내년 농작업안전관리자 200명으로 확대"
+    }
+   ],
    "day": "2026-12-14",
    "watch": []
   },
@@ -1725,6 +2187,12 @@
      "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=906618",
      "orig": "https://www.newsworks.co.kr/news/articleView.html?idxno=906618",
      "title": "다이소, 소비자중심경영 5회 연속 인증…AI 고객센터 도입·안전관리 강..."
+    },
+    {
+     "source": "newslock.co.kr",
+     "url": "http://www.newslock.co.kr/news/articleView.html?idxno=142459",
+     "orig": "http://www.newslock.co.kr/news/articleView.html?idxno=142459",
+     "title": "아성다이소, 고객센터·안전관리 강화…소비자중심경영 5회 연속 지정"
     }
    ],
    "day": "2026-12-14",
