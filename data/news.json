@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T01:44+09:00",
+ "updatedAt": "2026-12-16T04:10+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,10 +25,10 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
-   "id": "a9c126ba731c",
-   "title": "한국타이어, 15년째 헝가리 안전망 지키는 '타이어의 힘'",
-   "url": "http://www.ccnnews.co.kr/news/articleView.html?idxno=419546",
-   "source": "ccnnews.co.kr",
+   "id": "2118195a8a73",
+   "title": "박용갑, '푸드QR' 법적 근거 마련한다…\"국민 먹거리 안전 강화\"",
+   "url": "https://www.apnews.kr/news/articleView.html?idxno=3054200",
+   "source": "apnews.kr",
    "cat": "tech",
    "day": "2026-12-16",
    "count": 1
@@ -43,16 +43,29 @@
    "count": 1
   },
   {
-   "id": "d04040cdace3",
-   "title": "동서발전, 산업현장 안전기술 우수사례 선정",
-   "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1075332",
-   "source": "경상일보",
+   "id": "a9c126ba731c",
+   "title": "한국타이어, 15년째 헝가리 안전망 지키는 '타이어의 힘'",
+   "url": "http://www.ccnnews.co.kr/news/articleView.html?idxno=419546",
+   "source": "ccnnews.co.kr",
    "cat": "tech",
    "day": "2026-12-16",
    "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "박용갑, '푸드QR' 법적 근거 마련한다…\"국민 먹거리 안전 강화\"",
+   "summary": "소비자는 스마트폰 카메라로 QR코드를 스캔해 해당 식품의 안전 관련 정보를 확인할 수 있으며 유통·판매... 행정적·기술적 지원을 제공할 수 있는 근거도 개정안에 담았다. 이번 입법은 이재명 정부의 식품안전 관련...",
+   "url": "https://www.apnews.kr/news/articleView.html?idxno=3054200",
+   "orig": "https://www.apnews.kr/news/articleView.html?idxno=3054200",
+   "source": "apnews.kr",
+   "published": "2026-12-16T02:10+09:00",
+   "cat": "tech",
+   "id": "2118195a8a73",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
   {
    "title": "한국타이어, 15년째 헝가리 안전망 지키는 '타이어의 힘'",
    "summary": "글로벌 타이어 기업 한국타이어앤테크놀로지(이하 한국타이어)의 헝가리공장이 현지 사회의 안전망을... 글로벌 시장에서의 외형 성장을 넘어 현지 지역사회와 함께 호흡하는 지속가능경영의 보폭을 넓혀가고 있다.",
@@ -630,7 +643,14 @@
    "published": "2026-12-15T16:55+09:00",
    "cat": "law",
    "id": "7e254fee0f74",
-   "related": [],
+   "related": [
+    {
+     "source": "서울경제TV",
+     "url": "https://www.sentv.co.kr/article/view/sentv202612160005",
+     "orig": "https://www.sentv.co.kr/article/view/sentv202612160005",
+     "title": "여주시, 마을 제설작업자 409대 농기계 보험으로 안전망 구축"
+    }
+   ],
    "day": "2026-12-15",
    "watch": []
   },
