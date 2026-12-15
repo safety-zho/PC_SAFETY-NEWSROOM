@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T04:10+09:00",
+ "updatedAt": "2026-12-16T08:54+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,34 +25,332 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
-   "id": "2118195a8a73",
-   "title": "박용갑, '푸드QR' 법적 근거 마련한다…\"국민 먹거리 안전 강화\"",
-   "url": "https://www.apnews.kr/news/articleView.html?idxno=3054200",
-   "source": "apnews.kr",
+   "id": "8c76801603c8",
+   "title": "신세계프라퍼티, '제31회 한국유통대상' 대규모점포 안전 유공 표창 수...",
+   "url": "http://www.popcornnews.net/news/articleView.html?idxno=144275",
+   "source": "popcornnews.net",
+   "cat": "law",
+   "day": "2026-12-16",
+   "count": 2
+  },
+  {
+   "id": "d23f4a77c15c",
+   "title": "강경윤 의원, 직업계 고등학교 건강진단 공백 방지 주문",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307043",
+   "source": "financialpost.co.kr",
+   "cat": "hlt",
+   "day": "2026-12-16",
+   "count": 1
+  },
+  {
+   "id": "dc804780b8ce",
+   "title": "BBQ, 속초 첫 '식품안심구역' 조성 앞장…식품안전 경영 강화",
+   "url": "https://n.news.naver.com/mnews/article/421/0009347434?sid=101",
+   "source": "뉴스1",
    "cat": "tech",
    "day": "2026-12-16",
    "count": 1
   },
   {
-   "id": "1414c6ccc131",
-   "title": "[단독] 현대로템 제작 전동차 뉴질랜드서 충돌…6개월째 사고 원인 조사...",
-   "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322175",
-   "source": "wolyo.co.kr",
+   "id": "528ce87d8514",
+   "title": "한준호 행안부 장관, 서대문구 주택 화재에 \"인명구조 총력\"",
+   "url": "https://n.news.naver.com/mnews/article/008/0005455917?sid=102",
+   "source": "머니투데이",
    "cat": "acc",
    "day": "2026-12-16",
    "count": 1
   },
   {
-   "id": "a9c126ba731c",
-   "title": "한국타이어, 15년째 헝가리 안전망 지키는 '타이어의 힘'",
-   "url": "http://www.ccnnews.co.kr/news/articleView.html?idxno=419546",
-   "source": "ccnnews.co.kr",
-   "cat": "tech",
+   "id": "4d4ed4e00b71",
+   "title": "인천 중고차 수출단지서 그라인더에 베인 70대 사망",
+   "url": "https://n.news.naver.com/mnews/article/003/0014385815?sid=102",
+   "source": "뉴시스",
+   "cat": "sev",
    "day": "2026-12-16",
    "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "슬레이트 처리사업 공정성·안전관리 강화…입찰·계약 민간위탁 및 일...",
+   "summary": "또한 지방자치단체와 계약을 체결한 사업자가 석면 해체·제거·처리 작업의 전부 또는 주요 부분의 대부분을 다른 업체에 맡길 경우 실제 작업 수행자와 계약상 책임 주체가 달라져 안전관리와 사고 발생 시 책임 소재가...",
+   "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206197",
+   "orig": "https://www.energydaily.co.kr/news/articleView.html?idxno=206197",
+   "source": "energydaily.co.kr",
+   "published": "2026-12-16T08:48+09:00",
+   "cat": "law",
+   "id": "871f8e38905b",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "강경윤 의원, 직업계 고등학교 건강진단 공백 방지 주문",
+   "summary": "16일 전남광주통합특별시의회에 따르면 강경윤 의원(더불어민주당·보성2)은 제5회 제2차 정례회 2027년도 교육비특별회계 예산안 심사에서 특수건강진단 사업의 차질 없는 추진을 요구했다. 광주청사는 내년도...",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307043",
+   "orig": "https://www.financialpost.co.kr/news/articleView.html?idxno=307043",
+   "source": "financialpost.co.kr",
+   "published": "2026-12-16T08:40+09:00",
+   "cat": "hlt",
+   "id": "d23f4a77c15c",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "경기도, 축산분야 안전관리 종합대책 추진…취약시설 집중점검·방역 강...",
+   "summary": "경기도는 자연재해와 가축전염병, 각종 안전사고에 대비한 '축산분야 안전관리 종합대책'을 마련해 추진하고... 농가의 경영 불안을 줄이는 것도 중요하다. 신종광 경기도 축산정책과장은 \"도와 시군, 축산단체가 긴밀히...",
+   "url": "http://www.econonews.co.kr/news/articleView.html?idxno=448713",
+   "orig": "http://www.econonews.co.kr/news/articleView.html?idxno=448713",
+   "source": "econonews.co.kr",
+   "published": "2026-12-16T08:40+09:00",
+   "cat": "law",
+   "id": "766a3b934881",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "BBQ, 속초 첫 '식품안심구역' 조성 앞장…식품안전 경영 강화",
+   "summary": "식품안심구역은 식품의약품안전처가 안전한 외식환경을 조성하기 위해 추진하는 사업이다. 기존 개별 음식점 중심의 위생관리를 시설·상권 단위로 확대한 것으로, 일정 비율 이상의 음식점이 위생 기준을 충족한...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009347434?sid=101",
+   "orig": "https://www.news1.kr/industry/distribution/6388220",
+   "source": "뉴스1",
+   "published": "2026-12-16T08:39+09:00",
+   "cat": "tech",
+   "id": "dc804780b8ce",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "한준호 행안부 장관, 서대문구 주택 화재에 \"인명구조 총력\"",
+   "summary": "안전사고가 발생하지 않도록 철저히 대비할 것을 주문했다. 경찰에는 화재 현장 주변 통제에 만전을 기할... 소방당국은 오전 3시36분 현장에 도착해 진화 작업에 나섰으며, 오전 3시48분 초기 진화를 마친 뒤 오전 5시48분...",
+   "url": "https://n.news.naver.com/mnews/article/008/0005455917?sid=102",
+   "orig": "https://www.mt.co.kr/policy/2026/12/16/2026121607514287505",
+   "source": "머니투데이",
+   "published": "2026-12-16T08:19+09:00",
+   "cat": "acc",
+   "id": "528ce87d8514",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "[안전상황실·16일] 보령 양계장서 불 … 병아리 9만마리 폐사",
+   "summary": "사고로 두 항공기에 타고 있던 128명이 모두 숨졌으며, 추락한 항공기 중 한 대가 브루클린 주거지역에... 구조 당국은 대규모 수색 작업을 벌여 생존자들을 구조했지만 31명이 숨졌다. 말레이시아 정부의 조사에서는...",
+   "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248482",
+   "orig": "https://www.safetimes.co.kr/news/articleView.html?idxno=248482",
+   "source": "세이프타임즈",
+   "published": "2026-12-16T07:40+09:00",
+   "cat": "law",
+   "id": "6b2945e8b985",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "화재보험협회-한국화재소방학회-한국보험학회 '위험관리 포럼' 공식 출...",
+   "summary": "마지막으로 이권행 삼성화재 기업안전연구소 책임연구원은 '신종·복합위험 확대와 보험산업의 위험 평가 및... 이날 패널 토론에서는 강영구 화재보험협회 고문을 좌장으로 유명신 금융감독원 팀장, 정홍영 소방청 과장...",
+   "url": "https://www.todayenergy.kr/news/articleView.html?idxno=307012",
+   "orig": "https://www.todayenergy.kr/news/articleView.html?idxno=307012",
+   "source": "투데이에너지",
+   "published": "2026-12-16T07:32+09:00",
+   "cat": "law",
+   "id": "27497839545e",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "박용갑 의원 국민 먹거리 안전 지킬 '푸드QR' 법제화 추진",
+   "summary": "분산된 식품안전정보를 한데 모아 국민에게 공개하는 통합식품안전정보망의 구축·운영 근거도 담았다. 식품 제조·유통업체의 참여를 확대하기 위해 사업자에게 필요한 행정적·기술적 지원을 제공할 수 있도록 했다....",
+   "url": "https://www.ccdailynews.com/news/articleView.html?idxno=2456866",
+   "orig": "https://www.ccdailynews.com/news/articleView.html?idxno=2456866",
+   "source": "충청일보",
+   "published": "2026-12-16T07:30+09:00",
+   "cat": "tech",
+   "id": "123893b2aa7b",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "제주 외국인노동자 4명 중 1명 주 7일 근무…\"부당대우 참고 넘어가\"",
+   "summary": "주로 제조업과 건설업, 농축산업, 어업, 일부 서비스업 등에 종사한다 이번 조사는 제주에 거주하는... 안전보건교육을 받은 경험이 없다는 응답은 43.5%였다. 교육을 받았더라도 교육에 사용된 언어를 일부만...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009347252?sid=102",
+   "orig": "https://www.news1.kr/local/jeju/6387855",
+   "source": "뉴스1",
+   "published": "2026-12-16T07:00+09:00",
+   "cat": "hlt",
+   "id": "f4e57468845a",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "[초점] 규제·세금 동시 압박…2027년 기업 경영 '비용의 시대' 열린다",
+   "summary": "# 4월부터 작업중지권 확대…중대재해 제재도 강화 내년 4월 28일부터는 산업안전 관련 제재와 노동자 권한이 한층 강화된다. 안전·보건조치 위반으로 1년간 3명 이상 사망사고가 발생한 사업장에는 3년 평균 영업이익의 5...",
+   "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103288",
+   "orig": "https://www.newsian.co.kr/news/articleView.html?idxno=103288",
+   "source": "뉴시안",
+   "published": "2026-12-16T06:58+09:00",
+   "cat": "hlt",
+   "id": "c6948deab283",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "신세계프라퍼티, '제31회 한국유통대상' 대규모점포 안전 유공 표창 수...",
+   "summary": "복합쇼핑몰 안전관리 체계를 인정받았다. 신세계프라퍼티는 지난 15일 열린 '제31회 한국유통대상'에서 산업... 이와 함께 고용노동부, 안전보건공단, 한국승강기안전공단 등과 업무협약을 맺고, 스타필드 등 주요...",
+   "url": "http://www.popcornnews.net/news/articleView.html?idxno=144275",
+   "orig": "http://www.popcornnews.net/news/articleView.html?idxno=144275",
+   "source": "popcornnews.net",
+   "published": "2026-12-16T06:54+09:00",
+   "cat": "law",
+   "id": "8c76801603c8",
+   "related": [
+    {
+     "source": "이데일리",
+     "url": "https://n.news.naver.com/mnews/article/018/0006426089?sid=101",
+     "orig": "https://www.edaily.co.kr/News/Read?newsId=02056566645679176&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "title": "신세계프라퍼티, 한국유통대상서 대규모점포 안전 유공 표창"
+    }
+   ],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "AI로 사고 위험 예측하고 교통비 돌려주고…TS, 3년 연속 'A'",
+   "summary": "체계로 안전관리 방식을 전환하고 있다. AI 기반 위험예측 기술과 데이터 분석을 활용해 교통안전... 캠페인은 과속과 무단횡단 금지, 보행 중 스마트폰 사용 자제, 안전벨트 착용, 장거리 운전 시 휴식, 운행 전 차량...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009347245?sid=101",
+   "orig": "https://www.news1.kr/realestate/general/6387909",
+   "source": "뉴스1",
+   "published": "2026-12-16T06:50+09:00",
+   "cat": "tech",
+   "id": "e7881a1b9304",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "인천 중고차 수출단지서 그라인더에 베인 70대 사망",
+   "summary": "인천 옥련동 중고차 수출단지에서 70대 작업자가 그라인더 날에 신체가 베인 것으로 추정되는 사고로... 경찰과 소방 당국은 A씨가 자동차 합판 절단 작업 중 그라인더에 베이면서 숨진 것으로 보고 구체적인 경위를...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014385815?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261216_0003910538",
+   "source": "뉴시스",
+   "published": "2026-12-16T06:49+09:00",
+   "cat": "sev",
+   "id": "4d4ed4e00b71",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "[2026 중공업 10대 뉴스] 한미 조선 협력 본격화…현지화로 뚫은 공급망",
+   "summary": "지난 14일 고용노동부는 사망사고가 잇따른 HD현대중공업 울산·군산조선소 특별감독 결과 798건의 법 위반 사항을 적발했다고 밝혔다. 수주 증가로 공정 압박이 커진 가운데 중대재해 예방과 안정적 노사 관계...",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=306901",
+   "orig": "https://www.financialpost.co.kr/news/articleView.html?idxno=306901",
+   "source": "financialpost.co.kr",
+   "published": "2026-12-16T06:46+09:00",
+   "cat": "law",
+   "id": "81fb7e4b794b",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "[숫자로 본 중대재해 ⑤] 노동자들 어디서 떨어졌나, 지붕 147건 최다",
+   "summary": "와 노동건강연대가 구축한 중대재해 감시 플랫폼(safety.labortoday.co.kr)에 등록된 떨어짐 사망사고 971건의 재해개요를 들여다봤다. 플랫폼의 재해개요는 고용노동부가 재해조사 대상 사망사고 통계를 작성하면서...",
+   "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238264",
+   "orig": "https://www.labortoday.co.kr/news/articleView.html?idxno=238264",
+   "source": "매일노동뉴스",
+   "published": "2026-12-16T06:34+09:00",
+   "cat": "law",
+   "id": "bdf5f6a870bb",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "부산항 청원경찰 과로 산재 최초 인정 판결 – 규범적 관점에서의 상당...",
+   "summary": "이 사건은 고용노동부 고시나 의학적 인과관계를 기준으로 볼 때 산재로 인정되기 어려웠다. 사망 전 12주 동안 1주 평균 업무시간은 공단 산정으로 43시간, 야간 가산을 하더라도 47시간53분에 그쳤고, 공단이 인정한...",
+   "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238272",
+   "orig": "https://www.labortoday.co.kr/news/articleView.html?idxno=238272",
+   "source": "매일노동뉴스",
+   "published": "2026-12-16T06:34+09:00",
+   "cat": "hlt",
+   "id": "fcb7a1cd763c",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "이크레더블, 무료 ESGㆍ안전보건 교육 서비스 오픈",
+   "summary": "이크레더블 관계자는 “ESG와 안전보건은 이제 기업이 반드시 챙겨야 하는 경영 과제가 됐다”며 “평가 과정에서 쌓은 경험을 바탕으로 실무자가 쉽게 따라갈 수 있는 교육을 꾸준히 선보이겠다”고 말했다. soo@",
+   "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612151656496010438",
+   "orig": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612151656496010438",
+   "source": "대한경제",
+   "published": "2026-12-16T06:22+09:00",
+   "cat": "tech",
+   "id": "8d8a6fda6959",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "[2026년 10대뉴스⑤] 안전상비약 확대 논란…접근성과 안전관리 충돌",
+   "summary": "약사·한약사 간 면허 갈등과 안전상비약 확대 논란은 약사사회의 해묵은 현안을 다시 수면 위로 끌어올렸으며, 약가제도 개편과 중동전쟁, 미국의 의약품 관세 등 대내외 변수는 제약바이오 산업의 지형에도 적지 않은...",
+   "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551393",
+   "orig": "https://www.kpanews.co.kr/news/articleView.html?idxno=551393",
+   "source": "kpanews.co.kr",
+   "published": "2026-12-16T05:56+09:00",
+   "cat": "law",
+   "id": "49df28e48932",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "한성숙 국무총리, 서울 서대문구 주택화재 관련 긴급지시",
+   "summary": "이와 함께 \"현장에서 화재 진압 중인 소방공무원의 현장 활동 시 2차 사고 발생 방지 등 안전에 유의하라\"고 강조했습니다. 앞서 오늘 새벽 3시 반쯤 서울 서대문구 남가좌동의 한 주택에서 불이 나 소방 당국이 진화작업...",
+   "url": "https://n.news.naver.com/mnews/article/214/0001542401?sid=100",
+   "orig": "https://imnews.imbc.com/news/2026/politics/article/10000861_36911.html",
+   "source": "MBC",
+   "published": "2026-12-16T05:52+09:00",
+   "cat": "acc",
+   "id": "ee393e9b7af8",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "[판결] \"일정 비율만 합격은 위법\" 산업안전지도사 불합격 취소",
+   "summary": "산업안전보건법 시행령 제105조 제2항은 산업안전지도사 자격시험 중 면접시험은 10점 만점에 6점 이상인 사람을 합격자로 규정해 절대평가 방식을 채택하고 있다. 하지만 재판부는 실질적으로 시험이 상대평가로...",
+   "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231099",
+   "orig": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231099",
+   "source": "법률신문",
+   "published": "2026-12-16T05:02+09:00",
+   "cat": "tech",
+   "id": "3899bdc6fd09",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "\"급식실은 전쟁터... '억' 소리 나는 로봇 말고 사람을 달라\" [우리 옆의...",
+   "summary": "근골격계 질환, 화상 등 각종 산재에 취약할 수밖에 없다. 2021년에는 급식실에서 일하다 폐암 진단을 받은 조리실무사의 산재가 처음으로 인정됐다. 그런데도 소리가 시끄럽다는 민원에 급식실 환풍기를 종종 꺼버리는...",
+   "url": "https://n.news.naver.com/mnews/article/469/0000971667?sid=102",
+   "orig": "https://www.hankookilbo.com/news/article/A2026121104170004445?did=NA",
+   "source": "한국일보",
+   "published": "2026-12-16T04:31+09:00",
+   "cat": "hlt",
+   "id": "886a53582e8a",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
   {
    "title": "박용갑, '푸드QR' 법적 근거 마련한다…\"국민 먹거리 안전 강화\"",
    "summary": "소비자는 스마트폰 카메라로 QR코드를 스캔해 해당 식품의 안전 관련 정보를 확인할 수 있으며 유통·판매... 행정적·기술적 지원을 제공할 수 있는 근거도 개정안에 담았다. 이번 입법은 이재명 정부의 식품안전 관련...",
@@ -1436,7 +1734,20 @@
    "published": "2026-12-15T14:30+09:00",
    "cat": "tech",
    "id": "3f48cf4e10ce",
-   "related": [],
+   "related": [
+    {
+     "source": "뉴스1",
+     "url": "https://n.news.naver.com/mnews/article/421/0009347373?sid=101",
+     "orig": "https://www.news1.kr/industry/distribution/6388174",
+     "title": "신세계프라퍼티, 한국유통대상 산업부장관 표창…안전관리 역량 인정"
+    },
+    {
+     "source": "m-i.kr",
+     "url": "https://www.m-i.kr/news/articleView.html?idxno=2031574",
+     "orig": "https://www.m-i.kr/news/articleView.html?idxno=2031574",
+     "title": "신세계프라퍼티, 한국유통대상 안전 유공 부문 산업부장관 표창"
+    }
+   ],
    "day": "2026-12-15",
    "watch": []
   },
@@ -1732,7 +2043,14 @@
    "published": "2026-12-15T14:04+09:00",
    "cat": "hlt",
    "id": "0925c4939c71",
-   "related": [],
+   "related": [
+    {
+     "source": "매일노동뉴스",
+     "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238263",
+     "orig": "https://www.labortoday.co.kr/news/articleView.html?idxno=238263",
+     "title": "삼성전자 화성사업장 노동자 백혈병 산재 인정"
+    }
+   ],
    "day": "2026-12-15",
    "watch": []
   },
@@ -2058,6 +2376,12 @@
      "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890796",
      "orig": "https://www.getnews.co.kr/news/articleView.html?idxno=890796",
      "title": "의왕도시공사, '제34회 안전경영대상' 특별상 수상"
+    },
+    {
+     "source": "m-i.kr",
+     "url": "https://www.m-i.kr/news/articleView.html?idxno=2031505",
+     "orig": "https://www.m-i.kr/news/articleView.html?idxno=2031505",
+     "title": "의왕도시공사, '제34회 안전경영대상'서 매경미디어 회장상 수상"
     }
    ],
    "day": "2026-12-15",
@@ -2881,6 +3205,18 @@
      "url": "https://www.globalepic.co.kr/view.php?ud=2026121511315079165f69d33b22_29",
      "orig": "https://www.globalepic.co.kr/view.php?ud=2026121511315079165f69d33b22_29",
      "title": "경기도교육청, 스마트 안전장비로 학교신축 건설현장 안전관리 혁신"
+    },
+    {
+     "source": "컨슈머타임스",
+     "url": "https://www.cstimes.com/news/articleView.html?idxno=732091",
+     "orig": "https://www.cstimes.com/news/articleView.html?idxno=732091",
+     "title": "경기도교육청, 학교 전기료 연 17.4억 절감·신축현장 스마트 안전 혁신"
+    },
+    {
+     "source": "m-i.kr",
+     "url": "https://www.m-i.kr/news/articleView.html?idxno=2031468",
+     "orig": "https://www.m-i.kr/news/articleView.html?idxno=2031468",
+     "title": "경기도교육청, 스마트 안전장비 도입 학교 신축 건설 현장 안전관리 혁..."
     }
    ],
    "day": "2026-12-15",
@@ -3516,6 +3852,12 @@
      "url": "http://www.bizwnews.com/news/articleView.html?idxno=155212",
      "orig": "http://www.bizwnews.com/news/articleView.html?idxno=155212",
      "title": "삼표자원개발 \"삼표제2광업소, 무재해 실현으로 '광산안전관리 우수상'..."
+    },
+    {
+     "source": "뉴스투데이",
+     "url": "https://www.news2day.co.kr/article/20261215500282",
+     "orig": "https://www.news2day.co.kr/article/20261215500282",
+     "title": "삼표자원개발 삼표제2광업소, 광산안전관리 우수광산 우수상 수상"
     }
    ],
    "day": "2026-12-15",
