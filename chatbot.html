@@ -378,7 +378,7 @@ function lineHTML(text,lab){const t=target(lab);let h=0,o=0;const ls=text.split(
 function appxHTML(text,lab){const ls=text.split('\n');let at=-1;
   if(lab){const steps=[];if(/비고/.test(lab))steps.push(/^\s*(※\s*)?비고/);
     const ho=lab.match(/제(\d+(?:의\d+)?)호/);if(ho)steps.push(new RegExp('^\\s*'+ho[1]+'\\.\\s'));
-    const mo=lab.match(/호([가-하])목/);if(mo)steps.push(new RegExp('^\\s*'+mo[1]+'\\.\\s'));
+    const mo=lab.match(/호([가-힣])목/);if(mo)steps.push(new RegExp('^\\s*'+mo[1]+'\\.\\s'));
     let i=0;for(const re of steps){let j=i;while(j<ls.length&&!re.test(ls[j]))j++;if(j>=ls.length){at=-1;break}at=j;i=j+1}}
   return `<pre>${ls.map((l,i)=>i===at?`<mark class="hl">${esc(l)}</mark>`:esc(l)).join('\n')}</pre>`}
 async function openLaw(r){const [id,lab]=r.split('|');let d=docOf(id);if(!d&&REFP){await REFP;d=docOf(id)}if(!d)return;if(!SUM&&SUMP)await SUMP.catch(()=>{});const SB=d.kind==='qa'?'':sumBlock(d);
