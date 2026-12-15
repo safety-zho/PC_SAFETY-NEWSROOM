@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T08:53+09:00",
+ "updatedAt": "2026-12-15T09:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,37 +31,319 @@
    "source": "econonews.co.kr",
    "cat": "tech",
    "day": "2026-12-15",
-   "count": 5
+   "count": 10
   },
   {
-   "id": "9f6fe26e7028",
-   "title": "수도권 전철 1호선 의정부~창동 양방향 운행 정상화…사다리차 사고 13시...",
-   "url": "https://www.ppss.kr/news/articleView.html?idxno=326615",
-   "source": "ppss.kr",
+   "id": "86edaf11943f",
+   "title": "北 '식품안전법' 존재 첫 확인…\"식품사고로 인명피해 내면 폐업\"",
+   "url": "https://n.news.naver.com/mnews/article/001/0016498918?sid=100",
+   "source": "연합뉴스",
    "cat": "acc",
    "day": "2026-12-15",
-   "count": 1
+   "count": 2
   },
   {
-   "id": "d6bb3d02a59d",
-   "title": "벌목한 나무에 작업자 깔려 숨져…안전조치 소홀로 기소된 현장 책임자...",
-   "url": "https://lawtalknews.co.kr/article/HI6SRMY7YCND",
-   "source": "lawtalknews.co.kr",
-   "cat": "sev",
+   "id": "513c31c0097c",
+   "title": "[알아두면 좋을법도] 고병수, 대구 건설근로자 안전 지원 근거 마련",
+   "url": "https://www.idaegu.com/news/articleView.html?idxno=667723",
+   "source": "대구신문",
+   "cat": "law",
    "day": "2026-12-15",
    "count": 1
   },
   {
-   "id": "7751e9851d23",
-   "title": "포스코이앤씨, 심사대 오르는 장인화 회장 '아픈 손가락'되나",
-   "url": "https://www.fetv.co.kr/news/articleView.html?idxno=315328",
-   "source": "FETV",
-   "cat": "law",
+   "id": "5e75ce861413",
+   "title": "가스안전공사 부산광역본부-남부발전 등 '냉동창고 유해 화학물질 안전...",
+   "url": "https://www.todayenergy.kr/news/articleView.html?idxno=306954",
+   "source": "투데이에너지",
+   "cat": "hlt",
+   "day": "2026-12-15",
+   "count": 1
+  },
+  {
+   "id": "f45bab684c37",
+   "title": "HD현대삼호 노동자 사망 국과수 부검 결과 '질식사'",
+   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=252117",
+   "source": "안전신문",
+   "cat": "sev",
    "day": "2026-12-15",
    "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "[알아두면 좋을법도] 고병수, 대구 건설근로자 안전 지원 근거 마련",
+   "summary": "고병수 대구시의원(남구2)이 '대구시 지역건설산업 활성화 조례 일부개정조례안'을 대표 발의했다. 개정안은 지역 건설근로자의 안전·보건 및 재해 예방을 위한 행정적·재정적 지원 근거를 신설하고, 공사 분할·분리계약...",
+   "url": "https://www.idaegu.com/news/articleView.html?idxno=667723",
+   "orig": "https://www.idaegu.com/news/articleView.html?idxno=667723",
+   "source": "대구신문",
+   "published": "2026-12-15T09:50+09:00",
+   "cat": "law",
+   "id": "513c31c0097c",
+   "related": [],
+   "day": "2026-12-15",
+   "watch": []
+  },
+  {
+   "title": "경기교육청, 학교건축 안전관리 위해 '스마트 건설 안전장비' 도입 확대",
+   "summary": "특히 현장별 공사 진행 단계와 공종 특성, 주요 위험요인을 고려한 스마트 안전장비 선정 및 활용 방법을 제시하고, 기존 산업안전보건관리비 활용 방안과 국토안전관리원의 스마트 안전장비 지원사업을 안내해...",
+   "url": "https://n.news.naver.com/mnews/article/277/0005856410?sid=102",
+   "orig": "https://view.asiae.co.kr/article/2026121509471022863",
+   "source": "아시아경제",
+   "published": "2026-12-15T09:47+09:00",
+   "cat": "tech",
+   "id": "0f2dbb7476c0",
+   "related": [],
+   "day": "2026-12-15",
+   "watch": []
+  },
+  {
+   "title": "가스안전공사 부산광역본부-남부발전 등 '냉동창고 유해 화학물질 안전...",
+   "summary": "있다\"며 \"안전보호구를 무상 지원해 암모니아 누출로 인한 인명 사고 예방도 기대하고 있다\"고 밝혔다. 이어 \"앞으로도 유관기관과 협력을 확대해 지역사회 상생을 비롯한 작업환경 안전 조성에 기여하겠다\"고 덧붙였다.",
+   "url": "https://www.todayenergy.kr/news/articleView.html?idxno=306954",
+   "orig": "https://www.todayenergy.kr/news/articleView.html?idxno=306954",
+   "source": "투데이에너지",
+   "published": "2026-12-15T09:40+09:00",
+   "cat": "hlt",
+   "id": "5e75ce861413",
+   "related": [],
+   "day": "2026-12-15",
+   "watch": []
+  },
+  {
+   "title": "SK텔레콤, 인텔리빅스와 산업현장 피지컬 AI 실증···AI 안전관제 고도...",
+   "summary": "| 스마트비즈 = 양대규 기자 | SK텔레콤이 산업 현장에 인공지능(AI)과 로봇을 결합한 피지컬 AI 기술을 적용하며 산업안전 분야의 사업 가능성을 확인했다. 통신 네트워크와 AI 기술을 기반으로 로봇의 자율 순찰과 실시간...",
+   "url": "https://www.smartbizn.com/news/articleView.html?idxno=162466",
+   "orig": "https://www.smartbizn.com/news/articleView.html?idxno=162466",
+   "source": "smartbizn.com",
+   "published": "2026-12-15T09:36+09:00",
+   "cat": "tech",
+   "id": "a5984f072797",
+   "related": [],
+   "day": "2026-12-15",
+   "watch": []
+  },
+  {
+   "title": "[이슈] 조선업 수주 증가 속 잇따른 산업재해…안전관리 대책은",
+   "summary": "HD현대중공업 야드 전경 (사진 / HD현대) 조선업 현장에서 노동자 사망사고가 잇따르면서 중대재해 예방을 위한 안전보건관리체계의 실효성이 도마에 오르고 있다. 기업의 안전관리 의무 이행 실태와 정부의 산업안전...",
+   "url": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368965",
+   "orig": "http://www.sisafocus.co.kr/news/articleView.html?idxno=368965",
+   "source": "sisafocus.co.kr",
+   "published": "2026-12-15T09:34+09:00",
+   "cat": "law",
+   "id": "6f8c0a49b4ac",
+   "related": [],
+   "day": "2026-12-15",
+   "watch": []
+  },
+  {
+   "title": "보다인프라픽셀, 국산 열화상 모듈 상용화 눈앞… 소방·재난 안전·국방...",
+   "summary": "열화상 기술의 현장 적용을 적극 추진하겠다”라고 밝혔다. 한편 보다인프라픽셀은 열화상 이미지센서 및 모듈 국산화를 기반으로 소방·재난 안전, 국방, 스마트팩토리, 산업안전, 자율주행 등으로 사업 영역을...",
+   "url": "https://n.news.naver.com/mnews/article/030/0003496938?sid=105",
+   "orig": "https://www.etnews.com/20261215000063",
+   "source": "전자신문",
+   "published": "2026-12-15T09:33+09:00",
+   "cat": "tech",
+   "id": "32e233726472",
+   "related": [],
+   "day": "2026-12-15",
+   "watch": []
+  },
+  {
+   "title": "조선업 사고재해율 전 산업 평균 2배 넘어…부울경 6대 조선사 안전대책...",
+   "summary": "조선업의 사고사망만인율은 전 산업 평균의 약 1.74배, 사고재해율은 2.16배에 달한다. 최근 부울경 지역 주요 조선사 협력업체에서도 중대재해가 발생하면서 원청뿐만 아니라 협력업체 노동자에 대한 안전관리 강화...",
+   "url": "https://www.ziksir.com/news/articleView.html?idxno=156918",
+   "orig": "https://www.ziksir.com/news/articleView.html?idxno=156918",
+   "source": "직썰",
+   "published": "2026-12-15T09:32+09:00",
+   "cat": "acc",
+   "id": "9c56bae03d76",
+   "related": [],
+   "day": "2026-12-15",
+   "watch": []
+  },
+  {
+   "title": "연수구시설안전관리공단, AI로 해충 발생 사전 차단…지방공기업 혁신 ...",
+   "summary": "현장에서의 적극적인 실천이 함께 만들어낸 결실“이라며 “앞으로도 AI를 비롯한 첨단기술을 공공서비스에 적극 도입해 구민이 체감하는 스마트 시설관리와 안전한 생활환경 조성에 최선을 다하겠다“고 말했다. 인천",
+   "url": "https://www.viva100.com/article/20261215500232",
+   "orig": "https://www.viva100.com/article/20261215500232",
+   "source": "브릿지경제",
+   "published": "2026-12-15T09:32+09:00",
+   "cat": "tech",
+   "id": "0a39a3f4570b",
+   "related": [],
+   "day": "2026-12-15",
+   "watch": []
+  },
+  {
+   "title": "\"산재 판단시 상당인과관계 판단기준 명문화\"",
+   "summary": "현행 산업재해보상보험법 제37조 제1항은 업무상 사유로 부상, 질병, 장해가 발생하거나 사망한 경우 업무상 재해로 보고 업무와 재해 사이에 상당인과관계가 인정돼야 한다고 규정하고 있다. 대법원은 해당 조항에 대해...",
+   "url": "https://www.aptn.co.kr/news/articleView.html?idxno=113506",
+   "orig": "https://www.aptn.co.kr/news/articleView.html?idxno=113506",
+   "source": "aptn.co.kr",
+   "published": "2026-12-15T09:30+09:00",
+   "cat": "hlt",
+   "id": "1c166529d98f",
+   "related": [],
+   "day": "2026-12-15",
+   "watch": []
+  },
+  {
+   "title": "계절근로자·소형어선 산재 막는다…시·군·구도 예방사업에 143억 투입",
+   "summary": "농촌 계절근로자와 벌목작업 종사자, 소형어선·양식장 노동자 등 기존 산업안전 감독의 사각지대에 놓인 노동자에 대한 보호를 강화하기 위해서다. 고용노동부는 15일부터 오는 30일까지 내년도 ‘지역 중대재해 예방...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002737007?sid=101",
+   "orig": "https://biz.heraldcorp.com/article/10969484?ref=naver",
+   "source": "헤럴드경제",
+   "published": "2026-12-15T09:25+09:00",
+   "cat": "law",
+   "id": "0cf689cb5569",
+   "related": [],
+   "day": "2026-12-15",
+   "watch": []
+  },
+  {
+   "title": "HD현대삼호 노동자 사망 국과수 부검 결과 '질식사'",
+   "summary": "투입됐다가 사망했다. 부검으로 질식사가 나왔기 때문에 고용노동부는 밀폐공간 및 중대재해를 인정하고 HD현대삼호 원·하청 사업주는 책임 있는 조치를 할 것이 촉구됐다. 특히 사고 발생 42일이 지난 후에도 밀폐공간...",
+   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=252117",
+   "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=252117",
+   "source": "안전신문",
+   "published": "2026-12-15T09:22+09:00",
+   "cat": "sev",
+   "id": "f45bab684c37",
+   "related": [],
+   "day": "2026-12-15",
+   "watch": []
+  },
+  {
+   "title": "지역 중심 중대재해 예방사업 기초자치단체까지 확대",
+   "summary": "고용노동부/사진 = 안전신문 자료사진. 지역 산업 특성에 맞춰 지방정부가 직접 산재예방사업을 발굴하고 추진하는 지역 중대재해 예방 사각지대 해소사업이 내년부터 기초자치단체까지 확대된다. 올해 처음 도입한 이...",
+   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=252118",
+   "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=252118",
+   "source": "안전신문",
+   "published": "2026-12-15T09:22+09:00",
+   "cat": "law",
+   "id": "22dd1aa9b443",
+   "related": [],
+   "day": "2026-12-15",
+   "watch": []
+  },
+  {
+   "title": "해수부 출입 해운기자단, 항만 무재해 확산 힘실어",
+   "summary": "BNCT는 인공지능(AI) 기반 안전 관제 시스템을 구축하고 근로자 참여형 안전관리 체계 등을 운영해 2020년 이후 중대재해 무사고를 달성했다. 한진인천컨테이너터미널은 AI 스마트 기술을 활용해 현장 위험요인을 사전에...",
+   "url": "https://www.ksg.co.kr/news/main_newsView.jsp?pNum=148696",
+   "orig": "https://www.ksg.co.kr/news/main_newsView.jsp?pNum=148696",
+   "source": "ksg.co.kr",
+   "published": "2026-12-15T09:20+09:00",
+   "cat": "tech",
+   "id": "18745d775105",
+   "related": [],
+   "day": "2026-12-15",
+   "watch": []
+  },
+  {
+   "title": "12월 15일 오늘의 안전 상황",
+   "summary": "공장에서 프레스기계(금형틀)에 작업자 끼임/사망1명(남,50대) - (안전사고) 12.14. 16:27경 / 강원 평창군 평창읍 / 승용차량이 초등학교 운동장 내 경계석 및 하교 중이던 학생 2명 충돌 / 사망 1명운전자, 부상 2명...",
+   "url": "http://fpn119.co.kr/260868",
+   "orig": "http://fpn119.co.kr/260868",
+   "source": "fpn119.co.kr",
+   "published": "2026-12-15T09:16+09:00",
+   "cat": "law",
+   "id": "2c0d937c84e5",
+   "related": [],
+   "day": "2026-12-15",
+   "watch": []
+  },
+  {
+   "title": "[초점] '중대재해처벌법 1심 무죄' 삼표 정도원, 항소심 판결 촉각①",
+   "summary": "사진=연합뉴스 | 뉴스워치= 박현 기자 | 양주 채석장 노동자 사망사고로 인해 중대재해처벌법 위반 혐의로 기소됐다가 1심에서 무죄를 선고받은 정도원 삼표그룹 회장의 항소심이 임박한 상황이다. 기업 총수와 관련된...",
+   "url": "http://www.newswatch.kr/news/articleView.html?idxno=82356",
+   "orig": "http://www.newswatch.kr/news/articleView.html?idxno=82356",
+   "source": "newswatch.kr",
+   "published": "2026-12-15T09:02+09:00",
+   "cat": "sev",
+   "id": "0dbdce29d9a7",
+   "related": [],
+   "day": "2026-12-15",
+   "watch": []
+  },
+  {
+   "title": "당진서 숨지고 순천서 다치고…현대제철 중대재해 반복",
+   "summary": "충남 당진공장과 인천공장 등에서 사망사고가 이어진 현대제철이 이번에는 전남 순천공장에서 작업자 2명이 다친 사고를 중대재해로 공시했다. 15일 금융감독원 전자공시시스템에 따르면 현대제철은 지난 9월 14일...",
+   "url": "http://www.issuenbiz.com/news/articleView.html?idxno=82640",
+   "orig": "http://www.issuenbiz.com/news/articleView.html?idxno=82640",
+   "source": "issuenbiz.com",
+   "published": "2026-12-15T09:02+09:00",
+   "cat": "sev",
+   "id": "446c35736813",
+   "related": [],
+   "day": "2026-12-15",
+   "watch": []
+  },
+  {
+   "title": "폐비닐 열분해 가스, 반응기 가열 연료로 재활용",
+   "summary": "한국산업안전보건공단 산업안전보건연구원의 ‘폐플라스틱 열분해 유화 공정의 안전관리 방안’에 담긴 공정 사례에는 열분해가스를 응축한 뒤 남은 비응축가스를 분리하는 단계가 나온다. 이 가스는 일부 소각되고...",
+   "url": "https://www.vegannews.co.kr/news/article.html?no=422598",
+   "orig": "https://www.vegannews.co.kr/news/article.html?no=422598",
+   "source": "vegannews.co.kr",
+   "published": "2026-12-15T09:02+09:00",
+   "cat": "tech",
+   "id": "e7de81cff72f",
+   "related": [],
+   "day": "2026-12-15",
+   "watch": []
+  },
+  {
+   "title": "[BP인터뷰] 직업건강협회 임정선 본부장 \"소규모 사업장 보건관리, 전문...",
+   "summary": "이어 \"작업환경 개선뿐 아니라 근로자의 혈압 등 건강 상태를 지속적으로 확인하고 관리하는 활동이 병행돼야 업무상 질병을 예방할 수 있다\"고 덧붙였다. 직업건강협회는 디지털 기술을 활용한 건강관리 서비스도...",
+   "url": "http://www.beyondpost.co.kr/view.php?ud=202612070909254519be44c0aacd_30",
+   "orig": "http://www.beyondpost.co.kr/view.php?ud=202612070909254519be44c0aacd_30",
+   "source": "비욘드포스트",
+   "published": "2026-12-15T09:02+09:00",
+   "cat": "hlt",
+   "id": "915836e4e8d8",
+   "related": [],
+   "day": "2026-12-15",
+   "watch": []
+  },
+  {
+   "title": "기초지자체도 산재예방사업 참여 길 열렸다…외국인 고용지역도 지원 확...",
+   "summary": "정부가 내년부터 기초자치단체도 산재예방사업에 참여하도록 해 소규모 사업장과 외국인 다수 고용지역, 농... 류현철 노동부 산업안전보건본부장은 “시행 첫해가 중앙과 지방의 산재예방 협력모델의 새로운 가능성을...",
+   "url": "https://n.news.naver.com/mnews/article/119/0003166407?sid=102",
+   "orig": "https://www.dailian.co.kr/news/view/1727317/?sc=Naver",
+   "source": "데일리안",
+   "published": "2026-12-15T09:01+09:00",
+   "cat": "law",
+   "id": "b27818026e4e",
+   "related": [],
+   "day": "2026-12-15",
+   "watch": []
+  },
+  {
+   "title": "노동부, 지역 중대재해 사각지대 해소 공모…기초단체 첫 참여",
+   "summary": "고용노동부는 지방정부가 지역 특성에 맞춰 산업재해 예방사업을 기획하면 국비를 지원하는 '지역... 류현철 산업안전보건본부장은 \"기초자치단체까지 참여가 확대되는 만큼 지역 곳곳의 작은 일터에도 산업안전의...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009345016?sid=101",
+   "orig": "https://www.news1.kr/economy/employment-labor/6386763",
+   "source": "뉴스1",
+   "published": "2026-12-15T09:00+09:00",
+   "cat": "law",
+   "id": "de92f9cb8571",
+   "related": [],
+   "day": "2026-12-15",
+   "watch": []
+  },
+  {
+   "title": "기초지자체도 산재예방 사업 단독 참여…내년 3곳 시범 선정",
+   "summary": "외국인 노동자 밀집지역과 농·임·어업 현장 등 산업안전 사각지대를 해소하기 위해서다. 고용노동부는 오는 30일까지 '2027년 지역 중대재해 예방 사각지대 해소사업'에 참여할 지방자치단체를 공모한다고 15일 밝혔다....",
+   "url": "https://n.news.naver.com/mnews/article/003/0014383220?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261215_0003908873",
+   "source": "뉴시스",
+   "published": "2026-12-15T09:00+09:00",
+   "cat": "law",
+   "id": "c1e5ae500581",
+   "related": [],
+   "day": "2026-12-15",
+   "watch": []
+  },
   {
    "title": "수도권 전철 1호선 의정부~창동 양방향 운행 정상화…사다리차 사고 13시...",
    "summary": "전도 사고는 조치 완료되어 1호선 의정부~창동역 양방향 열차 정상 운행 중\"이라고 밝혔다. 앞서 지난 14일 오후 4시 30분을 넘긴 시각 서울 도봉구 방학동의 한 아파트 앞에서 이삿짐 운반 작업에 투입된 고가 사다리차의...",
@@ -238,6 +520,36 @@
      "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=93784",
      "orig": "http://www.worktoday.co.kr/news/articleView.html?idxno=93784",
      "title": "삼표자원개발 삼표제2광업소, 광산안전관리 우수광산 선정"
+    },
+    {
+     "source": "paxetv.com",
+     "url": "http://www.paxetv.com/news/articleView.html?idxno=289437",
+     "orig": "http://www.paxetv.com/news/articleView.html?idxno=289437",
+     "title": "삼표자원개발 삼표제2광업소, '2026 광산안전관리 우수광산' 우수상 수상"
+    },
+    {
+     "source": "newsroad.co.kr",
+     "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=69526",
+     "orig": "http://www.newsroad.co.kr/news/articleView.html?idxno=69526",
+     "title": "\"안전에는 타협 없다\" 삼표제2광업소, 광산안전관리 우수상 수상"
+    },
+    {
+     "source": "srtimes.kr",
+     "url": "http://www.srtimes.kr/news/articleView.html?idxno=220346",
+     "orig": "http://www.srtimes.kr/news/articleView.html?idxno=220346",
+     "title": "삼표자원개발 삼표제2광업소, 한국광해광업공단 '광산안전관리 우수광..."
+    },
+    {
+     "source": "gokorea.kr",
+     "url": "https://www.gokorea.kr/news/articleView.html?idxno=889274",
+     "orig": "https://www.gokorea.kr/news/articleView.html?idxno=889274",
+     "title": "삼표자원개발 제2광업소, '2026년도 광산안전관리 우수광산' 우수상"
+    },
+    {
+     "source": "electimes.com",
+     "url": "https://www.electimes.com/news/articleView.html?idxno=376066",
+     "orig": "https://www.electimes.com/news/articleView.html?idxno=376066",
+     "title": "삼표자원개발 삼표제2광업소, '광산안전관리 우수광산' 우수상 수상"
     }
    ],
    "day": "2026-12-15",
@@ -317,7 +629,14 @@
    "published": "2026-12-15T07:01+09:00",
    "cat": "acc",
    "id": "86edaf11943f",
-   "related": [],
+   "related": [
+    {
+     "source": "전남일보",
+     "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000093437",
+     "orig": "https://www.jnilbo.com/news/articleView.html?idxno=90000093437",
+     "title": "북한 식품안전법 존재 첫 확인…식품사고 인명피해 땐 사업장 폐업 조치"
+    }
+   ],
    "day": "2026-12-15",
    "watch": []
   },
@@ -2099,6 +2418,12 @@
      "url": "https://www.newspim.com/news/view/20261214001212",
      "orig": "https://www.newspim.com/news/view/20261214001212",
      "title": "현대제철, 9월 순천공장 부상 사고 '중대재해 공시'"
+    },
+    {
+     "source": "ferrotimes.com",
+     "url": "http://www.ferrotimes.com/news/articleView.html?idxno=52075",
+     "orig": "http://www.ferrotimes.com/news/articleView.html?idxno=52075",
+     "title": "현대제철, 순천공장 중대재해 공시…9월 부상자 요양기간 연장"
     }
    ],
    "day": "2026-12-14",
