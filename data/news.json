@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-15T15:52+09:00",
+ "updatedAt": "2026-12-15T16:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -40,13 +40,22 @@
    "source": "inthenews.co.kr",
    "cat": "tech",
    "day": "2026-12-15",
-   "count": 11
+   "count": 14
   },
   {
    "id": "4baafeab03d6",
    "title": "동서발전, AI·스마트 안전기술 현장 적용 확대",
    "url": "https://www.discoverynews.kr/news/articleView.html?idxno=1109816",
    "source": "discoverynews.kr",
+   "cat": "tech",
+   "day": "2026-12-15",
+   "count": 7
+  },
+  {
+   "id": "f63d771d013a",
+   "title": "경기도교육청, 학교 신축현장 스마트 안전장비 도입 5.6배 증가",
+   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2504366",
+   "source": "이뉴스투데이",
    "cat": "tech",
    "day": "2026-12-15",
    "count": 7
@@ -59,18 +68,198 @@
    "cat": "tech",
    "day": "2026-12-15",
    "count": 6
-  },
-  {
-   "id": "f63d771d013a",
-   "title": "경기도교육청, 학교 신축현장 스마트 안전장비 도입 5.6배 증가",
-   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2504366",
-   "source": "이뉴스투데이",
-   "cat": "tech",
-   "day": "2026-12-15",
-   "count": 6
   }
  ],
  "articles": [
+  {
+   "title": "삼성화재, AI 데이터센터 위험평가 고도화…\"설계부터 예방해야\"[현장+...",
+   "summary": "15일 서울 종로구에서 열린 '소방·방재·보험 위험관리포럼'에서 이권행 삼성화재 기업안전연구소... 이와 관련해 김재현 상명대 보험경영학과 교수는 보험의 역할이 사고 이후 손실을 보전하는 사후적 리스크 파이낸싱에...",
+   "url": "https://n.news.naver.com/mnews/article/293/0000094816?sid=101",
+   "orig": "https://www.bloter.net/news/articleView.html?idxno=681432",
+   "source": "블로터",
+   "published": "2026-12-15T16:48+09:00",
+   "cat": "tech",
+   "id": "cfb1be599524",
+   "related": [],
+   "day": "2026-12-15",
+   "watch": []
+  },
+  {
+   "title": "인천시 내년 본예산 15조9천7억원 확정…GTX-B 청학역 속도·iH 안전관리...",
+   "summary": "이어 “하자 관련 제출 자료에도, 시장에게 보고한 내역에도 해당 사고에 대한 기록은 없다”며 “중대한 하자에 대한 전수조사와 상향식 사고 보고체계의 전면적인 점검, 경영진에 대한 합당한 조치를 강력히...",
+   "url": "https://n.news.naver.com/mnews/article/666/0000136764?sid=100",
+   "orig": "https://www.kyeonggi.com/article/20261215580343",
+   "source": "kyeonggi.com",
+   "published": "2026-12-15T16:46+09:00",
+   "cat": "tech",
+   "id": "12e3e04ea67d",
+   "related": [],
+   "day": "2026-12-15",
+   "watch": []
+  },
+  {
+   "title": "조선업 노사정 산업안전 합의 발표 미뤄…현장 의견 더 듣는다",
+   "summary": "고용노동부는 15일 서울 프레스센터에서 조선업 노사정 협의체 제2차 운영협의체를 열고 산업안전 관련 공동선언과 AI 기술을 활용한 안전관리 시범사업 공통기준을 현장 의견을 반영해 보완한 뒤 확정하기로 했다고...",
+   "url": "https://n.news.naver.com/mnews/article/277/0005856783?sid=101",
+   "orig": "https://view.asiae.co.kr/article/2026121516363129888",
+   "source": "아시아경제",
+   "published": "2026-12-15T16:36+09:00",
+   "cat": "law",
+   "id": "8d39b8dfc501",
+   "related": [
+    {
+     "source": "뉴시스",
+     "url": "https://n.news.naver.com/mnews/article/003/0014385110?sid=102",
+     "orig": "https://www.newsis.com/view/NISX20261215_0003910077",
+     "title": "조선업 노사정, 첫 산업안전 합의 연기…\"현장의견 더 들을 것\""
+    },
+    {
+     "source": "헤럴드경제",
+     "url": "https://n.news.naver.com/mnews/article/016/0002737374?sid=101",
+     "orig": "https://biz.heraldcorp.com/article/10970328?ref=naver",
+     "title": "조선업 노사정, 산업안전 합의 추가 논의…현장 의견 더 듣는다"
+    }
+   ],
+   "day": "2026-12-15",
+   "watch": []
+  },
+  {
+   "title": "\"존중받는 노동, 안전한 일터\" 울산 북구 노사민정 공동선언",
+   "summary": "이번 선언은 노사민정이 역할을 나눠 노동을 존중하는 일터 문화를 조성하고 산업재해를 예방하기 위한... 고용노동부 공모사업에 참여해 취약 노동자 건강안전망 구축, 공동주택 경비·청소노동자 휴게시설 개선 등을...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016500847?sid=102",
+   "orig": "https://www.yna.co.kr/view/AKR20261215155100057?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-15T16:35+09:00",
+   "cat": "law",
+   "id": "205ee0c49b55",
+   "related": [],
+   "day": "2026-12-15",
+   "watch": []
+  },
+  {
+   "title": "'1년 만에 또'...SK에코플랜트 용인 반도체 건설현장 정전 사고",
+   "summary": "작업이 중단됐다. SK하이닉스는 반도체 생산시설도 아직 가동 전인 만큼 이번 정전으로 인한 생산 손실은 없다고 설명했다. SK하이닉스 관계자는 \"정전이 발생하지 않은 구역에서는 정상적으로 공사 및 업무를 진행 중...",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=306994",
+   "orig": "https://www.financialpost.co.kr/news/articleView.html?idxno=306994",
+   "source": "financialpost.co.kr",
+   "published": "2026-12-15T16:24+09:00",
+   "cat": "acc",
+   "id": "261c16c9b047",
+   "related": [],
+   "day": "2026-12-15",
+   "watch": []
+  },
+  {
+   "title": "초광역특구법 14차 실무협의체…인력양성·안전한 일터 추가 논의",
+   "summary": "고용노동부가 초광역특구법 관련 원포인트 사회적 대화 14차 실무협의체를 열고 인력양성과 안전한 일터... 본부장, 노동부·국무조정실·산업통상부 실·국장, 경제사회노동위원회 기획위원이 참석했다. 노사정은 지난...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009346614?sid=101",
+   "orig": "https://www.news1.kr/economy/employment-labor/6387736",
+   "source": "뉴스1",
+   "published": "2026-12-15T16:17+09:00",
+   "cat": "law",
+   "id": "bcacbbc899df",
+   "related": [],
+   "day": "2026-12-15",
+   "watch": []
+  },
+  {
+   "title": "초광역특구 노사정 대화 2라운드…인력양성·산업안전 재논의",
+   "summary": "고용노동부는 15일 노동계와 경영계, 관계부처가 참여하는 '초광역특구법 관련 원포인트 사회적 대화' 제14차... 열고 ▲기본목표·정주지원·인력양성 ▲산업안전·보건·노동시간·건강권 ▲고용형태·노동자 보호...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014385029?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261215_0003909993",
+   "source": "뉴시스",
+   "published": "2026-12-15T16:14+09:00",
+   "cat": "law",
+   "id": "96071d826b2b",
+   "related": [],
+   "day": "2026-12-15",
+   "watch": []
+  },
+  {
+   "title": "노동자 사망사고 반복···HD현대중공업 '특별감독'",
+   "summary": "5개월간 노동자 5명이 잇따라 사망한 데 따른 조치로 지난 8월 18일부터 11월 30일까지 진행됐다. 감독 결과 안전보건규칙 위반 사례는 총 488건으로 집계됐다. 유형별로는 추락 관련 161건, 화재·폭발 64건, 감전 60건...",
+   "url": "https://www.mhj21.com/news/articleView.html?idxno=255325",
+   "orig": "https://www.mhj21.com/news/articleView.html?idxno=255325",
+   "source": "mhj21.com",
+   "published": "2026-12-15T16:12+09:00",
+   "cat": "sev",
+   "id": "678ad8a5e34a",
+   "related": [
+    {
+     "source": "newsworker.co.kr",
+     "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=519840",
+     "orig": "https://www.newsworker.co.kr/news/articleView.html?idxno=519840",
+     "title": "노동부, HD현대중공업 특별감독 등 결과 발표…울산·군산조선소서 법령..."
+    }
+   ],
+   "day": "2026-12-15",
+   "watch": []
+  },
+  {
+   "title": "금속노조 \"국과수 질식사 소견…영암 조선소 사망사고 밀폐공간 인정하...",
+   "summary": "질식 사망을 우선 고려할 수 있다'고 판단했다\"고 주장했다. 이어 \"산업안전보건기준에 관한 규칙상... 그러면서 \"노동부는 즉각 사고 장소를 밀폐공간 중대재해로 인정해 전면적인 안전 점검과 관리·감독에 나서야 한다...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014385015?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261215_0003910021",
+   "source": "뉴시스",
+   "published": "2026-12-15T16:11+09:00",
+   "cat": "sev",
+   "id": "c0aaf85e6b4b",
+   "related": [],
+   "day": "2026-12-15",
+   "watch": []
+  },
+  {
+   "title": "[산업 레이더] 삼표자원개발·KCC, 잇단 수상…광산안전 우수상·과수 페...",
+   "summary": "산업계가 안전관리와 기술 개발 성과로 잇따라 외부 평가를 받았다. 삼표자원개발은 삼표제2광업소가... 안전보건실장(맨 오른쪽)을 포함한 수상기업 대표들이 기념촬영을 하고 있다. [사진=삼표자원개발] 삼표자원개발...",
+   "url": "http://www.thevaluenews.co.kr/news/view.php?idx=204400",
+   "orig": "http://www.thevaluenews.co.kr/news/view.php?idx=204400",
+   "source": "thevaluenews.co.kr",
+   "published": "2026-12-15T16:04+09:00",
+   "cat": "tech",
+   "id": "bab0a17bdd94",
+   "related": [],
+   "day": "2026-12-15",
+   "watch": []
+  },
+  {
+   "title": "AI·드론 활용하고 안전관리 강화했다... IPARK현대산업개발, 건설사 유...",
+   "summary": "이어 \"앞으로도 스마트건설 기술을 기반으로 안전과 품질 경쟁력을 높이고, 건설 현장부터 입주민의 일상까지 새로운 가치를 창출하며 지속가능한 성장을 이어가겠다\"고 말했다.",
+   "url": "https://www.insight.co.kr/news/586285",
+   "orig": "https://www.insight.co.kr/news/586285",
+   "source": "인사이트",
+   "published": "2026-12-15T16:04+09:00",
+   "cat": "tech",
+   "id": "6837534c790c",
+   "related": [],
+   "day": "2026-12-15",
+   "watch": []
+  },
+  {
+   "title": "86세대, 정년 연장뿐만 아니다…노란봉투법에 처벌 위주 산재법 등 규제...",
+   "summary": "지난 10월 국회를 통과한 산업안전보건법 개정안은 최근 1년간 근로자 3명 이상이 사망한 사업장에 영업이익의 최대 5%까지 과징금을 부과할 수 있도록 했다. 시행은 내년 4월 28월부터다. 기존 중대재해처벌법에 따른...",
+   "url": "https://n.news.naver.com/mnews/article/088/0001046039?sid=101",
+   "orig": "https://www.imaeil.com/page/view/2026121514362290049",
+   "source": "매일신문",
+   "published": "2026-12-15T15:54+09:00",
+   "cat": "law",
+   "id": "a5e0d94d6af1",
+   "related": [],
+   "day": "2026-12-15",
+   "watch": []
+  },
+  {
+   "title": "정원주 건설경영협회장 \"산안법 부담 커져…PF 조달 완화도 건의\"",
+   "summary": "안전 및 보건 의무 위반으로 1년간 근로자 3명 이상 사망할 경우 영업이익의 최대 5%까지 과징금을 부과하는 산업안전보건법 개정안이 공포돼 내년에 시행된다. 그로 인해 안전사고에 대한 건설업계 부담은 커진 상황이다....",
+   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449708",
+   "orig": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449708",
+   "source": "einfomax.co.kr",
+   "published": "2026-12-15T15:54+09:00",
+   "cat": "law",
+   "id": "d1f6063d32df",
+   "related": [],
+   "day": "2026-12-15",
+   "watch": []
+  },
   {
    "title": "경희사이버대, 전문건설안전보건협의회와 산학협력 협약…협의회 임직...",
    "summary": "전문건설안전보건협의회는 전문건설 분야의 안전보건 수준 향상을 위해 회원사 간 정보를 공유하고 협력하는 단체로, 산업재해 예방과 안전문화 확산을 위해 노력하고 있다.",
@@ -431,7 +620,20 @@
    "published": "2026-12-15T14:57+09:00",
    "cat": "acc",
    "id": "83adf10f0194",
-   "related": [],
+   "related": [
+    {
+     "source": "kjmbc.co.kr",
+     "url": "https://kjmbc.co.kr/NewsArticle/1550318",
+     "orig": "https://kjmbc.co.kr/NewsArticle/1550318",
+     "title": "HD현대삼호 청년노동자 질식사 소견..노조 엄정 수사 촉구"
+    },
+    {
+     "source": "천지일보",
+     "url": "https://www.newscj.com/news/articleView.html?idxno=3457705",
+     "orig": "https://www.newscj.com/news/articleView.html?idxno=3457705",
+     "title": "HD현대삼호 청년 하청노동자 질식사 가능성… 노조 \"밀폐공간 중대재해..."
+    }
+   ],
    "day": "2026-12-15",
    "watch": []
   },
@@ -444,7 +646,14 @@
    "published": "2026-12-15T14:57+09:00",
    "cat": "tech",
    "id": "684408e265a7",
-   "related": [],
+   "related": [
+    {
+     "source": "뉴스핌",
+     "url": "https://www.newspim.com/news/view/20261215001041",
+     "orig": "https://www.newspim.com/news/view/20261215001041",
+     "title": "IPARK현대산업개발, 기업혁신대상 산업부 장관상...스마트건설·안전관..."
+    }
+   ],
    "day": "2026-12-15",
    "watch": []
   },
@@ -775,6 +984,24 @@
      "url": "https://n.news.naver.com/mnews/article/008/0005455655?sid=101",
      "orig": "https://www.mt.co.kr/living/2026/12/15/2026121515360693223",
      "title": "신세계백화점, 한국유통대상서 '대규모점포 안전 유공' 수상"
+    },
+    {
+     "source": "slist.kr",
+     "url": "https://www.slist.kr/news/articleView.html?idxno=789998",
+     "orig": "https://www.slist.kr/news/articleView.html?idxno=789998",
+     "title": "신세계百, 한국유통대상 '대규모점포 안전 유공' 수상"
+    },
+    {
+     "source": "cnbizm.com",
+     "url": "https://www.cnbizm.com/news/articleView.html?idxno=324917",
+     "orig": "https://www.cnbizm.com/news/articleView.html?idxno=324917",
+     "title": "신세계백화점, 한국유통대상서 '대규모점포 안전 유공' 수상"
+    },
+    {
+     "source": "newspost.kr",
+     "url": "https://www.newspost.kr/news/articleView.html?idxno=228498",
+     "orig": "https://www.newspost.kr/news/articleView.html?idxno=228498",
+     "title": "신세계百, 한국유통대상 '대규모점포 안전 유공' 부문 산업부 장관 표창"
     }
    ],
    "day": "2026-12-15",
@@ -814,6 +1041,12 @@
      "url": "https://n.news.naver.com/mnews/article/421/0009346413?sid=101",
      "orig": "https://www.news1.kr/industry/distribution/6387614",
      "title": "신세계百, 한국유통대상 '대규모점포 안전 유공' 부문 초대 수상"
+    },
+    {
+     "source": "issuenbiz.com",
+     "url": "http://www.issuenbiz.com/news/articleView.html?idxno=82678",
+     "orig": "http://www.issuenbiz.com/news/articleView.html?idxno=82678",
+     "title": "신세계百, 유통대상 안전관리 부문 장관 표창"
     }
    ],
    "day": "2026-12-15",
@@ -1048,6 +1281,12 @@
      "url": "https://www.viva100.com/article/20261215500717",
      "orig": "https://www.viva100.com/article/20261215500717",
      "title": "의왕도시공사, 제34회 안전 경영 대상 특별상 수상"
+    },
+    {
+     "source": "getnews.co.kr",
+     "url": "https://www.getnews.co.kr/news/articleView.html?idxno=890796",
+     "orig": "https://www.getnews.co.kr/news/articleView.html?idxno=890796",
+     "title": "의왕도시공사, '제34회 안전경영대상' 특별상 수상"
     }
    ],
    "day": "2026-12-15",
@@ -1698,6 +1937,12 @@
      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095129",
      "orig": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095129",
      "title": "IPARK현산, 안전·디지털 혁신으로 산업부 장관상"
+    },
+    {
+     "source": "smarttimes.co.kr",
+     "url": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51487",
+     "orig": "http://www.smarttimes.co.kr/news/articleView.html?idxno=51487",
+     "title": "IPARK현대산업개발, 기업혁신대상 장관상…안전·디지털 경영혁신 성과..."
     }
    ],
    "day": "2026-12-15",
@@ -1820,6 +2065,12 @@
      "url": "https://www.viva100.com/article/20261215500705",
      "orig": "https://www.viva100.com/article/20261215500705",
      "title": "경기도교육청, 학교 공사장 스마트 안전장비 사용률 5.6배 확대"
+    },
+    {
+     "source": "로이슈",
+     "url": "https://www.lawissue.co.kr/view.php?ud=202612151443398672d94aa4ada6_12",
+     "orig": "https://www.lawissue.co.kr/view.php?ud=202612151443398672d94aa4ada6_12",
+     "title": "경기도교육청, 학교 신축현장 스마트 안전장비 활용률 68.3%… 사고 예방..."
     }
    ],
    "day": "2026-12-15",
@@ -1847,7 +2098,26 @@
    "published": "2026-12-15T09:47+09:00",
    "cat": "tech",
    "id": "0f2dbb7476c0",
-   "related": [],
+   "related": [
+    {
+     "source": "경기신문",
+     "url": "https://www.kgnews.co.kr/news/article.html?no=923791",
+     "orig": "https://www.kgnews.co.kr/news/article.html?no=923791",
+     "title": "경기도교육청, 학교 신축현장 스마트 안전장비 도입 확대…안전 관리 강..."
+    },
+    {
+     "source": "newstnt.com",
+     "url": "https://www.newstnt.com/news/articleView.html?idxno=734127",
+     "orig": "https://www.newstnt.com/news/articleView.html?idxno=734127",
+     "title": "경기도교육청, 학교 건설현장 스마트 안전장비 도입 5.6배 증가"
+    },
+    {
+     "source": "스포츠서울",
+     "url": "https://n.news.naver.com/mnews/article/468/0001287912?sid=102",
+     "orig": "https://www.sportsseoul.com/news/read/1656750?ref=naver",
+     "title": "경기도교육청, 스마트 안전장비로 학교신축 안전 관리"
+    }
+   ],
    "day": "2026-12-15",
    "watch": []
   },
@@ -1899,7 +2169,14 @@
    "published": "2026-12-15T09:33+09:00",
    "cat": "tech",
    "id": "32e233726472",
-   "related": [],
+   "related": [
+    {
+     "source": "paxetv.com",
+     "url": "http://www.paxetv.com/news/articleView.html?idxno=289497",
+     "orig": "http://www.paxetv.com/news/articleView.html?idxno=289497",
+     "title": "보다인프라픽셀 \"국산 열화상 모듈 개발 막바지\"...소방·재난안전·국방..."
+    }
+   ],
    "day": "2026-12-15",
    "watch": []
   },
@@ -2250,6 +2527,12 @@
      "url": "https://www.sisaweek.com/news/articleView.html?idxno=239537",
      "orig": "https://www.sisaweek.com/news/articleView.html?idxno=239537",
      "title": "삼표자원개발, 안전관리 성과 올해도 빛났다"
+    },
+    {
+     "source": "thefirstmedia.net",
+     "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=216454",
+     "orig": "http://www.thefirstmedia.net/news/articleView.html?idxno=216454",
+     "title": "삼표자원개발, 현장 중심 안전경영 성과 인정받아 광산안전관리 우수상..."
     }
    ],
    "day": "2026-12-15",
