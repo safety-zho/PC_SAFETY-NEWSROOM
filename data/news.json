@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T15:53+09:00",
+ "updatedAt": "2026-12-16T16:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "뉴시스",
    "cat": "sev",
    "day": "2026-12-16",
-   "count": 10
+   "count": 12
   },
   {
    "id": "8c76801603c8",
@@ -43,6 +43,15 @@
    "count": 7
   },
   {
+   "id": "aa6d64045895",
+   "title": "추미애 경기도지사, 위험물 안전관리 현장 경험 강조…공직자 전문성 강...",
+   "url": "http://www.fieldnews.kr/news/articleView.html?idxno=33956",
+   "source": "fieldnews.kr",
+   "cat": "law",
+   "day": "2026-12-16",
+   "count": 6
+  },
+  {
    "id": "8d94d82a8c39",
    "title": "아파트 공사장 15층서 근로자 추락사…건설사 대표 등 모두 무죄",
    "url": "https://n.news.naver.com/mnews/article/001/0016501903?sid=102",
@@ -50,15 +59,6 @@
    "cat": "acc",
    "day": "2026-12-16",
    "count": 6
-  },
-  {
-   "id": "aa6d64045895",
-   "title": "추미애 경기도지사, 위험물 안전관리 현장 경험 강조…공직자 전문성 강...",
-   "url": "http://www.fieldnews.kr/news/articleView.html?idxno=33956",
-   "source": "fieldnews.kr",
-   "cat": "law",
-   "day": "2026-12-16",
-   "count": 5
   },
   {
    "id": "6d4d487b9092",
@@ -71,6 +71,410 @@
   }
  ],
  "articles": [
+  {
+   "title": "[정책짚어보기]인천항만공사, 물류·안전·업무 혁신 위한 AI 전환 12개 ...",
+   "summary": "안전관리 분야에는 AI·로봇 기술을 활용한 예방형 안전관리 고도화와 항만 현장 및 사이버 보안체계... 공사는 이날 ‘AI와 데이터로 완성하는 스마트 복합가치항만’을 비전으로 확정하고 책임 있는 AI 활용과 안전한...",
+   "url": "https://www.nspna.com/news/?mode=view&newsid=840976",
+   "orig": "https://www.nspna.com/news/?mode=view&newsid=840976",
+   "source": "NSP통신",
+   "published": "2026-12-16T16:48+09:00",
+   "cat": "tech",
+   "id": "42a1a16066d9",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "순천소방서, 롯데엔지니어링플라스틱 방문 화재안전 행보",
+   "summary": "최기정 서장은 \"공장은 내부 구조가 복잡해 화재로 연기가 차면 대피로를 찾기 어려울 수 있다\"며 \"평소 소방시설을 꼼꼼히 관리하고 근로자들이 각자의 역할과 대피 경로를 익힐 수 있도록 반복해서 훈련해 달라\"고...",
+   "url": "https://n.news.naver.com/mnews/article/079/0004221015?sid=102",
+   "orig": "https://www.nocutnews.co.kr/news/6622907?utm_source=naver&utm_medium=article&utm_campaign=20261216164526",
+   "source": "노컷뉴스",
+   "published": "2026-12-16T16:46+09:00",
+   "cat": "acc",
+   "id": "794f0c146c2f",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "안전보건공단, 외국인 안전리더 10명에 이사장 표창",
+   "summary": "한국산업안전보건공단(이사장 김현중)이 언어와 문화의 장벽을 넘어 외국인 노동자의 산업재해 예방과 안전문화 확산에 기여한 우수 외국인 안전리더를 격려했다. 안전보건공단은 16일 공단 본부에서 '2026 우수 외국인...",
+   "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230674",
+   "orig": "https://www.energy-news.co.kr/news/articleView.html?idxno=230674",
+   "source": "에너지신문",
+   "published": "2026-12-16T16:46+09:00",
+   "cat": "tech",
+   "id": "c2099624adcc",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "영주·상주·문경·봉화 중대재해 8건서 4건으로…3건은 50인 미만 사업...",
+   "summary": "그동안 관내 사업장을 대상으로 추락·끼임·부딪힘 등 주요 사고 위험요인을 점검하고 안전조치 이행 여부를 확인해 왔다. 사업주와 근로자에게는 기본 안전수칙 준수와 위험성평가를 통한 위험요인 개선도 지도했다....",
+   "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094525",
+   "orig": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4094525",
+   "source": "경북일보",
+   "published": "2026-12-16T16:40+09:00",
+   "cat": "law",
+   "id": "99bdf29fd09b",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "통합 대한항공, 출범 하루 앞 ‘안전 면허’ 최종 승인…국내 첫 합병형...",
+   "summary": "이 과정에서 조종·정비·객실·운항 관리·위험물을 관장하는 항공안전감독관과 운항자격심사관, 항공 산업·보안 담당 공무원들이 투입돼 국가 기준인 85개 분야 3805개 검사 항목에 따라 조직·인력·시설·규정 등의...",
+   "url": "https://www.ekn.kr/web/view.php?key=20261216024474251",
+   "orig": "https://www.ekn.kr/web/view.php?key=20261216024474251",
+   "source": "에너지경제",
+   "published": "2026-12-16T16:36+09:00",
+   "cat": "law",
+   "id": "79bc75f526d1",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "노동자 사망사고로 중처법 위반 기소된 건설사 대표 항소심서 집행유예",
+   "summary": "사망사고와 관련해 1심에서 징역형을 선고받은 건설회사 대표 등이 항소심에서 집행유예를 선고받았다. 항소심 재판부는 다만 형기와 회사에 대한 벌금은 늘렸다. 대전지법 제4형사부(재판장 구창모)는 16일 중대재해처...",
+   "url": "https://n.news.naver.com/mnews/article/032/0003489425?sid=102",
+   "orig": "https://www.khan.co.kr/article/202612161635001",
+   "source": "경향신문",
+   "published": "2026-12-16T16:35+09:00",
+   "cat": "sev",
+   "id": "5acf27d03274",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "울산대병원분회 \"우선할 가치는 비용 절감 아닌 안전\"…구조조정 중단 ...",
+   "summary": "중심의 경영으로 구조조정을 일방적으로 추진하고 있다고 비판했다. 오다혜 울산대학교병원분회장은 40일... 직원의 안전이다\"라고 강조했다. 병원은 현재 보안팀 인건비로 외주인력 3명을 더 채용할 수 있다고 설명하지만...",
+   "url": "http://worknworld.kctu.org/news/articleView.html?idxno=510484",
+   "orig": "http://worknworld.kctu.org/news/articleView.html?idxno=510484",
+   "source": "worknworld.kctu.org",
+   "published": "2026-12-16T16:34+09:00",
+   "cat": "tech",
+   "id": "252cf2e7e3c2",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "노동부, '심야 소집' DL이앤씨 안전보건감독…본사도 점검",
+   "summary": "노동자가 사망했다. 지난달에도 전북 김제시 국립새만금수목원 조성사업 현장에서 하청 노동자가 천공 작업 중 추락해 숨졌다. 현재 노동부는 이해욱 DL그룹 회장의 직원 심야 소집 논란과 관련한 근로감독도 진행...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014387880?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261216_0003911875",
+   "source": "뉴시스",
+   "published": "2026-12-16T16:32+09:00",
+   "cat": "law",
+   "id": "48696b5abe88",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "넥스트워터, 환경기초시설 안전문화 정착 공로 인정",
+   "summary": "고용노동부와 매일경제신문사가 공동 주최하고 매경안전환경연구원이 주관하는 안전경영대상은 산업재해 예방과 근로자 안전보건 증진에 기여한 우수 기업을 발굴·포상하는 상이다. 올해는 전국 50개 기업을...",
+   "url": "https://www.todayenergy.kr/news/articleView.html?idxno=307085",
+   "orig": "https://www.todayenergy.kr/news/articleView.html?idxno=307085",
+   "source": "투데이에너지",
+   "published": "2026-12-16T16:28+09:00",
+   "cat": "law",
+   "id": "cc4de8148433",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "안전보건공단, 외국인 노동자 주도 산재예방 문화 확산",
+   "summary": "오늘(16일) 안전보건공단 본부에서 우수 외국인 안전리더를 대상으로 열린 포상 수여식 수상자 단체기념촬영.(사진제공 : 안전보건공단) 한국산업안전보건공단(이사장 김현중)이 외국인 노동자의 자발적인 참여를...",
+   "url": "http://www.ikld.kr/news/articleView.html?idxno=346019",
+   "orig": "http://www.ikld.kr/news/articleView.html?idxno=346019",
+   "source": "국토일보",
+   "published": "2026-12-16T16:26+09:00",
+   "cat": "tech",
+   "id": "44dbd3183f5e",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "대구시, 산업재해 예방 앞장선 기업 5곳 선정",
+   "summary": "대구시가 산업현장의 위험요인을 자발적으로 개선하고 산업재해 예방에 앞장선 지역기업 5곳을 산업안전보건 선도기업으로 선정했다. 대구시는 16일 산격청사에서 올해 제2회 중대재해안전협의회를 열고 산업안전보건...",
+   "url": "https://www.kbmaeil.com/article/20261216500610",
+   "orig": "https://www.kbmaeil.com/article/20261216500610",
+   "source": "경북매일",
+   "published": "2026-12-16T16:24+09:00",
+   "cat": "tech",
+   "id": "b5a410040835",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "대전 중대재해처벌법 첫 기소 건설사 대표, 2심서 집행유예",
+   "summary": "대전지법 형사4부(구창모 부장판사)는 16일 중대재해처벌법 위반 혐의로 기소된 원청 건설사 대표 A 씨에게 징역 10개월을 선고한 원심을 깨고 징역 2년에 집행유예 4년을 선고했다. 건설사 법인에 대한 벌금은 1억...",
+   "url": "https://n.news.naver.com/mnews/article/656/0000195705?sid=102",
+   "orig": "https://www.daejonilbo.com/news/articleView.html?idxno=2321271",
+   "source": "대전일보",
+   "published": "2026-12-16T16:23+09:00",
+   "cat": "sev",
+   "id": "ee186a8d29c5",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "[SK지오센트릭 리스크] 김원기, 재활용 합작사업 잇단 종료… 울산 NCC 재...",
+   "summary": "중국발 공급과잉과 나프타 수급 불안, 울산공장 사망사고 관련 사법절차, 화학제품 담합 의혹 조사도 김... 폴리머공장 폭발사고에 대해서는 고용노동부가 지난 5월 사고 당시 대표이사 등을 중대재해처벌법 위반...",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087185",
+   "orig": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087185",
+   "source": "뉴스클레임",
+   "published": "2026-12-16T16:22+09:00",
+   "cat": "law",
+   "id": "6fce7d8460ed",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "국토부, 공공 건설공사 안전관리 평가 발표…'미흡' 이하 비율 17.7%p 감...",
+   "summary": "올해 공공 건설공사 안전관리 수준평가에서 '미흡' 이하 등급을 받은 참여자 비율이 지난해 40.7%에서 23.0... 공공기관 경영평가에도 활용되는 이번 평가에서 발주청 중 한국전력공사와 인천국제공항공사가 '매우 우수...",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=307199",
+   "orig": "https://www.financialpost.co.kr/news/articleView.html?idxno=307199",
+   "source": "financialpost.co.kr",
+   "published": "2026-12-16T16:22+09:00",
+   "cat": "tech",
+   "id": "5b99d0c66d3e",
+   "related": [
+    {
+     "source": "mcnews.co.kr",
+     "url": "http://mcnews.co.kr/87060",
+     "orig": "http://mcnews.co.kr/87060",
+     "title": "올해 ‘공공 건설공사 안전관리’ 평가 3.78점 상승"
+    }
+   ],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "내년 1월 19일 '서울시 당뇨병 학생 안전망 구축' 정책토론회",
+   "summary": "전국보건교사회, 한국대사증후군포럼, 한국소아당뇨인협회, 인슐린당뇨병가족협회 등이 참여하고, 서울시와... 학교 안전망 구축 방안이 집중적으로 논의될 예정이다. 1부 기념식은 행정고시 38회 출신 방송인 노정렬...",
+   "url": "https://www.public25.com/news/articleView.html?idxno=60368",
+   "orig": "https://www.public25.com/news/articleView.html?idxno=60368",
+   "source": "public25.com",
+   "published": "2026-12-16T16:20+09:00",
+   "cat": "law",
+   "id": "6a7ab72f2cfe",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "근로복지공단, 노동복지 안전망 구축 위한 4대 중점과제 본격 추진",
+   "summary": "공단은 그동안의 성과 분석과 내부 토론을 거쳐 ▲업무상질병 처리기간 단축 ▲고용·산재보험 적용 확대 ▲중소기업퇴직연금기금 푸른씨앗 활성화를 중점과제로 선정했다. 이와 함께 국정과제의 성공적인 이행에...",
+   "url": "https://www.cnbnews.com/news/articleView.html?idxno=1028721",
+   "orig": "https://www.cnbnews.com/news/articleView.html?idxno=1028721",
+   "source": "cnbnews.com",
+   "published": "2026-12-16T16:18+09:00",
+   "cat": "hlt",
+   "id": "7a9831a72deb",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "공공공사 안전관리 나아졌지만…LH·서울시는 ‘매우 미흡’",
+   "summary": "안전관리 평가 결과는 공공기관 경영평가와 시공사의 시공능력평가에 반영된다. 시공사의 경우 시공능력평가의 신인도 항목에서 가점이나 감점을 받는다. 국토부는 평가 대상과 결과 활용 범위를 확대하고 안전관리...",
+   "url": "https://www.metroseoul.co.kr/article/20261216500845",
+   "orig": "https://www.metroseoul.co.kr/article/20261216500845",
+   "source": "metroseoul.co.kr",
+   "published": "2026-12-16T16:18+09:00",
+   "cat": "tech",
+   "id": "46922fe5c7db",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "대전소방, 붕괴사고 대비 특수구조훈련…현장대응 역량 강화",
+   "summary": "주요 훈련은 탐색장비를 활용한 매몰자 위치 확인, 공압지지대를 이용한 붕괴 구조물 안정화, 구조용 에어백을 활용한 매몰·끼임 사고 구조 등으로 진행됐다. 구조대원의 안전 확보와 임무별 역할 분담, 팀 단위 협업...",
+   "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1118125",
+   "orig": "https://www.ccdn.co.kr/news/articleView.html?idxno=1118125",
+   "source": "ccdn.co.kr",
+   "published": "2026-12-16T16:16+09:00",
+   "cat": "tech",
+   "id": "b316c4e867e6",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "비자 받고 일하는 외국인 노동자도… 43% “안전교육 받은 적 없다”",
+   "summary": "사고 위험이 큰 현장에서 일하고 있음에도 전체 유효 응답자의 40%만 교육 내용을 이해한 셈이다. 업무 중... 어선에서는 기상과 조업 일정에 따라 휴일이 정해지고, 야간·연속 작업으로 인한 수면 부족과 피로가...",
+   "url": "https://n.news.naver.com/mnews/article/005/0001891655?sid=102",
+   "orig": "https://www.kmib.co.kr/article/20261216501462",
+   "source": "국민일보",
+   "published": "2026-12-16T16:11+09:00",
+   "cat": "hlt",
+   "id": "e2fc84ef6767",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "양산국유림관리소, 한랭질환 예방·안전수칙 강조",
+   "summary": "경남 양산국유림관리소가 겨울철 한파와 이상기후로 산업현장 안전사고 우려가 커짐에 따라 산림근로자 보호와 재해 예방을 위한 현장 안전관리 강화에 나섰다. 양산국유림관리소는 이달 안전보건협의체를 열고 겨울철...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014387763?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261216_0003911831",
+   "source": "뉴시스",
+   "published": "2026-12-16T16:09+09:00",
+   "cat": "hlt",
+   "id": "7f132ecd399d",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "“리모델링 멈춘 건 안전 아닌 행정”…철거 마친 청담건영도 2차 안전...",
+   "summary": "한국리모델링융합학회(KRC)와 단국대 스마트건축안전기술센터(SATEC)는 16일 서울 서초구 대한건축학회 건축센터에서 '구조 전문가와 함께 찾는 리모델링 해법–제도의 합리화와 스마트 기술의 활용'을 주제로 공동...",
+   "url": "https://www.ekn.kr/web/view.php?key=20261216020434204",
+   "orig": "https://www.ekn.kr/web/view.php?key=20261216020434204",
+   "source": "에너지경제",
+   "published": "2026-12-16T16:06+09:00",
+   "cat": "tech",
+   "id": "de8887d8a23a",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "2026 산업안전상생 일경험 아카데미 성료",
+   "summary": "간담회에는 산업안전상생재단과 현대자동차 관계자를 비롯해 고용노동부 및 협력대학 관계자, 우수 참여학생 20여 명이 참석해 올해 참여 청년 297명의 성과를 점검하고 2027년 개선 방향을 논의했다. 이 사업은 산업안전...",
+   "url": "https://www.kmecnews.co.kr/news/articleView.html?idxno=53282",
+   "orig": "https://www.kmecnews.co.kr/news/articleView.html?idxno=53282",
+   "source": "kmecnews.co.kr",
+   "published": "2026-12-16T16:02+09:00",
+   "cat": "law",
+   "id": "e147e180f4be",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "한준호 행안장관, ‘폭설 예보’ 강원 찾아 안전 점검",
+   "summary": "경사가 심한 고갯길과 급커브 등 사고 위험이 높은 구간에 대해 철저한 사전 제설 작업을 강조하고, 특히 기온이 떨어졌을 때 도로에 살얼음이 생길 수 있는 구간에 대한 순찰 강화 등을 주문했습니다. [사진 출처...",
+   "url": "https://n.news.naver.com/mnews/article/056/0012314467?sid=102",
+   "orig": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740427&ref=A",
+   "source": "KBS",
+   "published": "2026-12-16T16:00+09:00",
+   "cat": "law",
+   "id": "0f3ba05fba83",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "한준호 행안장관, 이틀 연속 ‘현장 행보’···서대문 주택 화재 인명...",
+   "summary": "한 장관은 “대설과 도로 결빙으로 인한 사고는 선제적인 예방 활동과 현장 중심의 신속한 대응이 있다면 충분히 막을 수 있다”며 “관계기관은 취약지역에 대한 예찰과 제설 작업을 한층 강화하고, 위험 요인 발견 즉시...",
+   "url": "https://n.news.naver.com/mnews/article/032/0003489412?sid=102",
+   "orig": "https://www.khan.co.kr/article/202612161600001",
+   "source": "경향신문",
+   "published": "2026-12-16T16:00+09:00",
+   "cat": "acc",
+   "id": "a8f488e456b0",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "성동구, 15일 오후 한준호 신임 행정안전부 장관이 성동구의 생활밀착형...",
+   "summary": "사물인터넷(IoT) 등 스마트 기술을 접목해 이용자 편의와 안전을 강화했다. 버스 정류장 등 대중교통 이용 공간에서 시원·따뜻함, 정보 제공, 비상 대응 등 복합 기능을 제공한다. 또한 폭염과 한파 상황에서 주민들이...",
+   "url": "https://www.cnbizm.com/news/articleView.html?idxno=325045",
+   "orig": "https://www.cnbizm.com/news/articleView.html?idxno=325045",
+   "source": "cnbizm.com",
+   "published": "2026-12-16T16:00+09:00",
+   "cat": "tech",
+   "id": "923622b8ba01",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "경기지방고용노동청, '경기권역 산재 예방 성과 공유 워크숍' 개최…내...",
+   "summary": "발생한 사망자가 전년 대비 13%나 감소하는 획기적인 성과를 기록했습니다. 참석자들은 현장 안전 사각지대를 줄이기 위한 실질적 협력과 공동 대응 필요성에 뜻을 모으고, 내년 경기권역 산재 예방을 위한 기관 간 협력을...",
+   "url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547338",
+   "orig": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547338",
+   "source": "OBS",
+   "published": "2026-12-16T15:58+09:00",
+   "cat": "tech",
+   "id": "a10dfd6e45b6",
+   "related": [
+    {
+     "source": "kyeonggi.com",
+     "url": "https://n.news.naver.com/mnews/article/666/0000136981?sid=102",
+     "orig": "https://www.kyeonggi.com/article/20261216580380",
+     "title": "경기권역 산재예방 성과공유 워크숍 개최…유공자 첫 포상도"
+    }
+   ],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "경남농업기술원, 농작업안전관리자 38명 공개 모집",
+   "summary": "지원 자격은 농작업안전보건기사, 산업안전기사 등 안전·보건 관련 자격증을 보유하거나 관련 분야 실무 경력과 농작업 안전관리 역량을 갖춘 사람이다. 컴퓨터를 활용한 보고서 작성과 차량 운전도 가능해야 한다....",
+   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095934",
+   "orig": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5095934",
+   "source": "shinailbo.co.kr",
+   "published": "2026-12-16T15:58+09:00",
+   "cat": "tech",
+   "id": "13190083b83b",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "대한항공, 아시아나와 안전 운항체계도 하나로…100여개 매뉴얼 통합하...",
+   "summary": "신규 항공사를 설립할 때 적용하는 수준의 안전감독 점검을 거쳐 통합 운항체계를 구축했다. 실제 운항... 서로 다른 운항 시스템과 조직을 통합한 경험은 국내 항공산업의 안전관리 역량을 높이고 향후 항공사 통합...",
+   "url": "https://www.e-science.co.kr/news/articleView.html?idxno=142447",
+   "orig": "https://www.e-science.co.kr/news/articleView.html?idxno=142447",
+   "source": "e-science.co.kr",
+   "published": "2026-12-16T15:56+09:00",
+   "cat": "law",
+   "id": "05cb59cd495f",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "근로복지공단, 산재 처리기한 120일로 단축…푸른씨앗도 160만명 가입 목...",
+   "summary": "대한 국정감사에서 의원 질의에 답하고 있다. /제공=뉴스1근로복지공단이 업무상 질병 산업재해 처리기간을 평균 120일 이내로 줄인다는 목표를 내놨다. 근골격계질병 산재 처리 기한을 68.7일이나 단축한 경험이 있는...",
+   "url": "https://news.mtn.co.kr/article/2026121615442412753",
+   "orig": "https://news.mtn.co.kr/article/2026121615442412753",
+   "source": "mtn.co.kr",
+   "published": "2026-12-16T15:56+09:00",
+   "cat": "law",
+   "id": "d186629d5d61",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
+  {
+   "title": "안동 갱도 낙반사고로 60대 작업자 중상",
+   "summary": "경북 안동의 한 산업 현장 갱도에서 작업 중 낙반 사고가 발생해 60대 작업자 1명이 중상을 입었다. 16일 경북소방본부에 따르면 전날 오전 10시 52분쯤 안동시 임하면 천전리 소재 ○○산업 갱내에서 암석이 무너져...",
+   "url": "https://www.newspim.com/news/view/20261216001002",
+   "orig": "https://www.newspim.com/news/view/20261216001002",
+   "source": "뉴스핌",
+   "published": "2026-12-16T15:54+09:00",
+   "cat": "acc",
+   "id": "62e77a92e6a6",
+   "related": [],
+   "day": "2026-12-16",
+   "watch": []
+  },
   {
    "title": "대전서 첫 중처법 기소된 건설사 대표 1심 징역형→2심 집행유예",
    "summary": "대전에서 중대재해처벌법 위반으로 기소된 건 A씨와 하도급업체 대표 B씨가 처음이었다. 1심 재판부는 \"피고인들의 안전 의무 위반으로 피해자가 사망하는 돌이킬 수 없는 중대한 결과가 발생해 죄책이 무겁다\"며...",
@@ -600,6 +1004,12 @@
      "url": "https://n.news.naver.com/mnews/article/011/0004693482?sid=102",
      "orig": "https://www.sedaily.com/article/20127474?ref=naver",
      "title": "부산항 야간 하역현장 ‘발광 안전밴드’ 시범 도입…검수원 안전망 강..."
+    },
+    {
+     "source": "bbsi.co.kr",
+     "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125313",
+     "orig": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125313",
+     "title": "부산항만공사, 야간 하역현장에 발광 안전밴드 도입"
     }
    ],
    "day": "2026-12-16",
@@ -633,6 +1043,12 @@
      "url": "https://n.news.naver.com/mnews/article/031/0001084590?sid=101",
      "orig": "http://www.inews24.com/view/2038114",
      "title": "공공 건설현장 안전평가 개선…LH·서울시·HJ중공업 '최하위'"
+    },
+    {
+     "source": "국토일보",
+     "url": "http://www.ikld.kr/news/articleView.html?idxno=346024",
+     "orig": "http://www.ikld.kr/news/articleView.html?idxno=346024",
+     "title": "공공 건설현장 안전관리 개선… '미흡' 이하 비율 17.7%p 감소"
     }
    ],
    "day": "2026-12-16",
@@ -790,7 +1206,14 @@
    "published": "2026-12-16T12:04+09:00",
    "cat": "tech",
    "id": "de4345207a87",
-   "related": [],
+   "related": [
+    {
+     "source": "한국아이닷컴",
+     "url": "https://sports.hankooki.com/news/articleView.html?idxno=6945433",
+     "orig": "https://sports.hankooki.com/news/articleView.html?idxno=6945433",
+     "title": "건설 안전관리 평가서 호반산업 3년 연속 최고 등급…LH·서울시는 최하..."
+    }
+   ],
    "day": "2026-12-16",
    "watch": []
   },
@@ -906,6 +1329,12 @@
      "url": "https://www.news2day.co.kr/article/20261216500289",
      "orig": "https://www.news2day.co.kr/article/20261216500289",
      "title": "추미애 경기지사, 위험물 안전관리 사각지대 해소...공직자 현장 전문성..."
+    },
+    {
+     "source": "경기신문",
+     "url": "https://www.kgnews.co.kr/news/article.html?no=924112",
+     "orig": "https://www.kgnews.co.kr/news/article.html?no=924112",
+     "title": "추미애 “위험물 안전관리 중요”…경기도, 공직자 교육 실시"
     }
    ],
    "day": "2026-12-16",
@@ -1155,7 +1584,20 @@
    "published": "2026-12-16T11:13+09:00",
    "cat": "sev",
    "id": "3dcc201006bf",
-   "related": [],
+   "related": [
+    {
+     "source": "연합뉴스",
+     "url": "https://n.news.naver.com/mnews/article/001/0016503386?sid=104",
+     "orig": "https://www.yna.co.kr/view/AKR20261216067051104?input=1195m",
+     "title": "인도 탄광 폭발사고 사망자 18명으로 늘어…40명 여전히 매몰(종합)"
+    },
+    {
+     "source": "TV조선",
+     "url": "https://n.news.naver.com/mnews/article/448/0000657824?sid=104",
+     "orig": "https://news.tvchosun.com/site/data/html_dir/2026/12/16/2026121690215.html",
+     "title": "인도 탄광 폭발사고 희생자 18명으로 늘었다…40명 여전히 매몰"
+    }
+   ],
    "day": "2026-12-16",
    "watch": []
   },
@@ -1240,7 +1682,14 @@
    "published": "2026-12-16T11:06+09:00",
    "cat": "tech",
    "id": "ee9c4ce258ca",
-   "related": [],
+   "related": [
+    {
+     "source": "srtimes.kr",
+     "url": "http://www.srtimes.kr/news/articleView.html?idxno=220548",
+     "orig": "http://www.srtimes.kr/news/articleView.html?idxno=220548",
+     "title": "공공 건설공사 안전관리 수준 개선…한전·호반산업 '매우 우수', LH·서..."
+    }
+   ],
    "day": "2026-12-16",
    "watch": []
   },
@@ -2330,6 +2779,18 @@
      "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044374",
      "orig": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044374",
      "title": "인천 중고차 수출단지서 그라인더 작업 중 70대 숨져"
+    },
+    {
+     "source": "KBS",
+     "url": "https://n.news.naver.com/mnews/article/056/0012314469?sid=102",
+     "orig": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8740430&ref=A",
+     "title": "인천 중고차 수출단지서 작업 중 사고로 70대 사망"
+    },
+    {
+     "source": "뉴스핌",
+     "url": "https://www.newspim.com/news/view/20261216001074",
+     "orig": "https://www.newspim.com/news/view/20261216001074",
+     "title": "인천 중고차 수출단지서 작업하던 70대 사망…경찰 중대재해 여부 조사"
     }
    ],
    "day": "2026-12-16",
