@@ -322,6 +322,8 @@ function penOther(d){if(!PENT.test(d.title||''))return false;const g=grpOf(d);re
 function searchLaw(w,haz,only){if(ood())return [];const N=DOCS.length,boost=new Set(haz.flatMap(h=>h.arts)),NQ=norm(QRAW),SG=maskSig();const res=[];
   /* 소방시설 질문에 설비 이름(예: '전기저장장치'→전기저장시설, '할론', '분말소화설비')이 있으면 그 화재안전기준을 주요 기준처럼 보고, 기준 이름도 검색어로 더한다 */
   const SH=new Set(FACT.test(NQ)?Object.values(NFSTD).filter(x=>(x.stems||[]).some(t=>NQ.includes(t))).map(x=>x.code):[]);if(SH.size){w=new Map(w);SH.forEach(c=>{const n=norm(NFSTD[c].name);if(!NF_MAIN.has(c)&&!(w.get(n)>=1))w.set(n,1)});if(w.has('위치')&&!w.has('장소'))w.set('장소',.9)}
+  /* 주요 설비 밖의 특정 소방설비 이름을 물으면(산안법을 함께 묻지 않는 한) 소방 법령·화재안전기준 밖의 조문을 낮춤('상수도소화용수설비 표지'에 '표지'가 제목인 산안법 안전보건표지가 앞서던 것. 기준 쪽을 올리면 '제연설비 설치 대상'에서 시행령 별표가 밀려 이쪽을 낮춤) */
+  const SPEC=[...SH].some(c=>!NF_MAIN.has(c))&&!/산안|산업안전|안전보건/.test(QRAW);
   const needStrong=tokens(QRAW).some(t=>{t=norm(t);return t.length>=2&&!WEAK.has(t)});
   /* 질문 낱말(동의어 포함)이 모두 조문 제목·절 제목에 들어 있으면 가점 (예: '특검 대상' → '특수건강진단 대상업무') */
   const QT=tokens(QRAW).map(norm).filter(t=>t.length>=2).map(t=>[...expand([t]).keys()].filter(k=>k.length>=2));
@@ -332,7 +334,7 @@ function searchLaw(w,haz,only){if(ood())return [];const N=DOCS.length,boost=new 
     if(s>0&&d.nt.length>=3&&NQ.includes(d.nt))s*=w.has(d.nt)?2.2:1.5;
     if(s>0&&/기관/.test(d.title)&&!/기관/.test(QRAW))s*=.4;if(s>0&&/건설업|건설공사|건설현장/.test(d.title)&&!/건설|공사|산안비|안전관리비|기초안전/.test(QRAW))s*=.5;/* 점포·공장 질문에 건설업 전용 조문이 앞서지 않게 *//* 'OO기관 지정·평가' 같은 행정 조문은 질문에 '기관'이 없으면 뒤로 */
     if(s>0&&boost.has(d.id))s+=4;if(s>0&&DEMOTE.test(d.path||'')&&!DEMOTE.test(QRAW))s*=.35;if(s>0&&penOther(d))s*=.3;if(s>0&&/^ins/.test(d.law||'')&&!INSQ.test(QRAW))continue;
-    if(s>0&&d.kind==='qa')s*=.8;if(s>0&&d.kind==='tech')s*=(NF_MAIN.has(d.std)||QRAW.includes((NFSTD[d.std]||{}).name||'@@')||SH.has(d.std)?.6:.25);
+    if(s>0&&d.kind==='qa')s*=.8;if(s>0&&SPEC&&d.kind!=='tech'&&(LAWM[d.law]||{}).group!=='소방')s*=.4;if(s>0&&d.kind==='tech')s*=(NF_MAIN.has(d.std)||QRAW.includes((NFSTD[d.std]||{}).name||'@@')||SH.has(d.std)?.6:.25);
     if(s>0&&only&&!only(d))continue;if(s>0)res.push([s,d])}
   res.sort((a,b)=>b[0]-a[0]);if(!res.length)return [];const top=res[0][0];const ok=res.filter(r=>r[0]>=top*.35&&r[0]>2);
   if(only)return ok.slice(0,6).map(r=>r[1]);
@@ -645,7 +647,7 @@ Promise.all(['laws','comic','siren','kb'].map(n=>fetch(`${BASE}d/${n}.json`).the
   $('#hz').innerHTML=KB.types.map(t=>`<button type="button" data-haz="${t.key}" title="${esc(t.label)} 사례·조치"><span class="ic">${t.img?`<img src="${t.img}" alt="">`:t.svg}</span>${esc(t.short)}</button>`).join('');
   $('#loading').remove();showHello();drawHist();
   SUMP=fetch(`${BASE}d/sum.json`).then(r=>r.ok?r.json():{}).then(S=>{SUM=S}).catch(()=>{SUM={}});
-  REFP=fetch(`${BASE}d/ref.json`).then(r=>r.json()).then(R=>{REF=R;for(const q of R.qa_sources)QSRC[q.key]=q;for(const s of R.nf_standards){const n=norm(s.name);s.stems=[...new Set([n,...n.split('및').flatMap(p=>[p.replace(/(소화설비|설비|시설|기구|장치)$/,''),p.replace(/^도로/,'')])])].filter(x=>x.length>=2&&x!=='소화');if(s.code==='607')s.stems.push('ess');if(s.code==='107A')s.stems.push('청정소화약제');NFSTD[s.code]=s}
+  REFP=fetch(`${BASE}d/ref.json`).then(r=>r.json()).then(R=>{REF=R;for(const q of R.qa_sources)QSRC[q.key]=q;for(const s of R.nf_standards){const n=norm(s.name);s.stems=[...new Set([n,...n.split('및').flatMap(p=>[p.replace(/(소화설비|설비|시설|기구|장치)$/,''),p.replace(/^도로/,'')])])].filter(x=>x.length>=2&&x!=='소화');if(s.code==='607')s.stems.push('ess');if(s.code==='107A')s.stems.push('청정소화약제');if(s.code==='401')s.stems.push('상수도');NFSTD[s.code]=s}
     for(const q of R.qa){const d={id:q.src+'-'+q.no,kind:'qa',law:q.src,no:q.no,title:q.title,path:q.path,q:q.q,a:q.a,cite:q.cite,page:q.page,text:q.q+'\n'+q.a};d.nt=norm(d.title);d.nx=norm(d.text);XMAP[d.id]=d;DOCS.push(d)}
     for(const n of R.nf){const d={...n,kind:'tech',path:''};d.nt=norm(d.title+' '+((NFSTD[d.std]||{}).name||''));d.nx=norm(d.text);XMAP[d.id]=d;DOCS.push(d)}
     DF.clear();TDF.clear();OODC.k=''}).catch(()=>{});
