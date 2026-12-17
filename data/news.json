@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-17T09:53+09:00",
+ "updatedAt": "2026-12-17T10:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "연합뉴스",
    "cat": "sev",
    "day": "2026-12-17",
-   "count": 5
+   "count": 6
   },
   {
    "id": "9df4141942ce",
@@ -40,7 +40,25 @@
    "source": "연합뉴스",
    "cat": "acc",
    "day": "2026-12-17",
+   "count": 4
+  },
+  {
+   "id": "4356363eee13",
+   "title": "밀양 창고 신축 현장서 벌목하던 40대 노동자, 나무에 깔려 숨져",
+   "url": "https://n.news.naver.com/mnews/article/032/0003489566?sid=102",
+   "source": "경향신문",
+   "cat": "sev",
+   "day": "2026-12-17",
    "count": 3
+  },
+  {
+   "id": "47416fdc4e8d",
+   "title": "서왕진, '천룡인아파트 방지법' 대표발의…배달노동자 출입 제한 규제",
+   "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000094474",
+   "source": "전남일보",
+   "cat": "law",
+   "day": "2026-12-17",
+   "count": 2
   },
   {
    "id": "572662e8de99",
@@ -50,27 +68,263 @@
    "cat": "sev",
    "day": "2026-12-17",
    "count": 2
-  },
-  {
-   "id": "4356363eee13",
-   "title": "밀양 창고 신축 현장서 벌목하던 40대 노동자, 나무에 깔려 숨져",
-   "url": "https://n.news.naver.com/mnews/article/032/0003489566?sid=102",
-   "source": "경향신문",
-   "cat": "sev",
-   "day": "2026-12-17",
-   "count": 2
-  },
-  {
-   "id": "2fec3f1ffea4",
-   "title": "벡스코, ‘안전산업 진흥 유공’ 행안부 장관 표창…30년 무재해 경영 ...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004693707?sid=102",
-   "source": "서울경제",
-   "cat": "tech",
-   "day": "2026-12-17",
-   "count": 2
   }
  ],
  "articles": [
+  {
+   "title": "고용노동부 전문가 간담회, \"AI시대 생산성 향상 성과, 원청과 하청이 ...",
+   "summary": "형성과 산업 전환을 지원할 정책이 필요하다는 제언도 나왔다. 고용노동부는 17일 오전 서울 중구... 전문가들은 업종·직종별 사회적 대화 복원, 하청노동자의 원청 교섭 기반 마련, 산업안전보건 행정체계 격상 등...",
+   "url": "https://www.news2day.co.kr/article/20261217500078",
+   "orig": "https://www.news2day.co.kr/article/20261217500078",
+   "source": "뉴스투데이",
+   "published": "2026-12-17T10:48+09:00",
+   "cat": "law",
+   "id": "5620c44a3c14",
+   "related": [],
+   "day": "2026-12-17",
+   "watch": []
+  },
+  {
+   "title": "종로구, 2027년 AI 19개 과제 추진…건강·복지·안전·교육 도입",
+   "summary": "복지, 안전, 교육을 비롯한 구정 전반에 인공지능(AI) 기술을 도입하고 19개 과제를 추진한다. 목표는... 고혈압과 당뇨 등 건강위험요인에 따라 1인당 최대 2종의 디바이스를 제공하며, 스마트워치와 체성분 체중계 등이...",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3784685",
+   "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3784685",
+   "source": "국제뉴스",
+   "published": "2026-12-17T10:48+09:00",
+   "cat": "tech",
+   "id": "d9a83396ce1b",
+   "related": [],
+   "day": "2026-12-17",
+   "watch": []
+  },
+  {
+   "title": "인천중대재해대응사업단, 반복되는 인천남동산단 화재 \"책임자 처벌 및...",
+   "summary": "인천뉴스 DB 인천뉴스 김종국 기자 ❚ 민주노총인천지역본부 인천지역중대재해대응사업단은 17일 지난달 남동국가산업단지 화재 사망사고와 관련해 인천시, 고용노동부를 비롯한 관계기관에 산단 특성을 고려한 실효성...",
+   "url": "http://www.incheonnews.com/news/articleView.html?idxno=444552",
+   "orig": "http://www.incheonnews.com/news/articleView.html?idxno=444552",
+   "source": "incheonnews.com",
+   "published": "2026-12-17T10:44+09:00",
+   "cat": "acc",
+   "id": "c9a0763f8171",
+   "related": [],
+   "day": "2026-12-17",
+   "watch": []
+  },
+  {
+   "title": "조국혁신당 서왕진, 배달노동자 출입 제한 막는 개정법안 대표발의",
+   "summary": "이에 서 의원은 '공동주택관리법 개정안', '생활물류서비스산업발전법 개정안', '산업안전보건법 개정안' 등 3개 법안을 발의했다. '공동주택관리법 개정안'은 입주자대표회의와 관리주체 등이 정당한 사유 없이 택배...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014389214?sid=100",
+   "orig": "https://www.newsis.com/view/NISX20261217_0003912862",
+   "source": "뉴시스",
+   "published": "2026-12-17T10:41+09:00",
+   "cat": "law",
+   "id": "a73d9cb09f44",
+   "related": [],
+   "day": "2026-12-17",
+   "watch": []
+  },
+  {
+   "title": "'메가캐리어' 통합 대한항공 새 출발...조원태, 현장 찾아 안전·화합 강...",
+   "summary": "조원태 한진그룹 회장은 통합 항공사 출범 첫날 안전 운항과 고객 중심 서비스라는 핵심 가치를 재차... 앞서 조 회장과 우 부회장, 송 사장 등 양사 주요 경영진은 전날 밤 인천국제공항을 방문해 아시아나항공의 마지막...",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=571698",
+   "orig": "https://www.joongangenews.com/news/articleView.html?idxno=571698",
+   "source": "joongangenews.com",
+   "published": "2026-12-17T10:30+09:00",
+   "cat": "tech",
+   "id": "f72708388a12",
+   "related": [],
+   "day": "2026-12-17",
+   "watch": []
+  },
+  {
+   "title": "경기도 노동안전지킴이 예산 전액 삭감 위기…산재 예방 공백 우려",
+   "summary": "중대재해처벌법 시행 이후에도 경기도의 산업재해 사망 규모는 여전히 높은 수준이다. 한 의원에 따르면 2022년 중대재해처벌법 시행 이후 2026년 상반기까지 4년 반 동안 전국에서 산업재해로 사망한 노동자는 모두...",
+   "url": "https://news.ifm.kr/news/articleView.html?idxno=487557",
+   "orig": "https://news.ifm.kr/news/articleView.html?idxno=487557",
+   "source": "ifm.kr",
+   "published": "2026-12-17T10:24+09:00",
+   "cat": "law",
+   "id": "1baff3a784c3",
+   "related": [],
+   "day": "2026-12-17",
+   "watch": []
+  },
+  {
+   "title": "서왕진, '천룡인아파트 방지법' 대표발의…배달노동자 출입 제한 규제",
+   "summary": "산업안전보건법 개정안은 출입 제한을 이유로 배달을 거절하거나 중단한 노동자에게 플랫폼이 배정 축소나... 이어 \"이번 법 개정이 배달노동자에 대한 차별을 되돌아보고 바로잡는 시작점이 되길 바란다\"고 강조했다.",
+   "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000094474",
+   "orig": "https://www.jnilbo.com/news/articleView.html?idxno=90000094474",
+   "source": "전남일보",
+   "published": "2026-12-17T10:24+09:00",
+   "cat": "law",
+   "id": "47416fdc4e8d",
+   "related": [
+    {
+     "source": "스트레이트뉴스",
+     "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=317922",
+     "orig": "https://www.straightnews.co.kr/news/articleView.html?idxno=317922",
+     "title": "배달노동자 아파트 '문전박대' 막는다…서왕진, '천룡인아파트 방지법'..."
+    }
+   ],
+   "day": "2026-12-17",
+   "watch": []
+  },
+  {
+   "title": "평택 자원순환시설서 파쇄기 끼임 사고…50대 외국인 근로자 중상",
+   "summary": "▲ 산업안전사고 AI 이미지 경기 평택시의 한 자원순환시설에서 폐타이어 처리 작업을 하던 외국인... 이 사고로 A씨는 오른팔 팔꿈치 위쪽이 절단돼 병원에서 치료받고 있으며 생명에는 지장이 없는 것으로 파악됐다....",
+   "url": "https://idsn.co.kr/news/view/1065573739190246",
+   "orig": "https://idsn.co.kr/news/view/1065573739190246",
+   "source": "idsn.co.kr",
+   "published": "2026-12-17T10:20+09:00",
+   "cat": "acc",
+   "id": "061087397415",
+   "related": [],
+   "day": "2026-12-17",
+   "watch": []
+  },
+  {
+   "title": "[뉴컬매뉴얼] 구연산 섞자 온수의 16배… 욕실 염소가스 중독",
+   "summary": "2021년 미국 연구진의 밀폐 욕실 청소 실험에서는 기계식 환기 없이 염소계 표백제를 단독 사용한 20회 중 13회(65퍼센트)가 미국 산업안전보건청(OSHA)의 직업적 노출 상한(1ppm)을 넘겼다. 염소가스가 눈·코·기관지의...",
+   "url": "https://www.nc.press/news/articleView.html?idxno=633438",
+   "orig": "https://www.nc.press/news/articleView.html?idxno=633438",
+   "source": "nc.press",
+   "published": "2026-12-17T10:20+09:00",
+   "cat": "hlt",
+   "id": "6cfb75ced110",
+   "related": [],
+   "day": "2026-12-17",
+   "watch": []
+  },
+  {
+   "title": "공공 건설현장 안전점수 올랐지만…LH·서울시 ‘매우 미흡’",
+   "summary": "LH의 경우 지난 8월 코오롱글로벌이 시공을 맡은 충북 청주동남 공공주택 건설현장에서 근로자가 휴게실 수직보호망 설치를 위해 안전난간대를 해체하던 중 추락해 사망하는 사고가 발생한 바 있다. 서울시는 시에서...",
+   "url": "https://www.kukinews.com/article/view/kuk202612170043?mtm_campaign=naver",
+   "orig": "https://www.kukinews.com/article/view/kuk202612170043?mtm_campaign=naver",
+   "source": "쿠키뉴스",
+   "published": "2026-12-17T10:18+09:00",
+   "cat": "law",
+   "id": "7a2844912128",
+   "related": [],
+   "day": "2026-12-17",
+   "watch": []
+  },
+  {
+   "title": "노동부, 고용노동정책 전문가 간담회 개최…AI 확산 노동시장 변화 논의",
+   "summary": "산업·기업 간 성장 격차가 임금·일자리 격차로 이어지고 있다며 대응이 시급하다고 진단했다. 고용노동부는... 전문가들은 업종·직종별 사회적 대화 복원, 하청노동자의 원청 교섭 기반 마련, 산업안전보건 행정체계...",
+   "url": "https://n.news.naver.com/mnews/article/119/0003167467?sid=102",
+   "orig": "https://www.dailian.co.kr/news/view/1728478/?sc=Naver",
+   "source": "데일리안",
+   "published": "2026-12-17T10:17+09:00",
+   "cat": "law",
+   "id": "f674fc738d52",
+   "related": [],
+   "day": "2026-12-17",
+   "watch": []
+  },
+  {
+   "title": "진폐 진단수당 5만→8만 원 인상…2027년 달라지는 산재 보장 총정리",
+   "summary": "고용노동부 집계 결과 올해 1분기 업무상질병 평균 처리기간은 229.6일에 달했다. 직업력과 노출 기간 등을 정밀 조사해야 하는 특성상 절차가 길어지기 때문이다. 정부는 2027년까지 처리기간을 120일로 단축하겠다는...",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3784829",
+   "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3784829",
+   "source": "국제뉴스",
+   "published": "2026-12-17T10:14+09:00",
+   "cat": "hlt",
+   "id": "367b4c9aad96",
+   "related": [],
+   "day": "2026-12-17",
+   "watch": []
+  },
+  {
+   "title": "칠보면 노인일자리 어르신 25명 \"한파 안전수칙 익혔어요\"",
+   "summary": "추위 때문에 건강이 나빠지거나 작업 중 사고가 나는 일을 막자는 취지다. 교육에서는 한파 속 활동 때 지켜야 할 대처 요령과 작업 도구를 다룰 때의 주의점을 차례로 안내했다. 일터까지 오가는 길에서 생길 수 있는...",
+   "url": "http://www.jeollailbo.com/news/articleView.html?idxno=820094",
+   "orig": "http://www.jeollailbo.com/news/articleView.html?idxno=820094",
+   "source": "jeollailbo.com",
+   "published": "2026-12-17T10:10+09:00",
+   "cat": "tech",
+   "id": "5221c9eb54fc",
+   "related": [],
+   "day": "2026-12-17",
+   "watch": []
+  },
+  {
+   "title": "AI통번역으로 건설현장 외국인 근로자와 대화…구독서비스 출시",
+   "summary": "통번역 기술을 구독형 서비스로 선보였다. 롯데이노베이트는 지난 6월 공개한 건설 현장용 AI 음성번역... 안전교육 영상에 다국어 자막을 자동으로 넣거나 스마트폰으로 교육 자료와 안내문을 번역할 수도 있다....",
+   "url": "https://n.news.naver.com/mnews/article/001/0016504460?sid=105",
+   "orig": "https://www.yna.co.kr/view/AKR20261217048900017?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-17T10:10+09:00",
+   "cat": "tech",
+   "id": "101a22603dbd",
+   "related": [],
+   "day": "2026-12-17",
+   "watch": []
+  },
+  {
+   "title": "남양주 건설자재 현장서 작업자 사망…중처법·산안법 위반 여부 수사",
+   "summary": "해당 사건을 오늘 오후 중 경기북부경찰청 중대재해수사팀으로 넘겨 수사를 이어갈 예정입니다. 경찰은 중대재해처벌법과 산업안전보건법 위반 혐의를 적용할 수 있는지 검토할 방침입니다. #경찰 #건설자재 #사망 #남양주",
+   "url": "https://n.news.naver.com/mnews/article/422/0000937169?sid=102",
+   "orig": "http://www.yonhapnewstv.co.kr/news/AKR20261217100844dQ5",
+   "source": "yonhapnewstv.co.kr",
+   "published": "2026-12-17T10:09+09:00",
+   "cat": "sev",
+   "id": "3f3884e17b9c",
+   "related": [],
+   "day": "2026-12-17",
+   "watch": []
+  },
+  {
+   "title": "허가받고 철거까지 했는데…리모델링 가로막는 '중복 안전진단'",
+   "summary": "전문가들은 일률적인 안전 기준에서 벗어나 증축 규모와 위험 수준에 따른 제도 개선이 필요하다고 지적한다.한국리모델링융합학회와 단국대 스마트건축안전기술센터는 지난 16일 서울 서초구 대한건축학회 건축센터...",
+   "url": "https://news.mtn.co.kr/article/2026121617141184662",
+   "orig": "https://news.mtn.co.kr/article/2026121617141184662",
+   "source": "mtn.co.kr",
+   "published": "2026-12-17T10:08+09:00",
+   "cat": "tech",
+   "id": "9b4cdbf8247d",
+   "related": [],
+   "day": "2026-12-17",
+   "watch": []
+  },
+  {
+   "title": "한보총, AI 활용 산업재해 예방 위한 경영책임자 역할 강조",
+   "summary": "/사진 = 한보총 제공 산업현장에 인공지능(AI)과 로봇을 도입하더라도 위험요인에 대한 최종 판단과 안전조치의 책임은 사람에게 있다는 점이 강조됐다. 한국안전보건단체총연합회(회장 백은미)는 16일 서울 여의도...",
+   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=252178",
+   "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=252178",
+   "source": "안전신문",
+   "published": "2026-12-17T10:04+09:00",
+   "cat": "tech",
+   "id": "9e63501cecab",
+   "related": [],
+   "day": "2026-12-17",
+   "watch": []
+  },
+  {
+   "title": "현대차그룹 출연해 공익재단 만들더니…대통령상 받은 '산업안전 청년인...",
+   "summary": "고용노동부의 ‘미래내일 일경험사업’ ESG 지원형으로, 지난해 산업안전보건 분야에 최초 도입된 뒤 2년간 청년 400명이 참여했다. 이러한 성과를 인정받아 2025~2026년 연속 고용노동부 장관상을 수상했고 올해는...",
+   "url": "https://n.news.naver.com/mnews/article/015/0005366752?sid=102",
+   "orig": "https://www.hankyung.com/article/202612175625g",
+   "source": "한국경제",
+   "published": "2026-12-17T10:03+09:00",
+   "cat": "law",
+   "id": "4452f0c708f8",
+   "related": [],
+   "day": "2026-12-17",
+   "watch": []
+  },
+  {
+   "title": "창녕군, 대설·한파 대비 재해 취약시설 현장점검",
+   "summary": "특히 제설 작업 중 안전사고 예방을 위해 작업자 안전교육과 보호장비 착용을 철저히 해줄 것을 당부했다. 이어 도로 결빙 취약구간인 고암면 천왕재를 찾아 적설과 도로 살얼음 발생에 대비한 제설·제빙 체계를 점검했다....",
+   "url": "https://www.metroseoul.co.kr/article/20261216501085",
+   "orig": "https://www.metroseoul.co.kr/article/20261216501085",
+   "source": "metroseoul.co.kr",
+   "published": "2026-12-17T09:52+09:00",
+   "cat": "tech",
+   "id": "5434516c38e7",
+   "related": [],
+   "day": "2026-12-17",
+   "watch": []
+  },
   {
    "title": "중대재해수사 대기업 CEO에 닿나…관건은 '도급인' 여부",
    "summary": "5건의 중대재해 사망사고를 두고 수사를 진행 중이다. 경찰과 고용노동부는 이 중 HD현대중공업과 DL이앤씨, 태영건설 등 3개 사고 기업을 모두 '도급인'으로 판단하고 수사를 진행 중이다. 반면 애경케미칼과 남원시...",
@@ -210,6 +464,12 @@
      "url": "https://n.news.naver.com/mnews/article/056/0012315030?sid=102",
      "orig": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741227&ref=A",
      "title": "밀양 공사 현장서 벌목하던 40대 나무에 깔려 숨져"
+    },
+    {
+     "source": "idsn.co.kr",
+     "url": "https://idsn.co.kr/news/view/1065573626834106",
+     "orig": "https://idsn.co.kr/news/view/1065573626834106",
+     "title": "밀양 창고 신축 공사장서 벌목하던 40대 근로자 숨져"
     }
    ],
    "day": "2026-12-17",
@@ -399,6 +659,12 @@
      "url": "https://n.news.naver.com/mnews/article/469/0000971943?sid=102",
      "orig": "https://www.hankookilbo.com/news/article/A2026121709130002531?did=NA",
      "title": "홀로 폐타이어 파쇄 작업 중 팔 절단… 평택서 중국인 근로자 중상"
+    },
+    {
+     "source": "KBS",
+     "url": "https://n.news.naver.com/mnews/article/056/0012315075?sid=102",
+     "orig": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8741261&ref=A",
+     "title": "평택서 폐타이어 파쇄기 사고…외국인 근로자 팔 절단"
     }
    ],
    "day": "2026-12-17",
@@ -645,6 +911,12 @@
      "url": "https://n.news.naver.com/mnews/article/082/0001412221?sid=102",
      "orig": "https://www.busan.com/view/busan/view.php?code=2026121708064547537",
      "title": "밀양서 40대 벌목 작업자, 쓰러지는 나무에 맞아 숨져"
+    },
+    {
+     "source": "서울신문",
+     "url": "https://n.news.naver.com/mnews/article/081/0003709724?sid=102",
+     "orig": "https://www.seoul.co.kr/news/society/accident/2026/12/17/20261217500052?wlog_tag3=naver",
+     "title": "밀양 공사 현장서 벌목하던 40대, 쓰러지는 나무에 맞아 숨져"
     }
    ],
    "day": "2026-12-17",
@@ -2744,6 +3016,12 @@
      "url": "http://www.gndomin.com/news/articleView.html?idxno=501339",
      "orig": "http://www.gndomin.com/news/articleView.html?idxno=501339",
      "title": "경상국립대, 과태료 시행 앞두고 산청 건설·제조 50여곳 위험성평가 조..."
+    },
+    {
+     "source": "metroseoul.co.kr",
+     "url": "https://www.metroseoul.co.kr/article/20261216501144",
+     "orig": "https://www.metroseoul.co.kr/article/20261216501144",
+     "title": "경상국립대, 산청 사업장 50여 곳 위험성평가 조사"
     }
    ],
    "day": "2026-12-16",
