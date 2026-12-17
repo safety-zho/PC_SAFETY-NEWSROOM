@@ -391,7 +391,7 @@ async function openLaw(r){const [id,lab]=r.split('|');let d=docOf(id);if(!d&&REF
     $('#lawm').classList.add('on');$('#lawB').scrollTop=0;$('#lawClose').focus();return}
   if(d.kind==='tech'){const S=NFSTD[d.std]||{};const meta=d.law==='nfpc'?S.nfpc_meta:S.nftc_meta;
     const ls=d.text.split('\n');let hit=-1;if(lab&&d.law==='nftc'){const k=lab.replace(/\s/g,'');hit=ls.findIndex(l=>l.replace(/\s/g,'').startsWith(k));if(hit<0)hit=ls.findIndex(l=>l.replace(/\s/g,'').includes(k))}
-    $('#lawB').innerHTML=`${SB}<div class="lines">${d.law==='nfpc'?lineHTML(d.text,lab):ls.map((l,i)=>`<p class="${i===hit?'hl':''}">${esc(l)}</p>`).join('')}</div><p class="meta">${esc(S.name)}의 화재안전${d.law==='nfpc'?'성능':'기술'}기준(${d.law.toUpperCase()} ${esc(d.std)}) ${esc(meta||'')} · 출처: 소방청 「2026 화재안전기준집」 ${d.page}쪽 · 표는 글자만 뽑아 칸이 어긋날 수 있어 원문 확인 필요</p>`;
+    $('#lawB').innerHTML=`${SB}<div class="lines">${d.law==='nfpc'?lineHTML(d.text,lab):ls.map((l,i)=>`<p class="${i===hit?'hl':''}">${esc(l)}</p>`).join('')}</div><p class="meta">${esc(S.name)}의 화재안전${d.law==='nfpc'?'성능':'기술'}기준(${d.law.toUpperCase()} ${esc(d.std)}) ${esc(meta||'')} · 출처: ${d.src?esc(d.src):`소방청 「2026 화재안전기준집」 ${d.page}쪽`} · 표는 글자만 뽑아 칸이 어긋날 수 있어 원문 확인 필요</p>`;
     $('#lawm').classList.add('on');$('#lawB').scrollTop=0;const h=$('#lawB .hl');if(h)h.scrollIntoView({block:'center'});$('#lawClose').focus();return}
   const body=d.kind==='appx'?appxHTML(d.text,lab)+`<p class="meta">별표는 PDF에서 글자만 뽑아 칸이 어긋날 수 있어요. 표 모양은 원문 링크에서 확인하세요.</p>`:lineHTML(d.text,lab);
   const fut=d.futureVer?`<div class="fut"><b>시행 예정 개정(${esc(d.futureVer.future)} 시행)</b>\n${esc(d.futureVer.text)}</div>`:'';
