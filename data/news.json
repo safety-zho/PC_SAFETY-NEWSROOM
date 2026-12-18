@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T11:53+09:00",
+ "updatedAt": "2026-12-18T12:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "한국경제",
    "cat": "sev",
    "day": "2026-12-18",
-   "count": 14
+   "count": 20
   },
   {
    "id": "7be70eb45f84",
@@ -40,16 +40,7 @@
    "source": "뉴스1",
    "cat": "acc",
    "day": "2026-12-18",
-   "count": 5
-  },
-  {
-   "id": "d07ed0d482e6",
-   "title": "평택시, 화학물질 보관창고 붕괴 사고 대응...구조·환경오염 방지 대책...",
-   "url": "https://www.kmaeil.com/news/articleView.html?idxno=662757",
-   "source": "경인매일",
-   "cat": "acc",
-   "day": "2026-12-18",
-   "count": 3
+   "count": 9
   },
   {
    "id": "a3fbf0897e76",
@@ -57,6 +48,15 @@
    "url": "https://n.news.naver.com/mnews/article/243/0000107327?sid=101",
    "source": "economist.co.kr",
    "cat": "law",
+   "day": "2026-12-18",
+   "count": 4
+  },
+  {
+   "id": "d07ed0d482e6",
+   "title": "평택시, 화학물질 보관창고 붕괴 사고 대응...구조·환경오염 방지 대책...",
+   "url": "https://www.kmaeil.com/news/articleView.html?idxno=662757",
+   "source": "경인매일",
+   "cat": "acc",
    "day": "2026-12-18",
    "count": 3
   },
@@ -71,6 +71,149 @@
   }
  ],
  "articles": [
+  {
+   "title": "김포소방서, 서울대효요양병원 화재안전 합동컨설팅 실시",
+   "summary": "이번 컨설팅에는 소방서 직원 5명과 민간 소방기술사 1명, 김포시보건소 및 국민건강보험공단 관계자 2명, 병원 관계자 3명 등 총 11명이 참여했다. 참석자들은 병원의 화재안전관리 현황을 공유하고 합동 현장점검을 통해...",
+   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096732",
+   "orig": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096732",
+   "source": "shinailbo.co.kr",
+   "published": "2026-12-18T12:38+09:00",
+   "cat": "tech",
+   "id": "ab0ad161d754",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "평택시, 청북 위험물창고 선반 붕괴사고 재난안전대책본부 가동",
+   "summary": "경기 평택시는 청북읍 위험물 보관창고 선반 붕괴사고 수습을 위해 재난안전대책본부를 가동한다고 18일... 한편 전날 오후 2시 12분 평택시 청북읍 어연리의 한 위험물 보관 창고에서 지게차 작업 중 철제 선반이 무너져...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016507532?sid=102",
+   "orig": "https://www.yna.co.kr/view/AKR20261218088800061?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-18T12:35+09:00",
+   "cat": "acc",
+   "id": "9973dec10780",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "[속보] 평택 물류창고 붕괴 사고…고립자 2명 모두 사망",
+   "summary": "이 사고로 작업자 2명이 고립되고 1명이 부상을 입었으며 나머지 26명은 자력으로 대피했다. 소방당국은 대응 1단계를 발령하고 밤샘 수색 작업을 벌였으나 추가 붕괴와 유증기로 인한 폭발 우려 등으로 구조에...",
+   "url": "https://n.news.naver.com/mnews/article/666/0000137283?sid=102",
+   "orig": "https://www.kyeonggi.com/article/20261218580117",
+   "source": "kyeonggi.com",
+   "published": "2026-12-18T12:32+09:00",
+   "cat": "sev",
+   "id": "bd1855f1fb51",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "'평택 창고 선반 붕괴 사고' 브리핑...\"사망 2명·부상 1명\" [현장영상+]",
+   "summary": "30대 남성 직원과 지게차를 운전하던 40대 남성 작업자가 숨진 채 발견된 것으로 확인됐는데 현장에서 소방... 브리핑에 앞서 이번 사고로 인하여 발생한 사상자 및 가족 여러분께 진심으로 위로의 말씀을 드리며 부상을...",
+   "url": "https://n.news.naver.com/mnews/article/052/0002448656?sid=102",
+   "orig": "https://www.ytn.co.kr/_ln/0103_202612181230562892",
+   "source": "YTN",
+   "published": "2026-12-18T12:30+09:00",
+   "cat": "sev",
+   "id": "f6046cc991c4",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "한전, 고영향AI 시범인증 획득… 에너지AI 안전·신뢰성 확보 선도",
+   "summary": "관리·감독 등 법적 책무를 이행해야 한다. 특히 에너지 분야는 발전·송배전 등 국가 전력 인프라의 안정적... 이번 시범인증에는 에너지·금융·채용·의료·먹는물·산업안전 등 6개 고영향AI 분야에서 6개 기관이...",
+   "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206327",
+   "orig": "https://www.energydaily.co.kr/news/articleView.html?idxno=206327",
+   "source": "energydaily.co.kr",
+   "published": "2026-12-18T12:28+09:00",
+   "cat": "tech",
+   "id": "2ae51c14abe7",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "'창고 선반 붕괴' 고립자 1명 추가 발견...현장서 사망 판정",
+   "summary": "경찰은 내부 CCTV를 토대로 지게차가 작업 도중 선반을 건들면서 사고가 난 것으로 보고 정확한 경위를 조사할 방침입니다. 앞서 어제(17일) 오후 2시 10분쯤 평택 청북읍에 있는 위험물 보관 창고에서 선반이 무너지면서...",
+   "url": "https://n.news.naver.com/mnews/article/052/0002448654?sid=102",
+   "orig": "https://www.ytn.co.kr/_ln/0103_202612181227528010",
+   "source": "YTN",
+   "published": "2026-12-18T12:27+09:00",
+   "cat": "sev",
+   "id": "ae2a40762d14",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "평택 화학물질 창고 붕괴 대응…실종자 구조, 2차 피해 차단",
+   "summary": "폐기물 처리 지연으로 구조 작업에 차질이 생기지 않도록 신속 처리 방안을 논의했다. 인근 주민과 사업장 근로자의 건강 보호, 농경지와 주변 기업의 피해 최소화 대책도 함께 점검했다. 이번 사고 대응은 남은 실종자...",
+   "url": "https://www.nspna.com/news/?mode=view&newsid=841342",
+   "orig": "https://www.nspna.com/news/?mode=view&newsid=841342",
+   "source": "NSP통신",
+   "published": "2026-12-18T12:24+09:00",
+   "cat": "acc",
+   "id": "502c27c95469",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "전주 농수산물시장에서 암모니아 누출…인명 피해 없어",
+   "summary": "이 사고로 발생한 인명 피해는 없었다. 당시 시장 냉동창고 내부에 있는 5t 규모 암모니아 탱크는 노후 배관을 교체하던 작업을 진행하고 있었다. 소방당국은 배관 교체 작업 중 밸브 오조작으로 인해 배관에 남아있던...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014392441?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261218_0003914909",
+   "source": "뉴시스",
+   "published": "2026-12-18T12:17+09:00",
+   "cat": "acc",
+   "id": "a2dea9af1d6f",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "전주 농수산물시장 냉동창고 암모니아 가스 누출…밸브 오조작 추정",
+   "summary": "소방당국은 냉동창고 내 5톤짜리 암모니아 탱크에서 40㎏가량의 가스가 누출된 것으로 추정했다. 인명피해는 없다. 소방은 노후 배관 교체 작업 중 밸브 오조작으로 발생한 사고로 보고 정확한 경위를 조사 중이다.",
+   "url": "https://n.news.naver.com/mnews/article/421/0009352982?sid=102",
+   "orig": "https://www.news1.kr/local/jeonbuk/6391495",
+   "source": "뉴스1",
+   "published": "2026-12-18T12:04+09:00",
+   "cat": "acc",
+   "id": "384535673b08",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "평택 창고 붕괴 20시간 만에 30대 작업자 사망…지게차 운전자 수색 중",
+   "summary": "경기 평택시의 위험물 보관 창고에서 발생한 선반 붕괴 사고로 고립됐던 작업자 2명 중 1명이 사고 발생 약 20시간 만에 숨진 채 발견됐다. 소방당국은 나머지 고립자인 40대 지게차 운전자를 찾기 위해 수색을 이어가고...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006427591?sid=102",
+   "orig": "https://www.edaily.co.kr/News/Read?newsId=02840486645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "source": "이데일리",
+   "published": "2026-12-18T12:02+09:00",
+   "cat": "sev",
+   "id": "26431beedece",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "[대한항공 리스크] 통합 출범… 국내외 소송에 안전·노사 문제까지",
+   "summary": "법원은 승무원의 근무 기간 중 방사선 노출과 질병 사이의 업무 관련성을 인정했다. 지상조업 자회사인 한국공항에서는 2022년 노동자 사망사고가 두 차례 발생했다. 같은 해 4월 26일에는 장비 정비 작업 과정에서...",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087545",
+   "orig": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087545",
+   "source": "뉴스클레임",
+   "published": "2026-12-18T12:00+09:00",
+   "cat": "law",
+   "id": "a708d251b99b",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
   {
    "title": "굽은다리역 이산화탄소 방출…5호선 정차 재개, 소화설비 안전기준은",
    "summary": "공기 중 산소 농도를 낮춰 불을 끄는 원리다. 고용노동부와 산업안전보건공단이 2024년 3월 배포한... 2023년에도 지하철역 승강편의시설 공사 과정에서 이산화탄소가 방출돼 작업자들이 다치는 사고가 발생했다....",
@@ -464,6 +607,42 @@
      "url": "https://n.news.naver.com/mnews/article/469/0000972250?sid=102",
      "orig": "https://www.hankookilbo.com/news/article/A2026121810570005241?did=NA",
      "title": "평택 위험물 보관창고 고립 근로자 1명 숨진 채 발견"
+    },
+    {
+     "source": "중앙일보",
+     "url": "https://n.news.naver.com/mnews/article/025/0003573582?sid=102",
+     "orig": "https://www.joongang.co.kr/article/25488784",
+     "title": "평택 위험물 창고 선반 붕괴 현장서 작업자 1명 숨진 채 발견"
+    },
+    {
+     "source": "문화일보",
+     "url": "https://n.news.naver.com/mnews/article/021/0002841066?sid=102",
+     "orig": "https://www.munhwa.com/article/11639760?ref=naver",
+     "title": "평택 위험물창고 선반 붕괴 사고, 작업자 1명 숨진 채 발견…다른 1명도..."
+    },
+    {
+     "source": "아이뉴스24",
+     "url": "https://n.news.naver.com/mnews/article/031/0001085256?sid=102",
+     "orig": "http://www.inews24.com/view/2038985",
+     "title": "평택 위험물 창고 붕괴 사고 20시간 만에…고립 작업자 1명 숨진 채 발견"
+    },
+    {
+     "source": "SBS",
+     "url": "https://n.news.naver.com/mnews/article/055/0001411467?sid=102",
+     "orig": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899417&plink=ORI&cooper=NAVER",
+     "title": "'평택 위험물 창고' 붕괴 이틀째…작업자 1명 숨진 채 발견"
+    },
+    {
+     "source": "디지털타임스",
+     "url": "https://n.news.naver.com/mnews/article/029/0003065194?sid=102",
+     "orig": "https://www.dt.co.kr/article/12101328?ref=naver",
+     "title": "‘평택 위험물창고 선반 붕괴’ 20시간만에 30대 작업자 1명 숨진 채 발..."
+    },
+    {
+     "source": "데일리안",
+     "url": "https://n.news.naver.com/mnews/article/119/0003168033?sid=102",
+     "orig": "https://www.dailian.co.kr/news/view/1729090/?sc=Naver",
+     "title": "[속보] 평택 위험물 창고 붕괴 사고 고립자 나머지 1명도 숨진 채 발견"
     }
    ],
    "day": "2026-12-18",
@@ -796,6 +975,12 @@
      "url": "https://www.newsmap.co.kr/news/articleView.html?idxno=7066",
      "orig": "https://www.newsmap.co.kr/news/articleView.html?idxno=7066",
      "title": "반도건설, 건설재해근로자에 10년째 지원금 기탁…누적 10억 원 달성"
+    },
+    {
+     "source": "브릿지경제",
+     "url": "https://www.viva100.com/article/20261218500396",
+     "orig": "https://www.viva100.com/article/20261218500396",
+     "title": "반도건설, 건설재해근로자 지원 10년…누적 10억원 기탁"
     }
    ],
    "day": "2026-12-18",
@@ -1001,6 +1186,19 @@
      "title": "한국식품안전관리인증원, ESG 혁신대상 3년 연속 수상…제품혁신상"
     }
    ],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "【데일리 ESG 정책 브리핑】2040년 원전 발전비중 30~50% 미만 권고·순환...",
+   "summary": "기후에너지환경부는 17일 이 같은 내용의 건설폐기물 재활용촉진법 하위법령 개정안을 발표했다.... 고용부는 17일 한국산업안전보건공단 서울광역본부에서 한국반도체산업협회와 삼성전자, SK하이닉스...",
+   "url": "https://www.impacton.net/news/articleView.html?idxno=31181",
+   "orig": "https://www.impacton.net/news/articleView.html?idxno=31181",
+   "source": "impacton.net",
+   "published": "2026-12-18T09:22+09:00",
+   "cat": "law",
+   "id": "aa15bba6719a",
+   "related": [],
    "day": "2026-12-18",
    "watch": []
   },
@@ -1332,6 +1530,12 @@
      "url": "https://www.gokorea.kr/news/articleView.html?idxno=889688",
      "orig": "https://www.gokorea.kr/news/articleView.html?idxno=889688",
      "title": "평택 위험물 창고 선반 붕괴…밤샘 구조에도 고립 2명 못 찾아"
+    },
+    {
+     "source": "yonhapnewstv.co.kr",
+     "url": "https://n.news.naver.com/mnews/article/422/0000937618?sid=102",
+     "orig": "http://www.yonhapnewstv.co.kr/news/MYH20261218122305Fap",
+     "title": "평택 위험물창고 고립 작업자 1명 숨진 채 발견"
     }
    ],
    "day": "2026-12-18",
@@ -1474,6 +1678,30 @@
      "url": "https://n.news.naver.com/mnews/article/005/0001892108?sid=102",
      "orig": "https://www.kmib.co.kr/article/20261218500168",
      "title": "‘평택 위험물 창고 붕괴 사고’ 고립 작업자 1명 숨진 채 발견"
+    },
+    {
+     "source": "아시아경제",
+     "url": "https://n.news.naver.com/mnews/article/277/0005858336?sid=102",
+     "orig": "https://view.asiae.co.kr/article/2026121812144745079",
+     "title": "평택 위험물 창고 붕괴 사고, 고립 작업자 1명 숨진 채 발견"
+    },
+    {
+     "source": "위키트리",
+     "url": "https://www.wikitree.co.kr/articles/1184398",
+     "orig": "https://www.wikitree.co.kr/articles/1184398",
+     "title": "[속보] 평택 위험물 창고 붕괴사고 고립자 2명 모두 사망"
+    },
+    {
+     "source": "뉴시스",
+     "url": "https://n.news.naver.com/mnews/article/003/0014392467?sid=102",
+     "orig": "https://www.newsis.com/view/NISX20261218_0003914932",
+     "title": "평택 위험물 창고 붕괴사고, 고립자 2명 모두 사망(종합)"
+    },
+    {
+     "source": "yonhapnewstv.co.kr",
+     "url": "https://n.news.naver.com/mnews/article/422/0000937620?sid=102",
+     "orig": "http://www.yonhapnewstv.co.kr/news/AKR20261218124646sie",
+     "title": "평택 위험물 창고 붕괴사고, 고립자 2명 모두 숨진 채 발견"
     }
    ],
    "day": "2026-12-18",
@@ -4351,6 +4579,18 @@
      "url": "https://www.medicaltimes.com/Main/News/InformView.html?ID=11782&ref=naverpc",
      "orig": "https://www.medicaltimes.com/Main/News/InformView.html?ID=11782&ref=naverpc",
      "title": "SCL, 한국 안전위기관리 대상 '우수상'"
+    },
+    {
+     "source": "청년의사",
+     "url": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045599",
+     "orig": "https://www.docdocdoc.co.kr/news/articleView.html?idxno=3045599",
+     "title": "SCL, 한국 안전위기관리 대상 '우수상' 수상"
+    },
+    {
+     "source": "bokuennews.com",
+     "url": "http://www.bokuennews.com/news/article.html?no=288941",
+     "orig": "http://www.bokuennews.com/news/article.html?no=288941",
+     "title": "SCL, 한국 안전위기관리 대상 '우수상' 수상"
     }
    ],
    "day": "2026-12-17",
