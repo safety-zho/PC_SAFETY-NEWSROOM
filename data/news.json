@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T20:05+09:00",
+ "updatedAt": "2026-12-19T08:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,52 +25,199 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
-   "id": "6ca920888c37",
-   "title": "[속보] 평택 위험물 창고 붕괴 고립자 2명 중 1명 숨진 채 발견",
-   "url": "https://n.news.naver.com/mnews/article/015/0005367277?sid=102",
-   "source": "한국경제",
-   "cat": "sev",
-   "day": "2026-12-18",
-   "count": 29
-  },
-  {
-   "id": "7be70eb45f84",
-   "title": "평택 위험물 창고 붕괴 사고 '12시간'…고립된 작업자 2명 생사 불명",
-   "url": "https://n.news.naver.com/mnews/article/421/0009351955?sid=102",
-   "source": "뉴스1",
+   "id": "4edc2c400798",
+   "title": "명일동 땅꺼짐 사고 발생 후 20개월만에 복구 구간 합동점검했더니…",
+   "url": "https://n.news.naver.com/mnews/article/016/0002739154?sid=102",
+   "source": "헤럴드경제",
    "cat": "acc",
-   "day": "2026-12-18",
-   "count": 15
+   "day": "2026-12-19",
+   "count": 1
   },
   {
-   "id": "710776ca1f9d",
-   "title": "산업안전상생재단 이사장에 권기섭 전 고용노동부 차관",
-   "url": "https://n.news.naver.com/mnews/article/015/0005367387?sid=102",
-   "source": "한국경제",
-   "cat": "law",
-   "day": "2026-12-18",
-   "count": 6
+   "id": "db5a3d404612",
+   "title": "꼭꼭 숨은 채용 플랫폼 ‘산재 정보’…“개별 공고에 표시해야”",
+   "url": "https://n.news.naver.com/mnews/article/028/0002837596?sid=102",
+   "source": "한겨레",
+   "cat": "tech",
+   "day": "2026-12-19",
+   "count": 1
   },
   {
-   "id": "050115fc9697",
-   "title": "평택 창고 붕괴 2명 사망⋯노동부, 엄정 수사·특별감독 착수",
-   "url": "https://www.etoday.co.kr/news/view/2662754",
-   "source": "이투데이",
+   "id": "406c4e725f6a",
+   "title": "여수시, 근로자 대상 근골격계질환 예방교육 개최",
+   "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000094699",
+   "source": "전남일보",
+   "cat": "hlt",
+   "day": "2026-12-19",
+   "count": 1
+  },
+  {
+   "id": "0e3cd4c908a3",
+   "title": "평택 창고 사고로 고립됐던 2명 사망",
+   "url": "https://n.news.naver.com/mnews/article/023/0004016303?sid=102",
+   "source": "조선일보",
    "cat": "sev",
-   "day": "2026-12-18",
-   "count": 6
-  },
-  {
-   "id": "956621e9f42f",
-   "title": "평택 창고 선반 붕괴 21시간 만에 고립자 2명 모두 숨진 채 발견",
-   "url": "https://n.news.naver.com/mnews/article/001/0016507555?sid=102",
-   "source": "연합뉴스",
-   "cat": "sev",
-   "day": "2026-12-18",
-   "count": 6
+   "day": "2026-12-19",
+   "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "명일동 땅꺼짐 사고 발생 후 20개월만에 복구 구간 합동점검했더니…",
+   "summary": "점검 결과 사고 이후 터널 주변 지반을 안정시키기 위한 보강 작업이 기존보다 강화됐고, 지반을 굳히는... 명일동 사고는 지난해 3월 24일 서울 강동구 동남로에서 지하철 9호선 연장 터널 공사 중 도로가 무너지면서...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002739154?sid=102",
+   "orig": "https://biz.heraldcorp.com/article/10974425?ref=naver",
+   "source": "헤럴드경제",
+   "published": "2026-12-19T07:16+09:00",
+   "cat": "acc",
+   "id": "4edc2c400798",
+   "related": [],
+   "day": "2026-12-19",
+   "watch": []
+  },
+  {
+   "title": "꼭꼭 숨은 채용 플랫폼 ‘산재 정보’…“개별 공고에 표시해야”",
+   "summary": "하지만 한겨레가 19일 최근 중대재해 및 산업재해 사망사고가 발생한 기업들이 지난 10일 이후 올린 채용 공고를 분석한 결과 산재 발생 기업이라는 표시를 찾아보기 어려웠다. 채용 플랫폼들이 산재 정보를 구직자가 찾기...",
+   "url": "https://n.news.naver.com/mnews/article/028/0002837596?sid=102",
+   "orig": "https://www.hani.co.kr/arti/society/society_general/1292716.html",
+   "source": "한겨레",
+   "published": "2026-12-19T07:02+09:00",
+   "cat": "tech",
+   "id": "db5a3d404612",
+   "related": [],
+   "day": "2026-12-19",
+   "watch": []
+  },
+  {
+   "title": "서삼석 의원, '농기계 사고 방지법' 대표발의",
+   "summary": "현 행'농업기계화 촉진법'은 농업기계의 안전성을 확보하고 농작업 중 발생할 수 있는 사고를 예방하기 위해 농업용 트랙터, 콤바인 등 안전관리대상 농업기계의 소유자나 사용자가 안전장치의 구조를 임의로 개조하거나...",
+   "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725205",
+   "orig": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725205",
+   "source": "뉴스프리존",
+   "published": "2026-12-19T06:26+09:00",
+   "cat": "acc",
+   "id": "c36d56a36174",
+   "related": [],
+   "day": "2026-12-19",
+   "watch": []
+  },
+  {
+   "title": "여수시, 근로자 대상 근골격계질환 예방교육 개최",
+   "summary": "시는 '산업안전보건기준에 관한 규칙'에 따라 3년 주기로 이 조사를 시행해 현업근로자의 작업내용과 작업자세, 작업환경 등을 분석하고 근골격계질환 발생 위험요인과 증상호소자를 파악했다. 물리치료사 전문강사를...",
+   "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000094699",
+   "orig": "https://www.jnilbo.com/news/articleView.html?idxno=90000094699",
+   "source": "전남일보",
+   "published": "2026-12-19T01:30+09:00",
+   "cat": "hlt",
+   "id": "406c4e725f6a",
+   "related": [],
+   "day": "2026-12-19",
+   "watch": []
+  },
+  {
+   "title": "평택 창고 사고로 고립됐던 2명 사망",
+   "summary": "소방 당국은 작업자들이 지게차로 하역 작업을 하던 중 철제 선반을 건드리면서 붕괴 사고가 발생한 것으로 보고 있다. 7단짜리 선반에는 석유류 제품 등이 빼곡하게 쌓여 있었다고 한다. 사고가 난 창고는 연면적 1874...",
+   "url": "https://n.news.naver.com/mnews/article/023/0004016303?sid=102",
+   "orig": "https://www.chosun.com/national/national_general/2026/12/19/LCSMR3CJA5AZRCYPGOJ4I2KM7Y/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "source": "조선일보",
+   "published": "2026-12-19T00:37+09:00",
+   "cat": "sev",
+   "id": "0e3cd4c908a3",
+   "related": [],
+   "day": "2026-12-19",
+   "watch": []
+  },
+  {
+   "title": "한전, 'AI 기반 발전설비 안전관리 체계' 신뢰성 확보",
+   "summary": "에너지·금융·채용·의료·먹는물·산업안전 분야의 참여기관 6곳 가운데 공공기관은 한전이 유일하다.... 위험에 대응하는 방안, AI의 판단 근거를 설명하는 방식, 이용자 보호, 사람의 관리·감독, 관련 문서 관리 등...",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2033097",
+   "orig": "https://www.m-i.kr/news/articleView.html?idxno=2033097",
+   "source": "m-i.kr",
+   "published": "2026-12-18T23:28+09:00",
+   "cat": "law",
+   "id": "1d125679cc4f",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "안전보건공단, 외국인 안전리더 확대 · 활동 지원",
+   "summary": "한국산업안전보건공단(KOSHA)이 외국인 안전리더를 확대하며 이들의 활동을 지원하고 있다. 이를 통해 외국인 노동자가 안전하고 건강하게 일할 수 있는 환경을 조성하고 있다. 16일에는 공단 본부에서 우수 외국인...",
+   "url": "https://www.todayenergy.kr/news/articleView.html?idxno=307248",
+   "orig": "https://www.todayenergy.kr/news/articleView.html?idxno=307248",
+   "source": "투데이에너지",
+   "published": "2026-12-18T22:44+09:00",
+   "cat": "tech",
+   "id": "badf4a38e463",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "'2명 사망' 평택 창고 붕괴 사고…8개월 전 선반 안전점검 '적합'",
+   "summary": "경기남부경찰청 중대재해수사팀은 선반 붕괴 원인과 업체의 안전관리 실태 등 사고 전반을 수사할 방침이라고 18일 밝혔다. 중대재해수사팀은 평택경찰서의 기초 조사가 마무리되는 대로 사건을 넘겨받아 숨진...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009353836?sid=102",
+   "orig": "https://www.news1.kr/local/gyeonggi/6392170",
+   "source": "뉴스1",
+   "published": "2026-12-18T22:33+09:00",
+   "cat": "sev",
+   "id": "9d4223e3d153",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "안전공업 참사 9개월…정창희 산업단지 안전대책 촉구",
+   "summary": "산업시설에서 발생한 대형 화재는 근로자의 생명은 물론 인근 주민의 생활환경과 건강에도 영향을 미칠 수 있는 만큼 재난 대응 범위를 지역사회 전반으로 넓혀야 한다는 취지다. 구체적인 과제로 공장과 산업시설의...",
+   "url": "https://www.ccdailynews.com/news/articleView.html?idxno=2457474",
+   "orig": "https://www.ccdailynews.com/news/articleView.html?idxno=2457474",
+   "source": "충청일보",
+   "published": "2026-12-18T22:02+09:00",
+   "cat": "sev",
+   "id": "02da0e6ad26a",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "한난, AI를 미래 성장축으로… 경영·운영·서비스·안전 4대혁신 추진",
+   "summary": "한난은 'AI로 에너지와 사람을 연결하는 AX: 한난'을 비전으로 정하고 경영·운영·서비스·안전 혁신 4대 전략방향과 12개 전략과제를 추진한다. 전담조직인 AX추진처와 기관장이 주관하는 AX위원회를 중심으로...",
+   "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=364717",
+   "orig": "http://www.biztribune.co.kr/news/articleView.html?idxno=364717",
+   "source": "biztribune.co.kr",
+   "published": "2026-12-18T20:20+09:00",
+   "cat": "tech",
+   "id": "a10b2fdaa013",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "강기윤 창원시장, 연말연시 민생·안전 총력 당부",
+   "summary": "복지·보건 및 상수도 분야에서는 시민 체감도를 높이는 선제적 행정을... 지역의 오랜 숙원사업과 미래 먹거리 산업 육성에 대한 강한 추진 의지도 드러냈다. 강...",
+   "url": "http://www.breaknews.com/1261774",
+   "orig": "http://www.breaknews.com/1261774",
+   "source": "브레이크뉴스",
+   "published": "2026-12-18T20:14+09:00",
+   "cat": "hlt",
+   "id": "8fd380dd3ebd",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "\"터질라\" 붕괴 창고 '21시간' 수색‥결국 2명 주검으로",
+   "summary": "◀ 앵커 ▶ 어제 낮 경기 평택의 위험물 보관창고에서 난 붕괴 사고로 잔해물에 깔려 고립됐던 작업자 2명이 끝내 모두 숨진 채 발견됐습니다. 붕괴 사고 원인을 밝히기 위한 경찰 수사도 시작됐습니다. 이정숙...",
+   "url": "https://n.news.naver.com/mnews/article/214/0001543140?sid=102",
+   "orig": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001673_37004.html",
+   "source": "MBC",
+   "published": "2026-12-18T20:06+09:00",
+   "cat": "acc",
+   "id": "a929c0ae306c",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
   {
    "title": "인도 탄광 참사 사망자 42명으로…유독가스·추가 폭발 위험에 수색 난...",
    "summary": "파손돼 사고 지점에 도달하는 데 최대 닷새가 더 걸릴 수 있다는 전망도 나왔다. 구조 작업을 지원하는... ECL은 초기 조사에서 석탄 채굴 과정 중 축적된 메탄가스가 폭발한 것으로 추정했다. 인도 당국은 민간 운영업체...",
@@ -171,7 +318,14 @@
    "published": "2026-12-18T17:54+09:00",
    "cat": "acc",
    "id": "0fad81e8e12d",
-   "related": [],
+   "related": [
+    {
+     "source": "한스경제",
+     "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896228",
+     "orig": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896228",
+     "title": "평택시, 청북읍 창고 붕괴로 1명 사망…실종자 구조 총력"
+    }
+   ],
    "day": "2026-12-18",
    "watch": []
   },
@@ -366,7 +520,14 @@
    "published": "2026-12-18T16:56+09:00",
    "cat": "sev",
    "id": "88d03aca1f56",
-   "related": [],
+   "related": [
+    {
+     "source": "idaegu.co.kr",
+     "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=568842",
+     "orig": "https://www.idaegu.co.kr/news/articleView.html?idxno=568842",
+     "title": "중부내륙고속도로서 청소 작업하던 60대, 작업차에 치여 숨져"
+    }
+   ],
    "day": "2026-12-18",
    "watch": []
   },
@@ -503,7 +664,14 @@
    "published": "2026-12-18T16:38+09:00",
    "cat": "sev",
    "id": "ba05a2718334",
-   "related": [],
+   "related": [
+    {
+     "source": "yonhapnewstv.co.kr",
+     "url": "https://n.news.naver.com/mnews/article/422/0000937769?sid=161",
+     "orig": "http://www.yonhapnewstv.co.kr/news/MYH20261218201622muu",
+     "title": "'평택 창고 선반 붕괴' 작업자 2명 사망…특별감독 실시"
+    }
+   ],
    "day": "2026-12-18",
    "watch": []
   },
@@ -1357,6 +1525,12 @@
      "url": "https://n.news.naver.com/mnews/article/079/0004221883?sid=102",
      "orig": "https://www.nocutnews.co.kr/news/6624200?utm_source=naver&utm_medium=article&utm_campaign=20261218163703",
      "title": "'2명 사망' 평택 위험물 창고 붕괴…경기남부청이 수사"
+    },
+    {
+     "source": "TV조선",
+     "url": "https://n.news.naver.com/mnews/article/448/0000658370?sid=102",
+     "orig": "https://news.tvchosun.com/site/data/html_dir/2026/12/18/2026121890294.html",
+     "title": "평택 위험물 창고 붕괴 매몰자 2명 사망…경찰, 중대재해수사팀 투입"
     }
    ],
    "day": "2026-12-18",
@@ -1521,7 +1695,14 @@
    "published": "2026-12-18T13:54+09:00",
    "cat": "tech",
    "id": "490739cdfd5d",
-   "related": [],
+   "related": [
+    {
+     "source": "tournews21.com",
+     "url": "https://www.tournews21.com/news/articleView.html?idxno=150794",
+     "orig": "https://www.tournews21.com/news/articleView.html?idxno=150794",
+     "title": "파주시, 재난안전 특별교부세 15억 확보…AI 침수예측·배수시설 개선 ..."
+    }
+   ],
    "day": "2026-12-18",
    "watch": []
   },
@@ -1631,6 +1812,12 @@
      "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506128",
      "orig": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506128",
      "title": "가톨릭관동대, 강원근로자건강센터 지역운영위원회 개최···근로자 건..."
+    },
+    {
+     "source": "비욘드포스트",
+     "url": "http://www.beyondpost.co.kr/view.php?ud=20261219002016139892e75d13a3_30",
+     "orig": "http://www.beyondpost.co.kr/view.php?ud=20261219002016139892e75d13a3_30",
+     "title": "가톨릭관동대 강원근로자건강센터, 지역운영위원회 새로 구성"
     }
    ],
    "day": "2026-12-18",
@@ -1721,6 +1908,12 @@
      "url": "https://n.news.naver.com/mnews/article/057/0001983318?sid=102",
      "orig": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5237125",
      "title": "평택 창고 고립자 2명, 21시간 만에 숨진 채 발견"
+    },
+    {
+     "source": "SBS",
+     "url": "https://n.news.naver.com/mnews/article/055/0001411582?sid=102",
+     "orig": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900132&plink=ORI&cooper=NAVER",
+     "title": "'평택 창고 붕괴' 21시간 만에…고립 작업자 숨진 채 발견"
     }
    ],
    "day": "2026-12-18",
@@ -1909,6 +2102,12 @@
      "url": "https://www.jjan.kr/article/20261218500061",
      "orig": "https://www.jjan.kr/article/20261218500061",
      "title": "전주 농수산물도매시장서 암모니아 가스 누출"
+    },
+    {
+     "source": "jeollailbo.com",
+     "url": "http://www.jeollailbo.com/news/articleView.html?idxno=820279",
+     "orig": "http://www.jeollailbo.com/news/articleView.html?idxno=820279",
+     "title": "전주농수산물시장에서 암모니아 가스 누출, 인명 피해는 없어"
     }
    ],
    "day": "2026-12-18",
@@ -220010,21 +220209,6 @@
    "related": [],
    "day": "2026-09-20",
    "watch": []
-  },
-  {
-   "title": "허영인 SPC 회장, '안전경영 투자 1000억' 약속에도 산재 되풀이",
-   "summary": "하지만 SPC삼립과 SPL, 양 계열사의 사고 산업재해 승인 건수는 지난해부터 다시 증가세를 나타내고 있다. 올해 상반기에만 산재 승인 14건 허 회장이 안전경영 투자 계획을 직접 내놓은 것은 2022년 10월이다. 당시 SPL...",
-   "url": "https://www.the-today.com/news/articleView.html?idxno=90395",
-   "source": "the-today.com",
-   "published": "2026-09-19T00:00+09:00",
-   "cat": "tech",
-   "id": "5155d58a9c7f",
-   "related": [],
-   "day": "2026-09-19",
-   "watch": [
-    "SPC 회장",
-    "허영인"
-   ]
   }
  ]
 }
