@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T18:53+09:00",
+ "updatedAt": "2026-12-18T20:05+09:00",
  "categories": [
   {
    "id": "sev",
@@ -52,25 +52,77 @@
    "count": 6
   },
   {
-   "id": "a3fbf0897e76",
-   "title": "반도건설, 건설재해근로자 지원금 1억원 기탁… 10년간 누적 10억원",
-   "url": "https://n.news.naver.com/mnews/article/243/0000107327?sid=101",
-   "source": "economist.co.kr",
-   "cat": "law",
-   "day": "2026-12-18",
-   "count": 6
-  },
-  {
    "id": "050115fc9697",
    "title": "평택 창고 붕괴 2명 사망⋯노동부, 엄정 수사·특별감독 착수",
    "url": "https://www.etoday.co.kr/news/view/2662754",
    "source": "이투데이",
    "cat": "sev",
    "day": "2026-12-18",
-   "count": 5
+   "count": 6
+  },
+  {
+   "id": "956621e9f42f",
+   "title": "평택 창고 선반 붕괴 21시간 만에 고립자 2명 모두 숨진 채 발견",
+   "url": "https://n.news.naver.com/mnews/article/001/0016507555?sid=102",
+   "source": "연합뉴스",
+   "cat": "sev",
+   "day": "2026-12-18",
+   "count": 6
   }
  ],
  "articles": [
+  {
+   "title": "인도 탄광 참사 사망자 42명으로…유독가스·추가 폭발 위험에 수색 난...",
+   "summary": "파손돼 사고 지점에 도달하는 데 최대 닷새가 더 걸릴 수 있다는 전망도 나왔다. 구조 작업을 지원하는... ECL은 초기 조사에서 석탄 채굴 과정 중 축적된 메탄가스가 폭발한 것으로 추정했다. 인도 당국은 민간 운영업체...",
+   "url": "https://n.news.naver.com/mnews/article/119/0003168219?sid=104",
+   "orig": "https://www.dailian.co.kr/news/view/1729350/?sc=Naver",
+   "source": "데일리안",
+   "published": "2026-12-18T20:00+09:00",
+   "cat": "sev",
+   "id": "ab836da2b81e",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "위험하면 눈치 보지 않고 작업 중지…양승조 현장 안전경영 주문",
+   "summary": "겨울철 안전관리 상태를 점검하고 있다. 사진=한국수자원공사 제공 근로자들이 추위를 피하고 몸을 녹일... 겨울철 안전관리 실태를 점검했다. 지난 10일 전사 안전보건 점검회의를 주재한 지 8일 만에 건설현장으로...",
+   "url": "https://www.ccdailynews.com/news/articleView.html?idxno=2457460",
+   "orig": "https://www.ccdailynews.com/news/articleView.html?idxno=2457460",
+   "source": "충청일보",
+   "published": "2026-12-18T19:44+09:00",
+   "cat": "tech",
+   "id": "9181e0a9618b",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "건설노조, 학동4구역 건설노동자들에게 맞춤형 깔창 지원",
+   "summary": "노조는 \"추락, 붕괴 등 사고뿐만 아니라 반복 작업으로 인한 근골격계 질환을 예방하자는 취지\"라며 \"노사정 산업안전보건 협력의 모범사례가 되기를 기대한다\"고 설명했습니다.",
+   "url": "https://n.news.naver.com/mnews/article/056/0012316238?sid=102",
+   "orig": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742810&ref=A",
+   "source": "KBS",
+   "published": "2026-12-18T19:12+09:00",
+   "cat": "hlt",
+   "id": "1ce1f98b4228",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "광주 학동 참사 현장서 지역 노사정 건설 산재 예방 손잡아",
+   "summary": "지역 노사정은 △참사의 교훈을 바탕으로 노사정이 힘을 모아 건설 안전의 모범 환경 조성 △노조와 원청, 협력업체 및 기관이 함께하는 노사정 상생의 산업 안전보건 협력 모델 구축 △건설노동자의 근골격계 직업성...",
+   "url": "https://www.laborplus.co.kr/news/articleView.html?idxno=42030",
+   "orig": "https://www.laborplus.co.kr/news/articleView.html?idxno=42030",
+   "source": "laborplus.co.kr",
+   "published": "2026-12-18T18:53+09:00",
+   "cat": "hlt",
+   "id": "cdfb9c8d1eab",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
   {
    "title": "충남도, 가축전염병 방역·농산물 안전관리 강화…전문농업인 육성",
    "summary": "# 천안 공영도매시장 유통 농산물 100건 잔류농약 검사 '적합' 충남도 보건환경연구원이... 충청남도 명장은 해당 직종에서 15년 이상 종사하고 도내 산업현장에서 5년 이상 근무한 숙련기술인 가운데 기술 보유 수준과...",
@@ -1125,6 +1177,12 @@
      "url": "https://n.news.naver.com/mnews/article/422/0000937723?sid=102",
      "orig": "http://www.yonhapnewstv.co.kr/news/AKR20261218170929Zem",
      "title": "노동부, 2명 숨진 평택 물류창고 사고 특별감독…작업중지 명령"
+    },
+    {
+     "source": "세이프타임즈",
+     "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248761",
+     "orig": "https://www.safetimes.co.kr/news/articleView.html?idxno=248761",
+     "title": "노동부, 평택 물류창고 선반 붕괴 사망사고에 '특별감독'"
     }
    ],
    "day": "2026-12-18",
@@ -1176,6 +1234,12 @@
      "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238335",
      "orig": "https://www.labortoday.co.kr/news/articleView.html?idxno=238335",
      "title": "평택 창고 선반 붕괴로 노동자 2명 사망, 노동부 특별감독"
+    },
+    {
+     "source": "newswhoplus.com",
+     "url": "https://www.newswhoplus.com/news/articleView.html?idxno=77558",
+     "orig": "https://www.newswhoplus.com/news/articleView.html?idxno=77558",
+     "title": "평택 물류창고 붕괴로 2명 사망…노동부, 특별감독 착수 방침"
     }
    ],
    "day": "2026-12-18",
@@ -1561,7 +1625,14 @@
    "published": "2026-12-18T13:12+09:00",
    "cat": "law",
    "id": "29317cd298f5",
-   "related": [],
+   "related": [
+    {
+     "source": "이뉴스투데이",
+     "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506128",
+     "orig": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506128",
+     "title": "가톨릭관동대, 강원근로자건강센터 지역운영위원회 개최···근로자 건..."
+    }
+   ],
    "day": "2026-12-18",
    "watch": []
   },
@@ -1644,6 +1715,12 @@
      "url": "https://n.news.naver.com/mnews/article/052/0002448868?sid=102",
      "orig": "https://www.ytn.co.kr/_ln/0103_202612181827086174",
      "title": "'창고 선반 붕괴' 2명 숨진 채 발견...경찰, 수사 착수"
+    },
+    {
+     "source": "MBN",
+     "url": "https://n.news.naver.com/mnews/article/057/0001983318?sid=102",
+     "orig": "http://www.mbn.co.kr/pages/news/newsView.php?news_seq_no=5237125",
+     "title": "평택 창고 고립자 2명, 21시간 만에 숨진 채 발견"
     }
    ],
    "day": "2026-12-18",
@@ -3165,6 +3242,12 @@
      "url": "https://www.ngetnews.com/news/articleView.html?idxno=557244",
      "orig": "https://www.ngetnews.com/news/articleView.html?idxno=557244",
      "title": "서부산스마트밸리 통합관제센터 구축 완료… 산단 안전관리 강화"
+    },
+    {
+     "source": "mediaus.co.kr",
+     "url": "https://www.mediaus.co.kr/news/articleView.html?idxno=319687",
+     "orig": "https://www.mediaus.co.kr/news/articleView.html?idxno=319687",
+     "title": "분산된 안전 설비 한곳에서 관리…서부산스마트밸리 통합관제센터 가동"
     }
    ],
    "day": "2026-12-18",
