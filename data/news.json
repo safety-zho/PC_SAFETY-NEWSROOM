@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T11:08+09:00",
+ "updatedAt": "2026-12-18T11:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,13 +25,31 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
+   "id": "6ca920888c37",
+   "title": "[속보] 평택 위험물 창고 붕괴 고립자 2명 중 1명 숨진 채 발견",
+   "url": "https://n.news.naver.com/mnews/article/015/0005367277?sid=102",
+   "source": "한국경제",
+   "cat": "sev",
+   "day": "2026-12-18",
+   "count": 14
+  },
+  {
    "id": "7be70eb45f84",
    "title": "평택 위험물 창고 붕괴 사고 '12시간'…고립된 작업자 2명 생사 불명",
    "url": "https://n.news.naver.com/mnews/article/421/0009351955?sid=102",
    "source": "뉴스1",
    "cat": "acc",
    "day": "2026-12-18",
-   "count": 4
+   "count": 5
+  },
+  {
+   "id": "d07ed0d482e6",
+   "title": "평택시, 화학물질 보관창고 붕괴 사고 대응...구조·환경오염 방지 대책...",
+   "url": "https://www.kmaeil.com/news/articleView.html?idxno=662757",
+   "source": "경인매일",
+   "cat": "acc",
+   "day": "2026-12-18",
+   "count": 3
   },
   {
    "id": "a3fbf0897e76",
@@ -50,27 +68,289 @@
    "cat": "tech",
    "day": "2026-12-18",
    "count": 3
-  },
-  {
-   "id": "27d4fa9a8062",
-   "title": "부산항만공사, 내년 '안전 예산 464억원 편성' 6.5% 증액",
-   "url": "http://www.bizwnews.com/news/articleView.html?idxno=155722",
-   "source": "비즈월드",
-   "cat": "tech",
-   "day": "2026-12-18",
-   "count": 2
-  },
-  {
-   "id": "874de7dd4461",
-   "title": "BPA, 2027년 안전경영책임계획 수립…예산 464억 원 편성",
-   "url": "https://n.news.naver.com/mnews/article/079/0004221661?sid=102",
-   "source": "노컷뉴스",
-   "cat": "tech",
-   "day": "2026-12-18",
-   "count": 2
   }
  ],
  "articles": [
+  {
+   "title": "굽은다리역 이산화탄소 방출…5호선 정차 재개, 소화설비 안전기준은",
+   "summary": "공기 중 산소 농도를 낮춰 불을 끄는 원리다. 고용노동부와 산업안전보건공단이 2024년 3월 배포한... 2023년에도 지하철역 승강편의시설 공사 과정에서 이산화탄소가 방출돼 작업자들이 다치는 사고가 발생했다....",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16303911",
+   "orig": "https://www.topstarnews.net/news/articleView.html?idxno=16303911",
+   "source": "topstarnews.net",
+   "published": "2026-12-18T11:46+09:00",
+   "cat": "law",
+   "id": "9f0f00175e7d",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "[문경 24시] 김학홍 시장, 3대 현안사업 추진 방향 발표…재정·안전 중...",
+   "summary": "단산모노레일은 문경의 대표 관광시설로 자리 잡았지만 운행 중 정지 사고와 지반 침하 우려 등으로 3년... 열차 제작과 기반시설 구축, 서울역 역사 조성 등에 100억원 이상의 예산이 투입됐지만 차량 결함과 제작업체...",
+   "url": "https://n.news.naver.com/mnews/article/586/0000144629?sid=102",
+   "orig": "https://www.sisajournal.com/news/articleView.html?idxno=397993",
+   "source": "시사저널",
+   "published": "2026-12-18T11:45+09:00",
+   "cat": "law",
+   "id": "74770ef75993",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "‘평택 선반 붕괴’ 작업자 1명 숨져…지게차 운전자는 아직 못 찾아",
+   "summary": "하역 중 선반 건드려 자재 쏟아져…170여 명 투입 경기 평택 위험물 보관 창고 붕괴 사고로 고립됐던 작업자 1명이 숨진 채 발견됐다. 18일 경찰과 소방당국에 따르면 이날 오전 10시 13분쯤 평택시 청북읍 어연리의...",
+   "url": "https://n.news.naver.com/mnews/article/023/0004016169?sid=102",
+   "orig": "https://www.chosun.com/national/national_general/2026/12/18/HQFOTGLQ4FCY5ANJJXMG5LSJ24/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "source": "조선일보",
+   "published": "2026-12-18T11:41+09:00",
+   "cat": "sev",
+   "id": "c0ed5c0e7be2",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "인천시, 침수·보행안전부터 헬스케어까지 스마트도시 실증",
+   "summary": "/ 인천시 침수 대응과 보행약자 안전, 고령층 건강관리 등 시민 생활과 밀접한 도시문제를 스마트 기술로 해결하기 위한 인천시의 지역 맞춤형 사업이 추진 성과를 공유했다. 시민과 전문가, 행정기관이 함께 참여한 실증...",
+   "url": "http://www.newstown.co.kr/news/articleView.html?idxno=726106",
+   "orig": "http://www.newstown.co.kr/news/articleView.html?idxno=726106",
+   "source": "newstown.co.kr",
+   "published": "2026-12-18T11:40+09:00",
+   "cat": "tech",
+   "id": "99806aa87de2",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "쿠팡CLS, 배송기사 건강관리 제주까지 확대…다른 택배사들은?",
+   "summary": "배송기사들의 작업환경이 악화하면서 국내 택배·물류업체들이 배송 종사자들의 건강 보호와 안전사고... 지난 10월부터 시행된 제주특별자치도의 택배노동자 건강검진 지원 사업에도 택배사 중 유일하게 참여해...",
+   "url": "http://www.choicenews.co.kr/news/articleView.html?idxno=174152",
+   "orig": "http://www.choicenews.co.kr/news/articleView.html?idxno=174152",
+   "source": "choicenews.co.kr",
+   "published": "2026-12-18T11:38+09:00",
+   "cat": "law",
+   "id": "90ef1c920f6d",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "평택 창고 붕괴 사고로 작업자 1명 사망…40대 고립자 수색 계속",
+   "summary": "경기 평택시 한 위험물 보관 창고에서 발생한 선반 붕괴 사고로 고립됐던 작업자 2명 중 1명이 숨진 채 발견됐다. 소방당국에 따르면 경기도 소방재난본부는 18일 오전 10시13분 선반 잔해 아래에서 30대 남성 작업자...",
+   "url": "https://n.news.naver.com/mnews/article/119/0003168013?sid=102",
+   "orig": "https://www.dailian.co.kr/news/view/1729074/?sc=Naver",
+   "source": "데일리안",
+   "published": "2026-12-18T11:36+09:00",
+   "cat": "sev",
+   "id": "86b7ae9f139e",
+   "related": [
+    {
+     "source": "이데일리",
+     "url": "https://n.news.naver.com/mnews/article/018/0006427577?sid=102",
+     "orig": "https://www.edaily.co.kr/News/Read?newsId=02781446645679832&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "title": "[속보] 평택 물류창고 붕괴 사고…고립 작업자 1명 사망·1명 수색 중"
+    }
+   ],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "부산 신평·장림산단, AI 기반 스마트 안전관리체계 구축",
+   "summary": "부산 신평·장림산업단지에 인공지능(AI)과 정보통신기술(ICT)을 활용해 재난과 방범, 교통, 환경을 통합 관리하는 스마트 안전체계가 구축됐다. '2026년 제1회 부네치아 낙낙데이' 행사 모습/제공=부산시 부산시는...",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3786139",
+   "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3786139",
+   "source": "국제뉴스",
+   "published": "2026-12-18T11:36+09:00",
+   "cat": "tech",
+   "id": "cb66f00b38b8",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "계급장 떼고 붙는 포스코 회장 레이스…커진 장인화의 연임 리스크",
+   "summary": "잇따른 중대재해와 무분규 전통 붕괴…ESG 경영 성적표 부담 장 회장의 연임 과정에서 가장 뼈아픈 대목은 안전경영과 노사관계다. 지난해 포스코 제철소와 포스코이앤씨 건설 현장에서 사망사고가 잇따르면서 그룹...",
+   "url": "https://www.esgeconomy.com/news/articleView.html?idxno=17828",
+   "orig": "https://www.esgeconomy.com/news/articleView.html?idxno=17828",
+   "source": "esgeconomy.com",
+   "published": "2026-12-18T11:34+09:00",
+   "cat": "tech",
+   "id": "a6f30464ee88",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "공문서 365만건 AI로 찾는다…교통안전공단 'TS AI Mate' 운영",
+   "summary": "한국교통안전공단(TS) 직원들이 업무 자료를 일일이 등록하지 않아도 인공지능(AI)을 통해 필요한 정보를... 공단은 인공지능경영시스템(ISO/IEC 42001) 인증을 획득했으며, 한국지능정보사회진흥원(NIA)의 AI윤리...",
+   "url": "https://www.newspim.com/news/view/20261218000607",
+   "orig": "https://www.newspim.com/news/view/20261218000607",
+   "source": "뉴스핌",
+   "published": "2026-12-18T11:32+09:00",
+   "cat": "tech",
+   "id": "5553994223ce",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "위존, 생성형 AI로 석유화학 현장 위험성평가 검토 완료",
+   "summary": "위존은 PoC에서 축적한 작업안전 데이터 정제·표준DB 구축 노하우, 사고사례 연계 RAG 검토 파이프라인 설계, 정확도·오탐률 검증 기준과 현장 피드백과 운영 경험을 바탕으로 고객사가 구축 중인 서비스가...",
+   "url": "https://www.epnc.co.kr/news/articleView.html?idxno=411445",
+   "orig": "https://www.epnc.co.kr/news/articleView.html?idxno=411445",
+   "source": "epnc.co.kr",
+   "published": "2026-12-18T11:30+09:00",
+   "cat": "law",
+   "id": "cc2c11e4fb86",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "[아유경제_부동산] 국토부, 공공 건설현장 안전 관리 강화… 건설사고 ...",
+   "summary": "구체적으로 고소작업 중 추락, 건설기계 작업 중 끼임 등 주요 사망사고 예방을 위해 고위험 작업에 대한 사전작업허가제, 2인 1조 작업 강화, 추락방지시설 보강, 건설기계 이동동선 관리, 철거ㆍ해체 및 장비 점검ㆍ정비...",
+   "url": "http://www.areyou.co.kr/news/articleView.html?idxno=100347",
+   "orig": "http://www.areyou.co.kr/news/articleView.html?idxno=100347",
+   "source": "areyou.co.kr",
+   "published": "2026-12-18T11:28+09:00",
+   "cat": "acc",
+   "id": "878c3b776da7",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "[속보]평택 위험물 창고 붕괴, 고립된 1명 사망 확인…1명 수색중",
+   "summary": "경기 평택시 위험물 보관 창고 붕괴 사고 과정에서 무너진 선반에 깔려 고립됐던 작업자가 숨진 채 발견됐다. 사고 발생 21시간만 이다. 경기도소방재난본부는 18일 오전 10시 13분경 선반 잔해물 아래 고립된 채...",
+   "url": "https://n.news.naver.com/mnews/article/020/0003770791?sid=102",
+   "orig": "https://www.donga.com/news/Society/article/all/20261218/135224664/1",
+   "source": "동아일보",
+   "published": "2026-12-18T11:28+09:00",
+   "cat": "sev",
+   "id": "29b848b976d7",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "인천시, 침수·보행안전 등 생활밀착형 스마트도시 사업 추진",
+   "summary": "올해 시민참여형 스마트도시 리빙랩에서는 환경·교통·안전 분야 4개 과제가 진행됐다. 상습 침수지역의... 인천시는 현재 추진 중인 사업에 대한 전문 컨설팅과 기술 지원을 이어가는 한편, 2028년 정부 스마트빌리지 보급...",
+   "url": "https://www.ngonews.kr/news/articleView.html?idxno=246478",
+   "orig": "https://www.ngonews.kr/news/articleView.html?idxno=246478",
+   "source": "ngonews.kr",
+   "published": "2026-12-18T11:28+09:00",
+   "cat": "tech",
+   "id": "fc69f5e3bf04",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "포항 동빈내항에 달리던 차량 추락, 1명 심정지 병원 이송 [사건수첩]",
+   "summary": "18일 오전 8시 40분쯤 경북 포항시 북구 동빈동 동빈내항으로 제네시스 차량이 추락한 가운데 해경이 구조작업을 펼치고 있다. 경북소방본부 제공 사고 목격자는 '주행 중인 차량이 바다에 빠졌다'는 내용으로 당국에...",
+   "url": "https://n.news.naver.com/mnews/article/022/0004184081?sid=102",
+   "orig": "https://www.segye.com/newsView/20261218507078?OutUrl=naver",
+   "source": "세계일보",
+   "published": "2026-12-18T11:27+09:00",
+   "cat": "sev",
+   "id": "bef9cacf11db",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "DL건설, 국토부 안전평가 '우수'…사고 난 해 사망만인율은 미공개",
+   "summary": "7배…원청 관리 실효성이 관건 【 청년일보 】 지난해 8월 아파트 공사현장 추락 사망사고로 대표이사 등... 당시 이 현장에서는 낙하물 방지망 해체 작업을 하던 50대 하청 노동자가 6층 높이에서 떨어져 숨졌다....",
+   "url": "https://www.youthdaily.co.kr/news/article.html?no=231354",
+   "orig": "https://www.youthdaily.co.kr/news/article.html?no=231354",
+   "source": "youthdaily.co.kr",
+   "published": "2026-12-18T11:26+09:00",
+   "cat": "sev",
+   "id": "eee19d438cd4",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "[生기업TALK] 창립 50주년 신용보증기금, 창업기업의 성장이 지역 균형발...",
+   "summary": "산업안전보건 개선기업에 우대보증...전문 컨설팅 지원으로 자발적 안전보건 투자 환경 조성 신보는 대한산업보건협회와 '안전보건 경영 활성화를 위한 업무협약'을 체결했다고 밝혔다. 산업안전보건 환경을 개선하는...",
+   "url": "http://www.sisacast.kr/news/articleView.html?idxno=102935",
+   "orig": "http://www.sisacast.kr/news/articleView.html?idxno=102935",
+   "source": "sisacast.kr",
+   "published": "2026-12-18T11:24+09:00",
+   "cat": "hlt",
+   "id": "99875e562b8b",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "부산항만공사, 2027년 안전경영책임계획 수립…\"종사자 사망사고 제로화...",
+   "summary": "추진과제에는 고위험 작업의 사전·사후 안전조치 강화, 스마트 안전기술 적극 도입 등이 포함됐습니다. 특히 내년에는 안전분야 예산이 올해보다 늘어나는 만큼 시설물 안전 보강과 안전점검·진단 등을 적극 펼칠...",
+   "url": "http://news.lghellovision.net/news/articleView.html?idxno=566592",
+   "orig": "http://news.lghellovision.net/news/articleView.html?idxno=566592",
+   "source": "lghellovision.net",
+   "published": "2026-12-18T11:24+09:00",
+   "cat": "sev",
+   "id": "14ba83d8d0c8",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "[금융권 이모저모]교보생명, 퇴직연금 평가 보험업계 1위…고용노동부...",
+   "summary": "그래픽=교보생명 ◇교보생명, 퇴직연금 사업자 평가 보험업계 1위…고용노동부장관상 수상 교보생명은... 이 시상식은 한국디자인산업연합회가 주최하고 한국디자인진흥원, 산업통상부, 행정안전부 등이 후원하는...",
+   "url": "https://www.businessplus.kr/news/articleView.html?idxno=121698",
+   "orig": "https://www.businessplus.kr/news/articleView.html?idxno=121698",
+   "source": "businessplus.kr",
+   "published": "2026-12-18T11:16+09:00",
+   "cat": "law",
+   "id": "dbf5507f8485",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "이지에이아이, 조선업 AI 안전관리 논의 속 중소 조선 현장 성과",
+   "summary": "이지AI에 따르면 전남의 한 선박부품 제조기업은 시스템 도입 후 올해 한국산업안전보건공단 전남지역본부의 우수 안전관리 사례로 선정됐다. 또 다른 조선기자재 기업은 자체 예산을 투입해 솔루션 적용 사업장을...",
+   "url": "https://www.thebigdata.co.kr/view.php?ud=20261218110711189137600e7ec7_23",
+   "orig": "https://www.thebigdata.co.kr/view.php?ud=20261218110711189137600e7ec7_23",
+   "source": "thebigdata.co.kr",
+   "published": "2026-12-18T11:16+09:00",
+   "cat": "tech",
+   "id": "35da3d556f95",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "평택시, 화학물질 보관창고 붕괴 사고 대응...구조·환경오염 방지 대책...",
+   "summary": "18일 오전 11시 기준 나머지 1명에 대한 구조 작업이 진행 중이다. 최원용 평택시장은 사고 발생 직후 현장을 찾아 피해 현황과 구조 상황을 점검하고 소방 당국의 구조 활동이 원활하게 이뤄질 수 있도록 가용 인력과...",
+   "url": "https://www.kmaeil.com/news/articleView.html?idxno=662757",
+   "orig": "https://www.kmaeil.com/news/articleView.html?idxno=662757",
+   "source": "경인매일",
+   "published": "2026-12-18T11:14+09:00",
+   "cat": "acc",
+   "id": "d07ed0d482e6",
+   "related": [
+    {
+     "source": "뉴스핌",
+     "url": "https://www.newspim.com/news/view/20261218000597",
+     "orig": "https://www.newspim.com/news/view/20261218000597",
+     "title": "평택시, 청북읍 화학물질 보관창고 붕괴 사고 대응 강화"
+    },
+    {
+     "source": "뉴데일리",
+     "url": "https://gg.newdaily.co.kr/site/data/html/2026/12/18/2026121850135.html",
+     "orig": "https://gg.newdaily.co.kr/site/data/html/2026/12/18/2026121850135.html",
+     "title": "평택시, 청북읍 화학물질 보관창고 붕괴 사고 수습 총력"
+    }
+   ],
+   "day": "2026-12-18",
+   "watch": []
+  },
   {
    "title": "산재 잡는 AI 안전관리자, 이엠엑스 '무사히어로' 출시",
    "summary": "잇단 대형 사업장 사망 사고로 중대재해처벌법과 안전관리 책임에 대한 경영진의 압박이 커지는 가운데, 내년 1월 위험성평가 의무 위반 과태료 부과 시행까지 앞두고 있어 건설사업자 CEO들의 시름을 한층 덜어줄...",
@@ -94,6 +374,98 @@
    "cat": "tech",
    "id": "a0397ef0d065",
    "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "[속보] 평택 위험물 창고 붕괴 고립자 2명 중 1명 숨진 채 발견",
+   "summary": "경기 평택시의 한 위험물 보관 창고 선반 붕괴 사고로 고립됐던 작업자 2명 중 1명이 발생 20시간 만에 숨진 채 발견됐다. 18일 경찰과 소방당국에 따르면 이날 오전 10시13분께 평택시 청북읍 어연리의 위험물 보관 창고...",
+   "url": "https://n.news.naver.com/mnews/article/015/0005367277?sid=102",
+   "orig": "https://www.hankyung.com/article/2026121884627",
+   "source": "한국경제",
+   "published": "2026-12-18T11:04+09:00",
+   "cat": "sev",
+   "id": "6ca920888c37",
+   "related": [
+    {
+     "source": "KBS",
+     "url": "https://n.news.naver.com/mnews/article/056/0012316019?sid=102",
+     "orig": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742587&ref=A",
+     "title": "[속보] 평택 위험물 창고 붕괴 고립자 2명 중 1명 숨진 채 발견"
+    },
+    {
+     "source": "경향신문",
+     "url": "https://n.news.naver.com/mnews/article/032/0003489847?sid=102",
+     "orig": "https://www.khan.co.kr/article/202612181107001",
+     "title": "[속보]평택 위험물 창고 붕괴 고립자 2명 중 1명 숨진 채 발견"
+    },
+    {
+     "source": "채널A",
+     "url": "https://n.news.naver.com/mnews/article/449/0000371183?sid=102",
+     "orig": "https://www.ichannela.com/news/main/news_detailPage.do?publishId=000000565122",
+     "title": "[속보]평택 창고 붕괴 고립자 2명 중 1명 숨진 채 발견"
+    },
+    {
+     "source": "서울신문",
+     "url": "https://n.news.naver.com/mnews/article/081/0003710232?sid=102",
+     "orig": "https://www.seoul.co.kr/news/society/accident/2026/12/18/20261218500105?wlog_tag3=naver",
+     "title": "평택 위험물 창고 붕괴 고립자 2명 중 1명 숨진 채 발견"
+    },
+    {
+     "source": "뉴시스",
+     "url": "https://n.news.naver.com/mnews/article/003/0014392193?sid=102",
+     "orig": "https://www.newsis.com/view/NISX20261218_0003914780",
+     "title": "평택 위험물 창고 붕괴, 고립자 1명 사망…1명 수색 중"
+    },
+    {
+     "source": "조선일보",
+     "url": "https://n.news.naver.com/mnews/article/366/0001212564?sid=102",
+     "orig": "https://biz.chosun.com/topics/topics_social/2026/12/18/S7WQNMIM4RAPLBWAZ665LNPQKI/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "title": "평택 창고 붕괴 고립자 2명 중 1명 숨진 채 발견"
+    },
+    {
+     "source": "slist.kr",
+     "url": "https://www.slist.kr/news/articleView.html?idxno=790836",
+     "orig": "https://www.slist.kr/news/articleView.html?idxno=790836",
+     "title": "평택 위험물 창고 붕괴, 고립 작업자 1명 숨진 채 발견...1명 수색 중"
+    },
+    {
+     "source": "뉴스1",
+     "url": "https://n.news.naver.com/mnews/article/421/0009352822?sid=102",
+     "orig": "https://www.news1.kr/local/gyeonggi/6391427",
+     "title": "평택 위험물 창고 붕괴로 고립된 30대, 숨진 채 발견"
+    },
+    {
+     "source": "경인일보",
+     "url": "https://www.kyeongin.com/article/1777058",
+     "orig": "https://www.kyeongin.com/article/1777058",
+     "title": "평택 위험물 보관창고 고립 노동자 1명 숨진 채 발견"
+    },
+    {
+     "source": "연합뉴스",
+     "url": "https://n.news.naver.com/mnews/article/001/0016507376?sid=102",
+     "orig": "https://www.yna.co.kr/view/AKR20261218077800061?input=1195m",
+     "title": "평택 위험물창고 선반 붕괴 20시간만에 작업자 1명 숨진 채 발견"
+    },
+    {
+     "source": "TBS",
+     "url": "http://tbs.seoul.kr/news/newsView.do?typ_800=7&idx_800=3539018&seq_800=20531910",
+     "orig": "http://tbs.seoul.kr/news/newsView.do?typ_800=7&idx_800=3539018&seq_800=20531910",
+     "title": "평택 위험물창고 작업자 1명 숨진 채 발견…선반 붕괴 20시간만"
+    },
+    {
+     "source": "서울경제",
+     "url": "https://n.news.naver.com/mnews/article/011/0004694270?sid=102",
+     "orig": "https://www.sedaily.com/article/20128391?ref=naver",
+     "title": "평택 물류창고 붕괴 고립자 2명 중 1명 숨진 채 발견"
+    },
+    {
+     "source": "한국일보",
+     "url": "https://n.news.naver.com/mnews/article/469/0000972250?sid=102",
+     "orig": "https://www.hankookilbo.com/news/article/A2026121810570005241?did=NA",
+     "title": "평택 위험물 보관창고 고립 근로자 1명 숨진 채 발견"
+    }
+   ],
    "day": "2026-12-18",
    "watch": []
   },
@@ -621,7 +993,14 @@
    "published": "2026-12-18T09:22+09:00",
    "cat": "tech",
    "id": "b77bf5463c12",
-   "related": [],
+   "related": [
+    {
+     "source": "국제뉴스",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3786147",
+     "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3786147",
+     "title": "한국식품안전관리인증원, ESG 혁신대상 3년 연속 수상…제품혁신상"
+    }
+   ],
    "day": "2026-12-18",
    "watch": []
   },
@@ -947,7 +1326,14 @@
    "published": "2026-12-18T07:04+09:00",
    "cat": "acc",
    "id": "8f3ade99de84",
-   "related": [],
+   "related": [
+    {
+     "source": "gokorea.kr",
+     "url": "https://www.gokorea.kr/news/articleView.html?idxno=889688",
+     "orig": "https://www.gokorea.kr/news/articleView.html?idxno=889688",
+     "title": "평택 위험물 창고 선반 붕괴…밤샘 구조에도 고립 2명 못 찾아"
+    }
+   ],
    "day": "2026-12-18",
    "watch": []
   },
@@ -1082,6 +1468,12 @@
      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3786094",
      "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3786094",
      "title": "[속보] 평택 위험물 창고 붕괴 사고…고립자 2명 중 1명 숨진 채 발견"
+    },
+    {
+     "source": "국민일보",
+     "url": "https://n.news.naver.com/mnews/article/005/0001892108?sid=102",
+     "orig": "https://www.kmib.co.kr/article/20261218500168",
+     "title": "‘평택 위험물 창고 붕괴 사고’ 고립 작업자 1명 숨진 채 발견"
     }
    ],
    "day": "2026-12-18",
@@ -1264,6 +1656,12 @@
      "url": "https://n.news.naver.com/mnews/article/056/0012315910?sid=102",
      "orig": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742374&ref=A",
      "title": "평택 위험물 창고 선반 붕괴 18시간째 구조 중…2명 여전히 고립"
+    },
+    {
+     "source": "파이낸셜뉴스",
+     "url": "https://n.news.naver.com/mnews/article/014/0005621353?sid=102",
+     "orig": "https://www.fnnews.com/news/202612181131393079",
+     "title": "평택 물류창고 선반 붕괴…20시간 만에 1명 구조했으나 사망"
     }
    ],
    "day": "2026-12-17",
@@ -1330,7 +1728,14 @@
    "published": "2026-12-17T21:20+09:00",
    "cat": "acc",
    "id": "59a7edc4ba7a",
-   "related": [],
+   "related": [
+    {
+     "source": "cnbnews.com",
+     "url": "https://www.cnbnews.com/news/articleView.html?idxno=1029100",
+     "orig": "https://www.cnbnews.com/news/articleView.html?idxno=1029100",
+     "title": "일산차병원, 방사선안전관리 우수기관 표창 수상"
+    }
+   ],
    "day": "2026-12-17",
    "watch": []
   },
@@ -1641,6 +2046,18 @@
      "url": "https://n.news.naver.com/mnews/article/022/0004184031?sid=102",
      "orig": "https://www.segye.com/newsView/20261218503326?OutUrl=naver",
      "title": "2명 여전히 고립…평택 위험물 창고서 선반 붕괴, 16시간째 구조 난항"
+    },
+    {
+     "source": "강원일보",
+     "url": "https://n.news.naver.com/mnews/article/087/0001238955?sid=102",
+     "orig": "https://www.kwnews.co.kr/article/20261218500112",
+     "title": "[속보] 평택 위험물 창고 선반 붕괴로 고립된 2명 중 1명 숨진 채 발견"
+    },
+    {
+     "source": "MBC",
+     "url": "https://n.news.naver.com/mnews/article/214/0001543022?sid=102",
+     "orig": "https://imnews.imbc.com/news/2026/society/article/10001544_36918.html",
+     "title": "'선반 붕괴' 평택 위험물 창고 고립자 2명 중 1명 숨진 채 발견"
     }
    ],
    "day": "2026-12-17",
@@ -1864,7 +2281,14 @@
    "published": "2026-12-17T17:51+09:00",
    "cat": "acc",
    "id": "98728fe394a1",
-   "related": [],
+   "related": [
+    {
+     "source": "SBS",
+     "url": "https://n.news.naver.com/mnews/article/055/0001411451?sid=102",
+     "orig": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899312&plink=ORI&cooper=NAVER",
+     "title": "평택시, '창고 선반 붕괴' 여파 위험물 관리천 유입 차단 총력"
+    }
+   ],
    "day": "2026-12-17",
    "watch": []
   },
@@ -3174,6 +3598,18 @@
      "url": "https://www.ppss.kr/news/articleView.html?idxno=327294",
      "orig": "https://www.ppss.kr/news/articleView.html?idxno=327294",
      "title": "평택 위험물 창고 선반 붕괴…작업자 2명 고립, 밤샘 구조 난항"
+    },
+    {
+     "source": "segyebiz.com",
+     "url": "http://www.segyebiz.com/newsView/20261218507181?OutUrl=naver",
+     "orig": "http://www.segyebiz.com/newsView/20261218507181?OutUrl=naver",
+     "title": "평택 위험물 창고 선반 붕괴…고립자 2명 중 1명 숨진 채 발견"
+    },
+    {
+     "source": "ifm.kr",
+     "url": "https://news.ifm.kr/news/articleView.html?idxno=487723",
+     "orig": "https://news.ifm.kr/news/articleView.html?idxno=487723",
+     "title": "평택 위험물 창고 선반 붕괴…고립 작업자 1명 숨져"
     }
    ],
    "day": "2026-12-17",
@@ -3903,6 +4339,18 @@
      "url": "https://www.gukjenews.com/news/articleView.html?idxno=3785522",
      "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3785522",
      "title": "코레일관광네트웍스, 한국안전위기관리 대상 공공기관 우수상 수상"
+    },
+    {
+     "source": "머니투데이",
+     "url": "https://n.news.naver.com/mnews/article/008/0005457263?sid=101",
+     "orig": "https://www.mt.co.kr/stock/2026/12/18/2026121809342594627",
+     "title": "SCL, 한국 안전위기관리 대상 '우수상' 수상"
+    },
+    {
+     "source": "메디칼타임즈",
+     "url": "https://www.medicaltimes.com/Main/News/InformView.html?ID=11782&ref=naverpc",
+     "orig": "https://www.medicaltimes.com/Main/News/InformView.html?ID=11782&ref=naverpc",
+     "title": "SCL, 한국 안전위기관리 대상 '우수상'"
     }
    ],
    "day": "2026-12-17",
