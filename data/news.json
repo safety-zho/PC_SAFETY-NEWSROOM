@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T17:53+09:00",
+ "updatedAt": "2026-12-18T18:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -49,7 +49,16 @@
    "source": "한국경제",
    "cat": "law",
    "day": "2026-12-18",
-   "count": 5
+   "count": 6
+  },
+  {
+   "id": "a3fbf0897e76",
+   "title": "반도건설, 건설재해근로자 지원금 1억원 기탁… 10년간 누적 10억원",
+   "url": "https://n.news.naver.com/mnews/article/243/0000107327?sid=101",
+   "source": "economist.co.kr",
+   "cat": "law",
+   "day": "2026-12-18",
+   "count": 6
   },
   {
    "id": "050115fc9697",
@@ -59,18 +68,61 @@
    "cat": "sev",
    "day": "2026-12-18",
    "count": 5
-  },
-  {
-   "id": "a3fbf0897e76",
-   "title": "반도건설, 건설재해근로자 지원금 1억원 기탁… 10년간 누적 10억원",
-   "url": "https://n.news.naver.com/mnews/article/243/0000107327?sid=101",
-   "source": "economist.co.kr",
-   "cat": "law",
-   "day": "2026-12-18",
-   "count": 5
   }
  ],
  "articles": [
+  {
+   "title": "충남도, 가축전염병 방역·농산물 안전관리 강화…전문농업인 육성",
+   "summary": "# 천안 공영도매시장 유통 농산물 100건 잔류농약 검사 '적합' 충남도 보건환경연구원이... 충청남도 명장은 해당 직종에서 15년 이상 종사하고 도내 산업현장에서 5년 이상 근무한 숙련기술인 가운데 기술 보유 수준과...",
+   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=333942",
+   "orig": "https://www.aflnews.co.kr/news/articleView.html?idxno=333942",
+   "source": "aflnews.co.kr",
+   "published": "2026-12-18T18:28+09:00",
+   "cat": "tech",
+   "id": "4860337106dc",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "한전, 안전·기본권 중대한 영향 끼치는 '고영향AI' 사업자 책무 시범인...",
+   "summary": "이번 시범인증에는 에너지·금융·채용·의료·먹는물·산업안전 등 고영향AI 분야에서 6개 기관이... 관리·감독, 문서 관리 등 5대 고영향 AI 사업자 이행 체계를 구축했다. 이후 한국표준협회(KSA)의 인증심사와...",
+   "url": "http://www.e-platform.net/news/articleView.html?idxno=108056",
+   "orig": "http://www.e-platform.net/news/articleView.html?idxno=108056",
+   "source": "e-platform.net",
+   "published": "2026-12-18T18:00+09:00",
+   "cat": "law",
+   "id": "8706aec9466e",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "노동부, 13개 기관·88개 시스템 '데이터 지도' 연다…중앙부처 최초",
+   "summary": "고용노동부가 본부와 12개 산하기관에 흩어진 고용·노동·산업안전 분야 데이터의 구성 정보를 공개한다. 중앙부처가 데이터베이스의 개별 항목인 컬럼 단위까지 메타데이터를 개방하는 것은 이번이 처음이다....",
+   "url": "https://n.news.naver.com/mnews/article/030/0003498661?sid=100",
+   "orig": "https://www.etnews.com/20261218000441",
+   "source": "전자신문",
+   "published": "2026-12-18T17:55+09:00",
+   "cat": "law",
+   "id": "246ec81b656e",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "평택시, 청북읍 화학물질 창고 붕괴 실종자 구조·가족 지원",
+   "summary": "시에 따르면 사고는 17일 오후 2시12분께 발생했으며 23명이 대피하고 실종자 2명 중 1명의 사망이 확인됐다. 18일 오전 11시 기준 나머지 1명에 대한 구조 작업이 진행 중이다. 시는 사고 당일 재난안전대책본부와...",
+   "url": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160275620411988",
+   "orig": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160275620411988",
+   "source": "siminilbo.co.kr",
+   "published": "2026-12-18T17:54+09:00",
+   "cat": "acc",
+   "id": "0fad81e8e12d",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
   {
    "title": "추경호 대구시장, ‘현장 중심 재난대응’ 강조…겨울철 시민안전 총력",
    "summary": "주요 간선도로와 교량, 고갯길 등 사고 위험이 높은 구간에 제설차량을 미리 배치하고 눈이 내리기 1시간 전 제설제를 살포하도록 했다. 위성항법장치(GPS)를 활용해 제설차량의 이동 경로와 작업 진행 상황을 실시간으로...",
@@ -477,7 +529,14 @@
    "published": "2026-12-18T16:18+09:00",
    "cat": "tech",
    "id": "e90335790152",
-   "related": [],
+   "related": [
+    {
+     "source": "이뉴스투데이",
+     "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506230",
+     "orig": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506230",
+     "title": "양승조 수자원공사 사장, 협력사 '겨울철 안전관리' 현장점검"
+    }
+   ],
    "day": "2026-12-18",
    "watch": []
   },
@@ -579,6 +638,12 @@
      "url": "https://www.koscaj.com/news/articleView.html?idxno=328097",
      "orig": "https://www.koscaj.com/news/articleView.html?idxno=328097",
      "title": "산업안전상생재단 이사장에 권기섭 전 고용부 차관 선임"
+    },
+    {
+     "source": "ftoday.co.kr",
+     "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=372372",
+     "orig": "http://www.ftoday.co.kr/news/articleView.html?idxno=372372",
+     "title": "산업안전상생재단, 제2대 이사장에 권기섭 전 고용노동부 차관 선임"
     }
    ],
    "day": "2026-12-18",
@@ -1573,6 +1638,12 @@
      "url": "http://www.segyebiz.com/newsView/20261218511547?OutUrl=naver",
      "orig": "http://www.segyebiz.com/newsView/20261218511547?OutUrl=naver",
      "title": "'창고 선반 붕괴' 평택 사고 현장 고립된 2명 모두 숨져"
+    },
+    {
+     "source": "YTN",
+     "url": "https://n.news.naver.com/mnews/article/052/0002448868?sid=102",
+     "orig": "https://www.ytn.co.kr/_ln/0103_202612181827086174",
+     "title": "'창고 선반 붕괴' 2명 숨진 채 발견...경찰, 수사 착수"
     }
    ],
    "day": "2026-12-18",
@@ -2658,6 +2729,12 @@
      "url": "https://www.cstimes.com/news/articleView.html?idxno=732566",
      "orig": "https://www.cstimes.com/news/articleView.html?idxno=732566",
      "title": "반도건설, 건설재해근로자 지원금 1억 원 기탁…다자녀 장학금까지 확대"
+    },
+    {
+     "source": "뉴스핌",
+     "url": "https://www.newspim.com/news/view/20261218001096",
+     "orig": "https://www.newspim.com/news/view/20261218001096",
+     "title": "반도건설, 건설재해근로자 지원금 1억원 기탁…10년간 누적 10억"
     }
    ],
    "day": "2026-12-18",
