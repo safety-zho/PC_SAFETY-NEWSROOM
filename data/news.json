@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T09:53+09:00",
+ "updatedAt": "2026-12-18T10:54+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,6 +25,15 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
+   "id": "a3fbf0897e76",
+   "title": "반도건설, 건설재해근로자 지원금 1억원 기탁… 10년간 누적 10억원",
+   "url": "https://n.news.naver.com/mnews/article/243/0000107327?sid=101",
+   "source": "economist.co.kr",
+   "cat": "law",
+   "day": "2026-12-18",
+   "count": 3
+  },
+  {
    "id": "7693a81cc1b8",
    "title": "서부산 스마트밸리 통합관제센터 구축…스마트 안전 산단 전환",
    "url": "https://n.news.naver.com/mnews/article/001/0016506788?sid=102",
@@ -34,6 +43,24 @@
    "count": 3
   },
   {
+   "id": "7be70eb45f84",
+   "title": "평택 위험물 창고 붕괴 사고 '12시간'…고립된 작업자 2명 생사 불명",
+   "url": "https://n.news.naver.com/mnews/article/421/0009351955?sid=102",
+   "source": "뉴스1",
+   "cat": "acc",
+   "day": "2026-12-18",
+   "count": 3
+  },
+  {
+   "id": "874de7dd4461",
+   "title": "BPA, 2027년 안전경영책임계획 수립…예산 464억 원 편성",
+   "url": "https://n.news.naver.com/mnews/article/079/0004221661?sid=102",
+   "source": "노컷뉴스",
+   "cat": "tech",
+   "day": "2026-12-18",
+   "count": 2
+  },
+  {
    "id": "4d022913b046",
    "title": "원주시, 관리감독자 120명 '직무교육'…중대재해 예방 역량 '강화'",
    "url": "https://www.gukjenews.com/news/articleView.html?idxno=3785879",
@@ -41,36 +68,380 @@
    "cat": "law",
    "day": "2026-12-18",
    "count": 2
-  },
-  {
-   "id": "1f5bb48562e6",
-   "title": "신안 공사현장서 50대 작업자 감전…3도 화상",
-   "url": "https://n.news.naver.com/mnews/article/003/0014391619?sid=102",
-   "source": "뉴시스",
-   "cat": "acc",
-   "day": "2026-12-18",
-   "count": 2
-  },
-  {
-   "id": "7be70eb45f84",
-   "title": "평택 위험물 창고 붕괴 사고 '12시간'…고립된 작업자 2명 생사 불명",
-   "url": "https://n.news.naver.com/mnews/article/421/0009351955?sid=102",
-   "source": "뉴스1",
-   "cat": "acc",
-   "day": "2026-12-18",
-   "count": 2
-  },
-  {
-   "id": "860da17a6f68",
-   "title": "물류센터 20m 선반 '와르르'…작업자 2명 고립",
-   "url": "https://n.news.naver.com/mnews/article/055/0001411354?sid=102",
-   "source": "SBS",
-   "cat": "law",
-   "day": "2026-12-18",
-   "count": 2
   }
  ],
  "articles": [
+  {
+   "title": "박수진 축평원장, 취임 후 16차례 현장점검…160개 작업장 매뉴얼 정비",
+   "summary": "축평원은 지난 16일 세종 본원에서 노사 공동으로 '4분기 산업안전보건위원회'를 열고 올해 안전경영책임 이행 실적을 점검했다고 18일 밝혔다. 내년도 안전경영책임 계획안도 심의해 수정·의결했다. 박수진...",
+   "url": "https://www.newspim.com/news/view/20261218000369",
+   "orig": "https://www.newspim.com/news/view/20261218000369",
+   "source": "뉴스핌",
+   "published": "2026-12-18T10:51+09:00",
+   "cat": "tech",
+   "id": "dbb1c3aecff0",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "아이들 뛰노는 공간 더 안전하게…초등학교 체육관 유해물질 검사",
+   "summary": "지원 신청과 관련한 자세한 내용은 한국환경산업기술원 홈페이지나 대표전화를 통해 확인할 수 있다. 기후부 박륜민 환경보건국장은 “내년도 지원사업을 통해 아이들이 매일 머무는 활동공간의 유해물질 걱정을 덜고...",
+   "url": "https://www.kukinews.com/article/view/kuk202612180057?mtm_campaign=naver",
+   "orig": "https://www.kukinews.com/article/view/kuk202612180057?mtm_campaign=naver",
+   "source": "쿠키뉴스",
+   "published": "2026-12-18T10:48+09:00",
+   "cat": "hlt",
+   "id": "6a98276253b9",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "포항 동빈내항에 승용차 추락…40대 여성 심정지",
+   "summary": "해경은 합동 수난구조 작업을 벌여 23분 만에 차량 운전자 A 씨(40대·여)를 구조했다. A 씨는 심정지 상태로 발견돼 심폐소생술 등 응급처치를 받으며 병원으로 이송됐다. 경찰과 해경은 정확한 사고 경위를 조사 중이다.",
+   "url": "https://n.news.naver.com/mnews/article/421/0009352701?sid=102",
+   "orig": "https://www.news1.kr/local/daegu-gyeongbuk/6391366",
+   "source": "뉴스1",
+   "published": "2026-12-18T10:45+09:00",
+   "cat": "sev",
+   "id": "37e05b9b1f1e",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "순찰 로봇이 화재 감지하고 AI가 침수 예측…부산 첫 산업단지의 변신",
+   "summary": "부산=이승륜 기자 자율주행 로봇이 공장 주변을 돌아다니며 화재를 감지하고, 인공지능(AI)이 CCTV 영상을... 스마트 주차 시스템과 과속 방지용 안내 전광판을 통해 근로자들의 교통안전과 이동 편의도 높인다. 특히...",
+   "url": "https://n.news.naver.com/mnews/article/021/0002840988?sid=102",
+   "orig": "https://www.munhwa.com/article/11639679?ref=naver",
+   "source": "문화일보",
+   "published": "2026-12-18T10:44+09:00",
+   "cat": "tech",
+   "id": "292c2cd762c6",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "SCL, 안전위기관리 대상 우수상…예방 중심 안전문화 조성",
+   "summary": "위기관리 활동을 통해 안전하고 신뢰받는 기업으로 자리매김하겠다\"고 말했다. 한편 1983년 검사 전문기관으로 설립된 SCL은 산업안전보건을 비롯해 환경보호, 지역사회 상생 등 다양한 분야에서 ESG 경영을 실천하고 있다.",
+   "url": "https://n.news.naver.com/mnews/article/421/0009352693?sid=105",
+   "orig": "https://www.news1.kr/bio/general/6391342",
+   "source": "뉴스1",
+   "published": "2026-12-18T10:42+09:00",
+   "cat": "tech",
+   "id": "8cee7ae0ea99",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "현대건설, 창립 80주년 앞두고 조직 재정비…안전·에너지에 힘준다",
+   "summary": "현장과 사업 관리 전반에 걸쳐 쌓은 경험을 안전·품질 경영에 접목할 것으로 회사는 기대하고 있다. 안전품질본부 산하 조직도 새롭게 짰다. 기존 조직을 재편해 BEST안전품질기획실과 BEST안전혁신실, BEST안전수행실...",
+   "url": "https://www.mediapen.com/news/view/1145712",
+   "orig": "https://www.mediapen.com/news/view/1145712",
+   "source": "미디어펜",
+   "published": "2026-12-18T10:42+09:00",
+   "cat": "tech",
+   "id": "755084e32755",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "현대건설, 안전 투자 불구 재해 증가…'품질·예산' 박인주 CSO 기용",
+   "summary": "현대건설이 시공하는 수도권광역급행철도(GTX)-A 삼성역 구간에서는 철근 누락이 확인돼 품질 관리가 문제로 지적됐고, 올해 공시한 중대재해 3건으로 3명이 사망했다. 재해는 구매 부문이 관리하는 협력사에 집중됐다....",
+   "url": "https://www.fetv.co.kr/news/articleView.html?idxno=315616",
+   "orig": "https://www.fetv.co.kr/news/articleView.html?idxno=315616",
+   "source": "FETV",
+   "published": "2026-12-18T10:40+09:00",
+   "cat": "tech",
+   "id": "e5abfd7f70e1",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "[산재 청구서①] 사망사고는 줄었는데, 더 커진 현장의 아픔",
+   "summary": "다만 산업재해 사망사고 감소가 산업재해 피해 전의 감소를 의미하는 건 아니다. 2025년 산재보상 승인 기준 재해율(0.65%)은 전년(0.67%)보다 낮아졌지만 재해자 수는 오히려 증가했다. 산재보험 적용 대상과 노동인구 변화...",
+   "url": "http://www.newsprime.co.kr/news/article.html?no=759804",
+   "orig": "http://www.newsprime.co.kr/news/article.html?no=759804",
+   "source": "프라임경제",
+   "published": "2026-12-18T10:40+09:00",
+   "cat": "sev",
+   "id": "c9696601a099",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "텐지노그룹, 글로벌 디자인 잇 어워드 안전디자인 부문 대상 수상",
+   "summary": "법정 안전표지 설치를 넘어 실제 작업환경과 근로자의 행동 특성을 고려한 안전디자인 적용 기준을 마련하는 데 중점을 뒀다. 올해 표준 고도화 사업을 수행한 텐지노그룹은 비상시 대피 경로 안내, 배터리 화재 대응...",
+   "url": "https://idsn.co.kr/news/view/1065569561441651",
+   "orig": "https://idsn.co.kr/news/view/1065569561441651",
+   "source": "idsn.co.kr",
+   "published": "2026-12-18T10:40+09:00",
+   "cat": "tech",
+   "id": "295e2e492a3c",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "축산물품질평가원 안전사고 15% 감소",
+   "summary": "작업장별 안전관리 기준을 마련한 것도 올해 주요 성과 중 하나다. 전국 160개 작업장의 시설 구조와... 내년 안전경영의 주요 과제는 디지털 기술을 활용한 사고 예방이다. 작업장별 안전관리 매뉴얼에 담긴 위험요인을...",
+   "url": "https://www.naeil.com/news/read/612885?ref=naver",
+   "orig": "https://www.naeil.com/news/read/612885?ref=naver",
+   "source": "naeil.com",
+   "published": "2026-12-18T10:38+09:00",
+   "cat": "acc",
+   "id": "1fdf537e304f",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "[기업해부 HD현대 ⑧] 조선업 호황과 함께 커지는 과제…산업안전과 원...",
+   "summary": "올해 4월부터 8월까지 두 조선소에서 발생한 산업재해로 하청노동자 5명이 사망했다. 이에 노동부는 지난 8월... 주요 적발사항은 추락방지 조치 미흡과 위험기계 관리, 안전보건교육 및 건강진단 미실시 등이다. 김영훈...",
+   "url": "https://www.ppss.kr/news/articleView.html?idxno=327340",
+   "orig": "https://www.ppss.kr/news/articleView.html?idxno=327340",
+   "source": "ppss.kr",
+   "published": "2026-12-18T10:31+09:00",
+   "cat": "law",
+   "id": "fa3492d97b5e",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "부산항만공사, 내년 '안전 예산 464억원 편성' 6.5% 증액",
+   "summary": "송상근 부산항만공사 사장은 \"올해는 체계적인 안전활동을 통해 현재까지 임직원을 포함한 종사자 사고사망 '0'건을 유지하고 있다\"라며 \"내년에도 안전경영책임계획에 따른 안전활동을 적극 추진해 중대재해 없는...",
+   "url": "http://www.bizwnews.com/news/articleView.html?idxno=155722",
+   "orig": "http://www.bizwnews.com/news/articleView.html?idxno=155722",
+   "source": "비즈월드",
+   "published": "2026-12-18T10:30+09:00",
+   "cat": "tech",
+   "id": "27d4fa9a8062",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "'인도 탄광 폭발' 사망자 36명으로 늘어…매몰자 24명 수색 난항",
+   "summary": "구조 작업을 지원하는 인도 공과대(옛 인도 광산학교) 소속 R.M. 바타차르지 교수는 사고 당시 거대한 폭발로 일탄화탄소가 대거 방출되면서 광부들이 순식간에 사망했을 것이라며 생존자를 찾을 가능성은 희박하다고...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016507114?sid=104",
+   "orig": "https://www.yna.co.kr/view/AKR20261218054500104?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-18T10:28+09:00",
+   "cat": "sev",
+   "id": "9297bcd23a92",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "곡성군, 안전돌봄체계 구축 행안부 장관상 2년 연속 수상",
+   "summary": "위기 상황에서 관계기관이 현장을 확인하고 대응할 수 있도록 네이버 지도 기반 스마트 안전 지도와 안전... 군 관계자는 \"이번 수상은 주민이 직접 이웃의 안전을 살피고, 행정과 관계기관이 ICT 기술을 활용해 위기...",
+   "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000094871",
+   "orig": "https://www.jnilbo.com/news/articleView.html?idxno=90000094871",
+   "source": "전남일보",
+   "published": "2026-12-18T10:27+09:00",
+   "cat": "tech",
+   "id": "62abfacb540f",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "북부지방산림청, '4분기 산업안전보건위원회' 개최",
+   "summary": "북부지방산림청은 지난 17일 청사에서 사용자와 근로자 위원이 참석한 가운데 '4분기 산업안전보건위원회'를 개최했다고 밝혔다. 이번 위원회에서는 산림사업장 근로자의 안전의식 향상과 산업재해 예방을 위한 '2027년도...",
+   "url": "https://www.imwood.co.kr/news/articleView.html?idxno=42752",
+   "orig": "https://www.imwood.co.kr/news/articleView.html?idxno=42752",
+   "source": "imwood.co.kr",
+   "published": "2026-12-18T10:24+09:00",
+   "cat": "hlt",
+   "id": "8c817bbf700c",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "ECM 스킨부스터 암초…안전성·윤리성 논란",
+   "summary": "문제가 산업 성장 변수로 떠오르는 모습이다. 당장 국내 기업들이 아시아, 남미, 중동 등 사업 영토를... 이 같은 문제는 지난 10월 국회 보건복지위원회 국정감사에서도 집중적으로 거론됐다. 정은경 보건복지부 장관은...",
+   "url": "https://dailymedi.com/news/news_view.php?wr_id=943767",
+   "orig": "https://dailymedi.com/news/news_view.php?wr_id=943767",
+   "source": "dailymedi.com",
+   "published": "2026-12-18T10:22+09:00",
+   "cat": "law",
+   "id": "0f3e61c3e19f",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "\"제발\" 20m 철제 선반 무너져 고립된 작업자 2명 생사 불명",
+   "summary": "또 다른 40대 작업자 1명은 찰과상을 입어 병원으로 이송됐으며 인근 공장 직원 등 22명이 대피했다. 소방 당국은 사고 당일 오후 3시 2분 대응 1단계를 발령하고 인력 177명과 장비 41대 규모를 유지하며 밤새 구조작업을...",
+   "url": "https://n.news.naver.com/mnews/article/119/0003167956?sid=102",
+   "orig": "https://www.dailian.co.kr/news/view/1729010/?sc=Naver",
+   "source": "데일리안",
+   "published": "2026-12-18T10:19+09:00",
+   "cat": "law",
+   "id": "bc11f7695001",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "순찰로봇에 AI CCTV까지…부산 최초 산업단지의 '안전 혁신'",
+   "summary": "통합 안전망이 구축됐다. 부산시는 18일 오후 사하구청에서 서부산스마트밸리 통합관제센터 개소식을... 디지털 트윈 기술을 활용해 산업단지 내 대기질과 유해물질의 확산 경로도 분석·예측할 수 있다. 통합관제...",
+   "url": "https://n.news.naver.com/mnews/article/079/0004221675?sid=102",
+   "orig": "https://www.nocutnews.co.kr/news/6623886?utm_source=naver&utm_medium=article&utm_campaign=20261218101600",
+   "source": "노컷뉴스",
+   "published": "2026-12-18T10:16+09:00",
+   "cat": "tech",
+   "id": "d755c9593a7b",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "반도건설, 건설재해근로자 지원금 1억원 기탁… 10년간 누적 10억원",
+   "summary": "연속 ‘중대재해 제로(ZERO)’를 유지 중이다. 실제 고용노동부의 ‘2026년 3분기(누적) 산업재해 현황... 건설업 재해조사 대상 사고사망자는 150명(148건)으로 전년 동기 대비 60명(28.6%) 줄었지만 전체 업종 사고사망자...",
+   "url": "https://n.news.naver.com/mnews/article/243/0000107327?sid=101",
+   "orig": "https://economist.co.kr/article/view/ecn202612180005",
+   "source": "economist.co.kr",
+   "published": "2026-12-18T10:15+09:00",
+   "cat": "law",
+   "id": "a3fbf0897e76",
+   "related": [
+    {
+     "source": "포인트데일리",
+     "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330547",
+     "orig": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330547",
+     "title": "반도건설, 건설재해근로자와 10년 동행…10년간 10억원"
+    },
+    {
+     "source": "newsmap.co.kr",
+     "url": "https://www.newsmap.co.kr/news/articleView.html?idxno=7066",
+     "orig": "https://www.newsmap.co.kr/news/articleView.html?idxno=7066",
+     "title": "반도건설, 건설재해근로자에 10년째 지원금 기탁…누적 10억 원 달성"
+    }
+   ],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "부산항만공사, 내년도 464억 투입해 안전경영 총력",
+   "summary": "송상근 부산항만공사 사장은 \"올해는 체계적인 안전활동을 통해 현재까지 임직원을 포함한 종사자 사고사망 0건을 유지하고 있다\"며 \"내년에도 안전경영책임계획에 따른 안전활동을 적극 추진해 중대재해 없는...",
+   "url": "https://www.newspim.com/news/view/20261218000370",
+   "orig": "https://www.newspim.com/news/view/20261218000370",
+   "source": "뉴스핌",
+   "published": "2026-12-18T10:13+09:00",
+   "cat": "tech",
+   "id": "fa18943dc53f",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "홍주여객, 2026년 충청권 교통안전 우수사업자 선정",
+   "summary": "홍주여객은 지역 주민들의 일상적인 이동을 책임지는 농어촌버스 운수업체로, 교통안전을 중요한 경영 가치로 삼고 운수종사자의 안전의식 향상과 교통사고 예방 활동을 추진해 왔다. 특히 한국교통안전공단...",
+   "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=408889",
+   "orig": "https://www.fntoday.co.kr/news/articleView.html?idxno=408889",
+   "source": "fntoday.co.kr",
+   "published": "2026-12-18T10:12+09:00",
+   "cat": "tech",
+   "id": "7ff24372f402",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "아이들 안전, 일하는 사람 안전에서 시작된다",
+   "summary": "아이들의 따뜻한 한 끼를 준비하는 급식실, 학교 곳곳을 관리하는 작업장, 쾌적한 교육환경을 유지하기 위해... 사고보다 앞서 살피는 위험 위험성평가는 사업장에 존재하는 유해·위험요인을 찾아내고 부상이나 질병의...",
+   "url": "https://www.ccreview.co.kr/news/articleView.html?idxno=365544",
+   "orig": "https://www.ccreview.co.kr/news/articleView.html?idxno=365544",
+   "source": "ccreview.co.kr",
+   "published": "2026-12-18T10:10+09:00",
+   "cat": "law",
+   "id": "02283b1d9885",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "한국환경보전원, 화학안전 전문인력 308명 배출…산업현장 안전관리 역...",
+   "summary": "ESG 경영 측면에서는 유해화학물질의 체계적인 관리와 환경오염 예방(E), 근로자 및 지역주민의 안전 확보와 전문인재 육성(S), 화학물질 관련 법규 준수와 기업의 안전관리 책임 강화(G) 등과 연계된 사회적·경제적 가치...",
+   "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206318",
+   "orig": "https://www.energydaily.co.kr/news/articleView.html?idxno=206318",
+   "source": "energydaily.co.kr",
+   "published": "2026-12-18T10:10+09:00",
+   "cat": "tech",
+   "id": "3a73c2545c9f",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "한국가스안전공사, CCS 국가표준 개발…탄소포집 산업 기술 경쟁력 강화",
+   "summary": "ESG 경영 측면에서도 탄소포집 공정의 효율 개선을 통한 온실가스 감축과 에너지 이용 합리화, 객관적인 성능 평가를 통한 환경성과 관리의 투명성 향상 등이 기대된다. 가스안전공사는 CCS 분야 표준개발협력기관으로서...",
+   "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206316",
+   "orig": "https://www.energydaily.co.kr/news/articleView.html?idxno=206316",
+   "source": "energydaily.co.kr",
+   "published": "2026-12-18T10:08+09:00",
+   "cat": "tech",
+   "id": "6e22765d3b26",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "안호영, 산업안전보건지도사 독립법 대표발의…산재 예방 전문성·책임...",
+   "summary": "한다\"며 \"산업안전보건법 한쪽에 머물러 있던 지도사 제도를 독립된 법률로 세워 전문성은 높이고 책임은 분명히 하겠다\"고 밝혔다. 안 의원은 특히 \"이번 제정안은 지도사의 권한만 넓히는 법이 아니라 의무와 관리·감독...",
+   "url": "https://n.news.naver.com/mnews/article/002/0002471092?sid=102",
+   "orig": "https://www.pressian.com/pages/articles/2026121809591267603?utm_source=naver&utm_medium=search",
+   "source": "프레시안",
+   "published": "2026-12-18T10:07+09:00",
+   "cat": "law",
+   "id": "0b0f230bafd2",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "[주은영의 전지적 산재 시점] 진폐증, 광부만의 병 아니다…건설·제조...",
+   "summary": "따라서 퇴직한 지 오랜 시간이 지났더라도 과거 분진작업으로 인해 진폐증이 발생하였다면 산재보상을 받을... 진폐로 인해 사망한 경우에는 유족에게 진폐유족연금과 장례비가 지급될 수 있다. 이외에도 일정한 요건에...",
+   "url": "http://www.newsprime.co.kr/news/article.html?no=759795",
+   "orig": "http://www.newsprime.co.kr/news/article.html?no=759795",
+   "source": "프라임경제",
+   "published": "2026-12-18T10:02+09:00",
+   "cat": "hlt",
+   "id": "01edf2c367b4",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "BPA, 2027년 안전경영책임계획 수립…예산 464억 원 편성",
+   "summary": "BPA 송상근 사장은 \"올해 체계적인 안전 활동을 통해 현재까지 임직원을 포함한 종사자 사고 사망 '0'건을 유지하고 있다\"며 \"내년에도 책임계획에 따른 안전 활동을 적극 추진해 중대재해 없는 부산항을 만드는 데...",
+   "url": "https://n.news.naver.com/mnews/article/079/0004221661?sid=102",
+   "orig": "https://www.nocutnews.co.kr/news/6623858?utm_source=naver&utm_medium=article&utm_campaign=20261218095400",
+   "source": "노컷뉴스",
+   "published": "2026-12-18T09:54+09:00",
+   "cat": "tech",
+   "id": "874de7dd4461",
+   "related": [
+    {
+     "source": "부산일보",
+     "url": "https://n.news.naver.com/mnews/article/082/0001412416?sid=102",
+     "orig": "https://www.busan.com/view/busan/view.php?code=2026121810460227111",
+     "title": "부산항만공사, 내년 안전경영책임계획 수립… 예산 464억 원 투입"
+    }
+   ],
+   "day": "2026-12-18",
+   "watch": []
+  },
   {
    "title": "초등학교 체육관도 유해물질 무상 진단, ‘시설 개선비 최대 400만원’",
    "summary": "기후에너지환경부와 한국환경산업기술원은 17일 2027년도 어린이활동공간 환경안전관리 지원사업 예산을... 환경안전관리기준의 적용 시점이 다르다. 정부는 2024년 12월 환경보건법 시행령을 개정하면서 기존 시설에...",
@@ -119,6 +490,19 @@
    "published": "2026-12-18T09:32+09:00",
    "cat": "tech",
    "id": "47bd1573e6bc",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "중대재해법 5년…겉도는 안전 관리",
+   "summary": "[앵커] 산업재해를 줄이기 위해 도입된 중대재해처벌법이 시행 5년을 앞두고 있습니다. 기업에 대한 제재는... 대법원 양형위원회는 지난 9월 사망사고의 최대 징역 15년을 권고하는 첫 양형 기준안을 마련했습니다. 내년...",
+   "url": "https://n.news.naver.com/mnews/article/056/0012315953?sid=101",
+   "orig": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8742371&ref=A",
+   "source": "KBS",
+   "published": "2026-12-18T09:28+09:00",
+   "cat": "law",
+   "id": "4566319654b5",
    "related": [],
    "day": "2026-12-18",
    "watch": []
@@ -581,6 +965,12 @@
      "url": "https://n.news.naver.com/mnews/article/011/0004694181?sid=102",
      "orig": "https://www.sedaily.com/article/20128270?ref=naver",
      "title": "평택 위험물 창고 붕괴사고…밤샘 구조에도 고립된 작업자 2명 행방 묘..."
+    },
+    {
+     "source": "세계일보",
+     "url": "https://n.news.naver.com/mnews/article/022/0004184054?sid=102",
+     "orig": "https://www.segye.com/newsView/20261218505124?OutUrl=naver",
+     "title": "평택 위험물 창고 붕괴 이틀째…고립자 2명 생사 미확인"
     }
    ],
    "day": "2026-12-18",
@@ -719,6 +1109,19 @@
    "published": "2026-12-17T21:56+09:00",
    "cat": "law",
    "id": "a98676836a95",
+   "related": [],
+   "day": "2026-12-17",
+   "watch": []
+  },
+  {
+   "title": "반도체가 국경을 넘을 때, 위험도 함께 넘는다",
+   "summary": "반올림은 그동안 유해화학물질 노출과 직업병 인정 등 국내 반도체 노동자의 건강권을 지키기 위해 활동해... 삼성 반도체 직업병을 산업재해로 인정받기 위한 투쟁 경험을 비롯해, 삼성SDI 국내 공장에서의 유해화학물질...",
+   "url": "https://n.news.naver.com/mnews/article/002/0002471071?sid=102",
+   "orig": "https://www.pressian.com/pages/articles/2026121616001424880?utm_source=naver&utm_medium=search",
+   "source": "프레시안",
+   "published": "2026-12-17T21:55+09:00",
+   "cat": "hlt",
+   "id": "6cb0be2f0e38",
    "related": [],
    "day": "2026-12-17",
    "watch": []
@@ -945,6 +1348,12 @@
      "url": "https://idsn.co.kr/news/view/1065571590859075",
      "orig": "https://idsn.co.kr/news/view/1065571590859075",
      "title": "평택 위험물 창고 선반 붕괴…유증기·추가 붕괴 위험에 구조 작업 난항"
+    },
+    {
+     "source": "newstree.kr",
+     "url": "https://www.newstree.kr/article/view/ntr202612180002",
+     "orig": "https://www.newstree.kr/article/view/ntr202612180002",
+     "title": "평택 위험물 창고붕괴 2명 이틀째 고립…유해물질도 하천으로"
     }
    ],
    "day": "2026-12-17",
@@ -1852,6 +2261,12 @@
      "url": "https://www.wikitree.co.kr/articles/1184219",
      "orig": "https://www.wikitree.co.kr/articles/1184219",
      "title": "인도 서벵골 탄광 폭발 사망자 33명으로 늘어…일산화탄소 2,000ppm에 구조..."
+    },
+    {
+     "source": "전남일보",
+     "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000094882",
+     "orig": "https://www.jnilbo.com/news/articleView.html?idxno=90000094882",
+     "title": "인도 탄광 폭발 사망자 36명으로 늘어…매몰 광부 수색 난항"
     }
    ],
    "day": "2026-12-17",
@@ -3156,6 +3571,12 @@
      "url": "http://andongmbc.co.kr/adboard/NewsView86324",
      "orig": "http://andongmbc.co.kr/adboard/NewsView86324",
      "title": "상주 중부내륙고속, 청소차에 치여 60대 숨져"
+    },
+    {
+     "source": "newslock.co.kr",
+     "url": "http://www.newslock.co.kr/news/articleView.html?idxno=142926",
+     "orig": "http://www.newslock.co.kr/news/articleView.html?idxno=142926",
+     "title": "상주 중부내륙고속도로서 청소작업자 1명 사망"
     }
    ],
    "day": "2026-12-17",
@@ -4244,6 +4665,12 @@
      "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1323849",
      "orig": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1323849",
      "title": "정병용 하남시의회 의장, 어린이회관 추락사고 현장점검"
+    },
+    {
+     "source": "metroseoul.co.kr",
+     "url": "https://www.metroseoul.co.kr/article/20261218500054",
+     "orig": "https://www.metroseoul.co.kr/article/20261218500054",
+     "title": "하남시의회, 정병용 의장 어린이회관 공사장 …안전관리 강화 촉구"
     }
    ],
    "day": "2026-12-17",
