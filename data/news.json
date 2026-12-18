@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-18T10:54+09:00",
+ "updatedAt": "2026-12-18T11:08+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,6 +25,15 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
+   "id": "7be70eb45f84",
+   "title": "평택 위험물 창고 붕괴 사고 '12시간'…고립된 작업자 2명 생사 불명",
+   "url": "https://n.news.naver.com/mnews/article/421/0009351955?sid=102",
+   "source": "뉴스1",
+   "cat": "acc",
+   "day": "2026-12-18",
+   "count": 4
+  },
+  {
    "id": "a3fbf0897e76",
    "title": "반도건설, 건설재해근로자 지원금 1억원 기탁… 10년간 누적 10억원",
    "url": "https://n.news.naver.com/mnews/article/243/0000107327?sid=101",
@@ -43,13 +52,13 @@
    "count": 3
   },
   {
-   "id": "7be70eb45f84",
-   "title": "평택 위험물 창고 붕괴 사고 '12시간'…고립된 작업자 2명 생사 불명",
-   "url": "https://n.news.naver.com/mnews/article/421/0009351955?sid=102",
-   "source": "뉴스1",
-   "cat": "acc",
+   "id": "27d4fa9a8062",
+   "title": "부산항만공사, 내년 '안전 예산 464억원 편성' 6.5% 증액",
+   "url": "http://www.bizwnews.com/news/articleView.html?idxno=155722",
+   "source": "비즈월드",
+   "cat": "tech",
    "day": "2026-12-18",
-   "count": 3
+   "count": 2
   },
   {
    "id": "874de7dd4461",
@@ -59,18 +68,100 @@
    "cat": "tech",
    "day": "2026-12-18",
    "count": 2
-  },
-  {
-   "id": "4d022913b046",
-   "title": "원주시, 관리감독자 120명 '직무교육'…중대재해 예방 역량 '강화'",
-   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3785879",
-   "source": "국제뉴스",
-   "cat": "law",
-   "day": "2026-12-18",
-   "count": 2
   }
  ],
  "articles": [
+  {
+   "title": "산재 잡는 AI 안전관리자, 이엠엑스 '무사히어로' 출시",
+   "summary": "잇단 대형 사업장 사망 사고로 중대재해처벌법과 안전관리 책임에 대한 경영진의 압박이 커지는 가운데, 내년 1월 위험성평가 의무 위반 과태료 부과 시행까지 앞두고 있어 건설사업자 CEO들의 시름을 한층 덜어줄...",
+   "url": "https://www.newstopkorea.com/ko-kr/articles/49816",
+   "orig": "https://www.newstopkorea.com/ko-kr/articles/49816",
+   "source": "newstopkorea.com",
+   "published": "2026-12-18T11:06+09:00",
+   "cat": "tech",
+   "id": "ac86d006ee87",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "안전보건공단, 제조업 현장 지킬 150명 모집…50세 이상 퇴직자 대상",
+   "summary": "한국산업안전보건공단이 제조업 현장에 배치할 2027년도 '안전한 일터 지킴이' 150명을 모집한다. 원서 접수는 18일 오전 9시 시작했으며 28일 오후 6시까지다. 근무지는 서울, 부산, 대구, 경기, 제주 등 전국 16개...",
+   "url": "https://www.job-post.co.kr/news/articleView.html?idxno=246305",
+   "orig": "https://www.job-post.co.kr/news/articleView.html?idxno=246305",
+   "source": "job-post.co.kr",
+   "published": "2026-12-18T11:06+09:00",
+   "cat": "tech",
+   "id": "a0397ef0d065",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "[기자수첩]한화오션 하청노조 교섭, 안전 의제부터 구체적 논의해야",
+   "summary": "고용 승계와 성과금, 노조활동 보장에 더해 산업안전보건위원회 참여와 공동 현장안전점검을 담았다. 회사가 교섭할 수 있다고 밝힌 안전 분야에서도 노조가 구체적인 요구를 제시한 것이다. 한화오션은 지난 3일 9차...",
+   "url": "http://www.finomy.com/news/articleView.html?idxno=270332",
+   "orig": "http://www.finomy.com/news/articleView.html?idxno=270332",
+   "source": "finomy.com",
+   "published": "2026-12-18T11:02+09:00",
+   "cat": "hlt",
+   "id": "f2fc608b1a67",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "정권이 세 번이나 바뀌어도 바로잡히지 않은 문제",
+   "summary": "\"근로자의 자의에 의한 것이 아니라 경영방침이나 일방적 결정에 따라 퇴직과 재입사의 형식을 거친 것에... 고용노동부와 행정안전부가 '공공부문 도급 노동자 보호지침'과 지방자치단체 용역원가계산서 작성 기준에...",
+   "url": "https://n.news.naver.com/mnews/article/047/0002539957?sid=102",
+   "orig": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003294991&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+   "source": "오마이뉴스",
+   "published": "2026-12-18T11:01+09:00",
+   "cat": "law",
+   "id": "0801e30ef3a3",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "‘사망사고 제로’ 이어간다…부산항만공사, 내년 안전예산 6.5%↑",
+   "summary": "송상근 BPA 사장은 “올해는 체계적인 안전활동을 통해 현재까지 임직원을 포함한 종사자 사고사망 ‘0’건을 유지하고 있다”라며 “내년에도 안전경영책임계획에 따른 안전활동을 적극 추진하여 중대재해 없는...",
+   "url": "https://www.ceoscoredaily.com/page/view/2026121810580905766",
+   "orig": "https://www.ceoscoredaily.com/page/view/2026121810580905766",
+   "source": "ceoscoredaily.com",
+   "published": "2026-12-18T11:00+09:00",
+   "cat": "sev",
+   "id": "64b09c01fe64",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "근로복지공단, 산재 처리 단축·사회보험 확대 '속도'…노동복지 안전망...",
+   "summary": "공단은 그동안의 정책 추진 성과와 한계를 분석한 결과 ▲업무상질병 처리기간 단축(속도) ▲고용·산재보험 적용 확대(확대) ▲중소기업퇴직연금기금 '푸른씨앗' 활성화(성장)를 핵심 과제로 선정했다. 여기에 국정과제...",
+   "url": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526690",
+   "orig": "https://www.ilyoseoul.co.kr/news/articleView.html?idxno=526690",
+   "source": "ilyoseoul.co.kr",
+   "published": "2026-12-18T10:56+09:00",
+   "cat": "hlt",
+   "id": "cf9bbc6b0b5e",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
+  {
+   "title": "김주영 의원, 민주당 국정감사 우수의원 6년 연속 선정",
+   "summary": "임금체불, 산업안전 관리체계, 에너지 공급 안정성 등 국민 생활과 밀접한 현안을 집중적으로 다뤘다. 특히... 고용노동부의 신속한 조치를 요구했다. 또한 '서울시 2030 임금근로자 실태조사'와 '여성 노동자 안전 및 건강...",
+   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096669",
+   "orig": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096669",
+   "source": "shinailbo.co.kr",
+   "published": "2026-12-18T10:52+09:00",
+   "cat": "law",
+   "id": "977526f83dc7",
+   "related": [],
+   "day": "2026-12-18",
+   "watch": []
+  },
   {
    "title": "박수진 축평원장, 취임 후 16차례 현장점검…160개 작업장 매뉴얼 정비",
    "summary": "축평원은 지난 16일 세종 본원에서 노사 공동으로 '4분기 산업안전보건위원회'를 열고 올해 안전경영책임 이행 실적을 점검했다고 18일 밝혔다. 내년도 안전경영책임 계획안도 심의해 수정·의결했다. 박수진...",
@@ -223,7 +314,14 @@
    "published": "2026-12-18T10:30+09:00",
    "cat": "tech",
    "id": "27d4fa9a8062",
-   "related": [],
+   "related": [
+    {
+     "source": "포인트데일리",
+     "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330553",
+     "orig": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330553",
+     "title": "부산항만공사, 2027년 안전예산 464억 원 편성… 전년보다 28억 원 증액"
+    }
+   ],
    "day": "2026-12-18",
    "watch": []
   },
@@ -464,7 +562,14 @@
    "published": "2026-12-18T09:38+09:00",
    "cat": "tech",
    "id": "2cd841f1c52f",
-   "related": [],
+   "related": [
+    {
+     "source": "뉴시스",
+     "url": "https://n.news.naver.com/mnews/article/003/0014392170?sid=101",
+     "orig": "https://www.newsis.com/view/NISX20261218_0003914392",
+     "title": "해양교통안전공단, '지역사회공헌 인정제' 2년 연속 A+ 등급"
+    }
+   ],
    "day": "2026-12-18",
    "watch": []
   },
@@ -971,6 +1076,12 @@
      "url": "https://n.news.naver.com/mnews/article/022/0004184054?sid=102",
      "orig": "https://www.segye.com/newsView/20261218505124?OutUrl=naver",
      "title": "평택 위험물 창고 붕괴 이틀째…고립자 2명 생사 미확인"
+    },
+    {
+     "source": "국제뉴스",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3786094",
+     "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3786094",
+     "title": "[속보] 평택 위험물 창고 붕괴 사고…고립자 2명 중 1명 숨진 채 발견"
     }
    ],
    "day": "2026-12-18",
