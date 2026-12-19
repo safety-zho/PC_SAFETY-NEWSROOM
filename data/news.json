@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T08:53+09:00",
+ "updatedAt": "2026-12-19T09:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,29 +25,29 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
-   "id": "4edc2c400798",
-   "title": "명일동 땅꺼짐 사고 발생 후 20개월만에 복구 구간 합동점검했더니…",
-   "url": "https://n.news.naver.com/mnews/article/016/0002739154?sid=102",
-   "source": "헤럴드경제",
-   "cat": "acc",
-   "day": "2026-12-19",
-   "count": 1
-  },
-  {
-   "id": "db5a3d404612",
-   "title": "꼭꼭 숨은 채용 플랫폼 ‘산재 정보’…“개별 공고에 표시해야”",
-   "url": "https://n.news.naver.com/mnews/article/028/0002837596?sid=102",
-   "source": "한겨레",
+   "id": "85588e4a1114",
+   "title": "진안군, 9억 원 투입 AI 선별관제 시스템 구축…군민 안전 강화",
+   "url": "http://www.jeollailbo.com/news/articleView.html?idxno=820299",
+   "source": "jeollailbo.com",
    "cat": "tech",
    "day": "2026-12-19",
    "count": 1
   },
   {
-   "id": "406c4e725f6a",
-   "title": "여수시, 근로자 대상 근골격계질환 예방교육 개최",
-   "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000094699",
-   "source": "전남일보",
+   "id": "67854b791489",
+   "title": "어린이활동공간 환경안전관리 지원 대상은 넓히고 혜택은 키운다… 지원...",
+   "url": "https://www.ibabynews.com/news/articleView.html?idxno=158522",
+   "source": "ibabynews.com",
    "cat": "hlt",
+   "day": "2026-12-19",
+   "count": 1
+  },
+  {
+   "id": "4edc2c400798",
+   "title": "명일동 땅꺼짐 사고 발생 후 20개월만에 복구 구간 합동점검했더니…",
+   "url": "https://n.news.naver.com/mnews/article/016/0002739154?sid=102",
+   "source": "헤럴드경제",
+   "cat": "acc",
    "day": "2026-12-19",
    "count": 1
   },
@@ -62,6 +62,32 @@
   }
  ],
  "articles": [
+  {
+   "title": "진안군, 9억 원 투입 AI 선별관제 시스템 구축…군민 안전 강화",
+   "summary": "진안군이 인공지능(AI)을 활용해 위험 상황을 조기에 포착하는 지능형 CCTV 선별관제 시스템을 구축하고 생활안전 사각지대 줄이기에 나섰다. 군은 과학기술정보통신부의 스마트빌리지 확산사업 공모에 선정돼 총 9억...",
+   "url": "http://www.jeollailbo.com/news/articleView.html?idxno=820299",
+   "orig": "http://www.jeollailbo.com/news/articleView.html?idxno=820299",
+   "source": "jeollailbo.com",
+   "published": "2026-12-19T09:36+09:00",
+   "cat": "tech",
+   "id": "85588e4a1114",
+   "related": [],
+   "day": "2026-12-19",
+   "watch": []
+  },
+  {
+   "title": "어린이활동공간 환경안전관리 지원 대상은 넓히고 혜택은 키운다… 지원...",
+   "summary": "사업과 관련된 접수 및 자세한 내용은 한국환경산업기술원 누리집이나 대표 전화로 확인할 수 있다. 박륜민 기후에너지환경부 환경보건국장은 “내년도 지원사업을 통해 아이들이 매일 머무는 활동공간의 유해물질...",
+   "url": "https://www.ibabynews.com/news/articleView.html?idxno=158522",
+   "orig": "https://www.ibabynews.com/news/articleView.html?idxno=158522",
+   "source": "ibabynews.com",
+   "published": "2026-12-19T09:14+09:00",
+   "cat": "hlt",
+   "id": "67854b791489",
+   "related": [],
+   "day": "2026-12-19",
+   "watch": []
+  },
   {
    "title": "명일동 땅꺼짐 사고 발생 후 20개월만에 복구 구간 합동점검했더니…",
    "summary": "점검 결과 사고 이후 터널 주변 지반을 안정시키기 위한 보강 작업이 기존보다 강화됐고, 지반을 굳히는... 명일동 사고는 지난해 3월 24일 서울 강동구 동남로에서 지하철 9호선 연장 터널 공사 중 도로가 무너지면서...",
