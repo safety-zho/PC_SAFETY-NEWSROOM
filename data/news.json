@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T17:53+09:00",
+ "updatedAt": "2026-12-20T08:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,43 +25,383 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
-   "id": "dad2e58e134a",
-   "title": "평택 창고 붕괴 사망자 2명 부검…사인 판단 보류",
-   "url": "https://n.news.naver.com/mnews/article/001/0016509048?sid=102",
-   "source": "연합뉴스",
-   "cat": "sev",
-   "day": "2026-12-19",
-   "count": 7
+   "id": "00da5e6b7fc4",
+   "title": "미국 항공관제에 인공지능 활용 추진…연방항공청, 안전성 확보가 관건",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=853447",
+   "source": "jemin.com",
+   "cat": "tech",
+   "day": "2026-12-20",
+   "count": 1
   },
   {
-   "id": "83e7ef3c4fae",
-   "title": "인천 덕적도 공사장서 배관에 맞은 50대 노동자 사망",
-   "url": "https://n.news.naver.com/mnews/article/001/0016509182?sid=102",
-   "source": "연합뉴스",
-   "cat": "sev",
-   "day": "2026-12-19",
-   "count": 4
+   "id": "c558b31d01f1",
+   "title": "MBC '스트레이트' 반도체 직업병·민생법안 추적",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16305089",
+   "source": "topstarnews.net",
+   "cat": "hlt",
+   "day": "2026-12-20",
+   "count": 1
   },
   {
-   "id": "bad441334017",
-   "title": "미래엔서해에너지, 홍성군 배관 손상 사고 비상대응 및 복구 작업 진행",
-   "url": "https://www.todayenergy.kr/news/articleView.html?idxno=307254",
-   "source": "투데이에너지",
+   "id": "2c784330c3fa",
+   "title": "건설사고 1순위 '추락'…위험 줄일 로봇 가로막는 규제",
+   "url": "https://n.news.naver.com/mnews/article/008/0005457698?sid=101",
+   "source": "머니투데이",
    "cat": "acc",
-   "day": "2026-12-19",
-   "count": 3
-  },
-  {
-   "id": "734787f8c510",
-   "title": "홍성 하천서 도시가스 누출…긴급 복구 중",
-   "url": "https://n.news.naver.com/mnews/article/421/0009354305?sid=102",
-   "source": "뉴스1",
-   "cat": "acc",
-   "day": "2026-12-19",
-   "count": 2
+   "day": "2026-12-20",
+   "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "미국 항공관제에 인공지능 활용 추진…연방항공청, 안전성 확보가 관건",
+   "summary": "이를 통해 도입된 인공지능 기반 항공교통 관리 시스템 스마트는 지난 9월 워싱턴 일대에서 운영을... 현장에서는 기술 도입 속도와 안전성에 대한 우려가 제기됐다. 미국 공영라디오 NPR은 18일 연방항공청에서 10년 넘게...",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=853447",
+   "orig": "https://www.jemin.com/news/articleView.html?idxno=853447",
+   "source": "jemin.com",
+   "published": "2026-12-20T08:40+09:00",
+   "cat": "tech",
+   "id": "00da5e6b7fc4",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "수돗물 끊기고 탁수까지… 군산시, 상수도 사고 대응훈련",
+   "summary": "수질사고에 대비한 모의훈련을 실시했다고 밝혔다. 이번 훈련은 지하매설물 설치 공사 중 군봉 01블록... 수질검사와 관로 이토(관로 내부의 물과 침전물을 배출하는 작업), 음용 제한 안내 및 해제 절차 등을 확인해 수질...",
+   "url": "http://www.jeollailbo.com/news/articleView.html?idxno=820309",
+   "orig": "http://www.jeollailbo.com/news/articleView.html?idxno=820309",
+   "source": "jeollailbo.com",
+   "published": "2026-12-20T08:32+09:00",
+   "cat": "tech",
+   "id": "8755ef494247",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "MBC '스트레이트' 반도체 직업병·민생법안 추적",
+   "summary": "MBC '스트레이트' 반도체 직업병·민생법안 추적. (사진=MBC) MBC 탐사기획 '스트레이트'가 반도체 직업병과 민생 법안 파행을 연속 보도한다. '스트레이트'는 12월 20일 저녁 8시 30분 방송에서 삼성전자 기흥 공장 이른바 '기흥...",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16305089",
+   "orig": "https://www.topstarnews.net/news/articleView.html?idxno=16305089",
+   "source": "topstarnews.net",
+   "published": "2026-12-20T08:10+09:00",
+   "cat": "hlt",
+   "id": "c558b31d01f1",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "[월드 프리즘] 안전 명분인가, 경쟁사 '발목 잡기'인가…앤트로픽, 차세...",
+   "summary": "이는 '프런티어 속도 조절'을 강조해 온 다리오 아모데이 최고경영자(CEO)의 기존 기조와 맞닿아 있으며, 최근 클로드 및 클로드 코드 이용자 49만74명을 대상으로 한 설문에서도 '더 안전한 AI 개발'이 최다 요구 사항으로...",
+   "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103521",
+   "orig": "https://www.newsian.co.kr/news/articleView.html?idxno=103521",
+   "source": "뉴시안",
+   "published": "2026-12-20T06:48+09:00",
+   "cat": "tech",
+   "id": "6a99f32bd105",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "건설사고 1순위 '추락'…위험 줄일 로봇 가로막는 규제",
+   "summary": "특히 건설사고 유형 중 가장 빈번하고 치명적인 추락과 끼임 사고를 집중 관리한다. 전문가들은 위험을 줄일 수 있는 가장 효과적인 방안 중 하나로 무인 건설 로봇 활용을 꼽지만, 법과 제도적 기반이 미비하다는 지적이...",
+   "url": "https://n.news.naver.com/mnews/article/008/0005457698?sid=101",
+   "orig": "https://www.mt.co.kr/estate/2026/12/20/2026121817251898339",
+   "source": "머니투데이",
+   "published": "2026-12-20T06:45+09:00",
+   "cat": "acc",
+   "id": "2c784330c3fa",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "국민연금공단, '안전위기관리 어워즈' 종합 대상",
+   "summary": "안전·위기관리 분야 전문가로 꾸려진 심사평가위원회에서 국민연금공단은 경영진이 앞장선 안전경영, 현장이 함께하는 안전사고 예방 노력, 인공지능(AI)을 활용한 안전관리 혁신 등에서 높은 점수를 얻었다. 전국 116개...",
+   "url": "http://www.jeonmin.co.kr/news/articleView.html?idxno=452575",
+   "orig": "http://www.jeonmin.co.kr/news/articleView.html?idxno=452575",
+   "source": "jeonmin.co.kr",
+   "published": "2026-12-20T01:28+09:00",
+   "cat": "tech",
+   "id": "91f7f41d4b47",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "곡선 승강장 틈 메우는 접이식 자동안전발판",
+   "summary": "서울시의회 사업 자료는 곡선형 승강장과 전동차 사이에 자동안전발판을 설치해 발빠짐과 휠체어 바퀴 끼임 사고를 예방하는 것을 사업 취지로 적었다. 모든 곡선 승강장에 같은 방식으로 설치할 수 있는 것은 아니다....",
+   "url": "https://www.vegannews.co.kr/news/article.html?no=425860",
+   "orig": "https://www.vegannews.co.kr/news/article.html?no=425860",
+   "source": "vegannews.co.kr",
+   "published": "2026-12-20T00:42+09:00",
+   "cat": "tech",
+   "id": "500c94ff467d",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "연금마저 판돈으로…성인PC방·스마트폰 타고 번지는 '노인 도박 중독'...",
+   "summary": "접근성이 높은 성인PC방과 스마트폰은 중독의 속도를 더욱 앞당기고 있다. 30년 차 전기 설비 기술자인... 합법 사행산업도 '고령화'… \"개인 의지 넘어 사회적 안전장치 필요\" 합법적인 사행산업 현장 역시 노년층의...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014394245?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261215_0003909976",
+   "source": "뉴시스",
+   "published": "2026-12-20T00:00+09:00",
+   "cat": "tech",
+   "id": "6714749121ac",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "경상국립대, 안전한 교육환경 넘어 지역산업·미래인재 육성 선도",
+   "summary": "경남 산재 사고사망 3년 연속 증가…중소사업장 안전망 강화 경상국립대 앵커사업단은 지난 15~16일 소노캄 거제에서 '경남 산업현장 안전관리 강화를 위한 지산학연 포럼'을 개최했다. 행사에는 경남도와 시·군...",
+   "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91866",
+   "orig": "https://www.industrynews.co.kr/news/articleView.html?idxno=91866",
+   "source": "industrynews.co.kr",
+   "published": "2026-12-19T23:28+09:00",
+   "cat": "tech",
+   "id": "034c8e5bfa3b",
+   "related": [],
+   "day": "2026-12-19",
+   "watch": []
+  },
+  {
+   "title": "부산항만공사, 안전에 464억원 투입…'무재해·상생 항만' 박차",
+   "summary": "올해 종사자 사고사망 제로를 유지하는 가운데 부산항 신항 인근 취약계층에 3000만원 상당을 후원하며... 송상근 사장은 \"내년에도 안전경영책임계획에 따른 안전활동을 적극 추진해 중대재해 없는 부산항을 위해...",
+   "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91872",
+   "orig": "https://www.industrynews.co.kr/news/articleView.html?idxno=91872",
+   "source": "industrynews.co.kr",
+   "published": "2026-12-19T23:26+09:00",
+   "cat": "tech",
+   "id": "22b64cec0aa0",
+   "related": [],
+   "day": "2026-12-19",
+   "watch": []
+  },
+  {
+   "title": "경남도, 미래항공 날개 달고 안전·상생 기반 다진다",
+   "summary": "박 행정부지사는 도로관리기관과 유관기관의 긴밀한 협력을 강조하며 강설 예보 시 대중교통 이용과 결빙취약구간 서행 등 도민들의 안전수칙 준수를 당부했다. ESG 경영 255개 기업 지원…대·중소기업 상생 생태계...",
+   "url": "https://www.industrynews.co.kr/news/articleView.html?idxno=91869",
+   "orig": "https://www.industrynews.co.kr/news/articleView.html?idxno=91869",
+   "source": "industrynews.co.kr",
+   "published": "2026-12-19T23:26+09:00",
+   "cat": "tech",
+   "id": "cf58c1fc838c",
+   "related": [],
+   "day": "2026-12-19",
+   "watch": []
+  },
+  {
+   "title": "양주 건설 현장서 철근 작업 중 근로자 추락사…노동부 작업중지 명령",
+   "summary": "▲ 119 소방 [매일안전신문 DB] 경기 양주시의 일성건설 공사현장에서 철근 작업을 하던 근로자가 추락해 숨지면서 고용노동부가 작업중지 명령을 내리고 조사에 착수했다. 19일 오전 10시 30분께 양주시 남면에 위치한...",
+   "url": "https://idsn.co.kr/news/view/1065619002878806",
+   "orig": "https://idsn.co.kr/news/view/1065619002878806",
+   "source": "idsn.co.kr",
+   "published": "2026-12-19T22:20+09:00",
+   "cat": "acc",
+   "id": "32ea5a3be489",
+   "related": [],
+   "day": "2026-12-19",
+   "watch": []
+  },
+  {
+   "title": "양주 건설현장서 추락 사고…철근 작업하던 60대 숨져",
+   "summary": "경기 양주시의 한 건설현장에서 철근 작업을 하던 60대 근로자가 지하 2층으로 떨어져 목숨을 잃었다. 19일 오전 10시35분께 양주시 남면 소재 건설현장에서 60대 남성 A씨가 지상층에서 지하 2층 굴착부로 추락하는...",
+   "url": "https://n.news.naver.com/mnews/article/666/0000137427?sid=102",
+   "orig": "https://www.kyeonggi.com/article/20261219580157",
+   "source": "kyeonggi.com",
+   "published": "2026-12-19T22:06+09:00",
+   "cat": "sev",
+   "id": "02abbef3259a",
+   "related": [],
+   "day": "2026-12-19",
+   "watch": []
+  },
+  {
+   "title": "양주시 남면 건설 현장서 60대 작업자 추락 사망",
+   "summary": "19일 오전 10시 35분께 경기 양주시 남면의 한 건설 현장에서 추락 사고가 발생해 60대 남성 A 씨가 숨졌다. 심정지 상태로 발견된 A 씨는 신고를 받고 출동한 구급대에 의해 병원으로 옮겨졌으나 회복하지 못했다. 목수인...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009354521?sid=102",
+   "orig": "https://www.news1.kr/local/gyeonggi/6392539",
+   "source": "뉴스1",
+   "published": "2026-12-19T21:32+09:00",
+   "cat": "sev",
+   "id": "699ecb682428",
+   "related": [],
+   "day": "2026-12-19",
+   "watch": []
+  },
+  {
+   "title": "한국장학재단 ‘AI 온이음’, 청소년 안전한 AI 활용환경 성과 인정",
+   "summary": "한국장학재단(이하 재단)의 청소년 AI 안전 이용 지원사업이 ESG 분야에서 성과를 인정받았다.재단은 지난... 공동 주최했으며, 전문가 심사와 소비자평가단 평가를 거쳐 ESG 경영 실천 기관과 기업을 선정했다.",
+   "url": "https://www.kbsm.net/news/view.php?idx=546629",
+   "orig": "https://www.kbsm.net/news/view.php?idx=546629",
+   "source": "kbsm.net",
+   "published": "2026-12-19T21:20+09:00",
+   "cat": "tech",
+   "id": "27e187279358",
+   "related": [],
+   "day": "2026-12-19",
+   "watch": []
+  },
+  {
+   "title": "양주 건설 현장서 60대 근로자 지하로 추락해 숨져",
+   "summary": "19일 오전 10시 35분께 경기 양주시 남면의 한 건설 현장 지상층에서 작업하던 60대 남성 A씨가 지하 2층으로 추락했다. 이 사고로 A씨가 심정지 상태로 병원으로 이송됐으나 숨졌다. A시는 철근 배근 작업을 하던 중 지하...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016509243?sid=102",
+   "orig": "https://www.yna.co.kr/view/AKR20261219059600060?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-19T20:16+09:00",
+   "cat": "sev",
+   "id": "c86a3a8aa626",
+   "related": [
+    {
+     "source": "세계일보",
+     "url": "https://n.news.naver.com/mnews/article/022/0004184311?sid=102",
+     "orig": "https://www.segye.com/newsView/20261219506482?OutUrl=naver",
+     "title": "양주 건설 현장서 60대 근로자 추락해 숨져"
+    },
+    {
+     "source": "디지털타임스",
+     "url": "https://n.news.naver.com/mnews/article/029/0003065295?sid=102",
+     "orig": "https://www.dt.co.kr/article/12101435?ref=naver",
+     "title": "[속보] 양주 건설 현장서 60대 근로자 지하로 추락해 숨져"
+    },
+    {
+     "source": "파이낸셜뉴스",
+     "url": "https://n.news.naver.com/mnews/article/014/0005621708?sid=102",
+     "orig": "https://www.fnnews.com/news/202612192142108656",
+     "title": "경기 양주 일성건설 현장서 60대 목수 지하 2층으로 추락사…중대재해법..."
+    },
+    {
+     "source": "SBS",
+     "url": "https://n.news.naver.com/mnews/article/055/0001411748?sid=102",
+     "orig": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901004&plink=ORI&cooper=NAVER",
+     "title": "양주 건설 현장서 일하던 60대 남성, 지하로 추락해 숨져"
+    }
+   ],
+   "day": "2026-12-19",
+   "watch": []
+  },
+  {
+   "title": "청주 남일면 상수도관 파손 사고…350여가구 단수 피해",
+   "summary": "복구 작업은 이날 오후 7시부터 오후 9시 30분까지 진행될 예정이다. 관계 당국은 한국수자원공사의 광역상수도 공사 중 굴착기가 청주시 상수관로를 파손한 것으로 보고 자세한 사고 경위를 조사하고 있다.",
+   "url": "https://n.news.naver.com/mnews/article/656/0000195991?sid=102",
+   "orig": "https://www.daejonilbo.com/news/articleView.html?idxno=2321769",
+   "source": "대전일보",
+   "published": "2026-12-19T19:50+09:00",
+   "cat": "acc",
+   "id": "9bb1772e3b97",
+   "related": [
+    {
+     "source": "연합뉴스",
+     "url": "https://n.news.naver.com/mnews/article/001/0016509261?sid=102",
+     "orig": "https://www.yna.co.kr/view/AKR20261219060600064?input=1195m",
+     "title": "청주 남일면서 상수도관 파손 사고…350여가구 단수 피해"
+    },
+    {
+     "source": "SBS",
+     "url": "https://n.news.naver.com/mnews/article/055/0001411749?sid=102",
+     "orig": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901005&plink=ORI&cooper=NAVER",
+     "title": "청주 상당구서 상수도관 파손 사고…350여 가구 단수 피해"
+    }
+   ],
+   "day": "2026-12-19",
+   "watch": []
+  },
+  {
+   "title": "화재보험협회-행정안전부 '소규모 재난 취약시설 화재안전 강화 사업' ...",
+   "summary": "또한 협회가 개발한 AI 전환인 AX 자율 점검 시스템을 마을회관에 적용해 시설 관리자가 스마트폰으로 화재... 행정안전부와 긴밀히 협력해 AI 기술을 활용한 예방 중심 위험관리 및 소규모 재난취약시설 대상 배상책임...",
+   "url": "https://www.todayenergy.kr/news/articleView.html?idxno=307256",
+   "orig": "https://www.todayenergy.kr/news/articleView.html?idxno=307256",
+   "source": "투데이에너지",
+   "published": "2026-12-19T19:40+09:00",
+   "cat": "tech",
+   "id": "b55e992a5406",
+   "related": [],
+   "day": "2026-12-19",
+   "watch": []
+  },
+  {
+   "title": "권수연 양평군의원, 문화재단 독립성·공정성 집중 검증",
+   "summary": "이에 한 후보자는 행정은 군민의 안전과 공공성을 추구하는 반면 예술은... 주요 경영 과제로 남았다. 권 위원장은 이날 위원들의 질의와 후보자의 답변을 모두...",
+   "url": "http://www.breaknews.com/1261926",
+   "orig": "http://www.breaknews.com/1261926",
+   "source": "브레이크뉴스",
+   "published": "2026-12-19T19:38+09:00",
+   "cat": "acc",
+   "id": "93ff3c30dba0",
+   "related": [],
+   "day": "2026-12-19",
+   "watch": []
+  },
+  {
+   "title": "일성건설 양주 공사현장서 65세 노동자 추락사…중대재해법 수사",
+   "summary": "숨진 노동자는 내국인 남성 A(65)씨로, 지상층에서 철근 배근 작업을 하던 중 지하 2층 굴착부로 떨어진 것으로 파악됐다. 노동부 의정부지청은 건설산재예방감독과와 중대재해수사과를 통해 즉시 사고 조사에 착수하고...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002739298?sid=101",
+   "orig": "https://biz.heraldcorp.com/article/10974842?ref=naver",
+   "source": "헤럴드경제",
+   "published": "2026-12-19T19:04+09:00",
+   "cat": "sev",
+   "id": "2958f8d9c9fc",
+   "related": [
+    {
+     "source": "뉴시스",
+     "url": "https://n.news.naver.com/mnews/article/003/0014394197?sid=102",
+     "orig": "https://www.newsis.com/view/NISX20261219_0003916072",
+     "title": "경기 양주 건설공사 현장서 60대 노동자 추락사…중대재해법 조사"
+    },
+    {
+     "source": "경향신문",
+     "url": "https://n.news.naver.com/mnews/article/032/0003489998?sid=102",
+     "orig": "https://www.khan.co.kr/article/202612192023001",
+     "title": "양주시 건설공사 현장서 60대 노동자 추락사"
+    },
+    {
+     "source": "KBS",
+     "url": "https://n.news.naver.com/mnews/article/056/0012316663?sid=102",
+     "orig": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8743328&ref=A",
+     "title": "경기 양주 공사장서 60대 노동자 추락사…중대재해법 위반 여부 수사"
+    },
+    {
+     "source": "중앙일보",
+     "url": "https://n.news.naver.com/mnews/article/025/0003573769?sid=102",
+     "orig": "https://www.joongang.co.kr/article/25489065",
+     "title": "양주 공사 현장 60대 노동자 추락사…중대재해법 위반 여부 조사"
+    }
+   ],
+   "day": "2026-12-19",
+   "watch": []
+  },
+  {
+   "title": "인천 공사 현장서 작업 중이던 배관 추락...1명 사망",
+   "summary": "인천 제물포경찰서는 체육시설 공사현장에서 배관에 맞은 60대 작업자 A 씨가 의식이 없다는 신고를 접수해 수사에 나섰습니다. 경찰 조사 결과, A 씨는 오늘(19일) 오전 11시쯤 인천 덕적면 공사 현장에서 작업 중 떨어지는...",
+   "url": "https://n.news.naver.com/mnews/article/052/0002449198?sid=102",
+   "orig": "https://www.ytn.co.kr/_ln/0103_202612191800160215",
+   "source": "YTN",
+   "published": "2026-12-19T18:00+09:00",
+   "cat": "sev",
+   "id": "ee0423f7b565",
+   "related": [],
+   "day": "2026-12-19",
+   "watch": []
+  },
+  {
+   "title": "용인특례시, 재난 복원력 우수 'UN국제안전도시' 선정",
+   "summary": "용인특례시가 전국 기초지방자치단체 최초로 유엔이 인정하는 국제안전도시에 이름을 올렸다. 첨단기술... 재난안전 행정에서 성과를 거둬왔다. 주요 정책으로는 ▲인공지능(AI)·사물인터넷(IoT) 기반 스마트 제설...",
+   "url": "https://www.metroseoul.co.kr/article/20261218500486",
+   "orig": "https://www.metroseoul.co.kr/article/20261218500486",
+   "source": "metroseoul.co.kr",
+   "published": "2026-12-19T17:56+09:00",
+   "cat": "tech",
+   "id": "d24aea18252b",
+   "related": [],
+   "day": "2026-12-19",
+   "watch": []
+  },
   {
    "title": "인천 덕적도 체육시설 공사장서 배관 추락…작업자 1명 사망",
    "summary": "맞은 작업자가 숨져 경찰이 사고 경위를 조사하고 있다. 19일 인천소방본부와 경찰에 따르면 이날 오전 10시 58분께 옹진군 덕적면 진리의 한 공사 현장에서 배관이 떨어져 작업자가 다쳤다는 119 신고가 접수됐다. 사고를...",
@@ -154,6 +494,12 @@
      "url": "https://n.news.naver.com/mnews/article/057/0001983396?sid=102",
      "orig": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5237258",
      "title": "인천 체육시설 공사장서 배관에 맞은 50대 노동자 사망"
+    },
+    {
+     "source": "디지털타임스",
+     "url": "https://n.news.naver.com/mnews/article/029/0003065291?sid=102",
+     "orig": "https://www.dt.co.kr/article/12101429?ref=naver",
+     "title": "인천 덕적도 공사장서 배관에 맞은 50대 노동자 사망"
     }
    ],
    "day": "2026-12-19",
@@ -206,6 +552,18 @@
      "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230771",
      "orig": "https://www.energy-news.co.kr/news/articleView.html?idxno=230771",
      "title": "미래엔서해에너지, 홍성군 가스배관 손상 사고 대응 총력"
+    },
+    {
+     "source": "e-platform.net",
+     "url": "http://www.e-platform.net/news/articleView.html?idxno=108068",
+     "orig": "http://www.e-platform.net/news/articleView.html?idxno=108068",
+     "title": "미래엔서해에너지, 홍성군 배관 손상 사고 비상대응 및 복구 작업 진행"
+    },
+    {
+     "source": "국토일보",
+     "url": "http://www.ikld.kr/news/articleView.html?idxno=346207",
+     "orig": "http://www.ikld.kr/news/articleView.html?idxno=346207",
+     "title": "미래엔서해에너지, 홍성군 배관 사고 신속 대응 나서"
     }
    ],
    "day": "2026-12-19",
@@ -220644,30 +221002,6 @@
     "SPC 회장",
     "허영인"
    ]
-  },
-  {
-   "title": "안전보건공단 경기서부지사, 안양춤축제서 안전문화 캠페인",
-   "summary": "안전보건공단 경기서부지사는 고용노동부 안양지청, 안양시, 비알코리아 등 안전문화실천추진단과 함께 19일부터 20일까지 평촌중앙공원에서 열리는 '2026 안양춤축제'에서 합동 안전문화 홍보캠페인을 진행했다. 이번...",
-   "url": "https://www.kmaeil.com/news/articleView.html?idxno=652289",
-   "source": "경인매일",
-   "published": "2026-09-20T17:22+09:00",
-   "cat": "law",
-   "id": "19eeef56a75e",
-   "related": [],
-   "day": "2026-09-20",
-   "watch": []
-  },
-  {
-   "title": "축제의 흥겨움에 안전을 더했다…안양춤축제 한복판 달군 이색 안전체험",
-   "summary": "고용노동부 안양지청과 안전보건공단 경기서부지사, 안양시, 비알코리아 등으로 구성된 안전문화실천추진단은 지난 19일부터 20일까지 평촌중앙공원에서 합동 안전문화 홍보캠페인을 진행했다. 이번 캠페인은 안전수칙을...",
-   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5064375",
-   "source": "shinailbo.co.kr",
-   "published": "2026-09-20T15:30+09:00",
-   "cat": "law",
-   "id": "68718c990fe7",
-   "related": [],
-   "day": "2026-09-20",
-   "watch": []
   }
  ]
 }
