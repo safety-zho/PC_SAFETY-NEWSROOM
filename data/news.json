@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T11:53+09:00",
+ "updatedAt": "2026-12-19T12:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,10 +25,19 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
-   "id": "f27320691777",
-   "title": "부산시, 서부산스마트밸리 통합관제센터 구축 완료… 스마트 안전 산단...",
-   "url": "https://www.mtnews.net/news/articleView.html?idxno=26880",
-   "source": "mtnews.net",
+   "id": "8bf96079bead",
+   "title": "[Biz&Law] 삼성전자, 美 전기레인지 화재 소송 합의 종결…112만대 리콜 ...",
+   "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733752",
+   "source": "the-biz.co.kr",
+   "cat": "acc",
+   "day": "2026-12-19",
+   "count": 1
+  },
+  {
+   "id": "9e15df261881",
+   "title": "대구시, LPG용기 재검사비 지원···안전관리 사각지대 해소",
+   "url": "https://www.gasnews.com/news/articleView.html?idxno=128281",
+   "source": "가스신문",
    "cat": "tech",
    "day": "2026-12-19",
    "count": 1
@@ -52,15 +61,6 @@
    "count": 1
   },
   {
-   "id": "4edc2c400798",
-   "title": "명일동 땅꺼짐 사고 발생 후 20개월만에 복구 구간 합동점검했더니…",
-   "url": "https://n.news.naver.com/mnews/article/016/0002739154?sid=102",
-   "source": "헤럴드경제",
-   "cat": "acc",
-   "day": "2026-12-19",
-   "count": 1
-  },
-  {
    "id": "0e3cd4c908a3",
    "title": "평택 창고 사고로 고립됐던 2명 사망",
    "url": "https://n.news.naver.com/mnews/article/023/0004016303?sid=102",
@@ -71,6 +71,32 @@
   }
  ],
  "articles": [
+  {
+   "title": "[Biz&Law] 삼성전자, 美 전기레인지 화재 소송 합의 종결…112만대 리콜 ...",
+   "summary": "생소한 해외 법적 용어와 재판 과정을 알기 쉽게 풀어내 국내 산업계가 마주한 글로벌 법적 리스크를... 소비자제품안전위원회(Consumer Product Safety Commission·CPSC) : 소비자 제품의 안전성을 관리·감독하는 미국 연방정부...",
+   "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733752",
+   "orig": "http://www.the-biz.co.kr/news/articleView.html?idxno=733752",
+   "source": "the-biz.co.kr",
+   "published": "2026-12-19T12:20+09:00",
+   "cat": "acc",
+   "id": "8bf96079bead",
+   "related": [],
+   "day": "2026-12-19",
+   "watch": []
+  },
+  {
+   "title": "대구시, LPG용기 재검사비 지원···안전관리 사각지대 해소",
+   "summary": "대구시는 소상공인인 LPG판매사업자의 경영 부담을 완화하고 LPG용기의 안전성을 확보하기 위해 재검사 비용 지원사업을 추진한다고 밝혔다. 관련 지원 근거는 2027년 초 대구광역시 조례로 마련할 예정이다. LPG용기는...",
+   "url": "https://www.gasnews.com/news/articleView.html?idxno=128281",
+   "orig": "https://www.gasnews.com/news/articleView.html?idxno=128281",
+   "source": "가스신문",
+   "published": "2026-12-19T12:16+09:00",
+   "cat": "tech",
+   "id": "9e15df261881",
+   "related": [],
+   "day": "2026-12-19",
+   "watch": []
+  },
   {
    "title": "부산시, 서부산스마트밸리 통합관제센터 구축 완료… 스마트 안전 산단...",
    "summary": "부산시는 부산 최초의 산업단지이자 서부산권 핵심 산업 거점인 서부산스마트밸리(옛 신평·장림산단)를 첨단 기술 기반의 스마트 안전 산단으로 전환하기 위한 '서부산스마트밸리 통합관제센터 구축사업'을...",
@@ -437,6 +463,12 @@
      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896228",
      "orig": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896228",
      "title": "평택시, 청북읍 창고 붕괴로 1명 사망…실종자 구조 총력"
+    },
+    {
+     "source": "m-i.kr",
+     "url": "https://www.m-i.kr/news/articleView.html?idxno=2033090",
+     "orig": "https://www.m-i.kr/news/articleView.html?idxno=2033090",
+     "title": "평택시, 청북읍 화학물질 보관창고 붕괴로 실종자 구조 지원"
     }
    ],
    "day": "2026-12-18",
@@ -751,7 +783,14 @@
    "published": "2026-12-18T16:44+09:00",
    "cat": "tech",
    "id": "9e5bb41a7d8a",
-   "related": [],
+   "related": [
+    {
+     "source": "컨슈머타임스",
+     "url": "https://www.cstimes.com/news/articleView.html?idxno=732619",
+     "orig": "https://www.cstimes.com/news/articleView.html?idxno=732619",
+     "title": "양승조 한국수자원공사 사장, 충남서부권 광역상수도 현장 점검…\"안전..."
+    }
+   ],
    "day": "2026-12-18",
    "watch": []
   },
