@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T14:53+09:00",
+ "updatedAt": "2026-12-19T15:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "연합뉴스",
    "cat": "sev",
    "day": "2026-12-19",
-   "count": 2
+   "count": 6
   },
   {
    "id": "734787f8c510",
@@ -40,7 +40,7 @@
    "source": "뉴스1",
    "cat": "acc",
    "day": "2026-12-19",
-   "count": 1
+   "count": 2
   },
   {
    "id": "763375ae9b26",
@@ -106,7 +106,14 @@
    "published": "2026-12-19T14:23+09:00",
    "cat": "acc",
    "id": "734787f8c510",
-   "related": [],
+   "related": [
+    {
+     "source": "대전일보",
+     "url": "https://n.news.naver.com/mnews/article/656/0000195977?sid=102",
+     "orig": "https://www.daejonilbo.com/news/articleView.html?idxno=2321753",
+     "title": "홍성 홍주천년기념탑 인근 하천서 도시가스 누출… 긴급 복구"
+    }
+   ],
    "day": "2026-12-19",
    "watch": []
   },
@@ -151,6 +158,30 @@
      "url": "https://n.news.naver.com/mnews/article/057/0001983375?sid=102",
      "orig": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5237233",
      "title": "평택 창고 붕괴 사망자 2명 부검…압착성 질식·화학물질 영향 가능성"
+    },
+    {
+     "source": "뉴시스",
+     "url": "https://n.news.naver.com/mnews/article/003/0014394019?sid=102",
+     "orig": "https://www.newsis.com/view/NISX20261219_0003915988",
+     "title": "평택 위험물 창고 붕괴 사망자 부검…사인 판단 '보류'"
+    },
+    {
+     "source": "뉴스1",
+     "url": "https://n.news.naver.com/mnews/article/421/0009354377?sid=102",
+     "orig": "https://www.news1.kr/local/gyeonggi/6392419",
+     "title": "평택 위험물 창고 붕괴 사망자 2명 부검…\"사인 판단 유보\""
+    },
+    {
+     "source": "kyeonggi.com",
+     "url": "https://n.news.naver.com/mnews/article/666/0000137405?sid=102",
+     "orig": "https://www.kyeonggi.com/article/20261219580112",
+     "title": "평택 위험물 창고 붕괴 사망자 2명 부검…국과수, 사인 규명 추가 검사"
+    },
+    {
+     "source": "SBS",
+     "url": "https://n.news.naver.com/mnews/article/055/0001411701?sid=102",
+     "orig": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008900822&plink=ORI&cooper=NAVER",
+     "title": "평택 창고 붕괴 사망자 2명 부검…사망 원인 판단 보류"
     }
    ],
    "day": "2026-12-19",
