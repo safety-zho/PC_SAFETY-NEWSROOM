@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T10:53+09:00",
+ "updatedAt": "2026-12-19T11:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,20 +25,20 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
-   "id": "091f52909d68",
-   "title": "[패트롤] 경기도-동두천시-양주시-연천군-의정부시",
-   "url": "https://www.ekn.kr/web/view.php?key=20261219027185634",
-   "source": "에너지경제",
-   "cat": "law",
+   "id": "f27320691777",
+   "title": "부산시, 서부산스마트밸리 통합관제센터 구축 완료… 스마트 안전 산단...",
+   "url": "https://www.mtnews.net/news/articleView.html?idxno=26880",
+   "source": "mtnews.net",
+   "cat": "tech",
    "day": "2026-12-19",
    "count": 1
   },
   {
-   "id": "85588e4a1114",
-   "title": "진안군, 9억 원 투입 AI 선별관제 시스템 구축…군민 안전 강화",
-   "url": "http://www.jeollailbo.com/news/articleView.html?idxno=820299",
-   "source": "jeollailbo.com",
-   "cat": "tech",
+   "id": "bea0bc12a430",
+   "title": "[김기돈 칼럼] 정부는 '공공부터 안전' 외쳤지만 달라진 게 없었다",
+   "url": "https://www.incheontoday.com/news/articleView.html?idxno=328044",
+   "source": "incheontoday.com",
+   "cat": "law",
    "day": "2026-12-19",
    "count": 1
   },
@@ -71,6 +71,45 @@
   }
  ],
  "articles": [
+  {
+   "title": "부산시, 서부산스마트밸리 통합관제센터 구축 완료… 스마트 안전 산단...",
+   "summary": "부산시는 부산 최초의 산업단지이자 서부산권 핵심 산업 거점인 서부산스마트밸리(옛 신평·장림산단)를 첨단 기술 기반의 스마트 안전 산단으로 전환하기 위한 '서부산스마트밸리 통합관제센터 구축사업'을...",
+   "url": "https://www.mtnews.net/news/articleView.html?idxno=26880",
+   "orig": "https://www.mtnews.net/news/articleView.html?idxno=26880",
+   "source": "mtnews.net",
+   "published": "2026-12-19T11:42+09:00",
+   "cat": "tech",
+   "id": "f27320691777",
+   "related": [],
+   "day": "2026-12-19",
+   "watch": []
+  },
+  {
+   "title": "[김기돈 칼럼] 정부는 '공공부터 안전' 외쳤지만 달라진 게 없었다",
+   "summary": "기획재정부는 안전경영을 공공기관 운영의 기본원칙으로 법제화하고, 이를 어겨 중대재해에 책임이 있는... 인천항만공사, 화물차 기사의 사망 대책 논의에서 이름이 보이지 않는다 9월 9일 인천 남항 E1CT 야적장에서는...",
+   "url": "https://www.incheontoday.com/news/articleView.html?idxno=328044",
+   "orig": "https://www.incheontoday.com/news/articleView.html?idxno=328044",
+   "source": "incheontoday.com",
+   "published": "2026-12-19T11:00+09:00",
+   "cat": "law",
+   "id": "bea0bc12a430",
+   "related": [],
+   "day": "2026-12-19",
+   "watch": []
+  },
+  {
+   "title": "12월 19일 오늘의 안전 상황",
+   "summary": "(화학사고) 12.18. 10:25경 / 서울 강동구 천호동 / 역사 지하 1층 소화약제 저장실 천장 방수 작업 중 스파크로 이산화탄소 누출(추정) / 인명피해 없음 ※ 안전안내문자 발송(2회), 자력대피 6명, 역사 무정차...",
+   "url": "http://fpn119.co.kr/261175",
+   "orig": "http://fpn119.co.kr/261175",
+   "source": "fpn119.co.kr",
+   "published": "2026-12-19T10:58+09:00",
+   "cat": "law",
+   "id": "96b0868055c1",
+   "related": [],
+   "day": "2026-12-19",
+   "watch": []
+  },
   {
    "title": "[패트롤] 경기도-동두천시-양주시-연천군-의정부시",
    "summary": "고용노동부는 지역 맞춤형 산재 예방 활동, 도급-발주사업 안전보건관리, 산업재해 예방 성과, 산재 예방... 이런 내용을 담은 '양주시 출산축하금 지원 조례'를 양주시는 개정했으며, 개정 조례는 내년 1월1일부터...",
@@ -1801,6 +1840,12 @@
      "url": "http://www.beyondpost.co.kr/view.php?ud=20261218173948480be44c0aacd_30",
      "orig": "http://www.beyondpost.co.kr/view.php?ud=20261218173948480be44c0aacd_30",
      "title": "안전보건공단, KOSHA 옴부즈만 성과 점검…제도개선 4건 모두 이행"
+    },
+    {
+     "source": "에너지경제",
+     "url": "https://www.ekn.kr/web/view.php?key=20261219022305632",
+     "orig": "https://www.ekn.kr/web/view.php?key=20261219022305632",
+     "title": "안전보건공단, KOSHA 옴부즈만 회의 진행…제도 과제 4건 개선"
     }
    ],
    "day": "2026-12-18",
