@@ -354,7 +354,9 @@ function direct(q){const out=[];const L=[['고용보험및산업재해보상보�
   for(const m of ma){const no=m[1]+(m[2]?'의'+m[2]:'');const laws=law?[law]:['rule_std','act','decree','rule_enf'];for(const l of laws){const a=AMAP[l+'-'+no];if(a){out.push(a);if(!law)break}}}
   return out}
 /* 키 [낱말, 점수, 제외어]: 제외어가 질문에 있으면 그 키는 세지 않음 (예: '안전교육'은 '소방안전교육'이면 제외) */
-function cardScore(q){const nq=norm(q);return KB.cards.map(c=>[c.keys.reduce((s,[k,w,ex])=>s+(nq.includes(norm(k))&&!(ex&&nq.includes(norm(ex)))?w:0),0),c]).sort((a,b)=>b[0]-a[0])}
+/* 산업안전 카드(lz:1)의 여러 어절 키는 어절이 질문에 떨어져 있어도 모두 있으면 가중치×CLOOSE (붙어 있으면 그대로). 다른 카드는 붙여 쓴 형태만 */
+const CLOOSE=.8;
+function cardScore(q){const nq=norm(q);return KB.cards.map(c=>[c.keys.reduce((s,[k,w,ex])=>{if(ex&&nq.includes(norm(ex)))return s;if(nq.includes(norm(k)))return s+w;if(w>0&&c.lz){const ws=String(k).split(/\s+/).map(norm).filter(Boolean);if(ws.length>1&&ws.every(t=>t.length>=2&&nq.includes(t)))return s+w*CLOOSE}return s},0),c]).sort((a,b)=>b[0]-a[0])}
 const docOf=id=>AMAP[id]||APPX[id]||XMAP[id];
 const disp=l=>(LAWM[l]||{}).disp||l;
 function idName(id){let m=id.match(/^(qa_sapa|qa_cost)-(\d+)$/);if(m)return `${m[1]==='qa_sapa'?'중처법':'산안비'} 질의회시 ${m[2]}번`;
