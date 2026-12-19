@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T12:53+09:00",
+ "updatedAt": "2026-12-19T13:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,6 +25,15 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
+   "id": "029b798ff774",
+   "title": "배달노동자 보호 '뒷전'…플랫폼 책임론 다시 불붙었다",
+   "url": "https://www.ngonews.kr/news/articleView.html?idxno=246555",
+   "source": "ngonews.kr",
+   "cat": "law",
+   "day": "2026-12-19",
+   "count": 1
+  },
+  {
    "id": "8bf96079bead",
    "title": "[Biz&Law] 삼성전자, 美 전기레인지 화재 소송 합의 종결…112만대 리콜 ...",
    "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733752",
@@ -39,15 +48,6 @@
    "url": "https://www.gasnews.com/news/articleView.html?idxno=128281",
    "source": "가스신문",
    "cat": "tech",
-   "day": "2026-12-19",
-   "count": 1
-  },
-  {
-   "id": "bea0bc12a430",
-   "title": "[김기돈 칼럼] 정부는 '공공부터 안전' 외쳤지만 달라진 게 없었다",
-   "url": "https://www.incheontoday.com/news/articleView.html?idxno=328044",
-   "source": "incheontoday.com",
-   "cat": "law",
    "day": "2026-12-19",
    "count": 1
   },
@@ -71,6 +71,19 @@
   }
  ],
  "articles": [
+  {
+   "title": "배달노동자 보호 '뒷전'…플랫폼 책임론 다시 불붙었다",
+   "summary": "직장갑질119는 고용노동부에 배달 플랫폼을 대상으로 한 근로감독과 노동관계법 위반 여부 조사를 촉구했다.... 또한 고객 등 제3자의 부당한 행위로부터 노동자를 보호하는 산업안전보건법상 장치도 보완해야 한다고...",
+   "url": "https://www.ngonews.kr/news/articleView.html?idxno=246555",
+   "orig": "https://www.ngonews.kr/news/articleView.html?idxno=246555",
+   "source": "ngonews.kr",
+   "published": "2026-12-19T13:26+09:00",
+   "cat": "law",
+   "id": "029b798ff774",
+   "related": [],
+   "day": "2026-12-19",
+   "watch": []
+  },
   {
    "title": "[Biz&Law] 삼성전자, 美 전기레인지 화재 소송 합의 종결…112만대 리콜 ...",
    "summary": "생소한 해외 법적 용어와 재판 과정을 알기 쉽게 풀어내 국내 산업계가 마주한 글로벌 법적 리스크를... 소비자제품안전위원회(Consumer Product Safety Commission·CPSC) : 소비자 제품의 안전성을 관리·감독하는 미국 연방정부...",
