@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T15:52+09:00",
+ "updatedAt": "2026-12-20T16:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -34,11 +34,20 @@
    "count": 4
   },
   {
-   "id": "22084443d21a",
-   "title": "평택 물류창고 20m 랙 붕괴 참사…점검 사각지대 놓인 적재 설비",
-   "url": "https://n.news.naver.com/mnews/article/666/0000137484?sid=102",
-   "source": "kyeonggi.com",
+   "id": "fd21e6240899",
+   "title": "뚝뚝 떨어진 매출, 배달 뛰던 사장님 신호위반 교통사고로 사망…산재 ...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002739463?sid=102",
+   "source": "헤럴드경제",
    "cat": "sev",
+   "day": "2026-12-20",
+   "count": 1
+  },
+  {
+   "id": "90a78a02e1ab",
+   "title": "광주도시공사, 건설현장 근로자 한랭질환 예방 캠페인",
+   "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000095439",
+   "source": "전남일보",
+   "cat": "hlt",
    "day": "2026-12-20",
    "count": 1
   },
@@ -59,18 +68,48 @@
    "cat": "acc",
    "day": "2026-12-20",
    "count": 1
-  },
-  {
-   "id": "a868175751f6",
-   "title": "구미시, 생명안전망부터 기업 투자까지...행정 성과 잇따라",
-   "url": "https://n.news.naver.com/mnews/article/002/0002471295?sid=102",
-   "source": "프레시안",
-   "cat": "hlt",
-   "day": "2026-12-20",
-   "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "뚝뚝 떨어진 매출, 배달 뛰던 사장님 신호위반 교통사고로 사망…산재 ...",
+   "summary": "또는 사망은 업무상 재해로 인정되지 않는다. 다만 그 부상·질병·장해 또는 사망이 정상적 인식능력 등이... 산업재해보상법상 보호대상에서 제외해야 할 정도로 중대하다고 평가하기 어렵다”며 “공단의 처분은...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002739463?sid=102",
+   "orig": "https://biz.heraldcorp.com/article/10974467?ref=naver",
+   "source": "헤럴드경제",
+   "published": "2026-12-20T16:46+09:00",
+   "cat": "sev",
+   "id": "fd21e6240899",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "광주도시공사, 건설현장 근로자 한랭질환 예방 캠페인",
+   "summary": "이번 활동은 '산업안전보건법' 제39조에 따른 사업주의 한파 건강장해 예방 의무를 현장에서 선제적으로 이행하고, 겨울철 안전문화를 확산하고자 마련됐다. 이날 현장에서는 저체온증과 동상 등 한파 피해를 막기 위해...",
+   "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000095439",
+   "orig": "https://www.jnilbo.com/news/articleView.html?idxno=90000095439",
+   "source": "전남일보",
+   "published": "2026-12-20T16:46+09:00",
+   "cat": "hlt",
+   "id": "90a78a02e1ab",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "추경호 시장 \"재난대응의 답은 현장\"… 대구시 겨울철 안전대책 총점검",
+   "summary": "강설 대책으로는 출퇴근길 교통혼잡과 도로 결빙 사고를 막기 위한 선제적 제설 작업이 강조됐다. 주요 간선도로와 교량, 고갯길 등 취약구간에 제설차량을 미리 배치하고 강설 1시간 전 제설제를 살포한다....",
+   "url": "https://www.dkilbo.com/news/articleView.html?idxno=565160",
+   "orig": "https://www.dkilbo.com/news/articleView.html?idxno=565160",
+   "source": "dkilbo.com",
+   "published": "2026-12-20T16:00+09:00",
+   "cat": "law",
+   "id": "38789e4a455a",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
   {
    "title": "[신간] 자격증에는 나오지 않는 안전 … 조윤희 박사의 '내가 만난 안전...",
    "summary": "◇ 사고가 지나간 자리에서 발견한 안전의 본질 제3부 '사고가 지나간 자리에서 다시 배웠다'에서는 추락과... 현장소장의 판단이 작업자의 안전에 어떤 영향을 미치는지, 근로자를 가장 가까이에서 지켜보는 관리감독자의...",
