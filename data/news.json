@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T13:53+09:00",
+ "updatedAt": "2026-12-20T14:55+09:00",
  "categories": [
   {
    "id": "sev",
@@ -34,6 +34,15 @@
    "count": 4
   },
   {
+   "id": "d85d84adf136",
+   "title": "대구시, 액화석유가스 용기 재검사비 50% 지원… 가스 안전망 한층 강화",
+   "url": "https://www.mhns.co.kr/news/articleView.html?idxno=773247",
+   "source": "더쎈뉴스",
+   "cat": "tech",
+   "day": "2026-12-20",
+   "count": 1
+  },
+  {
    "id": "1584824986d1",
    "title": "부산항만공사, 내년 안전예산 464억원 투입… “‘사망사고 제로’ 달성...",
    "url": "https://n.news.naver.com/mnews/article/382/0001311480?sid=102",
@@ -52,15 +61,6 @@
    "count": 1
   },
   {
-   "id": "2bffaf4504ec",
-   "title": "인천공항, 폭설 대비 안전관리 강화… 활주로 제설시간 50분 단축 추진",
-   "url": "https://www.kgnews.co.kr/news/article.html?no=924437",
-   "source": "경기신문",
-   "cat": "tech",
-   "day": "2026-12-20",
-   "count": 1
-  },
-  {
    "id": "a868175751f6",
    "title": "구미시, 생명안전망부터 기업 투자까지...행정 성과 잇따라",
    "url": "https://n.news.naver.com/mnews/article/002/0002471295?sid=102",
@@ -71,6 +71,32 @@
   }
  ],
  "articles": [
+  {
+   "title": "배달노동자 차별 방지…‘천룡인 아파트 방지법’ 나왔다 [주목, 이 주의...",
+   "summary": "(공동주택관리법·생활물류서비스산업발전법·산업안전보건법 개정안)을 지난 17일 대표 발의했습니다. 이... 이번 법 개정이 배달 노동자에 대한 차별을 되돌아보고 바로잡는 시작점이 되길 바란다”고 강조했습니다....",
+   "url": "https://n.news.naver.com/mnews/article/081/0003710555?sid=100",
+   "orig": "https://www.seoul.co.kr/news/plan/this-week-bill/2026/12/20/20261220500057?wlog_tag3=naver",
+   "source": "서울신문",
+   "published": "2026-12-20T14:12+09:00",
+   "cat": "law",
+   "id": "fae3357acfc9",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "대구시, 액화석유가스 용기 재검사비 50% 지원… 가스 안전망 한층 강화",
+   "summary": "판매사업자의 경영 부담을 완화하는 동시에 자발적인 용기 재검사 이행을 유도하고, 부적합 판정을 받은 불량·노후 용기의 유통과 사용을 원천 차단함으로써 액화석유가스 유통 단계 전반의 안전관리 수준이 한층...",
+   "url": "https://www.mhns.co.kr/news/articleView.html?idxno=773247",
+   "orig": "https://www.mhns.co.kr/news/articleView.html?idxno=773247",
+   "source": "더쎈뉴스",
+   "published": "2026-12-20T13:54+09:00",
+   "cat": "tech",
+   "id": "d85d84adf136",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
   {
    "title": "부산항만공사, 내년 안전예산 464억원 투입… “‘사망사고 제로’ 달성...",
    "summary": "올해보다 28억원 늘려 AI 스마트 안전기술 도입 확대 작업장·건설현장 등 4개 분야 15개 중점과제 추진 안전관리등급 최고등급 이어 2년 연속 무재해 정조준 올해 현재까지 중대재해 사망사고 ‘0건’ 기록을 이어가고...",
