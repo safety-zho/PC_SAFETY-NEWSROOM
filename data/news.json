@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T16:53+09:00",
+ "updatedAt": "2026-12-20T17:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -34,43 +34,160 @@
    "count": 4
   },
   {
-   "id": "fd21e6240899",
-   "title": "뚝뚝 떨어진 매출, 배달 뛰던 사장님 신호위반 교통사고로 사망…산재 ...",
-   "url": "https://n.news.naver.com/mnews/article/016/0002739463?sid=102",
-   "source": "헤럴드경제",
-   "cat": "sev",
-   "day": "2026-12-20",
-   "count": 1
-  },
-  {
-   "id": "90a78a02e1ab",
-   "title": "광주도시공사, 건설현장 근로자 한랭질환 예방 캠페인",
-   "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000095439",
-   "source": "전남일보",
+   "id": "b80585185129",
+   "title": "민인홍 대전시설관리공단 이사장, \"시민 안전·이용 편의 최우선… 일상...",
+   "url": "https://n.news.naver.com/mnews/article/656/0000196078?sid=102",
+   "source": "대전일보",
    "cat": "hlt",
    "day": "2026-12-20",
    "count": 1
   },
   {
-   "id": "f92958c101ab",
-   "title": "신발·선박·지게차에 AI 심었더니…벤처투자 '현장기술'로 향했다",
-   "url": "https://n.news.naver.com/mnews/article/008/0005457822?sid=101",
-   "source": "머니투데이",
+   "id": "152e0f732b76",
+   "title": "\"AI 안전인가, 기술 독점인가\"…앤트로픽의 AI 연구개발 능력 제한이 불...",
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43324",
+   "source": "aitimes.kr",
    "cat": "tech",
    "day": "2026-12-20",
    "count": 1
   },
   {
-   "id": "85c8adc4c15d",
-   "title": "조업 중 롤러에 손 끼여 외국인 선원 골절상…부산해경 긴급 구조",
-   "url": "https://n.news.naver.com/mnews/article/421/0009354930?sid=102",
-   "source": "뉴스1",
+   "id": "f154a10fab69",
+   "title": "[사설] 잊을 만하면 또 '대전 화재', 왜 그런지 돌아봐야",
+   "url": "https://n.news.naver.com/mnews/article/656/0000196060?sid=110",
+   "source": "대전일보",
    "cat": "acc",
+   "day": "2026-12-20",
+   "count": 1
+  },
+  {
+   "id": "64f81c089b99",
+   "title": "인도 탄광 폭발 사망자 50명으로 늘어",
+   "url": "https://www.etoday.co.kr/news/view/2663106",
+   "source": "이투데이",
+   "cat": "sev",
    "day": "2026-12-20",
    "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "민인홍 대전시설관리공단 이사장, \"시민 안전·이용 편의 최우선… 일상...",
+   "summary": "노사 동수의 산업안전보건위원회는 분기마다 안전보건 안건을 의결하고, 의결 사항은 다음 분기에 이행 결과를 보고해 끝까지 확인한다. 여기에 외부 전문가가 참여하는 안전보건경영위원회를 정기적으로 개최해 공단의...",
+   "url": "https://n.news.naver.com/mnews/article/656/0000196078?sid=102",
+   "orig": "https://www.daejonilbo.com/news/articleView.html?idxno=2322002",
+   "source": "대전일보",
+   "published": "2026-12-20T17:46+09:00",
+   "cat": "hlt",
+   "id": "b80585185129",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "\"AI 안전인가, 기술 독점인가\"…앤트로픽의 AI 연구개발 능력 제한이 불...",
+   "summary": "AI 산업 전체의 위험을 관리하기 어렵다는 인식을 반영한다. 향후 AI 안전성 관리체계는 기업이 외부 이용자의 기술 접근을 제한하는 수준을 넘어 내부 연구개발 과정에도 실질적인 감독과 견제 장치를 적용하는...",
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43324",
+   "orig": "https://www.aitimes.kr/news/articleView.html?idxno=43324",
+   "source": "aitimes.kr",
+   "published": "2026-12-20T17:40+09:00",
+   "cat": "tech",
+   "id": "152e0f732b76",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "'중대재해 예방' 산업현장 안전 사각 해소 총력",
+   "summary": "지중해 사업은 고용노동부가 산업재해 예방을 위해 추진하는 ‘지역 중대재해 예방 사각지대 해소’ 사업이다. 전남지역 사업 운영기관인 전남경총은 기업 규모에 따른 안전관리 격차를 해소하고 근로자들이 안전하게...",
+   "url": "http://www.jndn.com/article.php?aid=1797755570445277004",
+   "orig": "http://www.jndn.com/article.php?aid=1797755570445277004",
+   "source": "jndn.com",
+   "published": "2026-12-20T17:36+09:00",
+   "cat": "law",
+   "id": "fb1f016692af",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "구미시, '건강한 일터' 5개 사업장 인증…근로자 건강 지킨다",
+   "summary": "이번 워크숍은 건강한 일터 인증 사업장에 인증서를 전달하고 산업보건관리자의 전문성을 높이는 한편, 기업별 근로자 건강관리 우수사례를 공유하기 위해 마련됐다. 올해 공모와 심사를 거쳐 인증받은 사업장은...",
+   "url": "https://www.hidomin.com/news/articleView.html?idxno=734650",
+   "orig": "https://www.hidomin.com/news/articleView.html?idxno=734650",
+   "source": "경북도민일보",
+   "published": "2026-12-20T17:26+09:00",
+   "cat": "hlt",
+   "id": "1fa9dd9ce374",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "유성구의회 범죄예방·AI 지원·생활안전 현안 개선 촉구",
+   "summary": "박 의원은 \"안전행정의 진정한 가치는 아무런 사고도 발생하지 않는 평범한 일상을 지켜내는 데 있다\"며... 매출 정산과 고객 리뷰 관리 등 반복 업무에 AI를 활용하면 경영부담을 덜 수 있지만 생업에 쫓기는 점포일수록...",
+   "url": "https://n.news.naver.com/mnews/article/656/0000196066?sid=100",
+   "orig": "https://www.daejonilbo.com/news/articleView.html?idxno=2322006",
+   "source": "대전일보",
+   "published": "2026-12-20T17:24+09:00",
+   "cat": "tech",
+   "id": "c32efbd5f94e",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "안전보건공단, 외부 전문가 제언으로 사업 투명성 높인다",
+   "summary": "정혜선 안전보건공단 상임감사(오른쪽 세번째)가 '2026년도 제4차 KOSHA 옴부즈만 회의'를 개최 후 참석자들과 기념촬영을 하고 있다.(사진제공 : 안전보건공단) 한국산업안전보건공단이 외부 전문가의 의견을 반영한...",
+   "url": "http://www.ikld.kr/news/articleView.html?idxno=346210",
+   "orig": "http://www.ikld.kr/news/articleView.html?idxno=346210",
+   "source": "국토일보",
+   "published": "2026-12-20T17:12+09:00",
+   "cat": "tech",
+   "id": "e5af07ebe860",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "[사설] 잊을 만하면 또 '대전 화재', 왜 그런지 돌아봐야",
+   "summary": "관리감독을 소홀히 한 점이 없는지도 따져봐야 한다. 대전은 10여 년 전만 하더라도 '안전 도시'로 불렸지만 최근엔 손에 꼽힐 정도로 화재가 많이 발생하는 도시로 전락했다. 지난 3월에는 대전 대덕산업단지 안전공업...",
+   "url": "https://n.news.naver.com/mnews/article/656/0000196060?sid=110",
+   "orig": "https://www.daejonilbo.com/news/articleView.html?idxno=2321998",
+   "source": "대전일보",
+   "published": "2026-12-20T17:04+09:00",
+   "cat": "acc",
+   "id": "f154a10fab69",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "\"산업 논리로 환자 안전 외면\"…우려하는 의료계[비대면진료 시대⑤]",
+   "summary": "“의약계와 산업계의 의견을 모두 듣고 지킨 기준을 시행 직전 부처 협상으로 다시 흔들어서는 안 된다”며 “처방 제한과 비율 제한은 국회가 개정 의료법에 직접 담고 세부 기준을 보건복지부령에 맡긴 환자 안전장치로...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014395092?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261218_0003915628",
+   "source": "뉴시스",
+   "published": "2026-12-20T17:01+09:00",
+   "cat": "law",
+   "id": "e00f59d9eefc",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "인도 탄광 폭발 사망자 50명으로 늘어",
+   "summary": "자 회장은 “최우선 과제는 구조 작업과 피해 가족 지원, 철저한 사고 조사”라며 “구조와 시신 수습이 완료되면 인도 석탄부가 지시한 고위급 조사 결과를 고려해 광산 개발ㆍ운영 업체와의 계약 체계를 재검토할...",
+   "url": "https://www.etoday.co.kr/news/view/2663106",
+   "orig": "https://www.etoday.co.kr/news/view/2663106",
+   "source": "이투데이",
+   "published": "2026-12-20T16:54+09:00",
+   "cat": "sev",
+   "id": "64f81c089b99",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
   {
    "title": "뚝뚝 떨어진 매출, 배달 뛰던 사장님 신호위반 교통사고로 사망…산재 ...",
    "summary": "또는 사망은 업무상 재해로 인정되지 않는다. 다만 그 부상·질병·장해 또는 사망이 정상적 인식능력 등이... 산업재해보상법상 보호대상에서 제외해야 할 정도로 중대하다고 평가하기 어렵다”며 “공단의 처분은...",
