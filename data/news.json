@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T08:53+09:00",
+ "updatedAt": "2026-12-20T09:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,20 +25,29 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
+   "id": "7b186196845b",
+   "title": "박남춘 인천공항공사 사장, 동절기 공항운영 현장 특별 안전점검",
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745700",
+   "source": "중부일보",
+   "cat": "law",
+   "day": "2026-12-20",
+   "count": 2
+  },
+  {
+   "id": "16bd9450fc95",
+   "title": "강원랜드 경영진, 동계시즌 맞아 스키장·주요 사업장 특별 안전점검",
+   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096930",
+   "source": "shinailbo.co.kr",
+   "cat": "hlt",
+   "day": "2026-12-20",
+   "count": 1
+  },
+  {
    "id": "00da5e6b7fc4",
    "title": "미국 항공관제에 인공지능 활용 추진…연방항공청, 안전성 확보가 관건",
    "url": "https://www.jemin.com/news/articleView.html?idxno=853447",
    "source": "jemin.com",
    "cat": "tech",
-   "day": "2026-12-20",
-   "count": 1
-  },
-  {
-   "id": "c558b31d01f1",
-   "title": "MBC '스트레이트' 반도체 직업병·민생법안 추적",
-   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16305089",
-   "source": "topstarnews.net",
-   "cat": "hlt",
    "day": "2026-12-20",
    "count": 1
   },
@@ -53,6 +62,52 @@
   }
  ],
  "articles": [
+  {
+   "title": "박남춘 인천공항공사 사장, 동절기 공항운영 현장 특별 안전점검",
+   "summary": "박 사장은 회의 직후 인천공항 동절기 장비고를 방문해 항공기 이동지역 내 제설장비 84대의 운영 준비 현황과 안전사고 방지 대책 등을 살폈다. 또 항공기 제방빙 작업구역을 찾아 공사가 운영 중인 스마트 시스템을...",
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363745700",
+   "orig": "https://www.joongboo.com/news/articleView.html?idxno=363745700",
+   "source": "중부일보",
+   "published": "2026-12-20T09:08+09:00",
+   "cat": "law",
+   "id": "7b186196845b",
+   "related": [
+    {
+     "source": "아시아경제",
+     "url": "https://n.news.naver.com/mnews/article/277/0005858651?sid=101",
+     "orig": "https://view.asiae.co.kr/article/2026122009184037824",
+     "title": "박남춘 인천공항 사장, 동절기 특별 안전점검…활주로 제설·제방빙 집..."
+    }
+   ],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "강원랜드 경영진, 동계시즌 맞아 스키장·주요 사업장 특별 안전점검",
+   "summary": "강원랜드가 동계시즌 리조트 이용객과 근로자의 안전을 확보하기 위해 경영진이 직접 참여하는 특별... 자회사와 협력사 사업장 및 건설현장에서는 추락·끼임·부딪힘 등 3대 위험요인을 비롯해 건설장비와 화기 사용...",
+   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096930",
+   "orig": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096930",
+   "source": "shinailbo.co.kr",
+   "published": "2026-12-20T09:02+09:00",
+   "cat": "hlt",
+   "id": "16bd9450fc95",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "석 달도 안 돼 4대 은행 모두 털렸다 … 내 통장 속 돈은 안전한가",
+   "summary": "해킹이 개별 은행의 일회성 사고를 넘어 금융산업 전반의 상시적 위험으로 자리 잡고 있다. 공격 기술은... 최초 파악된 피해 인원은 119명이었으나 금융감독원 정기검사 과정에서 고객 1631명과 임직원 460명이 추가로...",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850230.html",
+   "orig": "https://biz.newdaily.co.kr/site/data/html/2026/12/18/2026121850230.html",
+   "source": "뉴데일리",
+   "published": "2026-12-20T09:02+09:00",
+   "cat": "law",
+   "id": "7f562af08b42",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
   {
    "title": "미국 항공관제에 인공지능 활용 추진…연방항공청, 안전성 확보가 관건",
    "summary": "이를 통해 도입된 인공지능 기반 항공교통 관리 시스템 스마트는 지난 9월 워싱턴 일대에서 운영을... 현장에서는 기술 도입 속도와 안전성에 대한 우려가 제기됐다. 미국 공영라디오 NPR은 18일 연방항공청에서 10년 넘게...",
