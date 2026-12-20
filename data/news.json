@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T10:53+09:00",
+ "updatedAt": "2026-12-20T11:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,25 @@
    "source": "중부일보",
    "cat": "law",
    "day": "2026-12-20",
-   "count": 2
+   "count": 4
+  },
+  {
+   "id": "a868175751f6",
+   "title": "구미시, 생명안전망부터 기업 투자까지...행정 성과 잇따라",
+   "url": "https://n.news.naver.com/mnews/article/002/0002471295?sid=102",
+   "source": "프레시안",
+   "cat": "hlt",
+   "day": "2026-12-20",
+   "count": 1
+  },
+  {
+   "id": "808204d543e7",
+   "title": "(단독)항공사에도 스마트안경 금지령…위반 땐 최장 10일 출입정지",
+   "url": "http://www.newstomato.com/ReadNews.aspx?no=1324811&inflow=N",
+   "source": "뉴스토마토",
+   "cat": "tech",
+   "day": "2026-12-20",
+   "count": 1
   },
   {
    "id": "14e1cd18cbf7",
@@ -39,24 +57,6 @@
    "url": "https://www.greened.kr/news/articleView.html?idxno=358016",
    "source": "greened.kr",
    "cat": "sev",
-   "day": "2026-12-20",
-   "count": 1
-  },
-  {
-   "id": "30735192b3ec",
-   "title": "교통안전공단, 중장년 디지털 교육···복지시설에 PC 50여 대 기부",
-   "url": "https://n.news.naver.com/mnews/article/657/0000058800?sid=102",
-   "source": "dgmbc.com",
-   "cat": "tech",
-   "day": "2026-12-20",
-   "count": 1
-  },
-  {
-   "id": "16bd9450fc95",
-   "title": "강원랜드 경영진, 동계시즌 맞아 스키장·주요 사업장 특별 안전점검",
-   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096930",
-   "source": "shinailbo.co.kr",
-   "cat": "hlt",
    "day": "2026-12-20",
    "count": 1
   },
@@ -71,6 +71,97 @@
   }
  ],
  "articles": [
+  {
+   "title": "구미시, 생명안전망부터 기업 투자까지...행정 성과 잇따라",
+   "summary": "올해 9개 기업서 4조3219억 원 투자 유치 지역사회의 생명을 지키는 촘촘한 안전망 구축부터 첨단산업 기업을... 보건복지부가 주관한 '2026년 지자체 자살예방 우수사례'에도 선정됐으며, '2026년 자살예방사업 우수 지자체...",
+   "url": "https://n.news.naver.com/mnews/article/002/0002471295?sid=102",
+   "orig": "https://www.pressian.com/pages/articles/2026122010153786467?utm_source=naver&utm_medium=search",
+   "source": "프레시안",
+   "published": "2026-12-20T11:30+09:00",
+   "cat": "hlt",
+   "id": "a868175751f6",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "(단독)항공사에도 스마트안경 금지령…위반 땐 최장 10일 출입정지",
+   "summary": "지난달 25일 경기 고양시 킨텍스에서 열린 ‘스마트건설·안전·AI 엑스포'’에서 참가 업체 관계자가 건설현장 안전관리 AI 스마트글래스를 시연하고 있다. (사진=뉴시스) 20일 <뉴스토마토> 취재를 종합하면, 국토교통부와...",
+   "url": "http://www.newstomato.com/ReadNews.aspx?no=1324811&inflow=N",
+   "orig": "http://www.newstomato.com/ReadNews.aspx?no=1324811&inflow=N",
+   "source": "뉴스토마토",
+   "published": "2026-12-20T11:16+09:00",
+   "cat": "tech",
+   "id": "808204d543e7",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "삼척시 산재예방 최우수상 수상",
+   "summary": "고용노동부는 지방정부의 산업재해 예방 노력과 발주공사 관리 등 우수사례를 발굴·확산하고, 국민의 생명과 안전을 지키기 위한 범정부적 대응 역량을 강화하기 위해 전국 243개 지자체를 대상으로 진행됐다. 심사는...",
+   "url": "https://n.news.naver.com/mnews/article/087/0001239128?sid=102",
+   "orig": "https://www.kwnews.co.kr/article/20261220500086",
+   "source": "강원일보",
+   "published": "2026-12-20T11:07+09:00",
+   "cat": "law",
+   "id": "1da1f3e945b6",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "장병 안전이 곧 전투력…‘국방안전기본법’ 제정 서둘러야",
+   "summary": "둘째, 전문성과 독립성을 갖춘 국방 안전감독·사고조사체계를 마련한다. 셋째, 산업안전 법령의 적용 원칙과 군사 임무상 예외를 법률로 명확히 정한다. 넷째, 안전예산을 안정적으로 확보하고 사고·아차사고 데이터를...",
+   "url": "https://kookbang.dema.mil.kr/newsWeb/20261221/1/ATCE_CTGR_0050030000/view.do",
+   "orig": "https://kookbang.dema.mil.kr/newsWeb/20261221/1/ATCE_CTGR_0050030000/view.do",
+   "source": "kookbang.dema.mil.kr",
+   "published": "2026-12-20T11:07+09:00",
+   "cat": "law",
+   "id": "34e3a50ea1e9",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "원주시 지역자율방재단, 재난 현장 대응 역량 강화",
+   "summary": "‘재난안전 실습 교육’을 실시했다. 산업안전교육협회(주) 주관으로 마련된 이번 교육은 전문 강사의 지도... 능력과 안전 의식을 높이는 데 중점을 뒀다. 이번 교육은 고용노동부 지정 위탁기관의 지원을 받아 매년...",
+   "url": "https://n.news.naver.com/mnews/article/087/0001239119?sid=102",
+   "orig": "https://www.kwnews.co.kr/article/20261218500497",
+   "source": "강원일보",
+   "published": "2026-12-20T11:03+09:00",
+   "cat": "law",
+   "id": "7fa66fb85aaa",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "원주시, 관리감독자 120명 대상 산업안전 직무교육",
+   "summary": "시는 강화된 산업안전보건법과 위험성평가 제도에 맞춰 관리감독자의 법적 책임과 현장 대응 역량을 높이는 데 중점을 뒀다. 교육에서는 관리감독자의 핵심 업무와 법적 역할, 유해·위험 요인 파악 및 개선 대책 수립...",
+   "url": "https://n.news.naver.com/mnews/article/087/0001239121?sid=102",
+   "orig": "https://www.kwnews.co.kr/article/20261218500498",
+   "source": "강원일보",
+   "published": "2026-12-20T11:03+09:00",
+   "cat": "law",
+   "id": "4525e69b1469",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "배달 안전 경쟁 나선 플랫폼…정부 인증 유지한 배달업체 8곳은",
+   "summary": "자율적인 안전관리와 서비스 품질 개선을 유도했다. 생활물류서비스산업발전법 개정을 통해 배달 종사자의... 기반 안전관리 체계를 구축했다. 로지올은 고용노동부의 플랫폼종사자 일터 개선 지원사업을 통해 종사자...",
+   "url": "https://www.newspim.com/news/view/20261218001107",
+   "orig": "https://www.newspim.com/news/view/20261218001107",
+   "source": "뉴스핌",
+   "published": "2026-12-20T11:00+09:00",
+   "cat": "law",
+   "id": "f9c520bc5eb7",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
   {
    "title": "'중대재해 예방 표창' 일성건설…공사현장서 또 사망사고",
    "summary": "고용노동부는 즉각 작업중지 명령을 내리고 산업안전보건법과 중대재해처벌법 위반 여부에 대한 조사에 착수했다. 일성건설 공사현장에서 추락 사망사고가 발생한 것은 이번이 처음이 아니다. 지난 2022년 7월에도 경북...",
@@ -125,6 +216,18 @@
      "url": "https://n.news.naver.com/mnews/article/277/0005858651?sid=101",
      "orig": "https://view.asiae.co.kr/article/2026122009184037824",
      "title": "박남춘 인천공항 사장, 동절기 특별 안전점검…활주로 제설·제방빙 집..."
+    },
+    {
+     "source": "기호일보",
+     "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044656",
+     "orig": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044656",
+     "title": "인천공항공사, 동절기 공항운영현장 특별 안전점검 진행"
+    },
+    {
+     "source": "sidae.com",
+     "url": "https://n.news.naver.com/mnews/article/417/0001168537?sid=103",
+     "orig": "https://www.sidae.com/article/2026122011344585408",
+     "title": "박남춘 인천공항 사장, 취임 후 첫 동절기 안전점검"
     }
    ],
    "day": "2026-12-20",
