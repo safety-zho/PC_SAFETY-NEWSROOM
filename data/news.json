@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T12:52+09:00",
+ "updatedAt": "2026-12-20T13:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -34,20 +34,29 @@
    "count": 4
   },
   {
+   "id": "1584824986d1",
+   "title": "부산항만공사, 내년 안전예산 464억원 투입… “‘사망사고 제로’ 달성...",
+   "url": "https://n.news.naver.com/mnews/article/382/0001311480?sid=102",
+   "source": "동아일보",
+   "cat": "sev",
+   "day": "2026-12-20",
+   "count": 1
+  },
+  {
+   "id": "85c8adc4c15d",
+   "title": "조업 중 롤러에 손 끼여 외국인 선원 골절상…부산해경 긴급 구조",
+   "url": "https://n.news.naver.com/mnews/article/421/0009354930?sid=102",
+   "source": "뉴스1",
+   "cat": "acc",
+   "day": "2026-12-20",
+   "count": 1
+  },
+  {
    "id": "2bffaf4504ec",
    "title": "인천공항, 폭설 대비 안전관리 강화… 활주로 제설시간 50분 단축 추진",
    "url": "https://www.kgnews.co.kr/news/article.html?no=924437",
    "source": "경기신문",
    "cat": "tech",
-   "day": "2026-12-20",
-   "count": 1
-  },
-  {
-   "id": "b9c77bbbb161",
-   "title": "전주 농수산물시장서 암모니아 가스 누출…인명피해 없어",
-   "url": "http://www.jeonmin.co.kr/news/articleView.html?idxno=452601",
-   "source": "jeonmin.co.kr",
-   "cat": "acc",
    "day": "2026-12-20",
    "count": 1
   },
@@ -59,18 +68,61 @@
    "cat": "hlt",
    "day": "2026-12-20",
    "count": 1
-  },
-  {
-   "id": "14e1cd18cbf7",
-   "title": "'중대재해 예방 표창' 일성건설…공사현장서 또 사망사고",
-   "url": "https://www.greened.kr/news/articleView.html?idxno=358016",
-   "source": "greened.kr",
-   "cat": "sev",
-   "day": "2026-12-20",
-   "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "부산항만공사, 내년 안전예산 464억원 투입… “‘사망사고 제로’ 달성...",
+   "summary": "올해보다 28억원 늘려 AI 스마트 안전기술 도입 확대 작업장·건설현장 등 4개 분야 15개 중점과제 추진 안전관리등급 최고등급 이어 2년 연속 무재해 정조준 올해 현재까지 중대재해 사망사고 ‘0건’ 기록을 이어가고...",
+   "url": "https://n.news.naver.com/mnews/article/382/0001311480?sid=102",
+   "orig": "https://sports.donga.com/region/article/all/20261220/135231704/1",
+   "source": "동아일보",
+   "published": "2026-12-20T13:47+09:00",
+   "cat": "sev",
+   "id": "1584824986d1",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "김주영 국회의원, 6년 연속 국정감사 우수 의원 선정",
+   "summary": "드러내고 고용노동부로부터 신속한 조치를 약속받았다. 김 의원은 해당 조사 결과를 담은 ‘서울시 2030 임금근로자 실태조사’와 함께 ‘여성 노동자 안전 및 건강 정책 개혁 과제’ 등 2종의 정책 자료집을 발간해 청년과...",
+   "url": "https://n.news.naver.com/mnews/article/666/0000137459?sid=100",
+   "orig": "https://www.kyeonggi.com/article/20261220580090",
+   "source": "kyeonggi.com",
+   "published": "2026-12-20T13:34+09:00",
+   "cat": "law",
+   "id": "25a9a0b30e9d",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "국과수, 평택 위험물 보관창고 붕괴 사고로 숨진 작업자 2명 대한 사인 ...",
+   "summary": "20일 경찰에 따르면 국과수는 사망자 2명이 압착성 질식이나 화학물질 등이 복합적으로 작용해 숨졌을... 또한 경기남부경찰청 중대재해수사팀은 창고 내부 CCTV 영상 분석과 업체 관계자 조사를 통해 구체적인 붕괴...",
+   "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044701",
+   "orig": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3044701",
+   "source": "기호일보",
+   "published": "2026-12-20T13:32+09:00",
+   "cat": "sev",
+   "id": "2ea95bf04ab6",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "조업 중 롤러에 손 끼여 외국인 선원 골절상…부산해경 긴급 구조",
+   "summary": "양망 작업은 바다에 내려놓은 그물을 선박으로 끌어올리는 작업으로, 회전하는 기계장비를 사용하기 때문에 끼임 사고에 각별한 주의가 필요하다. 신고를 접수한 부산해경은 광안리파출소 연안구조정을 현장에...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009354930?sid=102",
+   "orig": "https://www.news1.kr/local/busan-gyeongnam/6392749",
+   "source": "뉴스1",
+   "published": "2026-12-20T13:27+09:00",
+   "cat": "acc",
+   "id": "85c8adc4c15d",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
   {
    "title": "비대면진료 하위법령 기준 완화…“환자 안전 무시” 의료계 ‘불참’...",
    "summary": "환자 안전을 무시한다”고 반발한다. 비대면진료지원시스템도 2028년에야 개통될 예정이라 제도 시행 초반 혼란이 불가피해 보인다. 보건복지부는 개정 의료법에 따라 오는 24일부터 비대면진료 제도를 본격 시행한다고...",
