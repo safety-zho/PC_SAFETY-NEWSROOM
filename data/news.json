@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T14:55+09:00",
+ "updatedAt": "2026-12-20T15:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -34,20 +34,20 @@
    "count": 4
   },
   {
-   "id": "d85d84adf136",
-   "title": "대구시, 액화석유가스 용기 재검사비 50% 지원… 가스 안전망 한층 강화",
-   "url": "https://www.mhns.co.kr/news/articleView.html?idxno=773247",
-   "source": "더쎈뉴스",
-   "cat": "tech",
+   "id": "22084443d21a",
+   "title": "평택 물류창고 20m 랙 붕괴 참사…점검 사각지대 놓인 적재 설비",
+   "url": "https://n.news.naver.com/mnews/article/666/0000137484?sid=102",
+   "source": "kyeonggi.com",
+   "cat": "sev",
    "day": "2026-12-20",
    "count": 1
   },
   {
-   "id": "1584824986d1",
-   "title": "부산항만공사, 내년 안전예산 464억원 투입… “‘사망사고 제로’ 달성...",
-   "url": "https://n.news.naver.com/mnews/article/382/0001311480?sid=102",
-   "source": "동아일보",
-   "cat": "sev",
+   "id": "f92958c101ab",
+   "title": "신발·선박·지게차에 AI 심었더니…벤처투자 '현장기술'로 향했다",
+   "url": "https://n.news.naver.com/mnews/article/008/0005457822?sid=101",
+   "source": "머니투데이",
+   "cat": "tech",
    "day": "2026-12-20",
    "count": 1
   },
@@ -71,6 +71,71 @@
   }
  ],
  "articles": [
+  {
+   "title": "[신간] 자격증에는 나오지 않는 안전 … 조윤희 박사의 '내가 만난 안전...",
+   "summary": "◇ 사고가 지나간 자리에서 발견한 안전의 본질 제3부 '사고가 지나간 자리에서 다시 배웠다'에서는 추락과... 현장소장의 판단이 작업자의 안전에 어떤 영향을 미치는지, 근로자를 가장 가까이에서 지켜보는 관리감독자의...",
+   "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248779",
+   "orig": "https://www.safetimes.co.kr/news/articleView.html?idxno=248779",
+   "source": "세이프타임즈",
+   "published": "2026-12-20T15:42+09:00",
+   "cat": "law",
+   "id": "6dfe25f87305",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "평택 물류창고 20m 랙 붕괴 참사…점검 사각지대 놓인 적재 설비",
+   "summary": "20일 경기일보 취재를 종합하면 17일 오후 2시12분께 평택시 청북읍 물류센터에서 위험물을 저장하고 있던 20m 높이 7단 선반이 무너지는 사고가 났다. 창고 내부에서 작업 중이던 지게체가 선반과 충돌하면서 발생한...",
+   "url": "https://n.news.naver.com/mnews/article/666/0000137484?sid=102",
+   "orig": "https://www.kyeonggi.com/article/20261220580171",
+   "source": "kyeonggi.com",
+   "published": "2026-12-20T15:34+09:00",
+   "cat": "sev",
+   "id": "22084443d21a",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "포항시 발주 공사, 부실한 공기 산정에 307일 연장",
+   "summary": "산업안전보건법 등에 따르면 발주자는 설계안전보건대장의 적정성을 전문가에게 검토받고 입찰 시 이를... 근로자 안전관리까지 건설공사 전반에서 문제점이 드러난 만큼 사후감사에 앞서 사업 추진 단계별 관리·감독을...",
+   "url": "https://www.hidomin.com/news/articleView.html?idxno=734617",
+   "orig": "https://www.hidomin.com/news/articleView.html?idxno=734617",
+   "source": "경북도민일보",
+   "published": "2026-12-20T15:24+09:00",
+   "cat": "law",
+   "id": "6006e11bf934",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "신발·선박·지게차에 AI 심었더니…벤처투자 '현장기술'로 향했다",
+   "summary": "12월 셋째 주(14~18일) 국내 스타트업 투자시장은 AI(인공지능)를 제조·물류·산업안전 등 실제 산업 현장에 적용한 기업들이 두각을 나타냈다. 범용 AI 모델보다 특정 산업의 문제를 해결하고 매출·고객·공급 실적으로...",
+   "url": "https://n.news.naver.com/mnews/article/008/0005457822?sid=101",
+   "orig": "https://www.mt.co.kr/future/2026/12/20/2026122013543438766",
+   "source": "머니투데이",
+   "published": "2026-12-20T15:16+09:00",
+   "cat": "tech",
+   "id": "f92958c101ab",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "산업계 '사이버 안전' 비상 … 대기업 최소 31곳 뚫렸다",
+   "summary": "보안 투자 여력이 큰 대기업마저 사이버 공격에 잇따라 노출, 대한민국 산업계의 사이버 안전망에 비상이... 역량이 경영 안정성을 좌우하는 핵심 요소로 부상하고 있다. ◇ 피해기업 최소 31곳 … 소비자·투자자...",
+   "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248777",
+   "orig": "https://www.safetimes.co.kr/news/articleView.html?idxno=248777",
+   "source": "세이프타임즈",
+   "published": "2026-12-20T15:02+09:00",
+   "cat": "tech",
+   "id": "416c5b73dd5a",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
   {
    "title": "배달노동자 차별 방지…‘천룡인 아파트 방지법’ 나왔다 [주목, 이 주의...",
    "summary": "(공동주택관리법·생활물류서비스산업발전법·산업안전보건법 개정안)을 지난 17일 대표 발의했습니다. 이... 이번 법 개정이 배달 노동자에 대한 차별을 되돌아보고 바로잡는 시작점이 되길 바란다”고 강조했습니다....",
