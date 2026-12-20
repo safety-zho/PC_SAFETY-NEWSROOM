@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-20T17:53+09:00",
+ "updatedAt": "2026-12-20T18:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -34,29 +34,29 @@
    "count": 4
   },
   {
-   "id": "b80585185129",
-   "title": "민인홍 대전시설관리공단 이사장, \"시민 안전·이용 편의 최우선… 일상...",
-   "url": "https://n.news.naver.com/mnews/article/656/0000196078?sid=102",
-   "source": "대전일보",
-   "cat": "hlt",
+   "id": "499142ba6354",
+   "title": "축평원, 안전경영 점검… 낙상사고 등 15% 감소",
+   "url": "https://n.news.naver.com/mnews/article/014/0005621955?sid=101",
+   "source": "파이낸셜뉴스",
+   "cat": "acc",
    "day": "2026-12-20",
    "count": 1
   },
   {
-   "id": "152e0f732b76",
-   "title": "\"AI 안전인가, 기술 독점인가\"…앤트로픽의 AI 연구개발 능력 제한이 불...",
-   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43324",
-   "source": "aitimes.kr",
+   "id": "4ae296019ad3",
+   "title": "시몬스, 올해 품질경영 성과 잇단 인정...소재 개발부터 제품 안전",
+   "url": "https://www.slist.kr/news/articleView.html?idxno=791169",
+   "source": "slist.kr",
    "cat": "tech",
    "day": "2026-12-20",
    "count": 1
   },
   {
-   "id": "f154a10fab69",
-   "title": "[사설] 잊을 만하면 또 '대전 화재', 왜 그런지 돌아봐야",
-   "url": "https://n.news.naver.com/mnews/article/656/0000196060?sid=110",
-   "source": "대전일보",
-   "cat": "acc",
+   "id": "d9e00cc90a5c",
+   "title": "대한산업보건협회 충북본부·오송첨단의료산업진흥재단, 대우꿈동산에...",
+   "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1118847",
+   "source": "ccdn.co.kr",
+   "cat": "hlt",
    "day": "2026-12-20",
    "count": 1
   },
@@ -71,6 +71,97 @@
   }
  ],
  "articles": [
+  {
+   "title": "축평원, 안전경영 점검… 낙상사고 등 15% 감소",
+   "summary": "축평원은 지난 16일 노사 공동으로 '4·4분기 산업안전보건위원회'를 열고 올해 안전경영책임 이행 실적을 점검했다고 20일 밝혔다. 내년도 안전경영책임 계획안도 심의해 수정·의결했다. 올해 축평원은 기관장 주도 현장...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005621955?sid=101",
+   "orig": "https://www.fnnews.com/news/202612201847041820",
+   "source": "파이낸셜뉴스",
+   "published": "2026-12-20T18:47+09:00",
+   "cat": "acc",
+   "id": "499142ba6354",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "시몬스, 올해 품질경영 성과 잇단 인정...소재 개발부터 제품 안전",
+   "summary": "2004년 ISO 9001(품질경영시스템) 인증을 획득한 이후 2011년 ISO 14001(환경경영시스템), 2024년 ISO 45001(안전보건경... 기후에너지환경부, 산업통상부, 중소벤처기업부 등이 후원한다. 제품과 기술 분야뿐 아니라 브랜드...",
+   "url": "https://www.slist.kr/news/articleView.html?idxno=791169",
+   "orig": "https://www.slist.kr/news/articleView.html?idxno=791169",
+   "source": "slist.kr",
+   "published": "2026-12-20T18:42+09:00",
+   "cat": "tech",
+   "id": "4ae296019ad3",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "농기계 사고 줄인다…‘안전장치 개조 허용’ 추진",
+   "summary": "고령 농업인의 신체적 특성과 농작업 여건에 맞춰 농업기계의 안전·편의장치를 개조하거나 추가할 수... 서 의원이 농림축산식품부로부터 제출받은 자료에 따르면 2024년 농기계 사고 사망자 186명 중 경운기 사고 사망자는...",
+   "url": "http://www.kjdaily.com/article.php?aid=1797758884695964002",
+   "orig": "http://www.kjdaily.com/article.php?aid=1797758884695964002",
+   "source": "광주매일신문",
+   "published": "2026-12-20T18:34+09:00",
+   "cat": "acc",
+   "id": "ccc4ed94c465",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "대한산업보건협회 충북본부·오송첨단의료산업진흥재단, 대우꿈동산에...",
+   "summary": "대한산업보건협회 충북본부·오송첨담의료재단 물품 후원 대한산업보건협회 충북지역본부와 오송첨단의료산업진흥재단은 지난 18일 충북 청주시 흥덕구 봉명동에 위치한 대우재단의 주거복지시설 대우꿈동산을 찾아...",
+   "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1118847",
+   "orig": "https://www.ccdn.co.kr/news/articleView.html?idxno=1118847",
+   "source": "ccdn.co.kr",
+   "published": "2026-12-20T18:08+09:00",
+   "cat": "hlt",
+   "id": "d9e00cc90a5c",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "고용노동부 진주지청 겨울철 한파 대비 산업재해 예방 총력",
+   "summary": "다양한 산업안전 위협을 가중시키는 중요한 요인이다. 특히 건설업과 생활폐기물 수집·운반과 같이 한랭질환 위험이 높은 취약사업장이 집중 점검 대상에 포함됐다. 점검회의는 한파 특보가 발령될 경우 고용노동부...",
+   "url": "http://www.gndomin.com/news/articleView.html?idxno=501757",
+   "orig": "http://www.gndomin.com/news/articleView.html?idxno=501757",
+   "source": "경남도민신문",
+   "published": "2026-12-20T17:57+09:00",
+   "cat": "law",
+   "id": "5c1886a80d8f",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "경상국립대 소규모 사업장 안전 건의 정리",
+   "summary": "경남의 산업재해 사고사망자는 3년 연속 늘어 지난해 58명에 달했으며, 이 가운데 절반 이상은 안전... 서부경남 중대재해예방협의체, 경남 조선업 안전보건 협의회, 한국항공우주산업(KAI)·한화오션·삼성중공업 등 지역...",
+   "url": "http://www.gndomin.com/news/articleView.html?idxno=501691",
+   "orig": "http://www.gndomin.com/news/articleView.html?idxno=501691",
+   "source": "경남도민신문",
+   "published": "2026-12-20T17:56+09:00",
+   "cat": "tech",
+   "id": "0a45eabd86f9",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "경상국립대 화재안전 갖춘 새 농장 실습동 개소",
+   "summary": "농업기술 교육과 실증연구를 위한 지역 교육·연구 거점으로 발전시킬 계획이다. 곽연식 농업생명과학대학 학장은 기념사에서 \"노후 시설을 안전하고 쾌적한 스마트 실습공간으로 탈바꿈시킨 농장 실습동은 우리 대학...",
+   "url": "http://www.gndomin.com/news/articleView.html?idxno=501669",
+   "orig": "http://www.gndomin.com/news/articleView.html?idxno=501669",
+   "source": "경남도민신문",
+   "published": "2026-12-20T17:56+09:00",
+   "cat": "tech",
+   "id": "82ffe118d10c",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
   {
    "title": "민인홍 대전시설관리공단 이사장, \"시민 안전·이용 편의 최우선… 일상...",
    "summary": "노사 동수의 산업안전보건위원회는 분기마다 안전보건 안건을 의결하고, 의결 사항은 다음 분기에 이행 결과를 보고해 끝까지 확인한다. 여기에 외부 전문가가 참여하는 안전보건경영위원회를 정기적으로 개최해 공단의...",
