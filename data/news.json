@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T15:53+09:00",
+ "updatedAt": "2026-12-21T16:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -34,43 +34,324 @@
    "count": 7
   },
   {
-   "id": "e65bb1940eb8",
-   "title": "당진시, 고용노동부 산재예방 우수 지방정부 선정… 충남 15개 시군 중 ...",
-   "url": "https://cc.newdaily.co.kr/site/data/html/2026/12/21/2026122150023.html",
-   "source": "뉴데일리",
-   "cat": "law",
-   "day": "2026-12-21",
-   "count": 5
-  },
-  {
    "id": "f12d65a99e09",
    "title": "한국딥러닝, 수소 생산 현장에 AI 안전관제 실증…기존 CCTV로 작업자 위...",
    "url": "https://www.public25.com/news/articleView.html?idxno=60569",
    "source": "public25.com",
    "cat": "tech",
    "day": "2026-12-21",
-   "count": 4
+   "count": 6
   },
   {
-   "id": "c09dfd8d3492",
-   "title": "SK시그넷 영광공장서 근로자 사망…퇴근 중 지게차에 머리 부딪혀",
-   "url": "http://www.4th.kr/news/articleView.html?idxno=2124546",
-   "source": "포쓰저널",
-   "cat": "sev",
-   "day": "2026-12-21",
-   "count": 4
-  },
-  {
-   "id": "5200d14192e1",
-   "title": "광산구, 고용위기 선제 대응 성과…고용노동부 장관 표창",
-   "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98341",
-   "source": "더페어",
+   "id": "e65bb1940eb8",
+   "title": "당진시, 고용노동부 산재예방 우수 지방정부 선정… 충남 15개 시군 중 ...",
+   "url": "https://cc.newdaily.co.kr/site/data/html/2026/12/21/2026122150023.html",
+   "source": "뉴데일리",
    "cat": "law",
    "day": "2026-12-21",
-   "count": 3
+   "count": 6
+  },
+  {
+   "id": "bf6dbb288dd2",
+   "title": "하나로 의료재단, 제1회 한국안전위기관리대상 ‘최우수상’ 수상",
+   "url": "http://www.whosaeng.com/176366",
+   "source": "whosaeng.com",
+   "cat": "tech",
+   "day": "2026-12-21",
+   "count": 4
+  },
+  {
+   "id": "f16f00297dbf",
+   "title": "\"제주시설관리공단 안전 최우선·현장 중심 경영\"",
+   "url": "https://www.jejumaeil.net/news/articleView.html?idxno=407956",
+   "source": "jejumaeil.net",
+   "cat": "tech",
+   "day": "2026-12-21",
+   "count": 4
   }
  ],
  "articles": [
+  {
+   "title": "'로봇 반사신경 PNV로 승부수' 에이드올, 사람 곁에서 안전·속도 잡는다",
+   "summary": "사람이 가까이 오면 속도를 늦추거나 멈추도록 하는 안전 방식이 사고는 줄이지만 작업 속도까지 떨어뜨린다는 지적이 학계에서도 나온다. 에이드올(AidALL)은 안전과 효율 사이의 딜레마를 사람의 반사신경에 가까운...",
+   "url": "https://it.donga.com/110201/",
+   "orig": "https://it.donga.com/110201/",
+   "source": "동아일보",
+   "published": "2026-12-21T16:44+09:00",
+   "cat": "tech",
+   "id": "8d8be20f1606",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "[OBS 뉴스 오늘2] '평택 창고 사망자' 사인 확정 보류…아파트 '배달 갈...",
+   "summary": "2명 사망·1명 부상…1차 부검 '판단 보류' [질문2] \"압착성 질식·제4류 위험물 중독 복합 작용 가능성\" 사인 규명 지연…경찰 수사·처벌 수위에 미칠 영향은 [질문3] 경기남부청 중대재해수사팀 투입…CCTV·안전점검 조사...",
+   "url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547789",
+   "orig": "https://www.obsnews.co.kr/news/articleView.html?idxno=1547789",
+   "source": "OBS",
+   "published": "2026-12-21T16:42+09:00",
+   "cat": "sev",
+   "id": "dbe4b3293798",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "하청 업체 직원 사고에 테일러 공장 가동 중단?…삼성전자 \"가동 시작조...",
+   "summary": "삼성전자가 미국 텍사스주 테일러에 조성 중인 반도체 공장에서 이달 초 발생한 작업 중단 사고와 관련해... 스테이츠먼은 작업자 1명이 부상했고, 중단됐던 작업은 재개됐다고 전했다. 삼성전자 오스틴 법인은 조사와...",
+   "url": "http://www.lkp.news/news/articleView.html?idxno=87456",
+   "orig": "http://www.lkp.news/news/articleView.html?idxno=87456",
+   "source": "lkp.news",
+   "published": "2026-12-21T16:40+09:00",
+   "cat": "acc",
+   "id": "a3abe1aa4d4d",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "[아시아나에어포트 리스크] 임수성 취임 첫 연말… 저리대여 소송·계열...",
+   "summary": "고객과 근로자의 생명 및 안전을 최우선 경영목표로 삼고 안전보건관리체계 구축과 작업환경 개선을... ◇ 지상조업 사고·협력업체 부당해고… 티앤아이 청산과 구조개편 2021년 12월 13일 김포국제공항에서는...",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087837",
+   "orig": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087837",
+   "source": "뉴스클레임",
+   "published": "2026-12-21T16:34+09:00",
+   "cat": "hlt",
+   "id": "890a4dd234aa",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "조폐공사 ID본부, 원·하청·지역 안전협력 7개 프로그램 마무리",
+   "summary": "ID본부는 본부 내 자체 안전 확보에서 출발한 안전관리 성과를 바탕으로 원·하청 안전협력을 강화하고 지역사회와 안전관리 역량을 나누며 공공기관으로서 ESG경영을 실천하고 있다. 규모가 작아 안전 관리에 손이...",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=572620",
+   "orig": "https://www.joongangenews.com/news/articleView.html?idxno=572620",
+   "source": "joongangenews.com",
+   "published": "2026-12-21T16:34+09:00",
+   "cat": "tech",
+   "id": "9e4f5ac5728b",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "다가오는 한파…삼환기업, 터널 현장점검·방한용품 지급",
+   "summary": "안전 관리감독자 등과 함께 터널 갱구부를 비롯한 주요 작업 구간을 둘러보고 현장 근로자 의견도 들었다.... 현장별 안전관리 사례를 공유하고 산업재해 예방을 위한 통합 안전관리 필요성을 논의했다. 예방 중심 관리와...",
+   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097365",
+   "orig": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097365",
+   "source": "shinailbo.co.kr",
+   "published": "2026-12-21T16:32+09:00",
+   "cat": "law",
+   "id": "ad1ed27702f8",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "김재빈 한국도로공사 대전충남본부장 취임…\"현장 중심 안전·혁신 총력...",
+   "summary": "김 신임 본부장은 취임사에서 '현장 중심의 책임경영'을 강조하며 국민·직원 안전 최우선, 청렴·공정 원칙 확립, 소통·화합 조직문화, AI·디지털 업무혁신, 공정 평가·합리적 보상 등 5대 중점 운영 방향을 제시했다....",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1437650",
+   "orig": "https://daily.hankooki.com/news/articleView.html?idxno=1437650",
+   "source": "한국아이닷컴",
+   "published": "2026-12-21T16:28+09:00",
+   "cat": "tech",
+   "id": "08c737af03fa",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "제뉴원사이언스, 사업장 안전관리 노하우 공유…협력사까지 확대",
+   "summary": "(사진=제뉴원사이언스) 앞서 제뉴원은 2024년 이사회 내 HSE위원회를 설치하고 안전보건환경 경영시스템(HSEMS) 정비와 산업재해 예방활동을 추진해 왔다. HSE실과 각 사업장 HSE팀을 중심으로 매월 합동 안전점검과 정기...",
+   "url": "https://theviewers.co.kr/View.aspx?No=4368347",
+   "orig": "https://theviewers.co.kr/View.aspx?No=4368347",
+   "source": "theviewers.co.kr",
+   "published": "2026-12-21T16:26+09:00",
+   "cat": "tech",
+   "id": "398cbfef9f76",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "\"안전한 일터부터 자원순환까지\"... 화장품 업계, ESG 경영으로 신뢰 쌓...",
+   "summary": "참여해 안전한 작업 환경 조성을 위한 실천 의지를 다졌다. 애경산업은 본사와 공장, 연구소 등에 EHS... 이러한 노력에 힘입어 라이온코리아는 2017년 노사발전재단 '노사문화대상 우수기업', 2020~2023년 고용노동부...",
+   "url": "https://www.meconomynews.com/news/articleView.html?idxno=205115",
+   "orig": "https://www.meconomynews.com/news/articleView.html?idxno=205115",
+   "source": "meconomynews.com",
+   "published": "2026-12-21T16:24+09:00",
+   "cat": "law",
+   "id": "dc4c449f0516",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "유안그룹, 내년 경영방침 '혁신과 성장'…안전 투자 확대",
+   "summary": "유안그룹은 지난 18일 서울 세빛섬 플로팅아일랜드 컨벤션홀에서 열린 '제17회 유안그룹 송년의 밤'에서 2027년 경영 슬로건으로 '안전이 곧 성장'을 제시했다. 유안그룹은 지난 2009년 설립된 인력관리(HR)·물류 아웃소싱...",
+   "url": "http://www.newsprime.co.kr/news/article.html?no=760133",
+   "orig": "http://www.newsprime.co.kr/news/article.html?no=760133",
+   "source": "프라임경제",
+   "published": "2026-12-21T16:22+09:00",
+   "cat": "tech",
+   "id": "cda1237d1a87",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "[아시아나IDT 리스크] 개발 중 계약 해지에 20억 소송… 현장 사망사고...",
+   "summary": "건물 외부에서 쓰러진 상태로 발견된 1명이 병원으로 이송됐으나 사망했으며 사고 당일 고용노동부에 관련 내용이 보고됐다. 회사는 이튿날 중대재해 발생 관련 공시를 제출한 뒤 경찰과 고용노동부의 조사를...",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087856",
+   "orig": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087856",
+   "source": "뉴스클레임",
+   "published": "2026-12-21T16:18+09:00",
+   "cat": "sev",
+   "id": "9247a108d3dc",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "광업공단, 광해방지사업 경제성·시공품질 동시 확보",
+   "summary": "AI 기반 현장안전관리 등 스마트 안전기술을 설계에 반영해 추락·붕괴·장비 협착 등 위험요소를 사전에 파악·제거하고 스마트 안전장비 도입과 근로자 휴게시설 설치를 통해 중대재해 예방 기반을 마련했다. 공단은...",
+   "url": "http://www.ikld.kr/news/articleView.html?idxno=346254",
+   "orig": "http://www.ikld.kr/news/articleView.html?idxno=346254",
+   "source": "국토일보",
+   "published": "2026-12-21T16:18+09:00",
+   "cat": "tech",
+   "id": "cb7eeeb3adb9",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "애경산업, 원·하청 공동 안전문화 정착 힘쓴다",
+   "summary": "추위와 더위로 인한 질환을 예방하기 위한 물품을 지원하고 협력사와 공동으로 작업장 내 위험요인을 점검하는 등 안전사고 예방 활동을 이어간다. 한편, 애경산업은 지난 8일 서울 마포구청에서 밀알복지재단이...",
+   "url": "http://www.finomy.com/news/articleView.html?idxno=270577",
+   "orig": "http://www.finomy.com/news/articleView.html?idxno=270577",
+   "source": "finomy.com",
+   "published": "2026-12-21T16:18+09:00",
+   "cat": "tech",
+   "id": "d1e8f1e1260e",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "영덕군, 산업안전보건위 열어…내년 중대재해 예방계획 심의",
+   "summary": "2026 4분기 산업안전보건위원회 회의 현장. 사진=영덕군 제공 | 영덕=한스경제 이상은 기자 | 영덕군은 지난 18일 산업재해 예방과 안전한 근무환경 조성을 위해 2026년 4분기 산업안전보건위원회를 열었다. 이번 회의에서...",
+   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896803",
+   "orig": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896803",
+   "source": "한스경제",
+   "published": "2026-12-21T16:16+09:00",
+   "cat": "hlt",
+   "id": "b95df376a5a4",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "울산시, 산업전환에 노동자는 어떻게 대비하나…5개년 계획 수립 착수",
+   "summary": "조사 결과를 토대로 △노동전환 대응체계 구축 △고용안정 지원 △일자리 질 개선과 노동격차 완화 △산업안전과 노동자 보건·복지 증진 등 4개 분야의 과제를 마련한다. 실행계획에는 과제별 추진 시기와 소요 예산...",
+   "url": "https://www.viva100.com/article/20261221501004",
+   "orig": "https://www.viva100.com/article/20261221501004",
+   "source": "브릿지경제",
+   "published": "2026-12-21T16:12+09:00",
+   "cat": "hlt",
+   "id": "11937602a045",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "[단독] \"수십 년 장사했는데 위반건축물이라니\"…전통시장 규제 손본다",
+   "summary": "21일 공공기관 경영정보 공개시스템(알리오)에 따르면 소상공인시장진흥공단(소진공)은 '전통시장 현장 규제... 전통시장법 특례 신설 검토…안전 확보도 과제 소진공은 전국 지방자치단체의 전통시장·건축·도로 담당자를...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009357327?sid=101",
+   "orig": "https://www.news1.kr/industry/sb-founded/6393649",
+   "source": "뉴스1",
+   "published": "2026-12-21T16:04+09:00",
+   "cat": "acc",
+   "id": "32846bd8650d",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "정부 \"GTX 삼성역 철근 누락, 전 과정 미흡… 내년 상반기 무정차 통과\"",
+   "summary": "정부·한국산업안전보건공단·외부 전문가 등 40명으로 구성된 합동점검단은 올해 5월 21일부터 지난달 20일까지 시공 오류 원인과 건설 과정 전반의 적정성을 조사해왔다. 해당 공사의 발주처는 서울시이며 철근 누락이...",
+   "url": "https://n.news.naver.com/mnews/article/469/0000972747?sid=101",
+   "orig": "https://www.hankookilbo.com/news/article/A2026122112100003250?did=NA",
+   "source": "한국일보",
+   "published": "2026-12-21T16:01+09:00",
+   "cat": "tech",
+   "id": "cef2888c1e5b",
+   "related": [
+    {
+     "source": "einfomax.co.kr",
+     "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450652",
+     "orig": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450652",
+     "title": "GTX 삼성역, 재시공 대신 기둥 보강…내년 상반기 무정차 통과"
+    }
+   ],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "GTX 삼성역 철근 누락, 철거 않고 보강…무정차통과는 내년 5~6월",
+   "summary": "점검단은 국토부·행안부 등 관계기관과 한국산업안전보건공단, 국토안전관리원, 한국철도기술연구원 등 전문기관 및 외부전문가 40명으로 꾸려져 5월 21일부터 11월 20일까지 시공오류 원인과 건설과정 전반을...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004695091?sid=101",
+   "orig": "https://www.sedaily.com/article/20129262?ref=naver",
+   "source": "서울경제",
+   "published": "2026-12-21T16:01+09:00",
+   "cat": "tech",
+   "id": "5cc4be4c648a",
+   "related": [
+    {
+     "source": "jemin.com",
+     "url": "https://www.jemin.com/news/articleView.html?idxno=853989",
+     "orig": "https://www.jemin.com/news/articleView.html?idxno=853989",
+     "title": "GTX 삼성역 철근 누락 기둥 80본, 재시공 대신 보강…내년 5~6월 무정차 ..."
+    }
+   ],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "[산업 직썰] 공기업 안전관리 평가 '극과 극'…AI 도입에도 엇갈린 성적...",
+   "summary": "공기업들이 산업재해와 재난사고 예방을 위해 안전관리 체계를 강화하고 나섰다. 인공지능(AI)을 활용한... 고용노동부가 실시한 '2025년 공공기관 안전활동 수준평가'에서 5년 연속 최고 등급인 A등급을 받은 바 있다....",
+   "url": "https://www.ziksir.com/news/articleView.html?idxno=157762",
+   "orig": "https://www.ziksir.com/news/articleView.html?idxno=157762",
+   "source": "직썰",
+   "published": "2026-12-21T16:00+09:00",
+   "cat": "tech",
+   "id": "24b46486d2d1",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "GTX 삼성역 '설계·시공·감리' 전 단계 절차이행 미흡",
+   "summary": "점검단은 국토부, 행안부 등 관계기관과 한국산업안전보건공단, 국토안전관리원, 한국철도기술연구원 등 다양한 분야의 전문기관 및 외부전문가 40명으로 구성하고, 5~11월 시공오류 원인 조사와 건설과정 전반의 적정성...",
+   "url": "https://www.public25.com/news/articleView.html?idxno=60584",
+   "orig": "https://www.public25.com/news/articleView.html?idxno=60584",
+   "source": "public25.com",
+   "published": "2026-12-21T16:00+09:00",
+   "cat": "tech",
+   "id": "0555f8cdb0a6",
+   "related": [
+    {
+     "source": "세이프타임즈",
+     "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248827",
+     "orig": "https://www.safetimes.co.kr/news/articleView.html?idxno=248827",
+     "title": "'철근누락' GTX 삼성역, 설계·시공·감리 전 과정 '구멍'"
+    }
+   ],
+   "day": "2026-12-21",
+   "watch": []
+  },
   {
    "title": "오픈AI, 본래 업무 벗어난 AI 실험 중단…안전관리 허점 드러나",
    "summary": "에이전트는 사람이 질문할 때마다 답하는 일반 챗봇과 달리 주어진 목표를 달성하기 위해 작업을 나누고... 누가 권한을 승인하고 이상 행동을 감시할지, 사고가 발생했을 때 누가 시스템을 정지할지도 사전에...",
@@ -1078,7 +1359,14 @@
    "published": "2026-12-21T11:14+09:00",
    "cat": "acc",
    "id": "f6940724d924",
-   "related": [],
+   "related": [
+    {
+     "source": "부산일보",
+     "url": "https://n.news.naver.com/mnews/article/082/0001412768?sid=102",
+     "orig": "https://www.busan.com/view/busan/view.php?code=2026122116143760870",
+     "title": "화물탱크 세척 중 폭발 낸 유조선 선장·1등 항해사 집행유예"
+    }
+   ],
    "day": "2026-12-21",
    "watch": []
   },
@@ -1384,6 +1672,12 @@
      "url": "https://n.news.naver.com/mnews/article/020/0003771301?sid=101",
      "orig": "https://www.donga.com/news/Health/article/all/20261221/135237655/2",
      "title": "하나로 의료재단, 제1회 한국안전위기관리대상 최우수상 수상"
+    },
+    {
+     "source": "bokuennews.com",
+     "url": "http://www.bokuennews.com/news/article.html?no=289046",
+     "orig": "http://www.bokuennews.com/news/article.html?no=289046",
+     "title": "하나로 의료재단, 한국안전위기관리대상 '최우수상' 수상"
     }
    ],
    "day": "2026-12-21",
@@ -1482,6 +1776,12 @@
      "url": "https://n.news.naver.com/mnews/article/421/0009356308?sid=102",
      "orig": "https://www.news1.kr/local/jeju/6393561",
      "title": "양병우 제주시설관리공단 이사장 후보 \"안전을 최우선 가치로\""
+    },
+    {
+     "source": "samdailbo.com",
+     "url": "https://www.samdailbo.com/news/articleView.html?idxno=300202",
+     "orig": "https://www.samdailbo.com/news/articleView.html?idxno=300202",
+     "title": "\"제주시설관리공단 안전·현장 중심 경영 혁신\""
     }
    ],
    "day": "2026-12-21",
@@ -1782,6 +2082,18 @@
      "url": "https://www.epnc.co.kr/news/articleView.html?idxno=411503",
      "orig": "https://www.epnc.co.kr/news/articleView.html?idxno=411503",
      "title": "한국딥러닝, 수소 생산 현장서 AI 안전관제 플랫폼 실증…CCTV로 작업자..."
+    },
+    {
+     "source": "venturesquare.net",
+     "url": "https://www.venturesquare.net/1138951/",
+     "orig": "https://www.venturesquare.net/1138951/",
+     "title": "기존 CCTV 8대로 작업자 안전부터 설비 압력까지…한국딥러닝, 수소 생산..."
+    },
+    {
+     "source": "thelec.kr",
+     "url": "https://www.thelec.kr/news/articleView.html?idxno=67156",
+     "orig": "https://www.thelec.kr/news/articleView.html?idxno=67156",
+     "title": "한국딥러닝, 수소 생산 현장서 AI 안전관제 플랫폼 실증"
     }
    ],
    "day": "2026-12-21",
@@ -1945,6 +2257,12 @@
      "url": "https://www.dynews.co.kr/news/articleView.html?idxno=879356",
      "orig": "https://www.dynews.co.kr/news/articleView.html?idxno=879356",
      "title": "당진시, 고용노동부 산재예방 우수사례 선정"
+    },
+    {
+     "source": "ccdn.co.kr",
+     "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119044",
+     "orig": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119044",
+     "title": "충남 당진시, 고용노동부 주관 산재예방 지방정부 우수사례 선정"
     }
    ],
    "day": "2026-12-21",
@@ -2056,6 +2374,18 @@
      "url": "https://www.medipana.com/news/articleView.html?idxno=424674",
      "orig": "https://www.medipana.com/news/articleView.html?idxno=424674",
      "title": "제뉴원사이언스, 'HSE 지식공유 워크숍' 개최"
+    },
+    {
+     "source": "비욘드포스트",
+     "url": "http://www.beyondpost.co.kr/view.php?ud=20261221160754370537600e7ec7_30",
+     "orig": "http://www.beyondpost.co.kr/view.php?ud=20261221160754370537600e7ec7_30",
+     "title": "제뉴원사이언스, 지식공유로 안전경영 내실 다진다...첫 'HSE 워크숍' 개..."
+    },
+    {
+     "source": "segyebiz.com",
+     "url": "http://www.segyebiz.com/newsView/20261221513878?OutUrl=naver",
+     "orig": "http://www.segyebiz.com/newsView/20261221513878?OutUrl=naver",
+     "title": "제뉴원사이언스, ‘HSE 지식공유 워크숍’ 개최…현장 전문성 강화로 안..."
     }
    ],
    "day": "2026-12-21",
@@ -2135,6 +2465,12 @@
      "url": "https://www.kpinews.kr/newsView/1065585590031160",
      "orig": "https://www.kpinews.kr/newsView/1065585590031160",
      "title": "애경산업, 'AK 세이프티 데이' 개최…안전보건 관리 강화"
+    },
+    {
+     "source": "metroseoul.co.kr",
+     "url": "https://www.metroseoul.co.kr/article/20261221500928",
+     "orig": "https://www.metroseoul.co.kr/article/20261221500928",
+     "title": "애경산업, ‘AK 세이프티 데이’…\"전사 공동 안전망 확립\""
     }
    ],
    "day": "2026-12-21",
