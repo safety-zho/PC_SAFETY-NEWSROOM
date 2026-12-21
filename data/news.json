@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T10:53+09:00",
+ "updatedAt": "2026-12-21T11:01+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,16 @@
    "source": "뉴스1",
    "cat": "hlt",
    "day": "2026-12-21",
-   "count": 5
+   "count": 6
+  },
+  {
+   "id": "f12d65a99e09",
+   "title": "한국딥러닝, 수소 생산 현장에 AI 안전관제 실증…기존 CCTV로 작업자 위...",
+   "url": "https://www.public25.com/news/articleView.html?idxno=60569",
+   "source": "public25.com",
+   "cat": "tech",
+   "day": "2026-12-21",
+   "count": 3
   },
   {
    "id": "e65bb1940eb8",
@@ -59,18 +68,87 @@
    "cat": "tech",
    "day": "2026-12-21",
    "count": 2
-  },
-  {
-   "id": "f16f00297dbf",
-   "title": "\"제주시설관리공단 안전 최우선·현장 중심 경영\"",
-   "url": "https://www.jejumaeil.net/news/articleView.html?idxno=407956",
-   "source": "jejumaeil.net",
-   "cat": "tech",
-   "day": "2026-12-21",
-   "count": 2
   }
  ],
  "articles": [
+  {
+   "title": "\"산업 AI 대응\"…울산시, 노동전환 5개년 종합계획 착수",
+   "summary": "울산양산경영자총협회, 고용노동부 울산지청, 구·군 관계자 등 30여명이 참석해 연구용역 추진 방향과 주요... 구축, 고용 안정 지원, 일자리 질 개선 및 노동격차 완화, 산업안전 및 노동자 보건·복지 증진 등 4개 핵심...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014396059?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261220_0003916638",
+   "source": "뉴시스",
+   "published": "2026-12-21T10:58+09:00",
+   "cat": "law",
+   "id": "d5e4282a796c",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "광산구, 고용위기 선제 대응 성과…고용노동부 장관 표창",
+   "summary": "이동노동자 쉼터 조성과 맞춤형 안전교육, 온열질환 예방 캠페인, 이주노동자 노동인권 상담 등 취약노동자를 위한 지원사업도 추진했다. 광산구는 지난 1998년 전국 최초로 노사민정협의회를 구성했으며, 2017년 구청사에...",
+   "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98341",
+   "orig": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98341",
+   "source": "더페어",
+   "published": "2026-12-21T10:58+09:00",
+   "cat": "law",
+   "id": "5200d14192e1",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "에쓰오일, 공장 안전관리·재무보고에 AI 활용 추진…27개 팀 참여",
+   "summary": "참가자들은 이를 토대로 AI 기반 3차원(3D) 공정 절차 훈련, 공장 내 안전 이동 경로 안내, 설비 열손실 관리, 주유소 경영 및 영업활동 지원, 재무 보고자료 작성 자동화 등 생산·안전·마케팅·재무 분야의 업무...",
+   "url": "https://www.onews.tv/news/articleView.html?idxno=294357",
+   "orig": "https://www.onews.tv/news/articleView.html?idxno=294357",
+   "source": "onews.tv",
+   "published": "2026-12-21T10:58+09:00",
+   "cat": "tech",
+   "id": "700740c5f2d8",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "한국딥러닝, 영상 AI 기반 산업현장 안전관제 플랫폼 실증",
+   "summary": "고용노동부에 따르면 올해 1~9월 재해조사 대상 사고사망자는 전년 동기 대비 19.9% 감소했으나 제조업 사고사망자는 132명으로 10.9% 증가했다. 2024년 1월부터 중대재해처벌법 적용 대상이 상시근로자 5인 이상...",
+   "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301481",
+   "orig": "https://www.datanet.co.kr/news/articleView.html?idxno=301481",
+   "source": "datanet.co.kr",
+   "published": "2026-12-21T10:56+09:00",
+   "cat": "tech",
+   "id": "d8b16b9026e1",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "충주시, AI 스마트폴로 호암공원 안전 강화…국비 공모사업 선정",
+   "summary": "안창숙 정보통신과장은 \"첨단 기술을 활용해 시민의 생명과 안전을 지키는 스마트도시 기반을 마련한다는 점에서 의미가 크다\"며 \"호암근린공원을 시민들이 더욱 안심하고 이용할 수 있는 안전한 공간으로...",
+   "url": "https://www.inews365.com/news/article.html?no=948847",
+   "orig": "https://www.inews365.com/news/article.html?no=948847",
+   "source": "충북일보",
+   "published": "2026-12-21T10:56+09:00",
+   "cat": "tech",
+   "id": "999bdd04a6d3",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "SK시그넷 직원 지게차에 머리 부딪혀 사망...사고 경위·책임 여부 조사",
+   "summary": "구체적인 사고 경위 및 회사의 법적 책임 여부에 대해 관계기관의 조사가 진행 중\"이라고 밝혔다. SK시그넷,SK그룹,영광공장,지게차,중대재해,사망사고,산업재해,고용노동부,전기차충전기,영광군,산업안전,산업안전보건법",
+   "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=520792",
+   "orig": "https://www.newsworker.co.kr/news/articleView.html?idxno=520792",
+   "source": "newsworker.co.kr",
+   "published": "2026-12-21T10:54+09:00",
+   "cat": "sev",
+   "id": "1309dd021b17",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
   {
    "title": "비대면진료 시작 전부터 '진통'…처방 제한 풀자 의료계 '안전 우려'",
    "summary": "21일 보건복지부에 따르면 비대면진료 제도는 지난해 말 국회 의료법 개정 이후 입법·행정예고와 규제심사 등을 거쳐 최종안이 확정됐다. 이 과정에서 중소벤처기업부와 원격의료산업협의회(원산협)의 요구가 대거...",
@@ -530,6 +608,12 @@
      "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896490",
      "orig": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896490",
      "title": "한국딥러닝, 울산 수소 현장서 영상 AI 안전관제 실증"
+    },
+    {
+     "source": "아주경제",
+     "url": "https://www.ajunews.com/view/20261221105129618",
+     "orig": "https://www.ajunews.com/view/20261221105129618",
+     "title": "한국딥러닝, 수소 생산 현장서 AI 안전관제 플랫폼 실증"
     }
    ],
    "day": "2026-12-21",
@@ -961,6 +1045,12 @@
      "url": "http://www.bokuennews.com/news/article.html?no=289010",
      "orig": "http://www.bokuennews.com/news/article.html?no=289010",
      "title": "애경산업 '제6회 AK Safety Day'… \"전 사업장 안전문화 확산\""
+    },
+    {
+     "source": "shinailbo.co.kr",
+     "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097436",
+     "orig": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097436",
+     "title": "애경산업, 안전한 일터 조성 위해 'AK Safety Day' 개최"
     }
    ],
    "day": "2026-12-21",
