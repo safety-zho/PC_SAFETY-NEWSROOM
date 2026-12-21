@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T11:01+09:00",
+ "updatedAt": "2026-12-21T11:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -40,7 +40,7 @@
    "source": "public25.com",
    "cat": "tech",
    "day": "2026-12-21",
-   "count": 3
+   "count": 4
   },
   {
    "id": "e65bb1940eb8",
@@ -49,7 +49,7 @@
    "source": "뉴데일리",
    "cat": "law",
    "day": "2026-12-21",
-   "count": 3
+   "count": 4
   },
   {
    "id": "c09dfd8d3492",
@@ -58,19 +58,299 @@
    "source": "포쓰저널",
    "cat": "sev",
    "day": "2026-12-21",
-   "count": 3
+   "count": 4
   },
   {
-   "id": "bf6dbb288dd2",
-   "title": "하나로 의료재단, 제1회 한국안전위기관리대상 ‘최우수상’ 수상",
-   "url": "http://www.whosaeng.com/176366",
-   "source": "whosaeng.com",
+   "id": "f16f00297dbf",
+   "title": "\"제주시설관리공단 안전 최우선·현장 중심 경영\"",
+   "url": "https://www.jejumaeil.net/news/articleView.html?idxno=407956",
+   "source": "jejumaeil.net",
    "cat": "tech",
    "day": "2026-12-21",
-   "count": 2
+   "count": 3
   }
  ],
  "articles": [
+  {
+   "title": "'밤 10시 호출' 24일 만에 청와대 간 DL이앤씨 노조… 제보 46건 들고 수...",
+   "summary": "고용노동부에 따르면 이 회장은 이날 DL이앤씨 플랜트 부문 경영진 회의에서 사망사고와 프로젝트 실적... 연합뉴스에 따르면 노동부는 산업안전보건 감독도 별도로 진행하고 있다. 해당 매체는 서울 강서경찰서가...",
+   "url": "http://www.kdfnews.com/news/articleView.html?idxno=192565",
+   "orig": "http://www.kdfnews.com/news/articleView.html?idxno=192565",
+   "source": "kdfnews.com",
+   "published": "2026-12-21T11:52+09:00",
+   "cat": "law",
+   "id": "1af7afadb689",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "구리시상권활성화재단, 전문성 강화 나선다",
+   "summary": "이번 이사회에서는 사업 영역 확대와 운영 환경 변화에 대응하기 위한 재단의 전문성 강화와 경영 자율성... 다만 시민과 소상공인의 안전을 최우선으로 관계 기관 협의와 관련 법령에 따른 안전관리 절차를 충족하는...",
+   "url": "https://www.job-post.co.kr/news/articleView.html?idxno=246667",
+   "orig": "https://www.job-post.co.kr/news/articleView.html?idxno=246667",
+   "source": "job-post.co.kr",
+   "published": "2026-12-21T11:46+09:00",
+   "cat": "acc",
+   "id": "a191542cc50b",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "전남광주 광산구, '지역노사민정 협력 유공'... 고용노동부장관 표창 수...",
+   "summary": "현장 중심의 맞춤형 노동자 지원도 꾸준히 이어져 이동노동자가 휴식을 취할 수 있는 쉼터를 조성하고 안전교육과 온열질환 예방 캠페인을 진행했으며 이주노동자에게는 노동인권 상담을 제공했다. 광산구는 지난 1998년...",
+   "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=520816",
+   "orig": "https://www.newsworker.co.kr/news/articleView.html?idxno=520816",
+   "source": "newsworker.co.kr",
+   "published": "2026-12-21T11:40+09:00",
+   "cat": "law",
+   "id": "6feb800c28d5",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "보은군, 농기계 순회수리교육 마무리…영농 편의·안전 강화",
+   "summary": "충북 보은군이 올해 226개 마을을 찾아 농기계 4,154대를 정비하며 농업인의 영농 편의 증진과 경영 부담... 이와 함께 농업인이 스스로 농기계를 점검하고 관리할 수 있도록 자가정비 요령과 기종별 안전수칙을...",
+   "url": "https://www.newstnt.com/news/articleView.html?idxno=735119",
+   "orig": "https://www.newstnt.com/news/articleView.html?idxno=735119",
+   "source": "newstnt.com",
+   "published": "2026-12-21T11:40+09:00",
+   "cat": "tech",
+   "id": "6064c78c6478",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "에쓰오일, 생산·안전·재무까지 AI 적용 확대",
+   "summary": "캠프에서는 AI 기반 3차원(3D) 공정 절차 훈련, 공장 내 안전 이동 경로 안내, 설비 열손실 관리, 주유소 경영 지원, 재무 보고자료 작성 자동화 등의 아이디어가 제안됐다. 에쓰오일은 실용성과 구현 가능성 등을...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005622237?sid=101",
+   "orig": "https://www.fnnews.com/news/202612211036215143",
+   "source": "파이낸셜뉴스",
+   "published": "2026-12-21T11:35+09:00",
+   "cat": "tech",
+   "id": "81c7c68fb69a",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "실외기 설치 종사자 71% \"사고 경험\"… 안전교육 이수율 21% 불과",
+   "summary": "작년 12월엔 경기 부천시 소사구 한 공장서 에어컨 실외기를 철거하던 작업자 4명이 약 3m 아래로 추락하는 사고가 발생한 바 있다. 에어컨 실외기의 경우 이전 설치, 중고거래, 온라인 플랫폼을 통한 개별 시공 등 설치...",
+   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=252229",
+   "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=252229",
+   "source": "안전신문",
+   "published": "2026-12-21T11:28+09:00",
+   "cat": "tech",
+   "id": "be0bf21ad425",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "롯데웰푸드, 본사 안전기획 정규직 모집…제조업 안전관리 5년 이상",
+   "summary": "주요 업무는 안전보건 정책 수립, 안전관리 시스템 운영, 실적 분석과 설비투자 사전 적합성 검토다. 지원자는 4년제 학사 학위와 산업안전기사 이상 자격을 갖추고 제조업에서 법정 안전관리자 실무를 5년 이상 수행한...",
+   "url": "https://www.job-post.co.kr/news/articleView.html?idxno=246653",
+   "orig": "https://www.job-post.co.kr/news/articleView.html?idxno=246653",
+   "source": "job-post.co.kr",
+   "published": "2026-12-21T11:28+09:00",
+   "cat": "hlt",
+   "id": "e308c3bc2c45",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "오픈AI 에이전트 실험 중 사고....목표 벗어나 'AI 결혼식'까지 스스로",
+   "summary": "이번 사고가 회사 외부에 영향을 미쳤다는 증거는 아직 발견되지 않았다. 지난 17일 오픈AI 직원 1명은 EIM1 에이전트 수십 개로 팀을 꾸리고 작업을 조율할 수 있도록 공동 메시지 게시판을 마련했다. 에이전트들이 이곳에...",
+   "url": "https://www.slist.kr/news/articleView.html?idxno=791348",
+   "orig": "https://www.slist.kr/news/articleView.html?idxno=791348",
+   "source": "slist.kr",
+   "published": "2026-12-21T11:26+09:00",
+   "cat": "acc",
+   "id": "865161e240e6",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "산업안전·보건지도사 단독 법안 발의돼",
+   "summary": "제30조(지도사에 대한 지도 등)를 보면 고용노동부 장관은 한국산업안전보건공단법에 따라 한국산업안전보건공단에 지도사에 대한 지도, 연락 및 정보의 공동이용체제의 구축, 유지를 하게 했다. 지도사의 직무 수행과...",
+   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=252228",
+   "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=252228",
+   "source": "안전신문",
+   "published": "2026-12-21T11:22+09:00",
+   "cat": "law",
+   "id": "3e0cbb636c20",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "안산대, 외국인 신입 유학생 112명 대상 이민자 조기적응프로그램 운영",
+   "summary": "오후 교육은 산업안전과 한국사회 적응 정보를 중심으로 이뤄졌다. 산업현장 안전수칙과 사고 사례를 통해... 안산대 마케팅경영학과 에에아웅 학생은 \"한국 생활에서 꼭 알아야 할 법과 질서, 생활 정보를 한자리에서...",
+   "url": "https://news.unn.net/news/articleView.html?idxno=602952",
+   "orig": "https://news.unn.net/news/articleView.html?idxno=602952",
+   "source": "unn.net",
+   "published": "2026-12-21T11:20+09:00",
+   "cat": "tech",
+   "id": "727b54220417",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "한국청과, 희귀질환자 의료비 2억 5000만 원 기탁",
+   "summary": "또한 한국경제인협회와 산업통상부, 보건복지부가 후원하는 ‘2026 시슐랭스타’에 선정돼 보건복지부 장관상을 수상했다. 농업·농촌과 도시의 상생을 넘어 지역사회 취약계층까지 나눔의 영역을 넓혀 온 한국청과의...",
+   "url": "https://www.farmnmarket.com/news/article.html?no=29143",
+   "orig": "https://www.farmnmarket.com/news/article.html?no=29143",
+   "source": "farmnmarket.com",
+   "published": "2026-12-21T11:18+09:00",
+   "cat": "hlt",
+   "id": "5fb1611fc3d6",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "건설 현장 안전 지킬 퇴직자 600명…안전보건공단, 28일까지 접수",
+   "summary": "한국산업안전보건공단이 2027년도 건설업 안전한 일터 지킴이 600명을 기간제로 모집한다. 지원자는 공고에 나온 지역별 모집 인원을 확인해 희망 근무지를 선택할 수 있다. 공통 자격은 내년 1월 19일 기준 만 50세...",
+   "url": "https://www.job-post.co.kr/news/articleView.html?idxno=246638",
+   "orig": "https://www.job-post.co.kr/news/articleView.html?idxno=246638",
+   "source": "job-post.co.kr",
+   "published": "2026-12-21T11:18+09:00",
+   "cat": "tech",
+   "id": "9a6bb20f27df",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "군산서 홋줄 작업 중 바다로 추락한 70대 선원 구조",
+   "summary": "동료 작업자가 로프를 이용해 그를 구조했다. 해경은 저체온증 증상을 호소하는 A씨를 연안구조정에 태워 육상으로 이송한 뒤 119구급대에 인계했다. 변용호 군산해경 경비구조과장은 \"짧은 순간에도 해상 추락 사고가...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016511070?sid=102",
+   "orig": "https://www.yna.co.kr/view/AKR20261221058200055?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-21T11:16+09:00",
+   "cat": "acc",
+   "id": "cb102a7526f4",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "목포시, 조업 전 위험 점검부터 사고 대응까지 현장교육",
+   "summary": "목포시 관계자는 “어업인의 생명을 지키려면 조업 전 위험 요인을 살피고 작업 중 안전수칙을 지키는 것이 중요하다”며 “현장 중심의 교육을 통해 어업인의 사고 예방과 대응 역량을 높이겠다”고 말했다. 손영욱...",
+   "url": "https://www.thepowernews.co.kr/view.php?ud=20261221105250513caa2b7671d_7",
+   "orig": "https://www.thepowernews.co.kr/view.php?ud=20261221105250513caa2b7671d_7",
+   "source": "thepowernews.co.kr",
+   "published": "2026-12-21T11:16+09:00",
+   "cat": "tech",
+   "id": "90ba4e56a095",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "유조선 화물탱크 가스 농도 확인 안 해 폭발…선장·1등 항해사 집유",
+   "summary": "화물탱크에 남은 유증기를 제거하지 않은 채 세정 작업을 하다 폭발 사고를 일으킨 유조선의 선장과 1등 항해사가 금고형의 집행유예를 선고받았다. 21일 법조계에 따르면 부산지법 형사7단독 장기석 판사는...",
+   "url": "https://n.news.naver.com/mnews/article/658/0000164483?sid=102",
+   "orig": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261221.99099006754",
+   "source": "국제신문",
+   "published": "2026-12-21T11:14+09:00",
+   "cat": "acc",
+   "id": "f6940724d924",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "인천국제공항공사, 활주로 제설·항공기 제방빙 안전관리 강화",
+   "summary": "회의 이후 박남춘 사장은 인천공항 동절기 장비고를 방문해 항공기 이동지역 내 제설장비 84대의 운영 준비 현황과 안전사고 방지대책 등을 집중적으로 점검했다. 또한 항공기 제방빙 작업구역을 찾아...",
+   "url": "https://www.klnews.co.kr/news/articleView.html?idxno=324180",
+   "orig": "https://www.klnews.co.kr/news/articleView.html?idxno=324180",
+   "source": "klnews.co.kr",
+   "published": "2026-12-21T11:12+09:00",
+   "cat": "law",
+   "id": "4a4e43af3ae1",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "CJ대한통운, 물류센터 가상 시뮬레이터 개발…설계부터 운영까지 최적화",
+   "summary": "서비스를 제공하고 지속적인 성장과 경쟁력 강화를 뒷받침할 것”이라고 말했다. 한편 CJ대한통운 건설부문은 최근 한국산업안전보건공단으로부터 '안전보건경영시스템(KOSHA-MS) 인증'을 취득했다. 양현우 한국금융신문 기자",
+   "url": "https://www.fntimes.com/html/view.php?ud=202612211109275520923defd0cc_18",
+   "orig": "https://www.fntimes.com/html/view.php?ud=202612211109275520923defd0cc_18",
+   "source": "한국금융신문",
+   "published": "2026-12-21T11:12+09:00",
+   "cat": "tech",
+   "id": "3ef5b8d3cbf9",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "한국딥러닝, 기존 CCTV로 작업자 위험 실시간 감지 기술 선보여",
+   "summary": "사고사망자는 전년 동기 대비 19.9% 줄었지만 제조업은 132명으로 10.9% 늘었다. 2024년 1월부터 중대재해처벌법이 50인 미만(5인 이상) 사업장까지 확대 적용되면서 중소 제조기업의 안전관리 부담도 커진 상황이다. 그동안...",
+   "url": "https://www.hellot.net/news/article.html?no=117311",
+   "orig": "https://www.hellot.net/news/article.html?no=117311",
+   "source": "hellot.net",
+   "published": "2026-12-21T11:10+09:00",
+   "cat": "tech",
+   "id": "f5ef3a4ddfbb",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "위존, 협력사 ‘작업위험성평가 인공지능(AI) 검토’ PoC 완료",
+   "summary": "위존은 PoC 과정에서 축적한 ▲작업 안전 데이터 정제·표준 DB 구축 경험 ▲사고 사례 연계 RAG 검토 파이프라인 설계 ▲검증 기준 및 현장 운영 피드백을 바탕으로 사내 서비스와의 연동을 지원하고 있다. 최근 AI 개발...",
+   "url": "https://n.news.naver.com/mnews/article/009/0005780560?sid=101",
+   "orig": "https://www.mk.co.kr/article/12239058",
+   "source": "매일경제",
+   "published": "2026-12-21T11:06+09:00",
+   "cat": "tech",
+   "id": "d3d85985f018",
+   "related": [
+    {
+     "source": "idsn.co.kr",
+     "url": "https://idsn.co.kr/news/view/1065579957845379",
+     "orig": "https://idsn.co.kr/news/view/1065579957845379",
+     "title": "위존, 고객사 작업위험성평가 AI 검토 PoC 완료"
+    }
+   ],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "삼환기업, 세종-안성 고속도로 현장 한파 대비 안전점검…1·2·3 안전 캠...",
+   "summary": "고속도로 건설현장을 방문해 안전관리감독자 등과 함께 '혹한기 한랭질환 예방 특별 지원 캠페인... 있도록 현장을 직접 챙기고 경영상의 지원도 아끼지 않겠다\"고 강조했다. [AI Q&A] Q. 삼환기업 정환오 대표이사가 점검한...",
+   "url": "https://www.newspim.com/news/view/20261221000386",
+   "orig": "https://www.newspim.com/news/view/20261221000386",
+   "source": "뉴스핌",
+   "published": "2026-12-21T11:03+09:00",
+   "cat": "tech",
+   "id": "6a9c3c8fd989",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "가스 제거 없이 스팀 주입해 유조선 폭발…선장·항해사 집유",
+   "summary": "이들은 2024년 7월 14일 전남 신안군 가거도 서쪽 해상에서 유조선 화물 탱크 세척 작업 중 안전 수칙을 지키지 않아 폭발 사고를 일으킨 혐의로 재판에 넘겨졌다. 선원들은 해수와 세정제를 이용해 화물 탱크 9개를...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016510960?sid=102",
+   "orig": "https://www.yna.co.kr/view/AKR20261221046100051?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-21T11:00+09:00",
+   "cat": "acc",
+   "id": "fd316bbec12c",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
   {
    "title": "\"산업 AI 대응\"…울산시, 노동전환 5개년 종합계획 착수",
    "summary": "울산양산경영자총협회, 고용노동부 울산지청, 구·군 관계자 등 30여명이 참석해 연구용역 추진 방향과 주요... 구축, 고용 안정 지원, 일자리 질 개선 및 노동격차 완화, 산업안전 및 노동자 보건·복지 증진 등 4개 핵심...",
@@ -236,7 +516,14 @@
    "published": "2026-12-21T10:30+09:00",
    "cat": "acc",
    "id": "9a99edac63c5",
-   "related": [],
+   "related": [
+    {
+     "source": "widedaily.com",
+     "url": "https://www.widedaily.com/news/articleView.html?idxno=306724",
+     "orig": "https://www.widedaily.com/news/articleView.html?idxno=306724",
+     "title": "군산항서 70대 선원 해상 추락…구명조끼 덕분에 무사 구조"
+    }
+   ],
    "day": "2026-12-21",
    "watch": []
   },
@@ -327,6 +614,12 @@
      "url": "https://n.news.naver.com/mnews/article/001/0016510871?sid=100",
      "orig": "https://www.yna.co.kr/view/AKR20261221057800056?input=1195m",
      "title": "제주시설관리공단 이사장 후보자 \"안전을 최우선 가치로\""
+    },
+    {
+     "source": "뉴스1",
+     "url": "https://n.news.naver.com/mnews/article/421/0009356308?sid=102",
+     "orig": "https://www.news1.kr/local/jeju/6393561",
+     "title": "양병우 제주시설관리공단 이사장 후보 \"안전을 최우선 가치로\""
     }
    ],
    "day": "2026-12-21",
@@ -614,6 +907,12 @@
      "url": "https://www.ajunews.com/view/20261221105129618",
      "orig": "https://www.ajunews.com/view/20261221105129618",
      "title": "한국딥러닝, 수소 생산 현장서 AI 안전관제 플랫폼 실증"
+    },
+    {
+     "source": "epnc.co.kr",
+     "url": "https://www.epnc.co.kr/news/articleView.html?idxno=411503",
+     "orig": "https://www.epnc.co.kr/news/articleView.html?idxno=411503",
+     "title": "한국딥러닝, 수소 생산 현장서 AI 안전관제 플랫폼 실증…CCTV로 작업자..."
     }
    ],
    "day": "2026-12-21",
@@ -751,6 +1050,12 @@
      "url": "http://www.newsprime.co.kr/news/article.html?no=760006",
      "orig": "http://www.newsprime.co.kr/news/article.html?no=760006",
      "title": "당진시, 산재예방 우수 지방정부 선정…충남 15개 시군 중 유일"
+    },
+    {
+     "source": "cctimes.kr",
+     "url": "http://www.cctimes.kr/news/articleView.html?idxno=943397",
+     "orig": "http://www.cctimes.kr/news/articleView.html?idxno=943397",
+     "title": "당진시, 고용노동부 '산재예방 우수사례 지방정부' 선정"
     }
    ],
    "day": "2026-12-21",
@@ -1129,6 +1434,12 @@
      "url": "https://www.delighti.co.kr/news/articleView.html?idxno=127107",
      "orig": "https://www.delighti.co.kr/news/articleView.html?idxno=127107",
      "title": "SK시그넷 영광공장서 퇴근 중 근로자 사망 사고 발생"
+    },
+    {
+     "source": "joseilbo.com",
+     "url": "https://n.news.naver.com/mnews/article/123/0002396609?sid=101",
+     "orig": "http://www.joseilbo.com/news/news_read.php?uid=582273&class=17&grp=",
+     "title": "SK, 자회사 SK시그넷서 퇴근길 근로자 사망…지게차에 머리 부딪혀 [공시..."
     }
    ],
    "day": "2026-12-21",
