@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T12:52+09:00",
+ "updatedAt": "2026-12-21T13:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,16 +31,7 @@
    "source": "뉴스1",
    "cat": "hlt",
    "day": "2026-12-21",
-   "count": 6
-  },
-  {
-   "id": "f12d65a99e09",
-   "title": "한국딥러닝, 수소 생산 현장에 AI 안전관제 실증…기존 CCTV로 작업자 위...",
-   "url": "https://www.public25.com/news/articleView.html?idxno=60569",
-   "source": "public25.com",
-   "cat": "tech",
-   "day": "2026-12-21",
-   "count": 4
+   "count": 7
   },
   {
    "id": "e65bb1940eb8",
@@ -48,6 +39,15 @@
    "url": "https://cc.newdaily.co.kr/site/data/html/2026/12/21/2026122150023.html",
    "source": "뉴데일리",
    "cat": "law",
+   "day": "2026-12-21",
+   "count": 5
+  },
+  {
+   "id": "f12d65a99e09",
+   "title": "한국딥러닝, 수소 생산 현장에 AI 안전관제 실증…기존 CCTV로 작업자 위...",
+   "url": "https://www.public25.com/news/articleView.html?idxno=60569",
+   "source": "public25.com",
+   "cat": "tech",
    "day": "2026-12-21",
    "count": 4
   },
@@ -61,16 +61,172 @@
    "count": 4
   },
   {
-   "id": "f16f00297dbf",
-   "title": "\"제주시설관리공단 안전 최우선·현장 중심 경영\"",
-   "url": "https://www.jejumaeil.net/news/articleView.html?idxno=407956",
-   "source": "jejumaeil.net",
-   "cat": "tech",
+   "id": "3116fc19fd7f",
+   "title": "[따뜻한경제] 김상준의 애경산업, 협력사와 안전보건 관리 강화",
+   "url": "http://www.paxetv.com/news/articleView.html?idxno=289922",
+   "source": "paxetv.com",
+   "cat": "hlt",
    "day": "2026-12-21",
    "count": 3
   }
  ],
  "articles": [
+  {
+   "title": "애경산업 사업장 안전관리 강화 나서, 김상준 물류센터 현장 찾아 점검",
+   "summary": "김상준 애경산업 대표이사는 \"환경·안전·보건은 회사의 지속가능한 성장을 위한 기본 가치\"라며 \"앞으로도 안전보건 관리 체계를 지속적으로 점검하고 개선하겠다\"고 말했다.",
+   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=454925",
+   "orig": "https://www.businesspost.co.kr/BP?command=article_view&num=454925",
+   "source": "비즈니스포스트",
+   "published": "2026-12-21T13:42+09:00",
+   "cat": "hlt",
+   "id": "1c172a591af4",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "충주소방서 맞춤형 화재안전컨설팅 실시",
+   "summary": "▲ 충주소방서 제공 충북 충주소방서는 충주시 대소원면 소재 에이치그린파워㈜ 서충주공장을 방문해 화재... 및 화재 확산 방지 △화재감지설비 신뢰도 향상 및 초기 소화·냉각 대응체계 강화 △근로자 피난 유도 및...",
+   "url": "http://www.cctimes.kr/news/articleView.html?idxno=943459",
+   "orig": "http://www.cctimes.kr/news/articleView.html?idxno=943459",
+   "source": "cctimes.kr",
+   "published": "2026-12-21T13:40+09:00",
+   "cat": "law",
+   "id": "7d0ae4b67536",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "충주시, 스마트빌리지 공모 선정…호암근린공원에 AI 안전관리체계 구축",
+   "summary": "안창숙 정보통신과장은 \"공모사업 선정은 첨단 기술을 활용해 시민 생명과 안전을 지키는 스마트도시 기반을 마련한다는 점에서 의미가 크다\"며 \"호암근린공원을 안심하고 이용할 수 있는 안전한 공간으로 조성할 것...",
+   "url": "https://www.dynews.co.kr/news/articleView.html?idxno=879430",
+   "orig": "https://www.dynews.co.kr/news/articleView.html?idxno=879430",
+   "source": "동양일보",
+   "published": "2026-12-21T13:38+09:00",
+   "cat": "tech",
+   "id": "9abbd83e10b8",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "의성군, 공중위생·의약안전관리 분야 '우수상' 수상",
+   "summary": "의약안전관리 부문 각각 우수상을 받았다고 밝혔다. 공중위생관리 부문 수상은 노후 이·미용업소의 시설 개선으로 군민에게 쾌적한 위생서비스를 제공하고 소상공인의 경영환경 개선에 기여한 점을 높이 평가받은...",
+   "url": "https://www.kbsm.net/news/view.php?idx=546897",
+   "orig": "https://www.kbsm.net/news/view.php?idx=546897",
+   "source": "kbsm.net",
+   "published": "2026-12-21T13:36+09:00",
+   "cat": "tech",
+   "id": "54371300e76d",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "구리시상권활성화재단, 대표이사 개방형 직위 전환",
+   "summary": "책임경영 체계를 높이기 위한 것으로, 시에 제출해 최종 검토 후 후속 절차를 밟는다. 방송 연계 홍보는 상권의 특색을 알리고 방문객 유입과 소비를 늘리기 위한 방안으로, 관계 기관 협의와 법령상 안전관리 조건이...",
+   "url": "https://www.kgnews.co.kr/news/article.html?no=924594",
+   "orig": "https://www.kgnews.co.kr/news/article.html?no=924594",
+   "source": "경기신문",
+   "published": "2026-12-21T13:34+09:00",
+   "cat": "acc",
+   "id": "acd90b488fad",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "이재룡 법정 선 이튿날 고경표 음주 사고…송민호는 102일 재복무 [TD법...",
+   "summary": "운전하다 작업 중이던 청소차를 들이받았다. 당시 혈중알코올농도는 면허취소 수준이었다. 사고 다음 날... 그룹 위너 출신 남태현은 마약 투약으로 인한 집행유예 기간 중 또다시 음주운전 사고를 내 결국...",
+   "url": "http://www.tvdaily.co.kr/read.php3?aid=17978226491814148002",
+   "orig": "http://www.tvdaily.co.kr/read.php3?aid=17978226491814148002",
+   "source": "tvdaily.co.kr",
+   "published": "2026-12-21T13:32+09:00",
+   "cat": "acc",
+   "id": "bb0b17a4d351",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "목포 어선 구명조끼 미착용 32명 적발···안전교육 확대",
+   "summary": "해상 추락과 어구·줄에 의한 신체 감김 등 작업 중 발생할 수 있는 사고 유형과 예방 수칙도 안내했다. 어선 구명조끼 착용 의무화는 지난 7월1일부터 시행됐다. 개정된 '어선안전조업 및 어선원의 안전·보건 증진...",
+   "url": "https://www.thereport.co.kr/news/articleView.html?idxno=94545",
+   "orig": "https://www.thereport.co.kr/news/articleView.html?idxno=94545",
+   "source": "thereport.co.kr",
+   "published": "2026-12-21T13:32+09:00",
+   "cat": "tech",
+   "id": "517239b9371f",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "[단독] 제주 폐기물 업체서 압축기 사망사고…대표 송치",
+   "summary": "강력범죄수사대 중대재해수사팀은 지난 10일 업무상 과실치사 혐의로 해당 폐기물 업체 대표를 제주지방공소청에 송치했다. 경찰 관계자는 \"노동자 사망사고를 예방하기 위한 안전관리가 제대로 이뤄지지 않았다고...",
+   "url": "https://n.news.naver.com/mnews/article/079/0004222363?sid=102",
+   "orig": "https://www.nocutnews.co.kr/news/6624842?utm_source=naver&utm_medium=article&utm_campaign=20261221132338",
+   "source": "노컷뉴스",
+   "published": "2026-12-21T13:24+09:00",
+   "cat": "sev",
+   "id": "d33d169af4f5",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "공장 안전부터 재무 보고까지…에쓰오일, AI로 일하는 방식 바꾼다",
+   "summary": "내 안전한 이동 경로를 안내하는 방안이 나왔다. 설비에서 발생하는 열손실을 관리하는 아이디어도 제안됐다. 이 밖에 주유소 경영과 영업활동을 지원하고 재무 보고자료 작성을 자동화하는 방안 등도 논의됐다....",
+   "url": "https://n.news.naver.com/mnews/article/092/0002450398?sid=105",
+   "orig": "https://zdnet.co.kr/view/?no=20261221104839",
+   "source": "지디넷코리아",
+   "published": "2026-12-21T13:24+09:00",
+   "cat": "tech",
+   "id": "e10db95057c8",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "영덕군, 산업재해 예방 위한 안전보건관리체계 강화",
+   "summary": "영덕군이 산업재해 없는 안전한 일터 조성을 위해 현장 중심의 예방 행정과 체계적인 안전보건관리 강화에 나섰다.영덕군은 지난 18일 사용자위원과 근로자위원 등이 참석한 가운데 ‘2026년 4분기 영덕군 산업안전보건위원...",
+   "url": "https://www.kbsm.net/news/view.php?idx=546878",
+   "orig": "https://www.kbsm.net/news/view.php?idx=546878",
+   "source": "kbsm.net",
+   "published": "2026-12-21T13:18+09:00",
+   "cat": "hlt",
+   "id": "e603d05f35f3",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "산재손해배상, 복직 후 급여 줄었다면…장래 소득 감소도 배상받을까 [...",
+   "summary": "산재손해배상에서 장래 소득 감소는 사고가 없었다면 얻었을 수입 중 노동능력의 상실로 잃게 된 부분인... 부상 때문에 수행할 수 없게 된 작업과 근무시간, 배치전환의 이유, 임금 감소가 지속될 가능성을 함께 살펴야...",
+   "url": "https://www.mediafine.co.kr/news/articleView.html?idxno=97197",
+   "orig": "https://www.mediafine.co.kr/news/articleView.html?idxno=97197",
+   "source": "mediafine.co.kr",
+   "published": "2026-12-21T13:04+09:00",
+   "cat": "law",
+   "id": "6eb61f22c58f",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
+  {
+   "title": "SK시그넷 '사고 숨겼나' 노동자 사망 나흘 뒤 보고",
+   "summary": "해당 근로자는 병원에서 치료받던 중 사망했다. 회사는 공시에서 중대재해 발생일을 14일 고용노동부 보고일을 18일로 기재했다. 특히 기타 투자판단 관련 사항에는 \"2026년 12월 18일 오후 6시 이후 고용노동부에 구두로...",
+   "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248800",
+   "orig": "https://www.safetimes.co.kr/news/articleView.html?idxno=248800",
+   "source": "세이프타임즈",
+   "published": "2026-12-21T12:56+09:00",
+   "cat": "sev",
+   "id": "966340c61cbf",
+   "related": [],
+   "day": "2026-12-21",
+   "watch": []
+  },
   {
    "title": "상주 고속도로 갓길 청소 작업 노동자 사망사고 나",
    "summary": "경북 상주의 한 고속도로서 갓길 청소 작업을 하던 노동자가 차량에 부딪혀 사망하는 사고가 났다. 21일 노동당국 중대재해 알림에 따르면 지난 17일 13시3분께 경북 상주시 소재 고속도로서 갓길 청소 작업 중 후진하는...",
@@ -549,7 +705,14 @@
    "published": "2026-12-21T10:58+09:00",
    "cat": "law",
    "id": "5200d14192e1",
-   "related": [],
+   "related": [
+    {
+     "source": "joongangenews.com",
+     "url": "https://www.joongangenews.com/news/articleView.html?idxno=572525",
+     "orig": "https://www.joongangenews.com/news/articleView.html?idxno=572525",
+     "title": "광산구, 고용위기 선제 대응 공로…고용노동부 장관 표창"
+    }
+   ],
    "day": "2026-12-21",
    "watch": []
   },
@@ -666,7 +829,14 @@
    "published": "2026-12-21T10:42+09:00",
    "cat": "tech",
    "id": "55c79e2c9a93",
-   "related": [],
+   "related": [
+    {
+     "source": "newsworker.co.kr",
+     "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=520793",
+     "orig": "https://www.newsworker.co.kr/news/articleView.html?idxno=520793",
+     "title": "목포시, '어업인 안전재해 예방교육'... 해양사고 대응 강화"
+    }
+   ],
    "day": "2026-12-21",
    "watch": []
   },
@@ -745,7 +915,20 @@
    "published": "2026-12-21T10:28+09:00",
    "cat": "hlt",
    "id": "3116fc19fd7f",
-   "related": [],
+   "related": [
+    {
+     "source": "naeil.com",
+     "url": "https://www.naeil.com/news/read/613123?ref=naver",
+     "orig": "https://www.naeil.com/news/read/613123?ref=naver",
+     "title": "애경산업, 사업장 안전보건 관리 강화"
+    },
+    {
+     "source": "파이낸셜뉴스",
+     "url": "https://n.news.naver.com/mnews/article/014/0005622293?sid=101",
+     "orig": "https://www.fnnews.com/news/202612211312049716",
+     "title": "애경산업, 사업장 안전보건 관리 강화"
+    }
+   ],
    "day": "2026-12-21",
    "watch": []
   },
@@ -1181,7 +1364,14 @@
    "published": "2026-12-21T09:38+09:00",
    "cat": "tech",
    "id": "e1f10074f6c8",
-   "related": [],
+   "related": [
+    {
+     "source": "sisacast.kr",
+     "url": "http://www.sisacast.kr/news/articleView.html?idxno=103429",
+     "orig": "http://www.sisacast.kr/news/articleView.html?idxno=103429",
+     "title": "SM그룹 삼환기업 정환오 대표, 혹한기 건설현장 안전점검…한랭질환 예..."
+    }
+   ],
    "day": "2026-12-21",
    "watch": []
   },
@@ -1232,6 +1422,12 @@
      "url": "http://www.cctimes.kr/news/articleView.html?idxno=943397",
      "orig": "http://www.cctimes.kr/news/articleView.html?idxno=943397",
      "title": "당진시, 고용노동부 '산재예방 우수사례 지방정부' 선정"
+    },
+    {
+     "source": "동양일보",
+     "url": "https://www.dynews.co.kr/news/articleView.html?idxno=879356",
+     "orig": "https://www.dynews.co.kr/news/articleView.html?idxno=879356",
+     "title": "당진시, 고용노동부 산재예방 우수사례 선정"
     }
    ],
    "day": "2026-12-21",
@@ -1532,6 +1728,12 @@
      "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097436",
      "orig": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5097436",
      "title": "애경산업, 안전한 일터 조성 위해 'AK Safety Day' 개최"
+    },
+    {
+     "source": "worktoday.co.kr",
+     "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=94186",
+     "orig": "http://www.worktoday.co.kr/news/articleView.html?idxno=94186",
+     "title": "애경산업, 제6회 'AK Safety Day' 개최 … 협력사와 안전경영 강화"
     }
    ],
    "day": "2026-12-21",
@@ -1546,7 +1748,14 @@
    "published": "2026-12-21T08:30+09:00",
    "cat": "tech",
    "id": "b544969769c4",
-   "related": [],
+   "related": [
+    {
+     "source": "글로벌이코노믹",
+     "url": "https://www.g-enews.com/view.php?ud=202612211312333344740eacf404_1",
+     "orig": "https://www.g-enews.com/view.php?ud=202612211312333344740eacf404_1",
+     "title": "애경산업, 협력사와 안전한 일터 만든다…‘AK 세이프티 데이’ 개최"
+    }
+   ],
    "day": "2026-12-21",
    "watch": []
   },
