@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T11:53+09:00",
+ "updatedAt": "2026-12-22T12:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "서울경제",
    "cat": "acc",
    "day": "2026-12-22",
-   "count": 13
+   "count": 14
   },
   {
    "id": "56368b07b2db",
@@ -41,6 +41,15 @@
    "cat": "law",
    "day": "2026-12-22",
    "count": 9
+  },
+  {
+   "id": "738bcd28bdc7",
+   "title": "경기도, 평택 화학물질 유출 사고에 31개 시군 긴급 점검",
+   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2507121",
+   "source": "이뉴스투데이",
+   "cat": "acc",
+   "day": "2026-12-22",
+   "count": 3
   },
   {
    "id": "18205d048725",
@@ -59,18 +68,152 @@
    "cat": "tech",
    "day": "2026-12-22",
    "count": 3
-  },
-  {
-   "id": "880e8373272a",
-   "title": "LH '2026 내부통제위원회', 안전·보상 리스크 10건 선정",
-   "url": "https://www.joongangenews.com/news/articleView.html?idxno=572711",
-   "source": "joongangenews.com",
-   "cat": "tech",
-   "day": "2026-12-22",
-   "count": 3
   }
  ],
  "articles": [
+  {
+   "title": "[농협그룹 역할추적]① 강호동 국내외 협동조합 겸직… 박서홍·윤성훈...",
+   "summary": "외국인 근로자들이 지내는 숙소를 둘러보고 관계자들에게 농가의 경영비 부담을 낮출 수 있도록 사업을 확대할 것을 주문했다. 같은 날 안성농식품물류센터에서는 지게차 전기충전소와 입·출고장 등의 안전관리...",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087981",
+   "orig": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3087981",
+   "source": "뉴스클레임",
+   "published": "2026-12-22T12:48+09:00",
+   "cat": "tech",
+   "id": "41be16bc33a8",
+   "related": [],
+   "day": "2026-12-22",
+   "watch": []
+  },
+  {
+   "title": "대전노동청, '건설안전 프로보노' 성과 공유... 소규모 건설현장 안전 ...",
+   "summary": "이날 발표에서는 작업자에게 추락 방지용 안전대 착용법을 직접 시연하거나 사비로 안전모와 방진마스크, 각반 등 안전용품을 구입해 전달한 사례가 소개됐다. 시상식에서는 지역별 순찰 활동 우수자 4명과 일상에서...",
+   "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=928376",
+   "orig": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=928376",
+   "source": "chungnamilbo.co.kr",
+   "published": "2026-12-22T12:44+09:00",
+   "cat": "law",
+   "id": "65d06b9108eb",
+   "related": [],
+   "day": "2026-12-22",
+   "watch": []
+  },
+  {
+   "title": "1200억 사기단 잡고 신약 허가 125일 단축…민생 지킨 공무원 포상",
+   "summary": "식품의약품안전처 공무원 등이 올해 정부 포상을 받았다. 행정안전부와 인사혁신처는 지난 18일... 고용노동부 박현건 사무관은 폭염 속에서 일하는 노동자의 휴식권을 법제화하고 산업재해 위험이 높은 건설현장을...",
+   "url": "https://n.news.naver.com/mnews/article/277/0005859673?sid=100",
+   "orig": "https://view.asiae.co.kr/article/2026122212064099624",
+   "source": "아시아경제",
+   "published": "2026-12-22T12:34+09:00",
+   "cat": "law",
+   "id": "01ee05db2e98",
+   "related": [],
+   "day": "2026-12-22",
+   "watch": []
+  },
+  {
+   "title": "에어프레미아, IATA 국제항공안전평가 재인증 획득 … 안전관리 역량 입...",
+   "summary": "회사는 안전을 최우선 경영 가치로 삼고 항공기 정비 역량과 운항 안정성 확보에 지속적으로 투자하고 있다. 예비 엔진과 정비 자원 확보, 부품 수급 안정화, 정비 시스템 고도화, 운항 스케줄 관리 강화 등을 통해...",
+   "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=94268",
+   "orig": "http://www.worktoday.co.kr/news/articleView.html?idxno=94268",
+   "source": "worktoday.co.kr",
+   "published": "2026-12-22T12:30+09:00",
+   "cat": "tech",
+   "id": "1b38db157a62",
+   "related": [],
+   "day": "2026-12-22",
+   "watch": []
+  },
+  {
+   "title": "1200억원 규모 다단계 조직 일망타진 김민규 경위 등 공무원 66명 공무원...",
+   "summary": "노동부 박현건 사무관은 폭염 속 노동자 보호를 위해 규제심사의 난관을 극복하고 '체감온도 33도 이상 시 20분 휴식 부여'를 법제화했다. 또한 이동식 에어컨 등 재정 지원도 확대해 온열질환 산재 감소를 이끌었다....",
+   "url": "https://www.public25.com/news/articleView.html?idxno=60676",
+   "orig": "https://www.public25.com/news/articleView.html?idxno=60676",
+   "source": "public25.com",
+   "published": "2026-12-22T12:18+09:00",
+   "cat": "hlt",
+   "id": "6a78aac278a6",
+   "related": [],
+   "day": "2026-12-22",
+   "watch": []
+  },
+  {
+   "title": "입주민 돈으로 공사했는데…철근 드러나고 차선은 삐뚤빼뚤 [우리 아파...",
+   "summary": "공사 내역서에 따르면 시공사는 신호수 인건비를 산업안전보건관리비로 청구했다. 청구 금액은 1566만원. 그런데 A씨는 \"산업안전보건관리비는 작업자의 안전을 위한 산업재해 예방 비용\"이라면서 \"신호수 인건비로 쓰려는...",
+   "url": "https://n.news.naver.com/mnews/article/665/0000008818?sid=102",
+   "orig": "https://www.thescoop.co.kr/news/articleView.html?idxno=312727",
+   "source": "thescoop.co.kr",
+   "published": "2026-12-22T12:14+09:00",
+   "cat": "hlt",
+   "id": "dff5add79596",
+   "related": [],
+   "day": "2026-12-22",
+   "watch": []
+  },
+  {
+   "title": "충남 노사민정협, 산재 사망 감축 공동선언 채택",
+   "summary": "충남 노사민정이 앞으로 4년 이내 도내 산업재해 사망을 절반 이상 줄이기 위해 힘을 모으기로 했다. 충남 노사민정협의회는 21일 예산 덕산 스플라스 리솜에서 하반기협의회 및 성과보고회를 열고, 지역 중대산재 예방...",
+   "url": "https://www.ccdailynews.com/news/articleView.html?idxno=2457895",
+   "orig": "https://www.ccdailynews.com/news/articleView.html?idxno=2457895",
+   "source": "충청일보",
+   "published": "2026-12-22T12:04+09:00",
+   "cat": "sev",
+   "id": "c48f7d149550",
+   "related": [],
+   "day": "2026-12-22",
+   "watch": []
+  },
+  {
+   "title": "안전장치 완화·시스템 공백 맞물린 비대면진료…연착륙 시험대",
+   "summary": "24일 개정 의료법 시행과 함께 정식 제도권으로 진입한다. 보건복지부와 국민건강보험공단, 건강보험심사평가원이 진료부터 약 수령까지 담은 현장 실무 지침을 배포했지만, 안전장치 완화에 따른 의약계 반발과 이용...",
+   "url": "https://www.dailypharm.com/user/news/345960?REFERER=NP",
+   "orig": "https://www.dailypharm.com/user/news/345960?REFERER=NP",
+   "source": "데일리팜",
+   "published": "2026-12-22T12:02+09:00",
+   "cat": "law",
+   "id": "113f5f0fb88f",
+   "related": [],
+   "day": "2026-12-22",
+   "watch": []
+  },
+  {
+   "title": "다단계 사기범 검거부터 신약 허가 단축까지…공무원 66명 포상",
+   "summary": "인사혁신처는 국민 안전과 민생, 산업 육성 등 분야에서 공적을 세운 ‘제12회 대한민국 공무원상’ 수상자... 근정포장을 받은 박현건 고용노동부 사무관은 폭염 속에서 일하는 노동자의 휴식권을 법제화하고 이동식...",
+   "url": "https://www.viva100.com/article/20261222500337",
+   "orig": "https://www.viva100.com/article/20261222500337",
+   "source": "브릿지경제",
+   "published": "2026-12-22T12:02+09:00",
+   "cat": "law",
+   "id": "c8f16279c226",
+   "related": [],
+   "day": "2026-12-22",
+   "watch": []
+  },
+  {
+   "title": "넘어짐·추락·불길 막는다…강북 공공시설 '안전 새 단장'",
+   "summary": "근로자 보호 대책으로는 센터 기계실에 추락 충격을 흡수하는 착용형 에어백을 도입하고, 제설 및 점검 담당자 22명에게 안전화를 보급했다. 주차장과 화재 취약 구간의 안전장치도 한층 보강됐다. 웰빙스포츠센터 장애인...",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3789617",
+   "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3789617",
+   "source": "국제뉴스",
+   "published": "2026-12-22T12:00+09:00",
+   "cat": "acc",
+   "id": "d7b7af6de3f5",
+   "related": [],
+   "day": "2026-12-22",
+   "watch": []
+  },
+  {
+   "title": "'피해자 9천명' 다단계 조직 43명 잡은 경찰…공무원상 66명",
+   "summary": "인사혁신처는 22일 국민 안전과 민생, 산업 육성 등 분야에서 공적을 세운 '제12회 대한민국 공무원상... 이 밖에 근정포장을 받은 박현건 고용노동부 사무관은 폭염 속 노동자 보호를 위해 규제심사 난관을 극복하고...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014399324?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261222_0003918845",
+   "source": "뉴시스",
+   "published": "2026-12-22T12:00+09:00",
+   "cat": "law",
+   "id": "777a229b0b46",
+   "related": [],
+   "day": "2026-12-22",
+   "watch": []
+  },
   {
    "title": "횡단보도에 AI 접목한 용인특례시... 스마트 안전도시 구현",
    "summary": "인공지능(AI) 기술을 활용한 스마트 횡단보도. [사진 = 용인특례시] 용인특례시가 인공지능(AI) 기술을 활용해 교통약자의 보행 안전을 강화하고 나섰다. 고령층의 이동이 잦은 노인보호구역에 스마트 횡단보도를 확대...",
@@ -275,7 +418,14 @@
    "published": "2026-12-22T11:04+09:00",
    "cat": "sev",
    "id": "72b51578a1a7",
-   "related": [],
+   "related": [
+    {
+     "source": "세이프타임즈",
+     "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248849",
+     "orig": "https://www.safetimes.co.kr/news/articleView.html?idxno=248849",
+     "title": "'새만금수목원 추락사' DL이앤씨 원·하청 압수수색"
+    }
+   ],
    "day": "2026-12-22",
    "watch": []
   },
@@ -692,6 +842,12 @@
      "url": "https://n.news.naver.com/mnews/article/469/0000972920?sid=102",
      "orig": "https://www.hankookilbo.com/news/article/A2026122210570003380?did=NA",
      "title": "60대 하청 노동자 추락사한 새만금수목원... DL이앤씨 압수수색"
+    },
+    {
+     "source": "포쓰저널",
+     "url": "http://www.4th.kr/news/articleView.html?idxno=2124678",
+     "orig": "http://www.4th.kr/news/articleView.html?idxno=2124678",
+     "title": "'수목원 추락사' DL이앤씨 노동부·경찰 강제수사"
     }
    ],
    "day": "2026-12-22",
@@ -777,6 +933,12 @@
      "url": "http://www.paxetv.com/news/articleView.html?idxno=290044",
      "orig": "http://www.paxetv.com/news/articleView.html?idxno=290044",
      "title": "경기도, 평택 화학물질 유출 사고에 긴급 대응…유사 사고 예방 총력"
+    },
+    {
+     "source": "뉴스클레임",
+     "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088016",
+     "orig": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088016",
+     "title": "경기도 평택 화학물질 창고 사고 31개 시군 대응체계 긴급 점검"
     }
    ],
    "day": "2026-12-22",
@@ -1456,6 +1618,19 @@
    "published": "2026-12-22T08:10+09:00",
    "cat": "tech",
    "id": "7a65a2e76718",
+   "related": [],
+   "day": "2026-12-22",
+   "watch": []
+  },
+  {
+   "title": "나뉜 GTX-A 내년 6월께 뚫린다…'재시공 대신 보강'",
+   "summary": "정부합동점검단은 국토부, 행안부 등 관계기관과 한국산업안전보건공단, 국토안전관리원, 한국철도기술연구원 등 다양한 분야의 전문기관 및 외부전문가 총 40명으로 구성해 지난 5월부터 지난달 20일까지 점검을...",
+   "url": "https://n.news.naver.com/mnews/article/648/0000053706?sid=101",
+   "orig": "https://news.bizwatch.co.kr/article/real_estate/2026/12/21/0011",
+   "source": "비즈워치",
+   "published": "2026-12-22T08:03+09:00",
+   "cat": "tech",
+   "id": "3c6b4024f047",
    "related": [],
    "day": "2026-12-22",
    "watch": []
@@ -6267,6 +6442,19 @@
    "published": "2026-12-20T15:02+09:00",
    "cat": "tech",
    "id": "416c5b73dd5a",
+   "related": [],
+   "day": "2026-12-20",
+   "watch": []
+  },
+  {
+   "title": "세종시, 이전 기관 5곳 대상 첫 정착지원 설명회…입주지 윤곽",
+   "summary": "이들 5곳은 정부가 이전을 고시한 31개 중앙행정기관 중 내년 상반기 가장 먼저 세종행을 밟는 기관들이다.... 원안위는 민간 임차 대신 금강 건너편 반곡동에 있는 고용노동부 산업안전보건본부 건물을 사용하기로 했다....",
+   "url": "https://n.news.naver.com/mnews/article/656/0000196042?sid=102",
+   "orig": "https://www.daejonilbo.com/news/articleView.html?idxno=2321957",
+   "source": "대전일보",
+   "published": "2026-12-20T14:20+09:00",
+   "cat": "law",
+   "id": "d8070941c49a",
    "related": [],
    "day": "2026-12-20",
    "watch": []
