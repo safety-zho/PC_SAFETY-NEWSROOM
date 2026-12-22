@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-22T12:52+09:00",
+ "updatedAt": "2026-12-22T13:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "서울경제",
    "cat": "acc",
    "day": "2026-12-22",
-   "count": 14
+   "count": 17
   },
   {
    "id": "56368b07b2db",
@@ -40,7 +40,7 @@
    "source": "m-i.kr",
    "cat": "law",
    "day": "2026-12-22",
-   "count": 9
+   "count": 10
   },
   {
    "id": "738bcd28bdc7",
@@ -49,28 +49,295 @@
    "source": "이뉴스투데이",
    "cat": "acc",
    "day": "2026-12-22",
-   "count": 3
+   "count": 5
   },
   {
-   "id": "18205d048725",
-   "title": "LH, 내부통제위 개최…안전·보상 10대 핵심 리스크 관리 강화",
-   "url": "http://www.srtimes.kr/news/articleView.html?idxno=221015",
-   "source": "srtimes.kr",
+   "id": "4c6ed1d2d92b",
+   "title": "한전, 건설현장 안전관리 2년 연속 최고 등급… 예방 중심 안전경영 성...",
+   "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206420",
+   "source": "energydaily.co.kr",
    "cat": "tech",
    "day": "2026-12-22",
-   "count": 3
+   "count": 4
   },
   {
-   "id": "9ae352a5d66b",
-   "title": "영풍 석포제련소, 현장 주도 '2026년 위험성평가 경진대회' 성료",
-   "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284337",
-   "source": "businesskorea.co.kr",
+   "id": "a149c93c271a",
+   "title": "한신공영 전재식 대표, 대청댐 상수도 공사현장 동절기 안전점검",
+   "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330927",
+   "source": "포인트데일리",
    "cat": "tech",
    "day": "2026-12-22",
    "count": 3
   }
  ],
  "articles": [
+  {
+   "title": "이성훈 LH 사장 \"내부통제, 열심히 일하는 직원 보호하는 안전장치로\"",
+   "summary": "이성훈 LH 사장은 \"실효성 있는 내부통제 운영으로 사업 실행력은 키우고 열심히 일하는 직원을 보호하는 안전장치로 작동하게 해 윤리경영의 토대가 될 수 있도록 할 것\"이라고 말했다.",
+   "url": "https://news.ifm.kr/news/articleView.html?idxno=488027",
+   "orig": "https://news.ifm.kr/news/articleView.html?idxno=488027",
+   "source": "ifm.kr",
+   "published": "2026-12-22T13:48+09:00",
+   "cat": "tech",
+   "id": "a4dd24c48e9d",
+   "related": [],
+   "day": "2026-12-22",
+   "watch": []
+  },
+  {
+   "title": "공기 단축에 밀린 안전, 불법 하도급이 키운 위험…중대재해 사고백서 ...",
+   "summary": "분석한 '2026 중대재해 사고백서: 함께 할 때 안전이 완성된다'를 발간했다고 밝혔다. 이번 백서는 호텔 건축 현장 화재 사고(2025년 2월), 도서관 건축 현장 붕괴 사고(2025년 12월) 등 다수의 사망자가 발생한 사고를 비롯해...",
+   "url": "https://www.electimes.com/news/articleView.html?idxno=376384",
+   "orig": "https://www.electimes.com/news/articleView.html?idxno=376384",
+   "source": "electimes.com",
+   "published": "2026-12-22T13:46+09:00",
+   "cat": "acc",
+   "id": "5252ed69050a",
+   "related": [],
+   "day": "2026-12-22",
+   "watch": []
+  },
+  {
+   "title": "하청에 떠넘기고 감독은 실종…중대재해 키운 ‘총체적 부실’",
+   "summary": "대형 인명사고의 이면에는 공사를 서두르고 위험을 아래로 떠넘긴 구조가 있었다. 이를 걸러야 할 감리와... ◆ 하도급 금지는 종이 위에만 지난해 7월 인천 계양구 맨홀에서는 작업자 2명이 질식해 숨졌다. 발주처인...",
+   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065587658829938",
+   "orig": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065587658829938",
+   "source": "megaeconomy.co.kr",
+   "published": "2026-12-22T13:44+09:00",
+   "cat": "law",
+   "id": "d09f5ad34da5",
+   "related": [],
+   "day": "2026-12-22",
+   "watch": []
+  },
+  {
+   "title": "DL이앤씨 압수수색…김제 수목원 사망사고 책임 규명",
+   "summary": "추락사고 예방을 위한 안전수칙 준수 여부와 사업주의 안전보건 의무 이행 여부 등을 조사해 산업안전보건법과 중대재해처벌법 위반 여부를 들여다볼 예정이다. 아울러 고용노동부는 대형 사망사고가 발생하거나...",
+   "url": "https://n.news.naver.com/mnews/article/586/0000144874?sid=101",
+   "orig": "https://www.sisajournal.com/news/articleView.html?idxno=398386",
+   "source": "시사저널",
+   "published": "2026-12-22T13:42+09:00",
+   "cat": "sev",
+   "id": "6c165ca79f06",
+   "related": [
+    {
+     "source": "socialvalue.kr",
+     "url": "https://www.socialvalue.kr/news/view/1065580822647325",
+     "orig": "https://www.socialvalue.kr/news/view/1065580822647325",
+     "title": "DL이앤씨, 새만금수목원 추락 사망사고로 압수수색…안전관리 실태 수사"
+    }
+   ],
+   "day": "2026-12-22",
+   "watch": []
+  },
+  {
+   "title": "전남광주 광산구, 일자리 위기 현장에서 해법 찾아...장관표창 수상",
+   "summary": "정부포상'에서 고용노동부 장관 표창을 받았다고 밝혔다. 이번 수상은 지역 산업 위기에 선제적으로... 이동노동자들이 휴식할 수 있는 쉼터를 조성하고 맞춤형 안전교육과 온열질환 예방 캠페인을 진행했으며...",
+   "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725583",
+   "orig": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725583",
+   "source": "뉴스프리존",
+   "published": "2026-12-22T13:42+09:00",
+   "cat": "law",
+   "id": "b8dae29c9516",
+   "related": [],
+   "day": "2026-12-22",
+   "watch": []
+  },
+  {
+   "title": "의령군, 민간사업장 안전보건교육으로 중대재해 예방 강화",
+   "summary": "이번 교육은 산업안전보건 관련 제도에 대한 이해를 높이고, 사업장별 실정에 맞는 자율적인... 따른 안전보건 확보 의무 및 이행사항 ▲위험성평가 절차서 개정 주요 내용과 현장 적용 방안 ▲지방노동감독관 제도 도입에...",
+   "url": "https://www.viva100.com/article/20261222500772",
+   "orig": "https://www.viva100.com/article/20261222500772",
+   "source": "브릿지경제",
+   "published": "2026-12-22T13:40+09:00",
+   "cat": "law",
+   "id": "20d12542a57d",
+   "related": [],
+   "day": "2026-12-22",
+   "watch": []
+  },
+  {
+   "title": "용인특례시, 예방 중심 안전행정 결실... 산업재해 예방 우수기관 선정",
+   "summary": "용인특례시청 전경 용인특례시가 산업재해 예방을 위한 체계적인 안전보건 관리와 현장 중심의 행정 역량을 인정받았다. 용인특례시는 고용노동부가 주관한 '2026년 산재예방 지방정부 우수사례 포상'에서 우수상을...",
+   "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330854",
+   "orig": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330854",
+   "source": "포인트데일리",
+   "published": "2026-12-22T13:40+09:00",
+   "cat": "tech",
+   "id": "c56409832cb2",
+   "related": [],
+   "day": "2026-12-22",
+   "watch": []
+  },
+  {
+   "title": "에너지 공기업, 안전·공정성 강화…지역 협력·에너지복지 확대",
+   "summary": "사진=한국전력 에너지 공기업들이 산업 현장의 안전관리와 채용 공정성 확보에 나서는 한편 지역사회와의... 전자·통신기기 수거, 금속탐지기 및 전파탐지기를 활용한 점검, 시험 감독관 사전교육과 비상대응체계 등을...",
+   "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7200045",
+   "orig": "https://weekly.hankooki.com/news/articleView.html?idxno=7200045",
+   "source": "한국아이닷컴",
+   "published": "2026-12-22T13:34+09:00",
+   "cat": "law",
+   "id": "72d3bcd107d1",
+   "related": [],
+   "day": "2026-12-22",
+   "watch": []
+  },
+  {
+   "title": "항만 안전관리 모범 사례 한자리에…'제4회 대한민국 항만안전대상' 개...",
+   "summary": "한진인천컨테이너터미널은 AI 기반 스마트 기술을 활용해 현장 위험 요인을 사전에 차단하고, 협력사 상생 제도와 재발방지대책위원회 운영을 통해 항만 안전과 재해 예방 역량을 강화한 점에서 높은 평가를 받았다....",
+   "url": "https://www.klnews.co.kr/news/articleView.html?idxno=324213",
+   "orig": "https://www.klnews.co.kr/news/articleView.html?idxno=324213",
+   "source": "klnews.co.kr",
+   "published": "2026-12-22T13:32+09:00",
+   "cat": "tech",
+   "id": "e6690f17ed44",
+   "related": [],
+   "day": "2026-12-22",
+   "watch": []
+  },
+  {
+   "title": "공소청, '6명 사망' 부산 리조트 참사 시행사 대표에 징역 4년 구형",
+   "summary": "앞서 반얀트리 리조트 신축공사장 화재와 관련해 중대재해처벌법 위반 등 혐의로 기소된 박정오 삼정기업 회장과 박상천 삼정이앤씨 대표는 지난 8일 1심에서 각각 징역 7년을 선고받았다. 이들은 판결에 불복해 9일...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009359078?sid=102",
+   "orig": "https://www.news1.kr/local/busan-gyeongnam/6394990",
+   "source": "뉴스1",
+   "published": "2026-12-22T13:30+09:00",
+   "cat": "sev",
+   "id": "71fa500e2a5c",
+   "related": [],
+   "day": "2026-12-22",
+   "watch": []
+  },
+  {
+   "title": "옥천군의회, 환경미화원 안전 확보 위한 국비 지원 확대 촉구",
+   "summary": "충북 옥천군의회가 환경미화원의 작업 중 사고 예방을 위해 안전장비와 인력 확충에 필요한 국가 차원의 재정지원 확대를 촉구했다. 군의회는 22일 열린 338회 2차 정례회 4차 본회의에서 박영미 의원이 대표발의한...",
+   "url": "https://www.ccdailynews.com/news/articleView.html?idxno=2457993",
+   "orig": "https://www.ccdailynews.com/news/articleView.html?idxno=2457993",
+   "source": "충청일보",
+   "published": "2026-12-22T13:30+09:00",
+   "cat": "law",
+   "id": "7a549cb8e1d5",
+   "related": [],
+   "day": "2026-12-22",
+   "watch": []
+  },
+  {
+   "title": "한신공영 전재식 대표, 대청댐 상수도 공사현장 동절기 안전점검",
+   "summary": "사진=한신공영 한신공영이 겨울철 건설현장의 중대재해를 예방하기 위해 경영진이 직접 참여하는 안전점검을 실시했다. 한신공영은 전재식 대표이사가 지난 17일 '대청댐 광역상수도 노후관 개량사업 시설공사 1공구...",
+   "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330927",
+   "orig": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330927",
+   "source": "포인트데일리",
+   "published": "2026-12-22T13:28+09:00",
+   "cat": "tech",
+   "id": "a149c93c271a",
+   "related": [
+    {
+     "source": "미디어펜",
+     "url": "https://www.mediapen.com/news/view/1146475",
+     "orig": "https://www.mediapen.com/news/view/1146475",
+     "title": "전재식 한신공영 대표, 대청댐 관로공사 현장 찾아 안전관리 실태 점검"
+    },
+    {
+     "source": "newsquest.co.kr",
+     "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=307598",
+     "orig": "https://www.newsquest.co.kr/news/articleView.html?idxno=307598",
+     "title": "한신공영 전재식 대표, 동절기 공사현장 안전점검…굴착·관로 위험 살..."
+    }
+   ],
+   "day": "2026-12-22",
+   "watch": []
+  },
+  {
+   "title": "한전, 건설현장 안전관리 2년 연속 최고 등급… 예방 중심 안전경영 성...",
+   "summary": "특히 국토부 소관 건설현장에서 3년 연속 사망사고 0건을 달성한 점과 자발적인 안전 활동을 지속적으로... 동일 원인에 따른 중대재해를 근절한 것도 예방 중심 관리체계의 성과로 평가된다. 협력사를 안전관리의...",
+   "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206420",
+   "orig": "https://www.energydaily.co.kr/news/articleView.html?idxno=206420",
+   "source": "energydaily.co.kr",
+   "published": "2026-12-22T13:24+09:00",
+   "cat": "tech",
+   "id": "4c6ed1d2d92b",
+   "related": [
+    {
+     "source": "worktoday.co.kr",
+     "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=94272",
+     "orig": "http://www.worktoday.co.kr/news/articleView.html?idxno=94272",
+     "title": "한전, 건설현장 안전관리 2년 연속 최고 등급…3년째 사망사고 제로"
+    },
+    {
+     "source": "뉴시스",
+     "url": "https://n.news.naver.com/mnews/article/003/0014399529?sid=102",
+     "orig": "https://www.newsis.com/view/NISX20261222_0003919334",
+     "title": "한전, 건설현장 안전관리 강화…2년 연속 최고 등급"
+    },
+    {
+     "source": "sidae.com",
+     "url": "https://n.news.naver.com/mnews/article/417/0001168798?sid=102",
+     "orig": "https://www.sidae.com/article/2026122213182975479",
+     "title": "한전, 건설현장 안전관리 2년 연속 '매우 우수'"
+    }
+   ],
+   "day": "2026-12-22",
+   "watch": []
+  },
+  {
+   "title": "정부, 위험직무 순직 공무원 유족연금ㆍ사망조위금 올린다",
+   "summary": "민간 산재보험 수준으로 개선될 전망이다. 인사혁신처(처장 최동석)는 지난 9월 발표한 ‘재해보상 제도개선... 순직이나 위험직무 순직 공무원에 대한 사망조위금 최저지급액도 올해 기준 595만원에서 1190만원으로 2배...",
+   "url": "http://fpn119.co.kr/261273",
+   "orig": "http://fpn119.co.kr/261273",
+   "source": "fpn119.co.kr",
+   "published": "2026-12-22T13:16+09:00",
+   "cat": "sev",
+   "id": "df432a6e9663",
+   "related": [],
+   "day": "2026-12-22",
+   "watch": []
+  },
+  {
+   "title": "나눔엔젤스,' 인천 지역기업 AX 전환 세미나 성료'...제조 현장 AI 적용 ...",
+   "summary": "김현주 ㈜어나더리얼 대표는 비전 AI를 활용한 산업재해 예방과 현장 안전관리 사례를 공유했다. 오후에는... 엄철현 ㈜나눔엔젤스 대표는 “2023년부터 AI 분야 스타트업 지원과 AX 세미나를 수차례 진행하며 쌓아온...",
+   "url": "https://n.news.naver.com/mnews/article/030/0003499592?sid=105",
+   "orig": "https://www.etnews.com/20261222000227",
+   "source": "전자신문",
+   "published": "2026-12-22T13:07+09:00",
+   "cat": "tech",
+   "id": "6be4e028dcce",
+   "related": [],
+   "day": "2026-12-22",
+   "watch": []
+  },
+  {
+   "title": "위험직무 순직 유족연금 민간 산재보험 수준으로",
+   "summary": "순직·위험직무순직 공무원 유족에게 지급하는 위로금(사망조위금)의 최저지급액은 올해 기준 595만원에서... 중대한 부양의무 위반이나 범죄 등으로 상속권을 상실한 사람에 대해서는 재해유족급여 지급을 제한한다....",
+   "url": "https://www.naeil.com/news/read/613321?ref=naver",
+   "orig": "https://www.naeil.com/news/read/613321?ref=naver",
+   "source": "naeil.com",
+   "published": "2026-12-22T13:06+09:00",
+   "cat": "sev",
+   "id": "abf53badc0bf",
+   "related": [
+    {
+     "source": "세계일보",
+     "url": "https://n.news.naver.com/mnews/article/022/0004184973?sid=102",
+     "orig": "https://www.segye.com/newsView/20261222510218?OutUrl=naver",
+     "title": "위험직무순직 유족연금 지급률, 민간 산재보험 수준으로 높인다"
+    }
+   ],
+   "day": "2026-12-22",
+   "watch": []
+  },
+  {
+   "title": "경북개발공사, 겨울철 건설현장 ‘한파 안전관리’ 강화",
+   "summary": "경북개발공사는 지난 18일 청도 청려도원 지역활력타운 조성사업 현장에서 안전경영실 직원과 건설현장 관계자들이 참여한 가운데 합동 안전점검과 한파예방 캠페인을 실시했다. 이번 점검에서는 기온이 크게 떨어지는...",
+   "url": "https://tk.newdaily.co.kr/site/data/html/2026/12/22/2026122250198.html",
+   "orig": "https://tk.newdaily.co.kr/site/data/html/2026/12/22/2026122250198.html",
+   "source": "뉴데일리",
+   "published": "2026-12-22T12:56+09:00",
+   "cat": "tech",
+   "id": "18f75aafecd2",
+   "related": [],
+   "day": "2026-12-22",
+   "watch": []
+  },
   {
    "title": "[농협그룹 역할추적]① 강호동 국내외 협동조합 겸직… 박서홍·윤성훈...",
    "summary": "외국인 근로자들이 지내는 숙소를 둘러보고 관계자들에게 농가의 경영비 부담을 낮출 수 있도록 사업을 확대할 것을 주문했다. 같은 날 안성농식품물류센터에서는 지게차 전기충전소와 입·출고장 등의 안전관리...",
@@ -424,6 +691,12 @@
      "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=248849",
      "orig": "https://www.safetimes.co.kr/news/articleView.html?idxno=248849",
      "title": "'새만금수목원 추락사' DL이앤씨 원·하청 압수수색"
+    },
+    {
+     "source": "전북일보",
+     "url": "https://www.jjan.kr/article/20261222500119",
+     "orig": "https://www.jjan.kr/article/20261222500119",
+     "title": "경찰·노동부, ‘국립새만금수목원 추락사’ 시공사·하청업체 압수수색"
     }
    ],
    "day": "2026-12-22",
@@ -607,7 +880,14 @@
    "published": "2026-12-22T10:46+09:00",
    "cat": "tech",
    "id": "3ae5115582de",
-   "related": [],
+   "related": [
+    {
+     "source": "megaeconomy.co.kr",
+     "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065587158521124",
+     "orig": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065587158521124",
+     "title": "한화비전, AI CCTV로 장애 영유아 안전망 강화…부산 세 번째 '비전지대..."
+    }
+   ],
    "day": "2026-12-22",
    "watch": []
   },
@@ -848,6 +1128,24 @@
      "url": "http://www.4th.kr/news/articleView.html?idxno=2124678",
      "orig": "http://www.4th.kr/news/articleView.html?idxno=2124678",
      "title": "'수목원 추락사' DL이앤씨 노동부·경찰 강제수사"
+    },
+    {
+     "source": "yonhapnewstv.co.kr",
+     "url": "https://n.news.naver.com/mnews/article/422/0000938759?sid=102",
+     "orig": "http://www.yonhapnewstv.co.kr/news/MYH20261222125533vJa",
+     "title": "노동부, 김제 수목원 추락사 DL이앤씨 압수수색"
+    },
+    {
+     "source": "YTN",
+     "url": "https://n.news.naver.com/mnews/article/052/0002450320?sid=102",
+     "orig": "https://www.ytn.co.kr/_ln/0115_202612221309239132",
+     "title": "노동부·경찰, '김제 수목원 공사장 추락사' DL이앤씨 등 압수수색"
+    },
+    {
+     "source": "한겨레",
+     "url": "https://n.news.naver.com/mnews/article/028/0002837990?sid=102",
+     "orig": "https://www.hani.co.kr/arti/society/labor/1293115.html",
+     "title": "‘60대 노동자 추락사’ DL이앤씨 공사현장 압수수색…사고 한달 만"
     }
    ],
    "day": "2026-12-22",
@@ -888,7 +1186,14 @@
    "published": "2026-12-22T10:28+09:00",
    "cat": "acc",
    "id": "2e893fd5cc9b",
-   "related": [],
+   "related": [
+    {
+     "source": "한국아이닷컴",
+     "url": "https://daily.hankooki.com/news/articleView.html?idxno=1437958",
+     "orig": "https://daily.hankooki.com/news/articleView.html?idxno=1437958",
+     "title": "경기도, 평택 창고 사고 관련 31개 시군 화학사고 대응 점검"
+    }
+   ],
    "day": "2026-12-22",
    "watch": []
   },
@@ -939,6 +1244,18 @@
      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088016",
      "orig": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088016",
      "title": "경기도 평택 화학물질 창고 사고 31개 시군 대응체계 긴급 점검"
+    },
+    {
+     "source": "news-s.kr",
+     "url": "https://news-s.kr/view.html?id=L261222131439fbb2",
+     "orig": "https://news-s.kr/view.html?id=L261222131439fbb2",
+     "title": "경기도, 평택 창고 사고 계기 31개 시군 화학사고 대응 긴급 점검"
+    },
+    {
+     "source": "eroun.net",
+     "url": "https://www.eroun.net/news/articleView.html?idxno=100024",
+     "orig": "https://www.eroun.net/news/articleView.html?idxno=100024",
+     "title": "경기도, 평택 창고 사고 계기 31개 시군 화학사고 대응망 긴급 점검"
     }
    ],
    "day": "2026-12-22",
@@ -979,7 +1296,14 @@
    "published": "2026-12-22T10:05+09:00",
    "cat": "sev",
    "id": "d0d2d2185381",
-   "related": [],
+   "related": [
+    {
+     "source": "pointe.co.kr",
+     "url": "https://www.pointe.co.kr/news/articleView.html?idxno=89664",
+     "orig": "https://www.pointe.co.kr/news/articleView.html?idxno=89664",
+     "title": "불법 하도급·공기 압박이 부른 참사…고용부, 4년 차 중대재해 사고백..."
+    }
+   ],
    "day": "2026-12-22",
    "watch": []
   },
@@ -1408,6 +1732,12 @@
      "url": "http://www.ikld.kr/news/articleView.html?idxno=346300",
      "orig": "http://www.ikld.kr/news/articleView.html?idxno=346300",
      "title": "고용부, '2026 중대재해 사고백서' 발간"
+    },
+    {
+     "source": "naeil.com",
+     "url": "https://www.naeil.com/news/read/613225?ref=naver",
+     "orig": "https://www.naeil.com/news/read/613225?ref=naver",
+     "title": "‘2026 중대재해 사고백서’ 발간"
     }
    ],
    "day": "2026-12-22",
@@ -1566,7 +1896,14 @@
    "published": "2026-12-22T08:24+09:00",
    "cat": "law",
    "id": "71688a5366a5",
-   "related": [],
+   "related": [
+    {
+     "source": "뉴스1",
+     "url": "https://n.news.naver.com/mnews/article/421/0009359094?sid=102",
+     "orig": "https://www.news1.kr/local/gyeonggi/6395102",
+     "title": "화성시, 고용노동부 산재예방 평가 '대상'"
+    }
+   ],
    "day": "2026-12-22",
    "watch": []
   },
@@ -1790,6 +2127,12 @@
      "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2507183",
      "orig": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2507183",
      "title": "용인특례시, 산재예방 우수사례 포상서 우수상 수상"
+    },
+    {
+     "source": "fntoday.co.kr",
+     "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=410219",
+     "orig": "https://www.fntoday.co.kr/news/articleView.html?idxno=410219",
+     "title": "화성특례시, '2026년 산재예방 지방정부 우수사례' 대상 수상…전국 243..."
     }
    ],
    "day": "2026-12-22",
