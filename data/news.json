@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T08:54+09:00",
+ "updatedAt": "2026-12-23T09:55+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,52 +25,267 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
+   "id": "7b657abeead1",
+   "title": "아톤, 삼동보이스타운에 후원금 전달…아동 디지털 안전 지원",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029534",
+   "source": "nbntv.co.kr",
+   "cat": "tech",
+   "day": "2026-12-23",
+   "count": 5
+  },
+  {
+   "id": "14b9da5f13a3",
+   "title": "SK쉴더스, 안전보건 파트너스 데이 개최…협력사 안전관리 강화",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1438241",
+   "source": "한국아이닷컴",
+   "cat": "tech",
+   "day": "2026-12-23",
+   "count": 4
+  },
+  {
    "id": "5b3c5efc49ed",
    "title": "SK쉴더스, 협력사 안전관리도 함께 챙긴다…현장 위험요인 개선 나서",
    "url": "https://n.news.naver.com/mnews/article/119/0003169605?sid=105",
    "source": "데일리안",
    "cat": "tech",
    "day": "2026-12-23",
-   "count": 1
-  },
-  {
-   "id": "7782158b7da3",
-   "title": "[일하다 죽지 않게]③ '예외'가 안전 가른다",
-   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088028",
-   "source": "뉴스클레임",
-   "cat": "law",
-   "day": "2026-12-23",
-   "count": 1
-  },
-  {
-   "id": "df41fdfe4b4c",
-   "title": "[AI 10년 전 오늘] 2차 교통사고 막는 '트래픽 브레이크' 전면 도입",
-   "url": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251182",
-   "source": "sisunnews.co.kr",
-   "cat": "acc",
-   "day": "2026-12-23",
-   "count": 1
-  },
-  {
-   "id": "dc849a39110b",
-   "title": "소방공무원 직업성암 위험직무순직 최초 승소 판결",
-   "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238394",
-   "source": "매일노동뉴스",
-   "cat": "sev",
-   "day": "2026-12-23",
-   "count": 1
-  },
-  {
-   "id": "65aae07b3568",
-   "title": "킬레이션 파문 DN오토모티브, 노조와 작업환경 개선 합의",
-   "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238392",
-   "source": "매일노동뉴스",
-   "cat": "hlt",
-   "day": "2026-12-23",
-   "count": 1
+   "count": 3
   }
  ],
  "articles": [
+  {
+   "title": "“안전은 모두의 실천으로”… SK쉴더스, 협력사와 현장 안전역량 제고...",
+   "summary": "23일 SK쉴더스는 협력사 대표이사와 관리감독자 등 안전보건 관계자 70여 명이 참석한 가운데 ‘2026 SK쉴더스... 특히 물리보안·설치 등 현장 작업 비중이 높은 산업 특성상, SK쉴더스가 협력사 대상 컨설팅과 통합 시스템...",
+   "url": "https://www.mediapen.com/news/view/1146630",
+   "orig": "https://www.mediapen.com/news/view/1146630",
+   "source": "미디어펜",
+   "published": "2026-12-23T09:50+09:00",
+   "cat": "law",
+   "id": "b8012c38d6ab",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "고용노동부, 삼성전자·SK하이닉스와 안전관리 논의",
+   "summary": "홍경의 고용노동부 산업안전보건정책실장은 “경영진과 노동자가 하나되어 안전관리에 작은 소홀도 발생하지 않도록 빈틈없는 안전관리를 현장에서 실천해 줄 것”을 당부했다. 고용노동부는 앞으로 동일·유사 사고가...",
+   "url": "https://www.metroseoul.co.kr/article/20261222500818",
+   "orig": "https://www.metroseoul.co.kr/article/20261222500818",
+   "source": "metroseoul.co.kr",
+   "published": "2026-12-23T09:48+09:00",
+   "cat": "law",
+   "id": "6ea4ad233544",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "무거운 선물 보따리 멘 산타의 '직업병'…연말 택배기사·주부도 주의",
+   "summary": "하룻밤 사이 전 세계 수많은 굴뚝을 오르내리며 선물을 배달해야 하는 산타에게도 피할 수 없는 '직업병'이 있다면, 십중팔구 허리·어깨·무릎을 괴롭히는 근골격계질환일 터. 이는 비단 산타만의 이야기가 아니다. 연말...",
+   "url": "https://n.news.naver.com/mnews/article/076/0004477529?sid=103",
+   "orig": "https://www.sportschosun.com/life/2026-12-23/202612230100133640009991",
+   "source": "sportschosun.com",
+   "published": "2026-12-23T09:48+09:00",
+   "cat": "hlt",
+   "id": "f2085f4149a8",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "SK쉴더스, 설치 협력사 27곳 안전점검",
+   "summary": "참석자들은 작업 중 위험요인을 찾고 개선하는 절차를 교육받고, 사고 재발 방지 대책을 논의했다. SK쉴더스는 협력사가 제안한 내용을 검토해 후속 개선 활동에 반영할 예정이다. SK쉴더스는 2019년...",
+   "url": "https://www.smartbizn.com/news/articleView.html?idxno=163276",
+   "orig": "https://www.smartbizn.com/news/articleView.html?idxno=163276",
+   "source": "smartbizn.com",
+   "published": "2026-12-23T09:38+09:00",
+   "cat": "tech",
+   "id": "818ad2988bc6",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "충북개발공사, 외부 전문인력 활용 건설재해 예방 강화",
+   "summary": "또 중대재해 발생 우려가 있는 현장에 대한 특별점검과 스마트 안전관리시스템 도입·운영, 공사의 안전보건경영체계 개선 등 안전관리 전반에 걸쳐 전문적인 자문을 제공한다. 공사는 자문단 운영을 통해 건설현장의...",
+   "url": "http://www.ikld.kr/news/articleView.html?idxno=346357",
+   "orig": "http://www.ikld.kr/news/articleView.html?idxno=346357",
+   "source": "국토일보",
+   "published": "2026-12-23T09:38+09:00",
+   "cat": "tech",
+   "id": "96e9dac7a84d",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "외국인 근로자 안전교육, 강사의 말은 몇 개 언어로 닿고 있나",
+   "summary": "위험한 구역이 어디인지, 어떤 때 작업을 멈춰야 하는지까지 각자가 이해했는지는 명단만으로 알기 어렵다.... 161명 중 19명이 외국인이었다. 2025년 재해조사 대상 사고사망자 가운데 외국인 비율(업종별, 잠정) (자료...",
+   "url": "https://www.tokenpost.kr/news/general/459163",
+   "orig": "https://www.tokenpost.kr/news/general/459163",
+   "source": "tokenpost.kr",
+   "published": "2026-12-23T09:36+09:00",
+   "cat": "law",
+   "id": "b6d41b6def27",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "[Biz&Law] 여수광양항만공사, 中서 크레인 사고 손배판결 집행 난항",
+   "summary": "이번 분쟁의 발단은 2007년 광양항에서 발생한 컨테이너 크레인 붕괴 사고다. 여수광양항만공사의 전신인... 조절해 작업 범위를 확보한다. 균형 클램프(Balance Clamp): 크레인의 붐대를 지지하는 와이어로프 중 한쪽이...",
+   "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=733950",
+   "orig": "http://www.the-biz.co.kr/news/articleView.html?idxno=733950",
+   "source": "the-biz.co.kr",
+   "published": "2026-12-23T09:26+09:00",
+   "cat": "acc",
+   "id": "4adbd90db2a0",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "안전보건경영 성과 인정받았다… 충북청주 FC 모기업 SMC엔지니어링, 이...",
+   "summary": "이에 고용노동부 산하 한국산업안전보건공단 이규득 충북지역본부장은 지난 10일 SMC엔지니어링 본사를 방문해 청주사업장에 대한 선정패를 전달했다. '근로자 건강증진활동 우수사업장' 선정은 한국산업안전보건공단이...",
+   "url": "https://www.besteleven.com/news/articleView.html?idxno=315117",
+   "orig": "https://www.besteleven.com/news/articleView.html?idxno=315117",
+   "source": "besteleven.com",
+   "published": "2026-12-23T09:23+09:00",
+   "cat": "law",
+   "id": "5d8c34db5403",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "비대면진료 제도화 24일 본격 시행… 대면 원칙·안전장치 강화",
+   "summary": "건보공단 요양기관정보마당과 팩스·이메일 등을 활용할 수 있도록 했다. 이형훈 복지부 제2차관은 \"대면진료와 연계해 국민이 편리하고 안전하게 의료서비스를 이용하도록 돕고, 현장 의견을 면밀히 살펴 제도를...",
+   "url": "http://www.bokuennews.com/news/article.html?no=289134",
+   "orig": "http://www.bokuennews.com/news/article.html?no=289134",
+   "source": "bokuennews.com",
+   "published": "2026-12-23T09:18+09:00",
+   "cat": "law",
+   "id": "77289e78a361",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "12월 23일 오늘의 안전 상황",
+   "summary": "오전),양성축(1두)선별처분,발생농장긴급접종및추가검사(예정) ▲ 주요 사고 - (사업장사고)12.22.05:16경/경기시흥시정왕동/합성수지제품제조사업장에서작업자가지게차(2.1톤)와트레일러사이에끼임/사망1명...",
+   "url": "http://fpn119.co.kr/261300",
+   "orig": "http://fpn119.co.kr/261300",
+   "source": "fpn119.co.kr",
+   "published": "2026-12-23T09:16+09:00",
+   "cat": "tech",
+   "id": "b1afbe69df3d",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "[대장간] 삼성역 철근 누락 사태, 안전 확보가 우선이다",
+   "summary": "설계도면에는 두 가닥씩 배치해야 할 철근이 명확히 표현되지 않았고, 시공사는 철근 작업 상세도를... 몇 달의 지연은 만회할 수 있지만 안전사고가 남기는 피해는 되돌리기 어렵다. 공사기간보다 안전이 우선이라는...",
+   "url": "http://www.snmnews.com/news/articleView.html?idxno=579087",
+   "orig": "http://www.snmnews.com/news/articleView.html?idxno=579087",
+   "source": "snmnews.com",
+   "published": "2026-12-23T09:16+09:00",
+   "cat": "law",
+   "id": "58e642fc01b7",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "SK쉴더스, 협력사 동참 작업환경 개선·산업재해 예방나서",
+   "summary": "SK쉴더스는 협력사 대표와 관리감독자 등 안전보건 관계자 70여명이 참석한 가운데 '2026 SK쉴더스 안전보건 파트너스 데이'를 개최했다고 23일 밝혔다. 이날 행사에서는 올해 협력사 안전보건관리체계 점검 결과와 내년도...",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2034398",
+   "orig": "https://www.m-i.kr/news/articleView.html?idxno=2034398",
+   "source": "m-i.kr",
+   "published": "2026-12-23T09:12+09:00",
+   "cat": "tech",
+   "id": "ee1a9369a9d3",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "슈어포인트, 경주축협서 디젤 지게차용 AI 자동제동장치 시연",
+   "summary": "▲지난 4일 경북 경주축협 TMR사료공장에서 열린 ‘지게차 안전장치 시연회’ 현장에 AI 자동제동장치를 장착한 지게차가 서 있다. (사진: 슈어포인트) 산업현장에서 지게차와 작업자 간 충돌사고를 예방하기 위한...",
+   "url": "https://idsn.co.kr/news/view/1065580285071732",
+   "orig": "https://idsn.co.kr/news/view/1065580285071732",
+   "source": "idsn.co.kr",
+   "published": "2026-12-23T09:06+09:00",
+   "cat": "tech",
+   "id": "2b489f85f533",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "삼성전자 직업병 피해자 긴급 치료비·보상제도 확대 촉구돼",
+   "summary": "삼성전자를 향해 직업병 피해자 긴급 치료비와 보상제도 확대가 촉구됐다. 반도체 노동자의 건강과... 이와 함께 반올림 측은 삼성반도체·디스플레이를 넘어 삼성전자 전체로 직업병 관련 지원을 실시하고 삼성SDI...",
+   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=252261",
+   "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=252261",
+   "source": "안전신문",
+   "published": "2026-12-23T09:02+09:00",
+   "cat": "hlt",
+   "id": "0dbfb010ee40",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "아톤, 삼동보이스타운에 후원금 전달…아동 디지털 안전 지원",
+   "summary": "함성진 아톤 경영·전략총괄본부 본부장은 \"아이들의 디지털 기기 사용이 늘어난 만큼 이를 안전하게 활용할 수 있는 환경도 갖춰져야 한다\"며 \"보안 기업으로서 아이들이 안전한 디지털 환경에서 건강하게 성장할 수...",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029534",
+   "orig": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029534",
+   "source": "nbntv.co.kr",
+   "published": "2026-12-23T09:00+09:00",
+   "cat": "tech",
+   "id": "7b657abeead1",
+   "related": [
+    {
+     "source": "datanet.co.kr",
+     "url": "https://www.datanet.co.kr/news/articleView.html?idxno=301545",
+     "orig": "https://www.datanet.co.kr/news/articleView.html?idxno=301545",
+     "title": "아톤, 연말 맞아 삼동보이스타운 후원 ··· 아동 디지털 안전 지원 나..."
+    },
+    {
+     "source": "economist.co.kr",
+     "url": "https://n.news.naver.com/mnews/article/243/0000107505?sid=101",
+     "orig": "https://economist.co.kr/article/view/ecn202612220044",
+     "title": "아톤, 삼동보이스타운에 아동 디지털 안전 후원금 전달"
+    },
+    {
+     "source": "한국경제",
+     "url": "https://n.news.naver.com/mnews/article/015/0005368806?sid=101",
+     "orig": "https://www.hankyung.com/article/202612226447O",
+     "title": "아톤, 연말 맞아 삼동보이스타운에 ‘아동 디지털 안전’ 후원금 전달"
+    },
+    {
+     "source": "머니투데이",
+     "url": "https://n.news.naver.com/mnews/article/008/0005459233?sid=105",
+     "orig": "https://www.mt.co.kr/tech/2026/12/23/2026122309215874880",
+     "title": "아톤, 삼동보이스타운에 '아동 디지털 안전' 후원금 전달"
+    }
+   ],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "울산 산단 기업에 AI 교육…현장 어려움도 챙긴다",
+   "summary": "이상운 SPD능력개발원장이 강사로 나서 제조 현장의 AI 활용과 환경·사회·지배구조(ESG) 경영 방안을 설명한다. 중대재해 예방을 위한 스마트 안전관리체계 구축 등 11개 기업 지원사업도 안내한다. 기존 건의사항 8건의...",
+   "url": "https://www.mhns.co.kr/news/articleView.html?idxno=773578",
+   "orig": "https://www.mhns.co.kr/news/articleView.html?idxno=773578",
+   "source": "더쎈뉴스",
+   "published": "2026-12-23T09:00+09:00",
+   "cat": "tech",
+   "id": "b7308f66452b",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
   {
    "title": "SK쉴더스, 협력사 안전관리도 함께 챙긴다…현장 위험요인 개선 나서",
    "summary": "한편 SK쉴더스의 물리보안 브랜드 ADT캡스는 5월 '안전점검의 날'과 연계해 최근 서울 가산동 공사 현장을 방문, 추락·전도 위험, 구조물 설치 상태, 근로자 작업 여건, 안전수칙 준수 여부 등을 점검했다.",
@@ -80,7 +295,20 @@
    "published": "2026-12-23T08:46+09:00",
    "cat": "tech",
    "id": "5b3c5efc49ed",
-   "related": [],
+   "related": [
+    {
+     "source": "스트레이트뉴스",
+     "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318368",
+     "orig": "https://www.straightnews.co.kr/news/articleView.html?idxno=318368",
+     "title": "SK쉴더스, 협력사 안전관리 강화…취약 항목 개선 나선다"
+    },
+    {
+     "source": "아시아경제",
+     "url": "https://n.news.naver.com/mnews/article/277/0005860040?sid=101",
+     "orig": "https://view.asiae.co.kr/article/2026122309372261442",
+     "title": "SK쉴더스, 협력사와 함께 안전문화 확산"
+    }
+   ],
    "day": "2026-12-23",
    "watch": []
   },
@@ -119,7 +347,26 @@
    "published": "2026-12-23T08:42+09:00",
    "cat": "tech",
    "id": "14b9da5f13a3",
-   "related": [],
+   "related": [
+    {
+     "source": "shinailbo.co.kr",
+     "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098382",
+     "orig": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098382",
+     "title": "SK쉴더스, 협력사와 '안전보건 파트너스 데이' 진행…안전문화 확산"
+    },
+    {
+     "source": "서울경제TV",
+     "url": "https://www.sentv.co.kr/article/view/sentv202612230050",
+     "orig": "https://www.sentv.co.kr/article/view/sentv202612230050",
+     "title": "SK쉴더스, 협력사 안전관리 강화…상생협력 확대"
+    },
+    {
+     "source": "delighti.co.kr",
+     "url": "https://www.delighti.co.kr/news/articleView.html?idxno=127255",
+     "orig": "https://www.delighti.co.kr/news/articleView.html?idxno=127255",
+     "title": "SK쉴더스, 협력사와 안전보건 파트너스 데이 개최…현장 안전관리 강화"
+    }
+   ],
    "day": "2026-12-23",
    "watch": []
   },
@@ -470,7 +717,14 @@
    "published": "2026-12-22T23:48+09:00",
    "cat": "tech",
    "id": "3476cf7a2e8a",
-   "related": [],
+   "related": [
+    {
+     "source": "국제뉴스",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3790508",
+     "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3790508",
+     "title": "울산동구가족센터, '제4회 한국어 말하기대회' 개최…12명 참가"
+    }
+   ],
    "day": "2026-12-22",
    "watch": []
   },
@@ -1810,7 +2064,14 @@
    "published": "2026-12-22T15:20+09:00",
    "cat": "tech",
    "id": "dbb75025c100",
-   "related": [],
+   "related": [
+    {
+     "source": "srtimes.kr",
+     "url": "http://www.srtimes.kr/news/articleView.html?idxno=221137",
+     "orig": "http://www.srtimes.kr/news/articleView.html?idxno=221137",
+     "title": "전재식 한신공영 대표, 동절기 안전점검…\"6년 연속 중대재해 ZERO 달성..."
+    }
+   ],
    "day": "2026-12-22",
    "watch": []
   },
@@ -2057,7 +2318,14 @@
    "published": "2026-12-22T14:48+09:00",
    "cat": "tech",
    "id": "f9a1f46f9812",
-   "related": [],
+   "related": [
+    {
+     "source": "metroseoul.co.kr",
+     "url": "https://www.metroseoul.co.kr/article/20261223500066",
+     "orig": "https://www.metroseoul.co.kr/article/20261223500066",
+     "title": "이노비즈協, 식품안전관리인증원과 ‘K-푸드’ 스마트제조 지원"
+    }
+   ],
    "day": "2026-12-22",
    "watch": []
   },
@@ -2584,6 +2852,12 @@
      "url": "http://www.jndn.com/article.php?aid=1797926147445422099",
      "orig": "http://www.jndn.com/article.php?aid=1797926147445422099",
      "title": "한전, 건설공사 안전관리 2년 연속 최고 등급"
+    },
+    {
+     "source": "한스경제",
+     "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897508",
+     "orig": "http://www.hansbiz.co.kr/news/articleView.html?idxno=897508",
+     "title": "한전, 건설공사 안전관리 평가 2년 연속 최고 등급"
     }
    ],
    "day": "2026-12-22",
@@ -3673,6 +3947,12 @@
      "url": "https://n.news.naver.com/mnews/article/031/0001086251?sid=102",
      "orig": "http://www.inews24.com/view/9990929",
      "title": "평택 화학물질 창고 붕괴 사고에 경기도 긴급 대응…31개 시군 안전관리..."
+    },
+    {
+     "source": "안전신문",
+     "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=252259",
+     "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=252259",
+     "title": "경기도, 평택 화학물질 유출사고에 31개 시군 긴급 대응체계 점검"
     }
    ],
    "day": "2026-12-22",
