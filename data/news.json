@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T09:55+09:00",
+ "updatedAt": "2026-12-23T10:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,6 +25,15 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
+   "id": "14b9da5f13a3",
+   "title": "SK쉴더스, 안전보건 파트너스 데이 개최…협력사 안전관리 강화",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1438241",
+   "source": "한국아이닷컴",
+   "cat": "tech",
+   "day": "2026-12-23",
+   "count": 6
+  },
+  {
    "id": "7b657abeead1",
    "title": "아톤, 삼동보이스타운에 후원금 전달…아동 디지털 안전 지원",
    "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029534",
@@ -34,15 +43,6 @@
    "count": 5
   },
   {
-   "id": "14b9da5f13a3",
-   "title": "SK쉴더스, 안전보건 파트너스 데이 개최…협력사 안전관리 강화",
-   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1438241",
-   "source": "한국아이닷컴",
-   "cat": "tech",
-   "day": "2026-12-23",
-   "count": 4
-  },
-  {
    "id": "5b3c5efc49ed",
    "title": "SK쉴더스, 협력사 안전관리도 함께 챙긴다…현장 위험요인 개선 나서",
    "url": "https://n.news.naver.com/mnews/article/119/0003169605?sid=105",
@@ -50,9 +50,399 @@
    "cat": "tech",
    "day": "2026-12-23",
    "count": 3
+  },
+  {
+   "id": "3988bedf7074",
+   "title": "롯데바이오로직스, 안전보건·환경 ISO 인증 동시 취득",
+   "url": "https://www.etoday.co.kr/news/view/2664435",
+   "source": "이투데이",
+   "cat": "tech",
+   "day": "2026-12-23",
+   "count": 2
+  },
+  {
+   "id": "bcf9464585d8",
+   "title": "롯데바이오로직스, 송도 1공장 상업생산 앞두고 안전·환경 국제인증 확...",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2034469",
+   "source": "m-i.kr",
+   "cat": "tech",
+   "day": "2026-12-23",
+   "count": 2
   }
  ],
  "articles": [
+  {
+   "title": "김포시, 문화·관광이 꽃피는 품격도시 도약... 교육·복지·안전 전 분...",
+   "summary": "김포시 관계자는 \"2027년은 사전 예방형 안전망과 생애주기별 기본사회를 정착시켜 시민이 일상의 변화를 직접 체감하는 원년이 될 것\"이라며 \"교육·문화·환경·스마트행정 전 분야에서 계획된 사업들을 차질 없이...",
+   "url": "https://www.tournews21.com/news/articleView.html?idxno=151032",
+   "orig": "https://www.tournews21.com/news/articleView.html?idxno=151032",
+   "source": "tournews21.com",
+   "published": "2026-12-23T10:50+09:00",
+   "cat": "tech",
+   "id": "8868d8638fe9",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "대구시, 고용부 산재예방 지방정부 평가 '최우수 기관'",
+   "summary": "시는 앞서 지난 10일 고용노동부 중대재해 예방사업 성과평가에서도 최고 등급인 A등급을 획득한 바 있다.... 올해 3분기 기준 대구지역 재해조사 대상 사고사망자는 6명으로 전년 동기 16명보다 62.5% 감소했다.",
+   "url": "https://n.news.naver.com/mnews/article/417/0001168943?sid=102",
+   "orig": "https://www.sidae.com/article/2026122310171382188",
+   "source": "sidae.com",
+   "published": "2026-12-23T10:48+09:00",
+   "cat": "law",
+   "id": "3914c52dba84",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "[기자수첩] 국전, 작업자 실수 뒤에 숨은 관리자의 책임",
+   "summary": "사고가 발생했을 때 작업자의 실수만 들여다보고 관리 체계와 감독 과정은 돌아보지 않는다면 같은 사고의 반복을 막기 어렵다. 국전은 지난 2022년 음성공장 기공 당시 미래의 안전규제까지 고려해 설계했다고 밝혔다....",
+   "url": "https://kpenews.com/View.aspx?No=4371076",
+   "orig": "https://kpenews.com/View.aspx?No=4371076",
+   "source": "kpenews.com",
+   "published": "2026-12-23T10:42+09:00",
+   "cat": "law",
+   "id": "da28b2d3e387",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "시흥 스펀지 공장서 끼임 사고…지게차 운전기사 사망",
+   "summary": "경찰, 사고 장면 담긴 CCTV 확보…중대재해수사팀 이관 예정 경기 시흥시의 한 스펀지 제조공장에서 적재... 이 사고로 골반 부위 등을 크게 다친 A씨는 의식이 있는 상태로 병원에 옮겨졌으나 치료 중 사망했다. 경찰은...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016516033?sid=102",
+   "orig": "https://www.yna.co.kr/view/AKR20261223061100061?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-23T10:40+09:00",
+   "cat": "sev",
+   "id": "15d304c5d9f2",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "중흥건설그룹, 시공·안전 우수 협력사 포상…입찰 인센티브 부여",
+   "summary": "시상식에는 김해근 중흥토건 대표이사를 비롯한 경영진과 수상 협력사 관계자 30여 명이 참석했다. 올해 정기 평가에서 시공 품질, 공정 준수, 안전보건 관리, 상생 협력도 등을 따져 대상에 창진이앤씨(김가형 대표)...",
+   "url": "http://www.newsdream.kr/news/articleView.html?idxno=125068",
+   "orig": "http://www.newsdream.kr/news/articleView.html?idxno=125068",
+   "source": "newsdream.kr",
+   "published": "2026-12-23T10:40+09:00",
+   "cat": "tech",
+   "id": "39b24b179096",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "울산에 12곳 추가 이전, 에너지·복지 융합 거점 도약[공공기관 이전]",
+   "summary": "앞서 1차 공공기관 이전을 통해 울산에는 근로복지공단과 한국산업안전보건공단, 한국산업인력공단 등 근로복지 관련 기관과 한국석유공사, 한국에너지공단 등 자원관리 분야 기관이 자리를 잡았다. 이번 2차 이전까지...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014401654?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261223_0003920793",
+   "source": "뉴시스",
+   "published": "2026-12-23T10:37+09:00",
+   "cat": "tech",
+   "id": "5acf3645f91a",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "[메가이슈] 근로자 사망에 보고 적정성 논란…SK시그넷 조형기 대표 '안...",
+   "summary": "SK시그넷이 전남 영광공장에서 발생한 근로자 사망사고로 안전관리 체계와 중대재해 대응 역량을 검증받게 됐다. 사고 발생부터 고용노동부 보고까지 나흘이 걸린 늦장 보고가 있었기 때문이다. 이에 메가경제는 23일...",
+   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065574058608813",
+   "orig": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065574058608813",
+   "source": "megaeconomy.co.kr",
+   "published": "2026-12-23T10:36+09:00",
+   "cat": "sev",
+   "id": "2492c1472f1f",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "노사발전재단·석유관리원 등 공공기관 12곳 울산 이전",
+   "summary": "근로복지 분야에서는 1차 공공기관 지방이전 당시 울산에 자리 잡은 근로복지공단, 한국산업안전보건공단, 한국산업인력공단 등과 연계해 직업훈련과 노사관계 지원 기능을 보강한다. 사회복지 분야는 기존 근로복지...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009360895?sid=102",
+   "orig": "https://www.news1.kr/local/ulsan/6396257",
+   "source": "뉴스1",
+   "published": "2026-12-23T10:34+09:00",
+   "cat": "tech",
+   "id": "005141a04da1",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "18년째 멈춰 선 인천 계산동 문화부지… 매달 3000만원 관리비에 안전 책...",
+   "summary": "인천 계양구 계산택지 내 문화부지가 사업 중단 이후 18년째 방치되면서 장기 미해결 개발사업이 시민 안전... 장기간 공사가 중단된 시설물의 상태를 유지하고 안전사고를 예방하기 위해 상당한 비용을 지속적으로...",
+   "url": "https://www.viva100.com/article/20261223500400",
+   "orig": "https://www.viva100.com/article/20261223500400",
+   "source": "브릿지경제",
+   "published": "2026-12-23T10:32+09:00",
+   "cat": "tech",
+   "id": "a746ab3003c1",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "롯데바이오로직스, 안전보건·환경 ISO 인증 동시 취득",
+   "summary": "롯데바이오로직스가 이번에 받은 인증은 안전보건경영시스템(ISO 45001)과 환경경영시스템(ISO 14001)이다. ISO 45001은 산업재해 예방과 근로자의 안전·건강 보호를 위한 조직의 관리체계를 평가하는 국제표준이다. ISO...",
+   "url": "https://www.etoday.co.kr/news/view/2664435",
+   "orig": "https://www.etoday.co.kr/news/view/2664435",
+   "source": "이투데이",
+   "published": "2026-12-23T10:30+09:00",
+   "cat": "tech",
+   "id": "3988bedf7074",
+   "related": [
+    {
+     "source": "digitalchosun.dizzo.com",
+     "url": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/23/2026122380078.html",
+     "orig": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/23/2026122380078.html",
+     "title": "롯데바이오로직스 송도 캠퍼스, 안전보건·환경경영 국제표준 인증 획득"
+    }
+   ],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "선물 자루 짊어진 산타의 직업병…연말 물류·택배 종사자, 근골격계질...",
+   "summary": "일 년 중 가장 분주한 하룻밤을 보내는 산타에게 만약 직업병이 있다면, 단연 ‘근골격계질환’일 것이다. 이는 상상에 그치는 이야기가 아니다. 연말 특수로 배송 물량이 폭증하는 택배·물류업 종사자들은 물론, 일상에서...",
+   "url": "https://n.news.naver.com/mnews/article/081/0003711521?sid=102",
+   "orig": "https://www.seoul.co.kr/news/society/health-medical/2026/12/23/20261223500051?wlog_tag3=naver",
+   "source": "서울신문",
+   "published": "2026-12-23T10:26+09:00",
+   "cat": "hlt",
+   "id": "a349f372e9e0",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "롯데바이오, 안전·환경 ISO 국제표준 인증 2종 동시 획득",
+   "summary": "롯데바이오로직스(대표이사 박제임스·신유열)는 국제표준화기구(ISO)의 안전보건경영시스템(ISO 45001)과 환경경영시스템(ISO 14001) 인증을 취득했다고 23일 밝혔다. 이번에 획득한 ISO 45001은 산업재해를 막고 근로자의...",
+   "url": "https://www.newsmap.co.kr/news/articleView.html?idxno=7251",
+   "orig": "https://www.newsmap.co.kr/news/articleView.html?idxno=7251",
+   "source": "newsmap.co.kr",
+   "published": "2026-12-23T10:26+09:00",
+   "cat": "tech",
+   "id": "a4b4b40f0e68",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "포항시, 해맞이 관광객 맞이 준비··· 식중독 예방·부당요금 근절 나...",
+   "summary": "현장에는 포항시 식품산업과와 경제노동정책과를 비롯해 남·북구 보건소, 복지환경위생과, 구룡포읍, 호미곶면 등 행정기관 관계자와 외식업계 및 소비자식품위생감시원 등 80여 명이 참석했다. 특히 이날 행사에서는...",
+   "url": "http://www.newsprime.co.kr/news/article.html?no=760446",
+   "orig": "http://www.newsprime.co.kr/news/article.html?no=760446",
+   "source": "프라임경제",
+   "published": "2026-12-23T10:22+09:00",
+   "cat": "hlt",
+   "id": "14e589c0137a",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "정부, 공공기관 지방이전 발표··· 인천 폴리텍·항공안전기술원 포함",
+   "summary": "기존에 이전한 근로복지공단과 한국산업안전보건공단, 한국산업인력공단 등에 한국폴리텍과 노사발전재단, 한국고용노동교육원 등을 추가로 배치해 근로복지 분야 기능을 강화할 계획이다. 인천 청라국제도시에 있는...",
+   "url": "https://www.incheontoday.com/news/articleView.html?idxno=328208",
+   "orig": "https://www.incheontoday.com/news/articleView.html?idxno=328208",
+   "source": "incheontoday.com",
+   "published": "2026-12-23T10:22+09:00",
+   "cat": "tech",
+   "id": "4aa0a4ff569b",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "롯데바이오로직스, 송도 1공장 상업생산 앞두고 안전·환경 국제인증 확...",
+   "summary": "23일 롯데바이오로직스에 따르면 회사는 국제표준화기구(ISO)가 제정한 안전보건경영시스템(ISO 45001)과 환경경영시스템(ISO 14001) 인증을 동시에 획득했다. ISO 45001은 사업장 내 산업재해 예방과 근로자 안전·건강 보호를...",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2034469",
+   "orig": "https://www.m-i.kr/news/articleView.html?idxno=2034469",
+   "source": "m-i.kr",
+   "published": "2026-12-23T10:20+09:00",
+   "cat": "tech",
+   "id": "bcf9464585d8",
+   "related": [
+    {
+     "source": "asiatime.co.kr",
+     "url": "https://www.asiatime.co.kr/article/20261223500134",
+     "orig": "https://www.asiatime.co.kr/article/20261223500134",
+     "title": "롯데바이오로직스, 송도 1공장 상업생산 앞두고 안전·환경 관리 강화"
+    }
+   ],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "부산항만공사 올해 부산항 10대 성과 1위는 '친환경 인프라 구축'",
+   "summary": "이 밖에 항만근로자 중대재해 '0건', 피지컬 AI 기반 스마트항만 선도, 국민참여형 북항재개발사업 활성화 등 현장 안전과 신기술·도시재생 분야도 10대 성과에 포함됐다. 송상근 사장은 \"2026년 한 해 동안 부산항에...",
+   "url": "https://www.kpinews.kr/newsView/1065575266888174",
+   "orig": "https://www.kpinews.kr/newsView/1065575266888174",
+   "source": "KPI뉴스",
+   "published": "2026-12-23T10:19+09:00",
+   "cat": "tech",
+   "id": "01f4abb9b2eb",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "'18년째 표류' 계양 문화부지 안전관리 대책 시급",
+   "summary": "배수 작업을 해야 하는 상황이라고 설명했다. 특히 배수시설의 노후화로 안정적인 시설 운영에 대한 부담이 커지면서 침수와 지반 침하 등 안전사고 발생 가능성도 우려하고 있다. 태릉산업개발은 장기간 시설물 보존과...",
+   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098446",
+   "orig": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098446",
+   "source": "shinailbo.co.kr",
+   "published": "2026-12-23T10:18+09:00",
+   "cat": "law",
+   "id": "bd9256c17999",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "선물 배달하다 골병드는 산타…그의 ‘직업병’은?",
+   "summary": "크리스마스마다 무거운 선물 자루를 짊어지고 집집마다 선물을 배달하는 산타클로스에게도 직업병이 있다면 무엇일까. 반복적인 중량물 운반에 따른 허리와 어깨, 무릎 등 근골격계질환이 대표적이다. 이는 비단 산타만의...",
+   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065575702365884",
+   "orig": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065575702365884",
+   "source": "megaeconomy.co.kr",
+   "published": "2026-12-23T10:18+09:00",
+   "cat": "hlt",
+   "id": "8e1079d4c5e4",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "의약품안전관리원 청주로...마퇴본부·보의연 등 원주 이전",
+   "summary": "한국의약품안전관리원이 충북 청주로, 한국마약퇴치운동본부와 한국보건의료연구원은 건보공단과 심평원이 위치한 강원 원주로 이전할 예정이다. 정부는 23일 국무총리 주재 합동브리핑을 열고 174개 기관을 이전하는...",
+   "url": "https://new.dailypharm.com/user/news/346031?REFERER=NP",
+   "orig": "https://new.dailypharm.com/user/news/346031?REFERER=NP",
+   "source": "데일리팜",
+   "published": "2026-12-23T10:18+09:00",
+   "cat": "tech",
+   "id": "d20c65f758fd",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "【데일리 ESG 정책 브리핑】산업용 전기요금 내년 4월부터 최대 17.4원 인...",
+   "summary": "산업안전보건법 개정사항을 포함한 경영책임자 대상 산업안전보건정책과 원·하청 안전관리 우수사례를 새롭게 추가했다. 중대재해처벌법 관련 주요 판례와 시사점도 부록에 담았다. 고용부는 기업이 현장...",
+   "url": "https://www.impacton.net/news/articleView.html?idxno=31240",
+   "orig": "https://www.impacton.net/news/articleView.html?idxno=31240",
+   "source": "impacton.net",
+   "published": "2026-12-23T10:16+09:00",
+   "cat": "law",
+   "id": "b550a06595c6",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "[마지막 퇴근, 그날③] 일터 복귀 늘었지만…사업장 규모 따라 남은 격...",
+   "summary": "산업재해를 경험하거나 동료의 사고를 목격한 노동자 등에게 전문 심리지원을 제공한다. 고용노동부... 안전보건공단은 상담 과정에서 추가 치료가 필요하다고 판단되면 정신건강의학과 진료를 안내한다고 밝혔다....",
+   "url": "http://www.newsprime.co.kr/news/article.html?no=760444",
+   "orig": "http://www.newsprime.co.kr/news/article.html?no=760444",
+   "source": "프라임경제",
+   "published": "2026-12-23T10:16+09:00",
+   "cat": "law",
+   "id": "81b00e7a4d76",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "경기도 내년 예산 42조2562억원 확정…민생·안전에 집중",
+   "summary": "재난을 예방하고 안전 기반시설을 확충하는 데도 나선다. 분야별로는 지방하천 정비 912억원, 도로 시설물 유지관리 265억원, 도로 포장 유지관리 243억원이다. 한편 도의회 심의 과정에서는 로봇산업 육성과 스마트공...",
+   "url": "https://n.news.naver.com/mnews/article/015/0005368845?sid=102",
+   "orig": "https://www.hankyung.com/article/202612237250h",
+   "source": "한국경제",
+   "published": "2026-12-23T10:12+09:00",
+   "cat": "tech",
+   "id": "c8d22482edbe",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "추경호 대구광역시장, 산재예방 지방정부 우수사례 최우수...전국 243곳...",
+   "summary": "추경호 대구광역시장 올해 3분기 기준 대구 지역의 재해조사 대상 사고사망자는 6명으로 집계됐다. 전년... 대구시는 앞서 지난 12월 10일 고용노동부 중대재해 예방사업 성과평가에서도 가장 높은 A등급을 받아 우수...",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3790651",
+   "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3790651",
+   "source": "국제뉴스",
+   "published": "2026-12-23T10:10+09:00",
+   "cat": "law",
+   "id": "fc8a77f08002",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "민주노총, 맨홀 사망사고 원청업체 공공사업 수주 규탄",
+   "summary": "MBC경남)민주노총 경남지역본부는 지난 7월창원시 진해구 맨홀에서 발생한 노동자 사망사고와 관련해... 대한 사과를 요구하는 한편, 창원시가 입찰 과정에서중대재해 발생 사실을 평가에 반영하지 않은 점도 비판했습니다.",
+   "url": "https://mbcgn.kr/01_new/new01_view.asp?idx=413093",
+   "orig": "https://mbcgn.kr/01_new/new01_view.asp?idx=413093",
+   "source": "mbcgn.kr",
+   "published": "2026-12-23T10:10+09:00",
+   "cat": "sev",
+   "id": "9e4624e0f6f0",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "1호선 사고 복구에도 출근길 지연…지연증명서 발급법",
+   "summary": "인근 아파트의 전력 공급은 사고 당일 오후 8시 37분께 복구됐으며 오후 8시 56분께 사고 현장 안정화 작업이 마무리됐다. 코레일은 같은 날 오후 9시부터 의정부역과 창동역 사이에 단선 셔틀 방식으로 열차 운행을...",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16307501",
+   "orig": "https://www.topstarnews.net/news/articleView.html?idxno=16307501",
+   "source": "topstarnews.net",
+   "published": "2026-12-23T10:08+09:00",
+   "cat": "acc",
+   "id": "46ed9d1c0b59",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "보건의료연구원은 원주, 의약품안전관리원은 청주로",
+   "summary": "건보공단·심평원 있는 원주에 보건의료기관 14곳 추가 배치 강원에는 보건의료·생명 분야 14개 기관을... 이에 따라 원주에는 건강보험 운영과 요양급여 심사·평가뿐 아니라 신의료기술평가, 의료기기 안전관리, 보건의...",
+   "url": "https://www.hitnews.co.kr/news/articleView.html?idxno=81965",
+   "orig": "https://www.hitnews.co.kr/news/articleView.html?idxno=81965",
+   "source": "hitnews.co.kr",
+   "published": "2026-12-23T10:04+09:00",
+   "cat": "tech",
+   "id": "3bf765353eab",
+   "related": [
+    {
+     "source": "코메디닷컴",
+     "url": "https://n.news.naver.com/mnews/article/296/0000108954?sid=102",
+     "orig": "https://kormedi.com/?p=2929922",
+     "title": "보건의료연구원·생명존중희망재단 등 14곳 강원으로⋯의약품안전관리..."
+    }
+   ],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "시흥 스펀지 제조공장서 지게차·트레일러 사이에 끼인 50대 사망",
+   "summary": "마무리되는 대로 사건을 경기남부경찰청 광역수사대 중대재해수사팀으로 넘길 예정이다. 중대재해수사팀은 △사망자 1명 이상 발생 △6개월 이상 치료가 필요한 부상자 2명 이상 발생 등 산업재해 사건을 직접 수사한다.",
+   "url": "https://n.news.naver.com/mnews/article/421/0009360778?sid=102",
+   "orig": "https://www.news1.kr/local/gyeonggi/6396161",
+   "source": "뉴스1",
+   "published": "2026-12-23T10:02+09:00",
+   "cat": "sev",
+   "id": "320b2af8017f",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
   {
    "title": "“안전은 모두의 실천으로”… SK쉴더스, 협력사와 현장 안전역량 제고...",
    "summary": "23일 SK쉴더스는 협력사 대표이사와 관리감독자 등 안전보건 관계자 70여 명이 참석한 가운데 ‘2026 SK쉴더스... 특히 물리보안·설치 등 현장 작업 비중이 높은 산업 특성상, SK쉴더스가 협력사 대상 컨설팅과 통합 시스템...",
@@ -365,6 +755,18 @@
      "url": "https://www.delighti.co.kr/news/articleView.html?idxno=127255",
      "orig": "https://www.delighti.co.kr/news/articleView.html?idxno=127255",
      "title": "SK쉴더스, 협력사와 안전보건 파트너스 데이 개최…현장 안전관리 강화"
+    },
+    {
+     "source": "뉴스1",
+     "url": "https://n.news.naver.com/mnews/article/421/0009360831?sid=105",
+     "orig": "https://www.news1.kr/it-science/security-hacking/6396074",
+     "title": "SK쉴더스, 협력사와 안전문화 확산…파트너스 데이 개최"
+    },
+    {
+     "source": "digitaltoday.co.kr",
+     "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724887",
+     "orig": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724887",
+     "title": "SK쉴더스, '2026 안전보건 파트너스 데이' 개최...협력사와 사고 예방 방..."
     }
    ],
    "day": "2026-12-23",
@@ -1209,6 +1611,12 @@
      "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=217139",
      "orig": "http://www.thefirstmedia.net/news/articleView.html?idxno=217139",
      "title": "코레일, 2027년 '철도 대전환' 선언…안전·AI·연계교통에 역량 집중"
+    },
+    {
+     "source": "시사오늘",
+     "url": "https://www.ntoday.co.kr/news/articleView.html?idxno=131917",
+     "orig": "https://www.ntoday.co.kr/news/articleView.html?idxno=131917",
+     "title": "코레일, 2027년 '철도 대전환 원년' 선포…안전·AI 전환 '총력'"
     }
    ],
    "day": "2026-12-22",
@@ -2650,6 +3058,12 @@
      "url": "http://www.gndomin.com/news/articleView.html?idxno=502136",
      "orig": "http://www.gndomin.com/news/articleView.html?idxno=502136",
      "title": "의령군, 중대재해 예방 민간사업장 안전보건교육 실시"
+    },
+    {
+     "source": "한국아이닷컴",
+     "url": "https://daily.hankooki.com/news/articleView.html?idxno=1438283",
+     "orig": "https://daily.hankooki.com/news/articleView.html?idxno=1438283",
+     "title": "의령군, 민간사업장 중대재해 예방 역량 강화 나서"
     }
    ],
    "day": "2026-12-22",
@@ -4888,6 +5302,19 @@
    "published": "2026-12-22T07:04+09:00",
    "cat": "tech",
    "id": "c734721c511a",
+   "related": [],
+   "day": "2026-12-22",
+   "watch": []
+  },
+  {
+   "title": "사회적 약자 곁 지키며, 생명 존엄 목소리 높여",
+   "summary": "예수회 이웃살이 이주노동자센터 김주찬 신부는 3월 18일 봉헌된 베트남 출신 산재 사망 노동자 응웬 반 뚜안씨 추모미사 강론에서 “이주노동자들의 죽음은 단순한 산업재해가 아니라 생명보다 효율과 이윤을...",
+   "url": "https://news.cpbc.co.kr/article/1177890?division=NAVER",
+   "orig": "https://news.cpbc.co.kr/article/1177890?division=NAVER",
+   "source": "cpbc.co.kr",
+   "published": "2026-12-22T07:02+09:00",
+   "cat": "law",
+   "id": "a9f6ee103481",
    "related": [],
    "day": "2026-12-22",
    "watch": []
