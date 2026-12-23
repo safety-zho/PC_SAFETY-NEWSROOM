@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T12:53+09:00",
+ "updatedAt": "2026-12-23T13:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "한국아이닷컴",
    "cat": "tech",
    "day": "2026-12-23",
-   "count": 7
+   "count": 8
   },
   {
    "id": "7b657abeead1",
@@ -41,6 +41,15 @@
    "cat": "tech",
    "day": "2026-12-23",
    "count": 5
+  },
+  {
+   "id": "a4b4b40f0e68",
+   "title": "롯데바이오, 안전·환경 ISO 국제표준 인증 2종 동시 획득",
+   "url": "https://www.newsmap.co.kr/news/articleView.html?idxno=7251",
+   "source": "newsmap.co.kr",
+   "cat": "tech",
+   "day": "2026-12-23",
+   "count": 4
   },
   {
    "id": "320b2af8017f",
@@ -59,18 +68,230 @@
    "cat": "law",
    "day": "2026-12-23",
    "count": 3
-  },
-  {
-   "id": "5f78ab3b2ed9",
-   "title": "산재 은폐 신고자에 500만원⋯'안전일터 포상금' 내달 28일 시행",
-   "url": "https://www.etoday.co.kr/news/view/2664406",
-   "source": "이투데이",
-   "cat": "law",
-   "day": "2026-12-23",
-   "count": 3
   }
  ],
  "articles": [
+  {
+   "title": "SK하이닉스 용인 공장서 40대 작업자 끼임 사고로 중상",
+   "summary": "23일 경기 용인동부경찰서에 따르면 A씨는 오늘 오전 9시 25분쯤 용인시 처인구 원삼면에 있는 SK하이닉스 팹리스 공장에서 야외용 리프트를 수리하던 중 끼임 사고를 당했습니다. 당시 A씨가 착용 중이던 안전 벨트가...",
+   "url": "https://n.news.naver.com/mnews/article/057/0001983896?sid=102",
+   "orig": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5237868",
+   "source": "매일경제",
+   "published": "2026-12-23T13:46+09:00",
+   "cat": "acc",
+   "id": "e6d6352e0f23",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "[노무사 칼럼] 직업병 평균임금, 경력과 주된 유해노출 사업장을 고려해...",
+   "summary": "업무상 사고와 직업병은 동일한 소득보장 목적을 가지더라도 그 생활임금을 합리적으로 산정하는 기준과 방법은 달라질 필요가 있다는 문제의식을 도출할 수 있다. 물론 총 경력이나 적사변 중 어느 하나의 주장을...",
+   "url": "https://idsn.co.kr/news/view/1065588121244502",
+   "orig": "https://idsn.co.kr/news/view/1065588121244502",
+   "source": "idsn.co.kr",
+   "published": "2026-12-23T13:44+09:00",
+   "cat": "hlt",
+   "id": "e8b7be2cc885",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "경기 용인 SK반도체클러스터 공사 현장서 끼임 사고‥리프트 수리하던 ...",
+   "summary": "오늘 오전 9시 반쯤 경기 용인시 처인구 SK하이닉스 반도체클러스터 공사 현장에서 건설용 리프트를 수리하던 외부 업체 소속 직원이 기계에 끼이는 사고가 났습니다. 이 사고로 40대 남성이 얼굴에 중상을 입어 병원에...",
+   "url": "https://n.news.naver.com/mnews/article/214/0001543977?sid=102",
+   "orig": "https://imnews.imbc.com/news/2026/society/article/10002637_36918.html",
+   "source": "MBC",
+   "published": "2026-12-23T13:43+09:00",
+   "cat": "acc",
+   "id": "7c592bd3c07c",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "한국은행 세종·농협중앙회 전북…산업·수출입·중소기업은행 서울 남...",
+   "summary": "한국은행법 개정과 행정수도 완성 일정 등도 고려하기로 했습니다. 대전에는 19개 기관이 이전합니다.... 기존 근로복지공단과 한국산업안전보건공단, 한국석유공사 등과 연계해 근로복지·사회복지·자원관리 기능을...",
+   "url": "https://www.inthenews.co.kr/news/article.html?no=96323",
+   "orig": "https://www.inthenews.co.kr/news/article.html?no=96323",
+   "source": "inthenews.co.kr",
+   "published": "2026-12-23T13:42+09:00",
+   "cat": "law",
+   "id": "0a27ead45d09",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "사다리차 타면 50만원, 안전모 안쓰면 5만원...‘안전 포상금’ 준다",
+   "summary": "23일 고용노동부는 ‘중대재해 예방을 위한 안전일터 포상금 지급 및 운영에 관한 규정’ 제정안을 이날부터... 노동부 장관의 사용중지·작업중지 명령을 위반하거나, 산업재해를 은폐하는 경우 등이다. 지난 4월...",
+   "url": "https://n.news.naver.com/mnews/article/025/0003574664?sid=101",
+   "orig": "https://www.joongang.co.kr/article/25490166",
+   "source": "중앙일보",
+   "published": "2026-12-23T13:38+09:00",
+   "cat": "law",
+   "id": "9b7d122cabe9",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "완주군시설관리공단, 산업안전보건위원회 개최",
+   "summary": "완주군시설관리공단(이사장 이희수)은 지난 22일 공단 대회의실에서 노사 양측 위원들이 참석한 가운데 2026년도 4분기 산업안전보건위원회를 개최했다. 이날 위원회에서는 3분기 안건 이행사항 보고, 공영마을버스...",
+   "url": "http://www.jeollailbo.com/news/articleView.html?idxno=820682",
+   "orig": "http://www.jeollailbo.com/news/articleView.html?idxno=820682",
+   "source": "jeollailbo.com",
+   "published": "2026-12-23T13:36+09:00",
+   "cat": "tech",
+   "id": "abbf5e6c091e",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "앞으로 보호구 미착용 근로자 신고하면 '포상금' 준다",
+   "summary": "◇안전모·안전대 미착용 신고 5만원…사업주 미지급 여부부터 확인 이번 제정안에서 현장의 이목이 가장 쏠리는 대목은 추락 등 떨어짐 사고에서 근로자의 생명을 지키는 마지막 수단인 안전모·안전대 미착용이 포상금...",
+   "url": "https://www.kmecnews.co.kr/news/articleView.html?idxno=53392",
+   "orig": "https://www.kmecnews.co.kr/news/articleView.html?idxno=53392",
+   "source": "kmecnews.co.kr",
+   "published": "2026-12-23T13:32+09:00",
+   "cat": "law",
+   "id": "88dc36c5f638",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "파주시, 2027년 예산 2조 2,497억 원 편성···생활안정·시민안전 기반...",
+   "summary": "전통시장 경영지원에는 1억 9천만 원을 반영해 노후시설 개선과 문산자유시장·디엠제트(DMZ) 관광 연계... ④ 생활안정·시민안전 뒷받침하고 주요 투자사업 이어가 공약사업과 함께 시민의 기본생활을 지원하는 예산도...",
+   "url": "https://www.kmaeil.com/news/articleView.html?idxno=663237",
+   "orig": "https://www.kmaeil.com/news/articleView.html?idxno=663237",
+   "source": "경인매일",
+   "published": "2026-12-23T13:32+09:00",
+   "cat": "tech",
+   "id": "3f3441fdfd9f",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "서울시, 건설현장 영상 기록에 AI 안전관리 접목...부실시공 예방",
+   "summary": "서울시가 건설현장 동영상 기록관리에 인공지능(AI)과 디지털 트윈 기술을 접목해 부실시공 예방과 안전관리 강화에 나선다. 서울시는 2022년 100억원 이상 공공공사를 대상으로 철근 배근과 콘크리트 타설 등 주요...",
+   "url": "https://sateconomy.co.kr/news/view/1065582149851531",
+   "orig": "https://sateconomy.co.kr/news/view/1065582149851531",
+   "source": "sateconomy.co.kr",
+   "published": "2026-12-23T13:30+09:00",
+   "cat": "tech",
+   "id": "9c2560d35603",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "장인화 포스코 회장 연임 도전…회추위 넘어 통합 집중투표·주주 표심...",
+   "summary": "고용노동부에 따르면 그룹 건설 계열사의 중대재해는 2023년 1건에서 2024년 3건, 지난해 5건으로 늘었고, 지난해 안전보건감독에서 산업안전보건법 위반 403건이 적발됐다. 올해 6월 신안산선 현장 추락 사망사고까지...",
+   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065577813198476",
+   "orig": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065577813198476",
+   "source": "megaeconomy.co.kr",
+   "published": "2026-12-23T13:26+09:00",
+   "cat": "law",
+   "id": "b05a03d86f84",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "중흥건설그룹, 올해 우수협력사 28곳 선정…상생 지원 강화",
+   "summary": "한편 중흥건설그룹은 겨울철 안전사고 예방을 위해 경영진 중심의 현장 안전관리도 강화하고 있다. 김해근 중흥토건 대표이사와 이경호 중흥건설 대표이사는 각각 경기 양주와 충남 서산의 공사현장을 방문해 안전보건...",
+   "url": "https://www.viva100.com/article/20261223500627",
+   "orig": "https://www.viva100.com/article/20261223500627",
+   "source": "브릿지경제",
+   "published": "2026-12-23T13:24+09:00",
+   "cat": "tech",
+   "id": "4ea21a400dd7",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "영월군시설관리공단, 무사고 365 실천…노사 공동 안전관리 강화",
+   "summary": "이번 행사는 안전보건경영의 현장 실천력을 높이고 산업안전보건법과 중대재해 처벌 등에 관한 법률 등 관계 법령에 따른 안전보건관리체계를 강화하기 위해 마련됐다. 이날 참석자들은 이사장의 안전보건경영 실천...",
+   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098619",
+   "orig": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098619",
+   "source": "shinailbo.co.kr",
+   "published": "2026-12-23T13:18+09:00",
+   "cat": "acc",
+   "id": "7b6a4062a6e6",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "(기자의 눈)현장과 멀어지는 한난, 안전과의 거리는 따져봤나",
+   "summary": "공공기관장에게 현장 중심의 경영을 주문하고 최고경영자의 안전관리 책임을 거듭 강조해 온 곳이 정부다. 그렇다면 이번 이전 결정 과정에서 경영진과 사업 현장 간 거리가 멀어지는 데 따른 영향은 얼마나 고려했을까....",
+   "url": "https://www.electimes.com/news/articleView.html?idxno=376500",
+   "orig": "https://www.electimes.com/news/articleView.html?idxno=376500",
+   "source": "electimes.com",
+   "published": "2026-12-23T13:16+09:00",
+   "cat": "tech",
+   "id": "e1b5ad301e7a",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "강남구, 성탄절 인파 밀집 대비 특별 안전점검 실시",
+   "summary": "안전점검을 실시한다. 이번 점검에는 강남경찰서, 강남소방서, 서울교통공사, 신분당선㈜, 서울시설공단... 비상상황 발생 시에는 재난안전대책본부 가동과 재난안전문자 발송 등 신속한 대응에 나서며, 보건소...",
+   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2507804",
+   "orig": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2507804",
+   "source": "이뉴스투데이",
+   "published": "2026-12-23T13:15+09:00",
+   "cat": "tech",
+   "id": "06a5bebe7585",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "경남에너지·창원중부경찰서, 도시가스 방문 업무로 생활안전망 연계",
+   "summary": "최병훈 경영지원본부장은 도시가스 현장 활동이 가스안전을 넘어 주민의 생활안전에 기여할 수 있다며, 유관기관과의 협력을 이어가겠다고 밝혔다. 경남에너지는 앞으로도 도시가스 사업과 연계한 사회공헌활동을 발굴할...",
+   "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206460",
+   "orig": "https://www.energydaily.co.kr/news/articleView.html?idxno=206460",
+   "source": "energydaily.co.kr",
+   "published": "2026-12-23T13:12+09:00",
+   "cat": "tech",
+   "id": "719eb27f3a77",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "아이티에스솔루션, 산업현장 소음 수준별 3M 청력보호구 지급 가이드 안...",
+   "summary": "소음작업 근로자에 대한 청력보호구 지급과 착용 관리, 사업주 부담 원칙 및 특수건강진단 주기 등 관련 의무도 함께 안내했다. 아이티에스솔루션은 작업환경측정 결과표에 기재된 구역별 소음 수치를 청력보호구...",
+   "url": "https://www.thebilliards.kr/news/articleView.html?idxno=32874",
+   "orig": "https://www.thebilliards.kr/news/articleView.html?idxno=32874",
+   "source": "thebilliards.kr",
+   "published": "2026-12-23T13:06+09:00",
+   "cat": "hlt",
+   "id": "3120f86932a5",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "산재 숨긴 사업장 신고하면 500만원…1인당 포상금 최대 5000만원",
+   "summary": "추락 방지 조치 없이 높은 곳에서 노동자에게 작업을 시키거나 끼임 사고 위험이 있는 기계 부위에 덮개를 설치하지 않은 사업장을 신고하면 50만원을 받을 수 있다. 노동부는 최근 5년간 중대재해 발생 현황을 바탕으로...",
+   "url": "https://n.news.naver.com/mnews/article/119/0003169845?sid=102",
+   "orig": "https://www.dailian.co.kr/news/view/1731110/?sc=Naver",
+   "source": "데일리안",
+   "published": "2026-12-23T12:53+09:00",
+   "cat": "law",
+   "id": "724a9951ca02",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
   {
    "title": "인천 부평구시설관리공단 부평남부체육센터, 위험성평가 우수사업장 선...",
    "summary": "인천 부평구시설관리공단은 산하 부평남부체육센터가 지난 17일 한국산업안전보건공단 인천광역본부로부터 '위험성평가 우수사업장'으로 재인정받았다고 밝혔다. 위험성평가 우수사업장 인정제도는 사업장이...",
@@ -132,7 +353,14 @@
    "published": "2026-12-23T12:14+09:00",
    "cat": "tech",
    "id": "8edd26cfce44",
-   "related": [],
+   "related": [
+    {
+     "source": "megaeconomy.co.kr",
+     "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065585219293575",
+     "orig": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065585219293575",
+     "title": "대한안전보건교육원, 자체 AI 화상교육 플랫폼 ‘밋팀’ 내년 1월 도입"
+    }
+   ],
    "day": "2026-12-23",
    "watch": []
   },
@@ -171,7 +399,14 @@
    "published": "2026-12-23T12:04+09:00",
    "cat": "tech",
    "id": "17fa96f89ced",
-   "related": [],
+   "related": [
+    {
+     "source": "국제뉴스",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3790831",
+     "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3790831",
+     "title": "경남에너지·창원중부경찰서, 범죄예방 안전망 구축 협약"
+    }
+   ],
    "day": "2026-12-23",
    "watch": []
   },
@@ -282,7 +517,14 @@
    "published": "2026-12-23T12:00+09:00",
    "cat": "law",
    "id": "44220ebb153d",
-   "related": [],
+   "related": [
+    {
+     "source": "서울경제",
+     "url": "https://n.news.naver.com/mnews/article/011/0004695881?sid=102",
+     "orig": "https://www.sedaily.com/article/20130217?ref=naver",
+     "title": "산재 은폐 신고하면 500만원…내년부터 안전일터 포상금"
+    }
+   ],
    "day": "2026-12-23",
    "watch": []
   },
@@ -386,7 +628,14 @@
    "published": "2026-12-23T11:43+09:00",
    "cat": "sev",
    "id": "df3b7240bb12",
-   "related": [],
+   "related": [
+    {
+     "source": "bzeronews.com",
+     "url": "https://www.bzeronews.com/news/articleView.html?idxno=827143",
+     "orig": "https://www.bzeronews.com/news/articleView.html?idxno=827143",
+     "title": "청주시, 폐기물 노동자 사망사고 '민관 공동조사' 착수"
+    }
+   ],
    "day": "2026-12-23",
    "watch": []
   },
@@ -781,6 +1030,12 @@
      "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=94329",
      "orig": "http://www.worktoday.co.kr/news/articleView.html?idxno=94329",
      "title": "롯데바이오로직스, ISO 안전·환경경영 인증 동시 획득 … 상업생산 준..."
+    },
+    {
+     "source": "국제뉴스",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3790862",
+     "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3790862",
+     "title": "롯데바이오로직스, ISO 45001·14001 인증 동시 획득…안전·환경 체계 고..."
     }
    ],
    "day": "2026-12-23",
@@ -984,6 +1239,12 @@
      "url": "https://n.news.naver.com/mnews/article/296/0000108954?sid=102",
      "orig": "https://kormedi.com/?p=2929922",
      "title": "보건의료연구원·생명존중희망재단 등 14곳 강원으로⋯의약품안전관리..."
+    },
+    {
+     "source": "mdtoday.co.kr",
+     "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633332",
+     "orig": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633332",
+     "title": "의약품안전관리원 청주로·보건의료연구원 원주로…공공기관 174곳 지방..."
     }
    ],
    "day": "2026-12-23",
@@ -1069,7 +1330,14 @@
    "published": "2026-12-23T09:38+09:00",
    "cat": "tech",
    "id": "818ad2988bc6",
-   "related": [],
+   "related": [
+    {
+     "source": "더퍼블릭",
+     "url": "https://www.thepublic.kr/news/articleView.html?idxno=332858",
+     "orig": "https://www.thepublic.kr/news/articleView.html?idxno=332858",
+     "title": "설치 협력사 27곳 안전 점검… SK쉴더스, 내년 위험성평가 교육 확대"
+    }
+   ],
    "day": "2026-12-23",
    "watch": []
   },
@@ -1351,6 +1619,12 @@
      "url": "https://www.dailysecu.com/news/articleView.html?idxno=210458",
      "orig": "https://www.dailysecu.com/news/articleView.html?idxno=210458",
      "title": "SK쉴더스, '2026 안전보건 파트너스 데이' 개최…협력사 안전관리 역량..."
+    },
+    {
+     "source": "newskr.kr",
+     "url": "http://www.newskr.kr/news/articleView.html?idxno=109191",
+     "orig": "http://www.newskr.kr/news/articleView.html?idxno=109191",
+     "title": "SK쉴더스, 협력사와 '안전보건 파트너스 데이' 개최"
     }
    ],
    "day": "2026-12-23",
