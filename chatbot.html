@@ -364,7 +364,7 @@ function idName(id){let m=id.match(/^(qa_sapa|qa_cost)-(\d+)$/);if(m)return `${m
 function docName(d){if(d.kind==='qa'||d.kind==='tech')return idName(d.id);if(d.no==='부칙')return `${disp(d.law)} 부칙`;
   return d.kind==='appx'?`${disp(d.law)} 별표 ${d.no}`.trim():`${disp(d.law)} 제${d.no.replace(/의/,'조의').replace(/^(\d+)$/,'$1조')}`}
 function catOf(d){if(!d)return 'law';if(d.kind==='qa')return 'qa';if(d.kind==='tech')return 'tech';return (LAWM[d.law]||{}).cat||'law'}
-function refLabel(r){const [id,lab]=r.split('|');const d=docOf(id);const n=d?docName(d):idName(id);if(!n)return null;return n+(lab?' '+lab:'')+(d&&d.pre?' (시행 예정)':'')}
+function refLabel(r){const [id,lab]=r.split('|');const d=docOf(id);const n=d?docName(d):idName(id);if(!n)return null;return n+(lab?' '+lab:'')+(d&&d.pre?' (시행 예정)':'')+(d&&d.prev?' (종전)':'')}
 const refBtns=(rs,seen=[])=>`<span class="refs">${rs.map(r=>{const l=refLabel(r);const [id,lab]=r.split('|');const d=docOf(id);/* 시행일이 지나면 'id'와 'id-f'가 같은 조문이 되므로 버튼은 한 번만 */if(d&&seen.some(s=>s[0]===d&&s[1]===lab))return '';seen.push([d,lab]);const c=/^qa_/.test(id)?' qa':(/^nf/.test(id)?' tech':'');return l?`<button type="button" class="ref${c}" data-r="${esc(r)}">${esc(l)}</button>`:''}).join('')}</span>`;
 function lawLink(d){const m=LAWM[d.law];if(!m)return '';if(m.cat==='notice'||d.kind==='appx'||d.no==='부칙')return encodeURI(m.url);return encodeURI(m.url+'/제'+d.no.replace(/의(\d+)$/,'조의$1').replace(/^(\d+)$/,'$1조'))}
 function lawMeta(l){const m=LAWM[l];return m?`시행 ${m.effective} · ${m.promulgation}`:''}
@@ -398,9 +398,10 @@ async function openLaw(r){const [id,lab]=r.split('|');let d=docOf(id);if(!d&&REF
     $('#lawB').innerHTML=`${SB}<div class="lines">${d.law==='nfpc'?lineHTML(d.text,lab):ls.map((l,i)=>`<p class="${i===hit?'hl':''}">${esc(l)}</p>`).join('')}</div><p class="meta">${esc(S.name)}의 화재안전${d.law==='nfpc'?'성능':'기술'}기준(${d.law.toUpperCase()} ${esc(d.std)}) ${esc(meta||'')} · 출처: ${d.src?esc(d.src):`소방청 「2026 화재안전기준집」 ${d.page}쪽`} · 표는 글자만 뽑아 칸이 어긋날 수 있어 원문 확인 필요</p>`;
     $('#lawm').classList.add('on');$('#lawB').scrollTop=0;const h=$('#lawB .hl');if(h)h.scrollIntoView({block:'center'});$('#lawClose').focus();return}
   const body=d.kind==='appx'?appxHTML(d.text,lab)+`<p class="meta">별표는 PDF에서 글자만 뽑아 칸이 어긋날 수 있어요. 표 모양은 원문 링크에서 확인하세요.</p>`:lineHTML(d.text,lab);
-  const fut=d.futureVer?`<div class="fut"><b>시행 예정 개정(${esc(d.futureVer.future)} 시행)</b>\n${esc(d.futureVer.text)}</div>`:'';
+  const fut=d.futureVer?`<div class="fut"><b>시행 예정 개정(${esc(d.futureVer.future)} 시행)</b>\n${esc(d.futureVer.text)}${d.laterVer?`\n<b>${esc(d.laterVer.join(', '))} 시행 예정 개정이 더 있어요. 원문 링크에서 확인하세요.</b>`:''}</div>`:'';
+  const old=d.prev?`<div class="fut"><b>${esc(d.prev)} 시행 전의 종전 조문입니다.</b> 지금 시행 중인 조문과 다를 수 있어요.</div>`:'';
   /* 별표는 본문이 길어 시행 예정 부분을 위에 둠 */
-  $('#lawB').innerHTML=`${SB}${d.kind==='appx'?fut:''}<div class="lines">${body}</div>${d.kind==='appx'?'':fut}<p class="meta">${esc((LAWM[d.law]||{}).name||'')} · ${d.pre?esc(d.pre)+' 시행 예정본':esc(lawMeta(d.law))} · <a href="${lawLink(d)}" target="_blank" rel="noopener">국가법령정보센터 원문</a></p>`;
+  $('#lawB').innerHTML=`${old}${SB}${d.kind==='appx'?fut:''}<div class="lines">${body}</div>${d.kind==='appx'?'':fut}<p class="meta">${esc((LAWM[d.law]||{}).name||'')} · ${d.pre?esc(d.pre)+' 시행 예정본':d.prev?esc(d.prev)+' 시행 전 조문':esc(lawMeta(d.law))} · <a href="${lawLink(d)}" target="_blank" rel="noopener">국가법령정보센터 원문</a></p>`;
   $('#lawm').classList.add('on');$('#lawB').scrollTop=0;const hl=$('#lawB .hl');if(hl)hl.scrollIntoView({block:'center'});$('#lawClose').focus()}
 $('#lawClose').onclick=()=>$('#lawm').classList.remove('on');
 $('#lawm').addEventListener('click',e=>{if(e.target.id==='lawm')$('#lawm').classList.remove('on')});
@@ -465,7 +466,7 @@ function sumText(t){const ls=t.split('\n').map(x=>x.trim()).filter(Boolean);let 
   flush();return h}
 function sumOf(d){if(!SUM||!d)return '';return d.sumKey?(SUM[d.sumKey]||''):(SUM[d.id]||'')}
 function sumBlock(d,head=true){const t=sumOf(d);if(!t)return '';
-  return `<div class="sumb">${head?'<span class="sumh">쉬운 말 요약</span>':''}${sumText(t)}${d.futureVer?`<p class="sfut">※ ${esc(d.futureVer.future)} 시행 예정 개정이 있어요. 원문에서 바뀌는 내용을 확인하세요.</p>`:''}</div>`}
+  return `<div class="sumb">${head?'<span class="sumh">쉬운 말 요약</span>':''}${sumText(t)}${d.futureVer?`<p class="sfut">※ ${esc([d.futureVer.future,...(d.laterVer||[])].join(', '))} 시행 예정 개정이 있어요. 원문에서 바뀌는 내용을 확인하세요.</p>`:''}</div>`}
 function sumListHTML(q,ds){return `<section class="box ans"><h3>${esc(q)}<span class="tag">조문 요약</span></h3><div class="in">${ds.map(d=>`<div class="si"><p class="sih">${refBtns([d.id])}<span>${esc(d.title)}</span></p>${sumBlock(d,false)}</div>`).join('')}<p class="note">정확한 근거는 버튼을 눌러 확인해주세요.</p></div></section>`}
 
 /* ---------- 화면 조각 ---------- */
@@ -473,7 +474,7 @@ function cardHTML(c){return `<section class="box ans"><h3>${esc(c.q)}<span class
 function actHTML(t){const cs=t.cards.map(id=>KB.cards.find(c=>c.id===id)).filter(Boolean);
   return `<section class="box act"><h3>해야 할 조치 — ${esc(t.acts.title)}<span class="tag">법령 요약</span></h3><div class="in"><ul class="its">${t.acts.items.map(([x,r])=>`<li class="it">${bold(x)} ${refBtns(r)}</li>`).join('')}</ul>${cs.length?`<div class="rel">자세한 기준 ${cs.map(c=>`<button type="button" data-ask="${esc(c.q)}">${esc(c.q)}</button>`).join('')}</div>`:''}</div></section>`}
 function linksHTML(ds,title,note){return `<section class="box links"><h3>${esc(title)}<span class="tag">눌러서 보기</span></h3><div class="lk">${ds.map(d=>{const c=catOf(d);return `<button type="button" data-law="${esc(d.id)}"><span class="n"><span class="cat ${c}">${CATL[c]}</span>${esc(docName(d))}</span><span>${esc(d.title)}${d.kind==='tech'?`<span class="p">${esc((NFSTD[d.std]||{}).name||'')}</span>`:(d.path?`<span class="p">${esc(d.path)}</span>`:'')}</span></button>`}).join('')}</div>${note?`<p class="note" style="padding:0 14px 12px">${note}</p>`:''}</section>`}
-function artBox(d){return `<section class="box links"><h3>${esc(docName(d))} ${esc(d.title)}<span class="tag">조문 원문</span></h3><div class="in lines">${sumBlock(d)}${d.kind==='appx'?`<pre>${esc(d.text)}</pre>`:lineHTML(d.text,'')}${d.futureVer?`<div class="fut"><b>시행 예정 개정(${esc(d.futureVer.future)} 시행)</b>\n${esc(d.futureVer.text)}</div>`:''}<p class="meta">${d.inForce?`이 조문은 ${esc(d.inForce)} 시행 개정 반영 · `:''}${esc(lawMeta(d.law))} · <a href="${lawLink(d)}" target="_blank" rel="noopener">국가법령정보센터 원문</a></p></div></section>`}
+function artBox(d){return `<section class="box links"><h3>${esc(docName(d))} ${esc(d.title)}<span class="tag">조문 원문</span></h3><div class="in lines">${sumBlock(d)}${d.kind==='appx'?`<pre>${esc(d.text)}</pre>`:lineHTML(d.text,'')}${d.futureVer?`<div class="fut"><b>시행 예정 개정(${esc(d.futureVer.future)} 시행)</b>\n${esc(d.futureVer.text)}${d.laterVer?`\n<b>${esc(d.laterVer.join(', '))} 시행 예정 개정이 더 있어요. 원문 링크에서 확인하세요.</b>`:''}</div>`:''}<p class="meta">${d.inForce?`이 조문은 ${esc(d.inForce)} 시행 개정 반영 · `:''}${esc(lawMeta(d.law))} · <a href="${lawLink(d)}" target="_blank" rel="noopener">국가법령정보센터 원문</a></p></div></section>`}
 function caseBox(cases,title){return `<section class="box case" data-k="case"><h3>${esc(title)}<span class="tag">${cases.length}건</span></h3><div class="filters"></div><div class="body"></div><div class="src">출처: 고용노동부 「2025·2026 중대재해 사이렌」 공공누리 제4유형(출처표시·상업적 이용금지·변경금지)</div></section>`}
 function renderCases(box,all){const years=['전체',2026,2025],secs=['전체','기타업종','제조업','건설업'];let Y='전체',S='전체',shown=12;
   const list=()=>all.filter(c=>(Y==='전체'||c.year===Y)&&(S==='전체'||c.sector===S));
@@ -573,7 +574,7 @@ async function answer(q,opt={}){
     if(bands.length){h+=comicBox(bands);B.push(['comic',bands])}
   }else{
     for(const c of cards)h+=cardHTML(c);
-    if(cards.length&&!cards[0].solo){const used=new Set(cards.flatMap(c=>[...c.items.flatMap(x=>x[1].map(r=>r.split('|')[0])),...(c.also||[]).map(r=>r.split('|')[0])]));dir.forEach(d=>used.add(d.id));
+    if(cards.length&&!cards[0].solo){const used=new Set(cards.flatMap(c=>[...c.items.flatMap(x=>x[1]),...(c.also||[])].map(r=>r.split('|')[0].replace(/-p$/,''))));dir.forEach(d=>used.add(d.id));
       const GEN=new Set(['대상','기준','시간','방법','의무','여부','설치','사용','가능','항목','해당','책임','관련','교육','중대재해','중대재해처벌법','중처법','산안법','산업안전보건법','경영책임자','사업주','안전보건','안전','보건','실시','시기','절차','내용','범위','조치','이행','관리','방법','산업재해','재해','예방','발생','근로자','작업','사업장','선임','신고','보고','제출','같은','같이','직원','처리','신청','대비','어떻게','해야','하는','되나','돼']);const key=toks.map(norm).filter(t=>t.length>=2&&!GEN.has(t)),kOK=d=>{const [T,X]=masked(d,maskSig());if(!key.length)return false;/* 질문 핵심어가 하나면 제목에 있어야 하고, 둘 이상이면 모두(동의어 포함) 조문 안에 있어야 '함께 볼 조문'으로 보여 준다 */const alt=k=>(KB.syn.map(g=>g.map(norm)).find(g=>g.includes(k))||[k]);return key.length===1?alt(key[0]).some(a=>T.includes(a)):key.every(k=>alt(k).some(a=>T.includes(a)||X.includes(a)))};
       if(!SUM&&SUMP)await SUMP.catch(()=>{});
       const ex=key.length?searchLaw(w,[],d=>(d.kind==='art'||d.kind==='appx')&&!used.has(d.id)&&sumOf(d)&&!(DEMOTE.test(d.path||'')&&!DEMOTE.test(QRAW))&&kOK(d)).slice(0,2):[];
@@ -634,11 +635,13 @@ Promise.all(['laws','comic','siren','kb'].map(n=>fetch(`${BASE}d/${n}.json`).the
   LAW=l;COMIC=c;SIREN=s;KB=k;for(const m of LAW.laws)LAWM[m.key]=m;
   const cur={};for(const a of LAW.articles){if(a.ver==='current'){a.kind='art';cur[a.law+'-'+a.no]=a;AMAP[a.id]=a;DOCS.push(a)}}
   /* 시행일이 지난 '시행 예정' 개정은 현행으로 바꿔 보여 줌 (요약도 개정본 것을 씀)
-     카드의 '-f' 근거는 시행 전에는 개정본을, 지난 뒤에는 바뀐 현행을 엶 */
+     카드의 '-f' 근거는 시행 전에는 개정본을, 지난 뒤에는 바뀐 현행을 엶. '-p' 근거는 지난 뒤에도 종전 조문을 엶.
+     한 조문에 시행 예정본이 여러 개면(-f, -f2, -f3) 시행일 순으로 처리함 */
   const ymd=x=>{const m=String(x||'').match(/(\d{4})\.\s*(\d+)\.\s*(\d+)/);return m?new Date(+m[1],m[2]-1,+m[3]):null},NOW=new Date();
-  for(const a of LAW.articles){if(a.ver==='future'){const fid=a.id,base=cur[a.law+'-'+a.no],eff=ymd(a.future),due=!!eff&&eff<=NOW;
-    if(base){if(due){base.text=a.text;base.title=a.title||base.title;base.sumKey=a.id;base.inForce=a.future;AMAP[fid]=base}else{base.futureVer=a;AMAP[fid]={...a,kind:'art',sumKey:fid,pre:a.future,title:`${a.title||base.title} (${a.future} 시행 예정)`,path:a.path||base.path}}}
-    else{a.kind='art';a.sumKey=a.law+'-'+a.no;if(due){a.inForce=a.future;a.id=a.law+'-'+a.no}else{a.title=a.title+' (시행 예정)';a.pre=a.future}AMAP[a.law+'-'+a.no]=AMAP[fid]=a;DOCS.push(a)}}}
+  for(const a of LAW.articles.filter(a=>a.ver==='future').sort((x,y)=>ymd(x.future)-ymd(y.future))){const fid=a.id,base=cur[a.law+'-'+a.no],eff=ymd(a.future),due=!!eff&&eff<=NOW;
+    if(base){const pid=base.id+'-p';if(!AMAP[pid])AMAP[pid]=base;
+      if(due){if(AMAP[pid]===base)AMAP[pid]={...base,prev:a.future,sumKey:base.id};base.text=a.text;base.title=a.title||base.title;base.sumKey=a.id;base.inForce=a.future;AMAP[fid]=base}else{if(base.futureVer)(base.laterVer=base.laterVer||[]).push(a.future);else base.futureVer=a;AMAP[fid]={...a,kind:'art',sumKey:fid,pre:a.future,title:`${a.title||base.title} (${a.future} 시행 예정)`,path:a.path||base.path}}}
+    else{a.kind='art';a.sumKey=a.law+'-'+a.no;if(due){a.inForce=a.future;a.id=a.law+'-'+a.no}else{a.title=a.title+' (시행 예정)';a.pre=a.future}AMAP[a.law+'-'+a.no]=AMAP[fid]=a;DOCS.push(a)}}
   for(const b of LAW.appendix){const d={id:b.law+'-별표'+b.no,law:b.law,no:b.no,title:b.title,text:b.text,kind:'appx',path:''};APPX[d.id]=d;DOCS.push(d)}
   /* 시행 예정 별표: 시행 전에는 바뀌는 부분(add)만 덧붙여 보여 주고 검색에는 넣지 않음 */
   for(const b of LAW.appendix_future||[]){const id=b.law+'-별표'+b.no,base=APPX[id],eff=ymd(b.future);if(!base)continue;
