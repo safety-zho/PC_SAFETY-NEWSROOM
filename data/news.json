@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-23T14:53+09:00",
+ "updatedAt": "2026-12-23T15:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,6 +25,15 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
+   "id": "e6d6352e0f23",
+   "title": "SK하이닉스 용인 공장서 40대 작업자 끼임 사고로 중상",
+   "url": "https://n.news.naver.com/mnews/article/057/0001983896?sid=102",
+   "source": "매일경제",
+   "cat": "acc",
+   "day": "2026-12-23",
+   "count": 8
+  },
+  {
    "id": "14b9da5f13a3",
    "title": "SK쉴더스, 안전보건 파트너스 데이 개최…협력사 안전관리 강화",
    "url": "https://daily.hankooki.com/news/articleView.html?idxno=1438241",
@@ -40,37 +49,497 @@
    "source": "연합뉴스",
    "cat": "law",
    "day": "2026-12-23",
-   "count": 5
+   "count": 7
   },
   {
-   "id": "15d304c5d9f2",
-   "title": "시흥 스펀지 공장서 끼임 사고…지게차 운전기사 사망",
-   "url": "https://n.news.naver.com/mnews/article/001/0016516033?sid=102",
-   "source": "연합뉴스",
-   "cat": "sev",
-   "day": "2026-12-23",
-   "count": 5
-  },
-  {
-   "id": "320b2af8017f",
-   "title": "시흥 스펀지 제조공장서 지게차·트레일러 사이에 끼인 50대 사망",
-   "url": "https://n.news.naver.com/mnews/article/421/0009360778?sid=102",
-   "source": "뉴스1",
-   "cat": "sev",
-   "day": "2026-12-23",
-   "count": 5
-  },
-  {
-   "id": "7b657abeead1",
-   "title": "아톤, 삼동보이스타운에 후원금 전달…아동 디지털 안전 지원",
-   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029534",
-   "source": "nbntv.co.kr",
+   "id": "c641b62812ce",
+   "title": "SK텔링크, 한전과 스타링크로 산업현장 안전 지킨다",
+   "url": "https://n.news.naver.com/mnews/article/018/0006429966?sid=105",
+   "source": "이데일리",
    "cat": "tech",
+   "day": "2026-12-23",
+   "count": 5
+  },
+  {
+   "id": "7c592bd3c07c",
+   "title": "경기 용인 SK반도체클러스터 공사 현장서 끼임 사고‥리프트 수리하던 ...",
+   "url": "https://n.news.naver.com/mnews/article/214/0001543977?sid=102",
+   "source": "MBC",
+   "cat": "acc",
    "day": "2026-12-23",
    "count": 5
   }
  ],
  "articles": [
+  {
+   "title": "12곳 공공기관 이전 울산 \"인구 대비 가장 많아\" 환영",
+   "summary": "근로복지공단, 한국산업안전보건공단, 한국산업인력공단 등 1차 이전기관에 더해 네 개 기관이 새로 오면서 노동 전 분야의 기능을 갖추게 되었고, 특히 산업 전환기를 맞고 있는 울산에 이번 이전은 더욱 큰 의미가...",
+   "url": "https://n.news.naver.com/mnews/article/047/0002540532?sid=102",
+   "orig": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296793&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+   "source": "오마이뉴스",
+   "published": "2026-12-23T15:51+09:00",
+   "cat": "tech",
+   "id": "1aecabf8bfdc",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "김상욱 울산시장 \"공공기관 12개 유치, 원팀으로 이룬 결실\"",
+   "summary": "기존 근로복지공단, 한국산업안전보건공단, 한국산업인력공단 등과 함께 산업현장과 고용체계 재편, 외국인 노동자 증가 등 노동 현안에 대응할 전망이다. 사회복지 분야에서는 중앙사회서비스원, 한국노인인력개발원...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016517377?sid=101",
+   "orig": "https://www.yna.co.kr/view/AKR20261223130800057?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-23T15:50+09:00",
+   "cat": "tech",
+   "id": "bb36433251d6",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "이천시, 노사민정협의회 개최…안전·상생 공동선언문 채택",
+   "summary": "△노동자는 생명과 안전을 최우선 가치로 삼아 산업안전 문화 확산에 동참하고 모든 노동자와 연대한다. △사용자는 안전보건 관리체계 강화, 원·하청 상생 및 성과 공유, 차별 없는 공정한 일터 조성에 나선다....",
+   "url": "https://www.eroun.net/news/articleView.html?idxno=100286",
+   "orig": "https://www.eroun.net/news/articleView.html?idxno=100286",
+   "source": "eroun.net",
+   "published": "2026-12-23T15:48+09:00",
+   "cat": "hlt",
+   "id": "d421d15866ae",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "울산 2차 공공기관 한국석유관리원 등 12개 유치…대체로 선방",
+   "summary": "노동 분야에서는 근로복지공단, 한국산업안전보건공단, 한국산업인력공단 등 1차이전 기관에 4개 기관이 새롭게 이전하면서 노동 전 분야의 기능을 갖추게 됐다. 사회복지 분야 기관 유치는 이번 이전의 신선한 변화로...",
+   "url": "https://n.news.naver.com/mnews/article/658/0000164740?sid=102",
+   "orig": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20261223.99099007848",
+   "source": "국제신문",
+   "published": "2026-12-23T15:48+09:00",
+   "cat": "tech",
+   "id": "b2b96940ca6f",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "무거운 솥 들고 폭언 듣는 일터…여성 근로자 ‘숨은 위험’ 살핀다 [세...",
+   "summary": "정부가 급식조리사·요양보호사 등 여성 근로자가 많은 직종에서 그동안 간과됐던 위험 요인을 사업장... 기존 사업장 위험성평가는 추락·끼임 등 눈에 띄는 물리적 위험을 중심으로 이뤄졌다. 그러나 급식조리사...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002741016?sid=102",
+   "orig": "https://biz.heraldcorp.com/article/10978554?ref=naver",
+   "source": "헤럴드경제",
+   "published": "2026-12-23T15:46+09:00",
+   "cat": "hlt",
+   "id": "fd2327679e08",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "울산, 2차 공공기관 12곳 유치 확정…산업·복지 동반 성장",
+   "summary": "노동 분야 역시 기존 근로복지공단·산업안전보건공단·산업인력공단에 4곳이 보강된다. 자동차·조선·석유화학 등 주력 제조업의 인공지능 전환(AX)과 외국인 근로자 증가라는 현안을 현장에서 풀어나갈 기틀을 마련한...",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1438466",
+   "orig": "https://daily.hankooki.com/news/articleView.html?idxno=1438466",
+   "source": "한국아이닷컴",
+   "published": "2026-12-23T15:42+09:00",
+   "cat": "tech",
+   "id": "c0f52dea8282",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "[2026결산/코인] 제도화 속도 내는 가상자산업계···사고·거래 위축에...",
+   "summary": "가상자산업계에서는 주식시장과의 투자자 유치 경쟁이 한층 치열해졌다는 평가가 나왔다. 금융정보분석원(FIU)과 금융감독원이 발표한 2026년 상반기 가상자산사업자 실태조사에 따르면 국내 가상자산 평가총액은...",
+   "url": "https://www.smartbizn.com/news/articleView.html?idxno=163354",
+   "orig": "https://www.smartbizn.com/news/articleView.html?idxno=163354",
+   "source": "smartbizn.com",
+   "published": "2026-12-23T15:40+09:00",
+   "cat": "law",
+   "id": "2d6e8cafd795",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "지리적 열세 '울산', 김상욱표 공공기관 유치전 결실",
+   "summary": "노동 분야에서는 근로복지공단, 한국산업안전보건공단, 한국산업인력공단에 노사관계와 직업교육 등의 기능이 더해집니다. 특히 전국 폴리텍대학의 학과 개편과 훈련 방향을 결정하는 학교법인 한국폴리텍 본부의...",
+   "url": "http://www.newstomato.com/ReadNews.aspx?no=1325234&inflow=N",
+   "orig": "http://www.newstomato.com/ReadNews.aspx?no=1325234&inflow=N",
+   "source": "뉴스토마토",
+   "published": "2026-12-23T15:38+09:00",
+   "cat": "tech",
+   "id": "7137d433c936",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "일성건설, 의정부 현장서 추락 사망사고…중대재해 발생 공시",
+   "summary": "일성건설은 21일 금융감독원 전자공시시스템에 제출한 공시를 통해 중대재해가 발생했다고 밝혔다. 사고가 난 곳은 '25-A-00 부대시설공사(1019)' 현장이다. 공시에 따르면 사망자는 1명, 부상자는 없다. 공시는 사고...",
+   "url": "https://www.betanews.net/article/view/beta202612220102",
+   "orig": "https://www.betanews.net/article/view/beta202612220102",
+   "source": "betanews.net",
+   "published": "2026-12-23T15:34+09:00",
+   "cat": "sev",
+   "id": "85f49b49e6f3",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "한전·SK텔링크, AI가 위험 감지하고 스타링크로 관제…산업안전 기술 ...",
+   "summary": "| 이코노미사이언스 정연재 기자 | 인공지능(AI)이 산업현장의 위험을 실시간으로 감지하고 지상 통신망이 끊기면 저궤도 위성통신으로 전환해 원격 관제를 이어가는 스마트안전기술이 사업화에 나선다. 한국전력과...",
+   "url": "https://www.e-science.co.kr/news/articleView.html?idxno=142995",
+   "orig": "https://www.e-science.co.kr/news/articleView.html?idxno=142995",
+   "source": "e-science.co.kr",
+   "published": "2026-12-23T15:34+09:00",
+   "cat": "tech",
+   "id": "b307c8614f22",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "어둠 속 빛나는 안전조끼 \"작업자 위치부터 역할까지 한눈에\"",
+   "summary": "반도체 장비·부품 사업에 주력해온 우신기연이 야간 산업현장에서 작업자 위치와 역할을 동시에 알리는 스마트 안전조끼 분야에 진출했다. 반도체 분야에서 축적한 정밀제조 기술에 전계발광(EL) 기술을 접목해...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005623803?sid=101",
+   "orig": "https://www.fnnews.com/news/202612231347172200",
+   "source": "파이낸셜뉴스",
+   "published": "2026-12-23T15:31+09:00",
+   "cat": "tech",
+   "id": "c02625ac3f9f",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "할머니 위해…가족안전 앱 ‘얼러트AI’ 개발한 12세 박윤우",
+   "summary": "독립 기술 스튜디오 바이빙에이프(Vibing Ape)를 설립했다. 평소에는 각자의 생활을 유지하면서도 위급 상황이... 않아도 스마트폰 센서와 인공지능(AI)으로 이상 징후를 감지한다. 사고가 의심되면 사용자에게 안전 여부를...",
+   "url": "https://n.news.naver.com/mnews/article/025/0003574707?sid=105",
+   "orig": "https://www.joongang.co.kr/article/25490220",
+   "source": "중앙일보",
+   "published": "2026-12-23T15:30+09:00",
+   "cat": "tech",
+   "id": "598d8844b851",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "부천도시공사, 체육시설 안전 공모 ‘잇단 수상’",
+   "summary": "11월 ‘체육시설 안전·경영 우수사례 공모전’ 장려상 수상에 이은 잇단 쾌거다. 이번 공모전은 국민체육진흥공단이 주관해 개최됐다. 이번 공모전은 시설 안전과 장비 위험, 이용 위험 등 3개 분야 45개 항목으로 구성된...",
+   "url": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160288517823672",
+   "orig": "https://www.siminilbo.co.kr/news/newsview.php?ncode=1160288517823672",
+   "source": "siminilbo.co.kr",
+   "published": "2026-12-23T15:30+09:00",
+   "cat": "tech",
+   "id": "aa30c5301e44",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "아산시비정규직지원센터 '노동센터' 전환 목소리",
+   "summary": "방 대표는 \"산업안전보건, 돌봄노동, 노동복지 등 지역 노동정책 영역도 지속적으로 확대되고 있다\"며 \"기존 아산시비정규직지원센터를 가칭 '아산시 노동센터'로 확대·개편하고 아산에서 일하는 다양한 노동자의 권익을...",
+   "url": "https://n.news.naver.com/mnews/article/656/0000196397?sid=102",
+   "orig": "https://www.daejonilbo.com/news/articleView.html?idxno=2322805",
+   "source": "대전일보",
+   "published": "2026-12-23T15:29+09:00",
+   "cat": "hlt",
+   "id": "22f13f3a4261",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "전남개발공사, 공공 건설현장 안전관리 '우수' 등급",
+   "summary": "안전경영 체계 구축과 운영, 법적 의무 준수, 안전관리 활동 실적 등을 종합적으로 심사하고 건설현장 사망자 수를 반영해 최종 등급을 결정했다. 평가 결과 발주청 가운데 매우 우수 등급은 2곳, 우수 등급은 13곳으로...",
+   "url": "https://www.sentv.co.kr/article/view/sentv202612230160",
+   "orig": "https://www.sentv.co.kr/article/view/sentv202612230160",
+   "source": "서울경제TV",
+   "published": "2026-12-23T15:26+09:00",
+   "cat": "tech",
+   "id": "b2eee939a866",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "횡성군, 2027년 농작업 안전보건관리 컨설팅 참여 농가 모집",
+   "summary": "신청 기한은 내년 2월 19일까지다. 곽기웅 소장은 \"이번 사업을 통해 농작업 재해를 예방하고 농업인의 안전의식을 높이는 한편, 안전한 작업환경 조성을 바탕으로 지속 가능한 농업 경영을 지원하겠다\"고 말했다.",
+   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334303",
+   "orig": "https://www.aflnews.co.kr/news/articleView.html?idxno=334303",
+   "source": "aflnews.co.kr",
+   "published": "2026-12-23T15:24+09:00",
+   "cat": "tech",
+   "id": "a3a03e3681a0",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "한전, AI 안전기술에 스타링크 위성통신 접목 … 산업현장 사업화 추진",
+   "summary": "활선작업차는 전력 공급을 중단하지 않은 상태에서 전선을 점검하고 보수하는 차량으로, 작업 중 감전이나 추락 등 안전사고 위험을 줄이는 기술이 중요하다. 해당 시스템은 AI 카메라를 활용해 작업자의 안전장비 착용...",
+   "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=94343",
+   "orig": "http://www.worktoday.co.kr/news/articleView.html?idxno=94343",
+   "source": "worktoday.co.kr",
+   "published": "2026-12-23T15:18+09:00",
+   "cat": "tech",
+   "id": "49818939c3d1",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "인천 한국폴리텍·항공안전기술원, 경기 마사회까지 떠난다…수도권 공...",
+   "summary": "금융감독원, 한국무역보험사는 수도권에 잔류하도록 했다\"고 밝혔다. 이어 \"이상의 기준에 해당하지 않는... 한국의약품안전관리원이 충북, 한국마사회시설관리가 경북, 공간정보산업진흥원이 전북으로 이전한다. 의왕의...",
+   "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340068",
+   "orig": "https://www.incheonilbo.com/news/articleView.html?idxno=1340068",
+   "source": "인천일보",
+   "published": "2026-12-23T15:16+09:00",
+   "cat": "law",
+   "id": "e871e6c63e38",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "롯데바이오로직스, ISO 45001·14001 동시 획득",
+   "summary": "사진=롯데바이오로직스 제공 롯데바이오로직스는 국제표준화기구(ISO)가 제정한 안전보건경영시스템(ISO 45001)과 환경경영시스템(ISO 14001) 인증을 동시 획득했다고 23일 밝혔다. ISO 45001은 산업재해 예방과 근로자의 안전...",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1438471",
+   "orig": "https://daily.hankooki.com/news/articleView.html?idxno=1438471",
+   "source": "한국아이닷컴",
+   "published": "2026-12-23T15:16+09:00",
+   "cat": "tech",
+   "id": "da2e69ac775c",
+   "related": [
+    {
+     "source": "미디어펜",
+     "url": "https://www.mediapen.com/news/view/1146739",
+     "orig": "https://www.mediapen.com/news/view/1146739",
+     "title": "롯데바이오로직스, ISO 45001·14001 인증…ESG 경영체계 강화"
+    }
+   ],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "'안전에 노사 따로 없어' 공무원연금공단 안전보건경영 선포",
+   "summary": "공무원연금공단은 최근 공단 제주본사에서 '안전에 노사는 따로 없다'는 취지로 안전 최우선 경영 실천을 위한 노사 공동 안전보건경영방침 선포식을 열었다. 책상 위에서 방침을 고치는 대신 현장으로 향했다고 한 공단...",
+   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=252277",
+   "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=252277",
+   "source": "안전신문",
+   "published": "2026-12-23T15:16+09:00",
+   "cat": "tech",
+   "id": "2437401fe9ee",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "안전한일터위원회 출범 목전... \"취약 노동자 대표성·회의록 공개해야...",
+   "summary": "안전한일터위원회는 지난 10월 27일 공포된 개정 산업안전보건법에 따라 내년 1월 28일부터 설치·운영된다. 고용노동부장관이 위원장을 맡고 노사 대표와 관계부처 차관급, 전문가 등 20명 이내로 구성돼 산업재해 예방...",
+   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=252276",
+   "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=252276",
+   "source": "안전신문",
+   "published": "2026-12-23T15:14+09:00",
+   "cat": "law",
+   "id": "1aac35218e03",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "[기획특집] 철도 지하화로 도시의 미래 열고 AI로 시민 안전 지킨 안양...",
+   "summary": "철도와 도로 등 도시 기반을 새롭게 구축하고, AI와 스마트 기술로 행정의 효율성과 시민 안전을 높이며, 경제·복지·문화가 균형을 이루는 도시를 만드는 것이다. 시민들이 선택한 10대 뉴스가 일회성 성과에 머물지...",
+   "url": "https://www.tournews21.com/news/articleView.html?idxno=151046",
+   "orig": "https://www.tournews21.com/news/articleView.html?idxno=151046",
+   "source": "tournews21.com",
+   "published": "2026-12-23T15:14+09:00",
+   "cat": "tech",
+   "id": "e0ea9afcbb24",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "의협 “비대면진료, 편의성보다 환자안전 더 중요”",
+   "summary": "박근태 위원장은 “보도자료에도 ‘의료현장·산업계의 규제 이행 부담 완화’를 조정 목적의 하나로 적었다”며 “무엇이 정부를 돌려세웠는지는 드러난 사실이 말해준다”고 했다. 지난 20일 보건복지부가 발표한...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014402866?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261223_0003921416",
+   "source": "뉴시스",
+   "published": "2026-12-23T15:12+09:00",
+   "cat": "hlt",
+   "id": "627d7999ef72",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "울산시, 2차 공공기관 12곳 유치…\"인구 100만 명당 영남권 최다\"",
+   "summary": "노동(근로복지) 분야는 기존 근로복지공단·한국산업안전보건공단·한국산업인력공단에 노사발전재단·학교법인 한국폴리텍·한국고용노동교육원·한국사회적기업진흥원이 더해지며 전 분야 기능을 확보했다. 자동차...",
+   "url": "https://n.news.naver.com/mnews/article/079/0004223328?sid=102",
+   "orig": "https://www.nocutnews.co.kr/news/6626227?utm_source=naver&utm_medium=article&utm_campaign=20261223150503",
+   "source": "노컷뉴스",
+   "published": "2026-12-23T15:06+09:00",
+   "cat": "tech",
+   "id": "960fc5d57cd4",
+   "related": [
+    {
+     "source": "아시아경제",
+     "url": "https://n.news.naver.com/mnews/article/277/0005860310?sid=102",
+     "orig": "https://view.asiae.co.kr/article/2026122315043847086",
+     "title": "울산시, 2차 공공기관 12곳 유치… 영남권 인구 대비 최다"
+    }
+   ],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "거창군, 2026년 도로명주소 업무 유공 ‘행정안전부장관 기관표창’ 수...",
+   "summary": "이홍기 군수는 “이번 수상은 군민이 안전하고 편리하게 주소 정보를 이용할 수 있도록 현장 중심의 맞춤형 주소정책을 추진해 온 결과”라며 “앞으로도 인공지능(AI) 등 스마트 기술을 활용한 다양한 주소정책 발굴과...",
+   "url": "https://www.viva100.com/article/20261223500857",
+   "orig": "https://www.viva100.com/article/20261223500857",
+   "source": "브릿지경제",
+   "published": "2026-12-23T15:06+09:00",
+   "cat": "tech",
+   "id": "a9c0a7e75ecc",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "약사회, 규제합리화위 직격…\"환자 안전마저 규제완화\"",
+   "summary": "이어 \"비대면진료와 의약품 안전관리의 주무부처는 보건복지부\"라며 \"복지부는 산업계와 타 부처의 압박에... 완화…의료취약계층 안전은 뒷전 규제완화의 영향을 직접적으로 받는 것은 다름 아닌 의료취약계층이다. 개정...",
+   "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=551978",
+   "orig": "https://www.kpanews.co.kr/news/articleView.html?idxno=551978",
+   "source": "kpanews.co.kr",
+   "published": "2026-12-23T15:04+09:00",
+   "cat": "law",
+   "id": "733866529244",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "한국자격증협회, 안전관리자 자격증 무료 수강 지원",
+   "summary": "다만 해당 자격증만으로 산업안전보건법상 안전관리자 선임 요건을 충족하는 것은 아니다. 교육은 19세 이상이라면 학력과 전공에 관계없이 신청할 수 있으며, 온라인 수강 및 온라인 시험 방식으로 시간과 장소의 제약...",
+   "url": "https://www.hemophilia.co.kr/news/articleView.html?idxno=46455",
+   "orig": "https://www.hemophilia.co.kr/news/articleView.html?idxno=46455",
+   "source": "hemophilia.co.kr",
+   "published": "2026-12-23T15:04+09:00",
+   "cat": "hlt",
+   "id": "5166dfaed603",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "경남에너지, 도시가스 검침·안전점검 통해 범죄 예방 나선다",
+   "summary": "경남에너지 최병훈 경영지원본부장은 \"고객의 일상과 가까운 곳에서 이루어지는 도시가스 현장 활동이 가스안전을 넘어 지역사회의 생활안전까지 지키는 데 기여할 수 있다는 점에서 이번 협약은 의미가 크다\"며 \"앞으로도...",
+   "url": "http://www.e-platform.net/news/articleView.html?idxno=108176",
+   "orig": "http://www.e-platform.net/news/articleView.html?idxno=108176",
+   "source": "e-platform.net",
+   "published": "2026-12-23T15:04+09:00",
+   "cat": "tech",
+   "id": "cc46589fe3d9",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "웜블러드, ‘중소기업기술마켓 도약 한마당’에서 ‘세이프티스냅’ 시...",
+   "summary": "세이프티스냅은 한국산업안전보건공단의 지침과 유사 사고 사례를 토대로 위험요인별 감소대책과 작업 전 점검 항목도 제안한다. 분석한 결과는 위험성평가서 초안으로 정리된다. 그동안 사진을 일일이 첨부하고...",
+   "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612231058117940559",
+   "orig": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612231058117940559",
+   "source": "대한경제",
+   "published": "2026-12-23T15:02+09:00",
+   "cat": "tech",
+   "id": "5ae184b8bfe3",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "국토부, 소화물배송대행사업자 8개사 인증 유지…안전교육·AI·종사자 ...",
+   "summary": "국토교통부는 「생활물류서비스산업발전법」에 따른 소화물배송대행서비스사업자 인증 심사 결과, 총... 로지올은 고용노동부의 플랫폼종사자 일터 개선 지원사업을 통해 종사자 쉼터를 운영하고 안전용품을 지원하는 등...",
+   "url": "https://www.klnews.co.kr/news/articleView.html?idxno=324246",
+   "orig": "https://www.klnews.co.kr/news/articleView.html?idxno=324246",
+   "source": "klnews.co.kr",
+   "published": "2026-12-23T15:00+09:00",
+   "cat": "tech",
+   "id": "d0c1e83bf073",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "노동부, 우수 노사문화 기여 개인 53명·단체 17곳에 포상",
+   "summary": "은탑산업훈장에 박정희 세방전지 대표·이장훈 유유제약 노조위원장 고용노동부는 23일 서울 영등포구... 활동하며 '우리동네 안전라이더' 사업을 기획·추진했다. 단체 부문의 제주특별자치도는 사회적 대화 결과를...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016517085?sid=102",
+   "orig": "https://www.yna.co.kr/view/AKR20261223112200530?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-23T15:00+09:00",
+   "cat": "law",
+   "id": "d9375dd2417c",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "\"안전에는 노사가 따로 없다\"…공무원연금공단, 3년 만에 안전방침 전면...",
+   "summary": "공무원연금공단 노사가 안전보건경영방침을 함께 고쳐 쓰고 공동 실천을 약속했다. 공무원연금공단은 지난 22일 제주 본사에서 노사 대표와 관계자 18명이 참석한 가운데 '노사 공동 안전보건경영방침 선포식'을 열었다고...",
+   "url": "http://www.popcornnews.net/news/articleView.html?idxno=145320",
+   "orig": "http://www.popcornnews.net/news/articleView.html?idxno=145320",
+   "source": "popcornnews.net",
+   "published": "2026-12-23T14:58+09:00",
+   "cat": "tech",
+   "id": "e78a2c8c45e6",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "거창군, 도내 유일 산재예방 지방정부 포상 장려상",
+   "summary": "일터의 안전을 지키는 현장 맞춤 지원이 성과로 이어졌다. 경남 거창군은 고용노동부 주관 2026년 산업재해 예방 우수사례 지방정부 포상에서 장려상을 받았다고 23일 밝혔다. 경남 거창군이 고용노동부 주관 2026년...",
+   "url": "https://www.newspim.com/news/view/20261223000949",
+   "orig": "https://www.newspim.com/news/view/20261223000949",
+   "source": "뉴스핌",
+   "published": "2026-12-23T14:57+09:00",
+   "cat": "law",
+   "id": "41f812e8bf08",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "노동부 산하기관 12곳 중 7곳 울산에…'고용노동' 거점으로[공공기관 이...",
+   "summary": "정부의 제2차 공공기관 지방이전 계획에 따라 고용노동부 산하 공공기관 12곳 중 7곳이 울산에 자리 잡게 된다. 기존 산업안전과 산재보상, 직업능력개발에 노사관계와 노동교육, 사회적기업 육성 기능까지 더해지면서...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014402763?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261223_0003921274",
+   "source": "뉴시스",
+   "published": "2026-12-23T14:55+09:00",
+   "cat": "law",
+   "id": "8e2d269efa4f",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
+  {
+   "title": "안양시민 3885명이 돌아본 2026년…도시의 미래와 일상의 안전에 주목",
+   "summary": "◇ CCTV 속 단서 찾아낸 AI…시민 안전에서 대중교통까지 안양시가 축적해 온 스마트도시 기술은 실종자 수색 현장에서 활용 가치를 입증했다. 실종 신고가 접수되면 수많은 폐쇄회로(CC)TV 영상에서 대상자를 찾아야 한다....",
+   "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7200278",
+   "orig": "https://weekly.hankooki.com/news/articleView.html?idxno=7200278",
+   "source": "한국아이닷컴",
+   "published": "2026-12-23T14:52+09:00",
+   "cat": "tech",
+   "id": "63524adc84c8",
+   "related": [],
+   "day": "2026-12-23",
+   "watch": []
+  },
   {
    "title": "울산에 공공기관 12곳 온다…에너지·노동에 ‘복지’ 더해",
    "summary": "울산에는 이미 근로복지공단과 한국산업안전보건공단, 한국산업인력공단이 있다. 에너지 분야는 석유산업 관리 기능이 보강된다. 한국석유관리원은 석유와 대체연료의 품질·유통을 관리한다. 기존 한국석유공사의...",
@@ -93,7 +562,14 @@
    "published": "2026-12-23T14:48+09:00",
    "cat": "tech",
    "id": "fd447137a939",
-   "related": [],
+   "related": [
+    {
+     "source": "국민일보",
+     "url": "https://n.news.naver.com/mnews/article/005/0001893016?sid=102",
+     "orig": "https://www.kmib.co.kr/article/20261223500943",
+     "title": "울산시, 12개 공공기관 유치 확정"
+    }
+   ],
    "day": "2026-12-23",
    "watch": []
   },
@@ -269,7 +745,14 @@
    "published": "2026-12-23T14:30+09:00",
    "cat": "tech",
    "id": "8fca384d2ac0",
-   "related": [],
+   "related": [
+    {
+     "source": "ezyeconomy.com",
+     "url": "https://www.ezyeconomy.com/news/articleView.html?idxno=243208",
+     "orig": "https://www.ezyeconomy.com/news/articleView.html?idxno=243208",
+     "title": "한전, SK텔링크와 AI·위성통신 기반 스마트안전기술 사업화 추진"
+    }
+   ],
    "day": "2026-12-23",
    "watch": []
   },
@@ -346,6 +829,18 @@
      "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724971",
      "orig": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=724971",
      "title": "SK텔링크, 스타링크에 AI 접목…산업현장 안전관리 시장 공략"
+    },
+    {
+     "source": "뉴시스",
+     "url": "https://n.news.naver.com/mnews/article/003/0014402850?sid=101",
+     "orig": "https://www.newsis.com/view/NISX20261223_0003921424",
+     "title": "\"스타링크로 산업 현장 위험 예방\"…SK텔링크, 전력연구원과 '원격 안전..."
+    },
+    {
+     "source": "데일리안",
+     "url": "https://n.news.naver.com/mnews/article/119/0003169931?sid=105",
+     "orig": "https://www.dailian.co.kr/news/view/1731217/?sc=Naver",
+     "title": "SK텔링크, 스타링크로 통신 사각지대 안전 지킨다…AI 원격관제 사업 추..."
     }
    ],
    "day": "2026-12-23",
@@ -373,7 +868,14 @@
    "published": "2026-12-23T14:16+09:00",
    "cat": "tech",
    "id": "37777dbf7ef5",
-   "related": [],
+   "related": [
+    {
+     "source": "ccdn.co.kr",
+     "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119626",
+     "orig": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119626",
+     "title": "충남 4개 기업, 근로자 건강증진 우수사업장 선정"
+    }
+   ],
    "day": "2026-12-23",
    "watch": []
   },
@@ -424,6 +926,36 @@
      "url": "https://n.news.naver.com/mnews/article/654/0000218786?sid=102",
      "orig": "https://www.kado.net/news/articleView.html?idxno=2093436",
      "title": "[속보] SK하이닉스 반도체클러스터 공사장서 40대 작업자 끼임 사고"
+    },
+    {
+     "source": "포인트데일리",
+     "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331153",
+     "orig": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331153",
+     "title": "SK하이닉스 용인 반도체 공사장서 또 사고···40대 작업자 중상"
+    },
+    {
+     "source": "mdtoday.co.kr",
+     "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633404",
+     "orig": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633404",
+     "title": "SK하이닉스 용인 공장서 끼임 사고…40대 작업자 중상"
+    },
+    {
+     "source": "조선일보",
+     "url": "https://n.news.naver.com/mnews/article/366/0001213642?sid=102",
+     "orig": "https://biz.chosun.com/topics/topics_social/2026/12/23/CA6A2PVQTFGIXIGK3S3KIOHK6M/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "title": "용인 SK하이닉스 공사장서 40대 작업자 중상… 리프트 수리 중 끼임 사고"
+    },
+    {
+     "source": "ikbc.co.kr",
+     "url": "https://n.news.naver.com/mnews/article/660/0000124280?sid=102",
+     "orig": "https://www.ikbc.co.kr/article/view/kbc202612230055",
+     "title": "용인 SK하이닉스 건설현장서 40대 노동자 머리 끼임 사고 '중상'"
+    },
+    {
+     "source": "한국일보",
+     "url": "https://n.news.naver.com/mnews/article/469/0000973240?sid=102",
+     "orig": "https://www.hankookilbo.com/news/article/A2026122315190000670?did=NA",
+     "title": "용인 SK하이닉스 공사장서 리프트 끼임 사고… 40대 중상"
     }
    ],
    "day": "2026-12-23",
@@ -463,6 +995,18 @@
      "url": "https://n.news.naver.com/mnews/article/374/0000551037?sid=103",
      "orig": "https://biz.sbs.co.kr/article_hub/20000354654?division=NAVER",
      "title": "용인 SK하이닉스 반도체클러스터 공사현장서 끼임 사고"
+    },
+    {
+     "source": "뉴스1",
+     "url": "https://n.news.naver.com/mnews/article/421/0009361932?sid=102",
+     "orig": "https://www.news1.kr/local/gyeonggi/6396723",
+     "title": "용인 SK하이닉스 반도체클러스터 공사현장서 끼임사고…40대 중상"
+    },
+    {
+     "source": "livebiz.today",
+     "url": "https://www.livebiz.today/news/articleView.html?idxno=207994",
+     "orig": "https://www.livebiz.today/news/articleView.html?idxno=207994",
+     "title": "SK하이닉스 용인 반도체클러스터 공사현장서 끼임사고...작업자 중상"
     }
    ],
    "day": "2026-12-23",
@@ -679,7 +1223,14 @@
    "published": "2026-12-23T12:40+09:00",
    "cat": "law",
    "id": "8776eaf80cdf",
-   "related": [],
+   "related": [
+    {
+     "source": "브릿지경제",
+     "url": "https://www.viva100.com/article/20261223500649",
+     "orig": "https://www.viva100.com/article/20261223500649",
+     "title": "산업안전 위반 신고땐 최대 500만원"
+    }
+   ],
    "day": "2026-12-23",
    "watch": []
   },
@@ -879,6 +1430,18 @@
      "url": "https://n.news.naver.com/mnews/article/032/0003490779?sid=102",
      "orig": "https://www.khan.co.kr/article/202612231413001",
      "title": "내년부터 ‘중대재해 위험’ 신고하면 최대 500만원 포상금"
+    },
+    {
+     "source": "bbsi.co.kr",
+     "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126740",
+     "orig": "https://news.bbsi.co.kr/news/articleView.html?idxno=4126740",
+     "title": "중대재해 위험 신고하면 최대 500만 원…내년 1월 말부터 시행"
+    },
+    {
+     "source": "MBC",
+     "url": "https://n.news.naver.com/mnews/article/214/0001544007?sid=102",
+     "orig": "https://imnews.imbc.com/news/2026/society/article/10002670_36918.html",
+     "title": "'중대재해 위험' 신고하면 5만∼500만 원 포상금‥내년 1월 시행"
     }
    ],
    "day": "2026-12-23",
@@ -1144,7 +1707,14 @@
    "published": "2026-12-23T11:18+09:00",
    "cat": "tech",
    "id": "dee76e8c8745",
-   "related": [],
+   "related": [
+    {
+     "source": "뉴스핌",
+     "url": "https://www.newspim.com/news/view/20261223000989",
+     "orig": "https://www.newspim.com/news/view/20261223000989",
+     "title": "웜블러드, AI 위험성평가 솔루션 '세이프티스냅' 시연"
+    }
+   ],
    "day": "2026-12-23",
    "watch": []
   },
@@ -1251,7 +1821,14 @@
    "published": "2026-12-23T10:48+09:00",
    "cat": "law",
    "id": "3914c52dba84",
-   "related": [],
+   "related": [
+    {
+     "source": "경북일보",
+     "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095362",
+     "orig": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095362",
+     "title": "대구시, 고용노동부 첫 산재 예방 평가서 전국 최우수 기관 선정"
+    }
+   ],
    "day": "2026-12-23",
    "watch": []
   },
@@ -1315,7 +1892,14 @@
    "published": "2026-12-23T10:40+09:00",
    "cat": "tech",
    "id": "39b24b179096",
-   "related": [],
+   "related": [
+    {
+     "source": "소비자가만드는신문",
+     "url": "https://www.consumernews.co.kr/news/articleView.html?idxno=771216",
+     "orig": "https://www.consumernews.co.kr/news/articleView.html?idxno=771216",
+     "title": "중흥건설그룹, 시공·안전 평가해 협력사 28곳 포상…입찰 기회·보증 면..."
+    }
+   ],
    "day": "2026-12-23",
    "watch": []
   },
@@ -1595,6 +2179,12 @@
      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088187",
      "orig": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088187",
      "title": "경기도 내년 본예산 42조2562억원 민생·안전·미래산업 집중 투자"
+    },
+    {
+     "source": "시사저널",
+     "url": "https://n.news.naver.com/mnews/article/586/0000144984?sid=102",
+     "orig": "https://www.sisajournal.com/news/articleView.html?idxno=398551",
+     "title": "[경기 24시] 경기도, 2027년 본예산 42조2562억원 확정…민생·안전 최우..."
     }
    ],
    "day": "2026-12-23",
@@ -1810,7 +2400,14 @@
    "published": "2026-12-23T09:23+09:00",
    "cat": "law",
    "id": "5d8c34db5403",
-   "related": [],
+   "related": [
+    {
+     "source": "sportschosun.com",
+     "url": "https://www.sportschosun.com/football/2026-12-23/202612230100136990010213",
+     "orig": "https://www.sportschosun.com/football/2026-12-23/202612230100136990010213",
+     "title": "'안전보건경영 성과 인정' 충북청주 모기업 SMC엔지니어링, 이천 이어 청..."
+    }
+   ],
    "day": "2026-12-23",
    "watch": []
   },
@@ -3372,7 +3969,14 @@
    "published": "2026-12-22T16:40+09:00",
    "cat": "acc",
    "id": "3fb43159f01b",
-   "related": [],
+   "related": [
+    {
+     "source": "shinailbo.co.kr",
+     "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098768",
+     "orig": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5098768",
+     "title": "통영 매물도 인근 해상서 조업 중 손가락 절단…해경, 50대 선장 구조"
+    }
+   ],
    "day": "2026-12-22",
    "watch": []
   },
