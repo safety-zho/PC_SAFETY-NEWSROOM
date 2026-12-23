@@ -364,8 +364,8 @@ function idName(id){let m=id.match(/^(qa_sapa|qa_cost)-(\d+)$/);if(m)return `${m
 function docName(d){if(d.kind==='qa'||d.kind==='tech')return idName(d.id);if(d.no==='부칙')return `${disp(d.law)} 부칙`;
   return d.kind==='appx'?`${disp(d.law)} 별표 ${d.no}`.trim():`${disp(d.law)} 제${d.no.replace(/의/,'조의').replace(/^(\d+)$/,'$1조')}`}
 function catOf(d){if(!d)return 'law';if(d.kind==='qa')return 'qa';if(d.kind==='tech')return 'tech';return (LAWM[d.law]||{}).cat||'law'}
-function refLabel(r){const [id,lab]=r.split('|');const d=docOf(id);const n=d?docName(d):idName(id);if(!n)return null;return n+(lab?' '+lab:'')}
-const refBtns=rs=>`<span class="refs">${rs.map(r=>{const l=refLabel(r);const id=r.split('|')[0];const c=/^qa_/.test(id)?' qa':(/^nf/.test(id)?' tech':'');return l?`<button type="button" class="ref${c}" data-r="${esc(r)}">${esc(l)}</button>`:''}).join('')}</span>`;
+function refLabel(r){const [id,lab]=r.split('|');const d=docOf(id);const n=d?docName(d):idName(id);if(!n)return null;return n+(lab?' '+lab:'')+(d&&d.pre?' (시행 예정)':'')}
+const refBtns=(rs,seen=[])=>`<span class="refs">${rs.map(r=>{const l=refLabel(r);const [id,lab]=r.split('|');const d=docOf(id);/* 시행일이 지나면 'id'와 'id-f'가 같은 조문이 되므로 버튼은 한 번만 */if(d&&seen.some(s=>s[0]===d&&s[1]===lab))return '';seen.push([d,lab]);const c=/^qa_/.test(id)?' qa':(/^nf/.test(id)?' tech':'');return l?`<button type="button" class="ref${c}" data-r="${esc(r)}">${esc(l)}</button>`:''}).join('')}</span>`;
 function lawLink(d){const m=LAWM[d.law];if(!m)return '';if(m.cat==='notice'||d.kind==='appx'||d.no==='부칙')return encodeURI(m.url);return encodeURI(m.url+'/제'+d.no.replace(/의(\d+)$/,'조의$1').replace(/^(\d+)$/,'$1조'))}
 function lawMeta(l){const m=LAWM[l];return m?`시행 ${m.effective} · ${m.promulgation}`:''}
 
@@ -384,7 +384,7 @@ function lineHTML(text,lab){const t=target(lab);let h=0,o=0;const ls=text.split(
 function appxHTML(text,lab){const ls=text.split('\n');let at=-1;
   if(lab){const steps=[];if(/비고/.test(lab))steps.push(/^\s*(※\s*)?비고/);
     const ho=lab.match(/제(\d+(?:의\d+)?)호/);if(ho)steps.push(new RegExp('^\\s*'+ho[1]+'\\.\\s'));
-    const mo=lab.match(/호([가-힣])목/);if(mo)steps.push(new RegExp('^\\s*'+mo[1]+'\\.\\s'));
+    const mo=lab.match(/호([가-힣])목(의\d+)?/);if(mo)steps.push(new RegExp('^\\s*'+mo[1]+(mo[2]||'')+'\\.\\s'));
     let i=0;for(const re of steps){let j=i;while(j<ls.length&&!re.test(ls[j]))j++;if(j>=ls.length){at=-1;break}at=j;i=j+1}}
   return `<pre>${ls.map((l,i)=>i===at?`<mark class="hl">${esc(l)}</mark>`:esc(l)).join('\n')}</pre>`}
 async function openLaw(r){const [id,lab]=r.split('|');let d=docOf(id);if(!d&&REFP){await REFP;d=docOf(id)}if(!d)return;if(!SUM&&SUMP)await SUMP.catch(()=>{});const SB=d.kind==='qa'?'':sumBlock(d);
@@ -399,7 +399,8 @@ async function openLaw(r){const [id,lab]=r.split('|');let d=docOf(id);if(!d&&REF
     $('#lawm').classList.add('on');$('#lawB').scrollTop=0;const h=$('#lawB .hl');if(h)h.scrollIntoView({block:'center'});$('#lawClose').focus();return}
   const body=d.kind==='appx'?appxHTML(d.text,lab)+`<p class="meta">별표는 PDF에서 글자만 뽑아 칸이 어긋날 수 있어요. 표 모양은 원문 링크에서 확인하세요.</p>`:lineHTML(d.text,lab);
   const fut=d.futureVer?`<div class="fut"><b>시행 예정 개정(${esc(d.futureVer.future)} 시행)</b>\n${esc(d.futureVer.text)}</div>`:'';
-  $('#lawB').innerHTML=`${SB}<div class="lines">${body}</div>${fut}<p class="meta">${esc((LAWM[d.law]||{}).name||'')} · ${esc(lawMeta(d.law))} · <a href="${lawLink(d)}" target="_blank" rel="noopener">국가법령정보센터 원문</a></p>`;
+  /* 별표는 본문이 길어 시행 예정 부분을 위에 둠 */
+  $('#lawB').innerHTML=`${SB}${d.kind==='appx'?fut:''}<div class="lines">${body}</div>${d.kind==='appx'?'':fut}<p class="meta">${esc((LAWM[d.law]||{}).name||'')} · ${d.pre?esc(d.pre)+' 시행 예정본':esc(lawMeta(d.law))} · <a href="${lawLink(d)}" target="_blank" rel="noopener">국가법령정보센터 원문</a></p>`;
   $('#lawm').classList.add('on');$('#lawB').scrollTop=0;const hl=$('#lawB .hl');if(hl)hl.scrollIntoView({block:'center'});$('#lawClose').focus()}
 $('#lawClose').onclick=()=>$('#lawm').classList.remove('on');
 $('#lawm').addEventListener('click',e=>{if(e.target.id==='lawm')$('#lawm').classList.remove('on')});
@@ -632,12 +633,17 @@ $('#ask').addEventListener('submit',e=>{e.preventDefault();const q=$('#qin').val
 Promise.all(['laws','comic','siren','kb'].map(n=>fetch(`${BASE}d/${n}.json`).then(r=>{if(!r.ok)throw new Error(n);return r.json()}))).then(([l,c,s,k])=>{
   LAW=l;COMIC=c;SIREN=s;KB=k;for(const m of LAW.laws)LAWM[m.key]=m;
   const cur={};for(const a of LAW.articles){if(a.ver==='current'){a.kind='art';cur[a.law+'-'+a.no]=a;AMAP[a.id]=a;DOCS.push(a)}}
-  /* 시행일이 지난 '시행 예정' 개정은 현행으로 바꿔 보여 줌 (요약도 개정본 것을 씀) */
+  /* 시행일이 지난 '시행 예정' 개정은 현행으로 바꿔 보여 줌 (요약도 개정본 것을 씀)
+     카드의 '-f' 근거는 시행 전에는 개정본을, 지난 뒤에는 바뀐 현행을 엶 */
   const ymd=x=>{const m=String(x||'').match(/(\d{4})\.\s*(\d+)\.\s*(\d+)/);return m?new Date(+m[1],m[2]-1,+m[3]):null},NOW=new Date();
-  for(const a of LAW.articles){if(a.ver==='future'){const base=cur[a.law+'-'+a.no],eff=ymd(a.future),due=!!eff&&eff<=NOW;
-    if(base){if(due){base.text=a.text;base.title=a.title||base.title;base.sumKey=a.id;base.inForce=a.future}else base.futureVer=a}
-    else{a.kind='art';a.sumKey=a.law+'-'+a.no;if(due){a.inForce=a.future;a.id=a.law+'-'+a.no}else a.title=a.title+' (시행 예정)';AMAP[a.law+'-'+a.no]=a;DOCS.push(a)}}}
+  for(const a of LAW.articles){if(a.ver==='future'){const fid=a.id,base=cur[a.law+'-'+a.no],eff=ymd(a.future),due=!!eff&&eff<=NOW;
+    if(base){if(due){base.text=a.text;base.title=a.title||base.title;base.sumKey=a.id;base.inForce=a.future;AMAP[fid]=base}else{base.futureVer=a;AMAP[fid]={...a,kind:'art',sumKey:fid,pre:a.future,title:`${a.title||base.title} (${a.future} 시행 예정)`,path:a.path||base.path}}}
+    else{a.kind='art';a.sumKey=a.law+'-'+a.no;if(due){a.inForce=a.future;a.id=a.law+'-'+a.no}else{a.title=a.title+' (시행 예정)';a.pre=a.future}AMAP[a.law+'-'+a.no]=AMAP[fid]=a;DOCS.push(a)}}}
   for(const b of LAW.appendix){const d={id:b.law+'-별표'+b.no,law:b.law,no:b.no,title:b.title,text:b.text,kind:'appx',path:''};APPX[d.id]=d;DOCS.push(d)}
+  /* 시행 예정 별표: 시행 전에는 바뀌는 부분(add)만 덧붙여 보여 주고 검색에는 넣지 않음 */
+  for(const b of LAW.appendix_future||[]){const id=b.law+'-별표'+b.no,base=APPX[id],eff=ymd(b.future);if(!base)continue;
+    if(eff&&eff<=NOW){base.text=b.text;APPX[id+'-f']=base}
+    else{APPX[id+'-f']={...base,text:b.add,sumKey:id+'-f',pre:b.future,title:`${base.title} (${b.future} 시행 예정)`};base.futureVer={future:b.future,text:b.add}}}
   for(const d of DOCS){d.nt=norm(d.title);d.nx=norm(d.text);d.np=d.kind==='art'?norm(String(d.path||'').split('>').pop()):''}
   for(const p of COMIC.pages)p.nx=norm(p.text);
   for(const b of COMIC.bands)if(!b.cover)for(const a of b.arts)(BANDS_BY[a]=BANDS_BY[a]||[]).push(b);
