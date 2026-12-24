@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T11:54+09:00",
+ "updatedAt": "2026-12-24T12:12+09:00",
  "categories": [
   {
    "id": "sev",
@@ -71,6 +71,58 @@
   }
  ],
  "articles": [
+  {
+   "title": "자영업자 대출 연체율 사상 첫 1% 돌파…평균 빚은 3년째 감소",
+   "summary": "산업별 평균 대출액은 보건·사회복지업이 6억 5380만 원으로 가장 많았고, 농림어업(3억 3039만 원), 제조업(2억 7569만 원) 순이었다. 연체율은 건설업(2.08%), 사업지원·임대업(1.52%), 농림어업(1.50%) 순으로 높았다....",
+   "url": "https://n.news.naver.com/mnews/article/421/0009363660?sid=101",
+   "orig": "https://www.news1.kr/economy/trend/6397495",
+   "source": "뉴스1",
+   "published": "2026-12-24T12:00+09:00",
+   "cat": "sev",
+   "id": "5e5286373141",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "정인욱학술장학재단, 보호아동 생활환경 개선…“안전한 공간에서 자립...",
+   "summary": "기부에 그치지 않고 보호아동이 건강한 사회 구성원으로 성장할 수 있도록 장기적인 지원체계로 발전할 필요가 있다. 이것이 ESG 경영의 사회적 책임(S)을 실천하는 방향이다. 안상석 기자 dailyt@naver.com 데일리환경 안상석",
+   "url": "https://www.dailyt.co.kr/article/view/dlt202612240007",
+   "orig": "https://www.dailyt.co.kr/article/view/dlt202612240007",
+   "source": "dailyt.co.kr",
+   "published": "2026-12-24T11:56+09:00",
+   "cat": "tech",
+   "id": "2238b134ae44",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "DL이앤씨,플랜트 부문 임직원 대상 심야갑질 논란에도 임원 교체",
+   "summary": "한편, DL이앤씨는 지난달 시공 현장에서 발생한 노동자 추락 사망사고와 관련해 경찰과 고용노동부의 수사를 받고 있다. 다음은 DL이앤씨 인사 ◇ 승진 ▲ 강형구 안전감독원장(CSO) ◇ 신규 선임 ▲ 정성운 안전경영AX센터...",
+   "url": "https://www.livebiz.today/news/articleView.html?idxno=208028",
+   "orig": "https://www.livebiz.today/news/articleView.html?idxno=208028",
+   "source": "livebiz.today",
+   "published": "2026-12-24T11:54+09:00",
+   "cat": "law",
+   "id": "c9dff00cde64",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "김길성 중구청장, 직접 명동 거리로 나서 명동 인파 특별 안전관리 점검",
+   "summary": "일대 안전시설을 살폈다. 인파 밀집도를 실시간으로 알려주는 스마트 전광판과 미디어폴의 송출 상태를... 최근에는 시각 정보와 언어를 함께 이해하는 VLM 기반 기술이 도입돼 발전소 건설 현장 등에서 이상 징후 탐지...",
+   "url": "https://www.cnbizm.com/news/articleView.html?idxno=326018",
+   "orig": "https://www.cnbizm.com/news/articleView.html?idxno=326018",
+   "source": "cnbizm.com",
+   "published": "2026-12-24T11:54+09:00",
+   "cat": "tech",
+   "id": "2ef7f1e69c27",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
   {
    "title": "'갑질 논란' DL이앤씨, 노조에 회신 대신 '플랜트·안전' 인사 단행",
    "summary": "제보자 보호를 위해 경영진과 분리된 기구에 보고하도록 한 조치다. 3분기보고서에 퇴임이 기재된 배종식 플랜트사업본부장의 후임 인선도 이번 발표에 포함되지 않았다. 안전 부문에서는 안전실이 이사회 직할...",
@@ -262,7 +314,14 @@
    "published": "2026-12-24T11:23+09:00",
    "cat": "law",
    "id": "ead7c4742500",
-   "related": [],
+   "related": [
+    {
+     "source": "whitepaper.co.kr",
+     "url": "http://www.whitepaper.co.kr/news/articleView.html?idxno=270059",
+     "orig": "http://www.whitepaper.co.kr/news/articleView.html?idxno=270059",
+     "title": "DL이앤씨, 안전·플랜트 임원인사···안전관리 조직 감독원으로 격상"
+    }
+   ],
    "day": "2026-12-24",
    "watch": []
   },
