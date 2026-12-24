@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T15:54+09:00",
+ "updatedAt": "2026-12-24T16:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "데일리안",
    "cat": "tech",
    "day": "2026-12-24",
-   "count": 8
+   "count": 9
   },
   {
    "id": "7a8ee40abff2",
@@ -43,6 +43,24 @@
    "count": 6
   },
   {
+   "id": "bbc55852a418",
+   "title": "완도 김 공장서 60대 작업자 추락사",
+   "url": "https://n.news.naver.com/mnews/article/001/0016519352?sid=102",
+   "source": "연합뉴스",
+   "cat": "acc",
+   "day": "2026-12-24",
+   "count": 5
+  },
+  {
+   "id": "ba293e7d439b",
+   "title": "부산항만공사, 안전보건 상생협력사업 '우수기업' 선정",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3792273",
+   "source": "국제뉴스",
+   "cat": "law",
+   "day": "2026-12-24",
+   "count": 5
+  },
+  {
    "id": "ead7c4742500",
    "title": "DL이앤씨, 안전·플랜트 신규 임원 인사…안전감독원으로 격상",
    "url": "https://n.news.naver.com/mnews/article/001/0016518827?sid=102",
@@ -50,27 +68,126 @@
    "cat": "law",
    "day": "2026-12-24",
    "count": 5
-  },
-  {
-   "id": "d6e543f30b8b",
-   "title": "부산항만공사, 하반기 민·관 합동 안전점검 완료… 중대재해 예방 강화",
-   "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331258",
-   "source": "포인트데일리",
-   "cat": "hlt",
-   "day": "2026-12-24",
-   "count": 5
-  },
-  {
-   "id": "c42bb777ff04",
-   "title": "동아제약 천안공장 2026년 노사문화대상 장관상 수상",
-   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088309",
-   "source": "뉴스클레임",
-   "cat": "tech",
-   "day": "2026-12-24",
-   "count": 5
   }
  ],
  "articles": [
+  {
+   "title": "인천시설공단, 2027년 사업계획 확정…‘현장안전·시민안심’에 역량 ...",
+   "summary": "경영환경 변화와 현장 여건을 반영하기 위해 전문가 자문 등을 거쳐 실행 가능성과 사업 타당성을 검토했으며, 이를 바탕으로 총 44개 주요 사업계획을 수립했다. 특히 내년 사업은 공단이 관리하는 각종 시설의 안전관...",
+   "url": "https://www.viva100.com/article/20261224500637",
+   "orig": "https://www.viva100.com/article/20261224500637",
+   "source": "브릿지경제",
+   "published": "2026-12-24T16:48+09:00",
+   "cat": "tech",
+   "id": "7f03580c7ebf",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "'안전 사각지대' 없는 부산항 만든다···민관 합동점검 마쳐",
+   "summary": "작업장에서는 근로자의 추락·끼임·감전 등 주요 재해 유형별 안전조치 이행 여부와 현장 위험요인 개선 실태를 중점적으로 살폈다. 여객터미널 등 대국민 이용시설에서는 주요 시설물의 안전점검·진단 이행 여부와 기계...",
+   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508531",
+   "orig": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508531",
+   "source": "이뉴스투데이",
+   "published": "2026-12-24T16:43+09:00",
+   "cat": "hlt",
+   "id": "be6ae549e749",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "뜨거운 모래 위 노점상도 발길 멈췄다…브라질 리우, 사상 첫 최고 열파...",
+   "summary": "세부 경보 단계 기준이나 온열질환 피해 규모는 공개되지 않았다. 시 당국의 추가 지원 대책도 확인되지... 해변 노점상 멈춰 세운 더위…취약계층 주의 당부 관광객들이 더위를 피해 해변으로 몰리는 사이 야외 노동자들...",
+   "url": "https://www.g-enews.com/view.php?ud=202612241618178522fda4f5ab74_1",
+   "orig": "https://www.g-enews.com/view.php?ud=202612241618178522fda4f5ab74_1",
+   "source": "글로벌이코노믹",
+   "published": "2026-12-24T16:38+09:00",
+   "cat": "sev",
+   "id": "4eb605ee21de",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "조춘환 서울디지털대 건설시스템공학과 교수, 건축안전 유공 표창",
+   "summary": "그동안 서울시 건축안전자문단 위원으로 활동해 온 조 교수는 건축·해체공사장 안전점검, 기술자문, 사고... 입학지원서는 서울디지털대 입학지원센터에서 PC 또는 스마트폰으로 제출할 수 있다.",
+   "url": "http://www.ikld.kr/news/articleView.html?idxno=346412",
+   "orig": "http://www.ikld.kr/news/articleView.html?idxno=346412",
+   "source": "국토일보",
+   "published": "2026-12-24T16:34+09:00",
+   "cat": "tech",
+   "id": "f8155798aade",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "추미애 지사 \"설마 하는 마음이 사고 불러\"...복합재난 대응체계 강화",
+   "summary": "[사진=경기도] 경기도(지사 추미애)가 평택 화학물질 보관창고 선반 붕괴사고와 부천 공장 화재사고 등을... 지난 17일 평택시 청북읍의 한 화학물질 보관창고에서는 선반이 무너지면서 작업자 2명이 숨지고 1명이...",
+   "url": "https://www.ajunews.com/view/20261224160133616",
+   "orig": "https://www.ajunews.com/view/20261224160133616",
+   "source": "아주경제",
+   "published": "2026-12-24T16:32+09:00",
+   "cat": "acc",
+   "id": "075bb41c8a5d",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "추미애 \"평택·부천 사고는 설마 하는 마음 때문\"...예방행정 강조",
+   "summary": "추미애 경기도지사가 최근 평택 화학물질 보관창고 붕괴사고와 부천 공장 화재사고를 언급하며 잠재적... 특히 지난 17일 평택 화학물질 보관창고 선반 붕괴사고로 작업자 2명이 숨진 데 대해 유가족에게 깊은 애도를...",
+   "url": "https://www.newspim.com/news/view/20261224000949",
+   "orig": "https://www.newspim.com/news/view/20261224000949",
+   "source": "뉴스핌",
+   "published": "2026-12-24T16:30+09:00",
+   "cat": "tech",
+   "id": "249f548bf46f",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "수성구, 내관지 산책로 안전망 전면 보강···AI 관제부터 긴급출동까...",
+   "summary": "아우르는 스마트 안전관리 체계로 확대한다는 방침이다. 앞서 구는 2011년 대구에서 처음으로 CCTV 통합관제센터를 구축했으며, 2020년부터는 인공지능 영상분석 기술을 관내 CCTV에 순차적으로 적용해 관제 역량을...",
+   "url": "http://www.newsprime.co.kr/news/article.html?no=760756",
+   "orig": "http://www.newsprime.co.kr/news/article.html?no=760756",
+   "source": "프라임경제",
+   "published": "2026-12-24T16:24+09:00",
+   "cat": "tech",
+   "id": "3139affdcacc",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "[단독] GS건설, 현장 사망사고…자재 운반 기사 파일에 깔려",
+   "summary": "이 사고로 운전원 1명이 사망했다. 정확한 사고 경위와 원인은 확인 중이다. 특히 상장사에서 사망자가 1명... 재산상 손해가 없는 중대재해도 공시 대상이다. 올해 1월부터는 사업보고서 등 정기공시에도 중대재해 발생...",
+   "url": "https://www.joongangenews.com/news/articleView.html?idxno=573442",
+   "orig": "https://www.joongangenews.com/news/articleView.html?idxno=573442",
+   "source": "joongangenews.com",
+   "published": "2026-12-24T16:22+09:00",
+   "cat": "sev",
+   "id": "406a19808f79",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "추미애 \"평택 붕괴·부천 화재, '설마'가 부른 참사\" 안전대책 회의 주재",
+   "summary": "추 지사는 \"지난 17일 평택 화학물질 보관창고 선반 붕괴로 작업중이던 두 분이 목숨을 잃게 됐다\"며 \"이런 안타까운 사고는 예상치 못한 것이 아니라 설마하는 마음 때문에 일어난다. 좀더 엄격한 기준과 위험요인을...",
+   "url": "https://n.news.naver.com/mnews/article/008/0005460078?sid=102",
+   "orig": "https://www.mt.co.kr/policy/2026/12/24/2026122416000518224",
+   "source": "머니투데이",
+   "published": "2026-12-24T16:20+09:00",
+   "cat": "sev",
+   "id": "fc3d488a45b5",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
   {
    "title": "경기도, 안전관리위원회 개최... 추미애 \"시설투자 과감하게 요구하고 ...",
    "summary": "추 지사는 \"지난 17일 평택 화학물질 보관창고 선반 붕괴로 작업중이던 두 분이 목숨을 잃게 됐다. 유가족께 깊은 애도와 위로를 먼저 드린다\"며 \"이런 안타까운 사고는 예상치 못한 것이 아니라 설마하는 마음 때문에...",
@@ -373,7 +490,14 @@
    "published": "2026-12-24T15:08+09:00",
    "cat": "law",
    "id": "76587f6a7c9d",
-   "related": [],
+   "related": [
+    {
+     "source": "한국경제",
+     "url": "https://magazine.hankyung.com/job-joy/article/202612241159d",
+     "orig": "https://magazine.hankyung.com/job-joy/article/202612241159d",
+     "title": "백승열 음저협 사무처장, 행정안전부 장관 표창 수상"
+    }
+   ],
    "day": "2026-12-24",
    "watch": []
   },
@@ -412,7 +536,14 @@
    "published": "2026-12-24T14:58+09:00",
    "cat": "sev",
    "id": "a402eff3ca6c",
-   "related": [],
+   "related": [
+    {
+     "source": "광주일보",
+     "url": "http://www.kwangju.co.kr/article.php?aid=1798096800806667006",
+     "orig": "http://www.kwangju.co.kr/article.php?aid=1798096800806667006",
+     "title": "완도 김 가공공장서 탱크 내부 청소하던 60대 노동자 추락해 숨져"
+    }
+   ],
    "day": "2026-12-24",
    "watch": []
   },
@@ -496,6 +627,18 @@
      "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000097671",
      "orig": "https://www.jnilbo.com/news/articleView.html?idxno=90000097671",
      "title": "완도 김 가공공장서 60대 작업자 추락사"
+    },
+    {
+     "source": "디지털타임스",
+     "url": "https://n.news.naver.com/mnews/article/029/0003066181?sid=102",
+     "orig": "https://www.dt.co.kr/article/12102331?ref=naver",
+     "title": "[속보] 완도 김 공장서 60대 작업자 탱크 수리 중 3m 아래로 추락 사망"
+    },
+    {
+     "source": "남도일보",
+     "url": "https://www.namdonews.com/news/articleView.html?idxno=933152",
+     "orig": "https://www.namdonews.com/news/articleView.html?idxno=933152",
+     "title": "완도 김 공장서 수리 작업하던 60대 추락해 숨져"
     }
    ],
    "day": "2026-12-24",
@@ -855,6 +998,24 @@
      "url": "https://n.news.naver.com/mnews/article/277/0005860810?sid=102",
      "orig": "https://view.asiae.co.kr/article/2026122413525679979",
      "title": "부산항만공사, 대·중소기업 안전보건 상생협력 우수기업 선정… 2년 연..."
+    },
+    {
+     "source": "bbsi.co.kr",
+     "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127071",
+     "orig": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127071",
+     "title": "부산항만공사, 안전보건 상생협력사업 2년 연속 우수기업 선정"
+    },
+    {
+     "source": "브릿지경제",
+     "url": "https://www.viva100.com/article/20261224500609",
+     "orig": "https://www.viva100.com/article/20261224500609",
+     "title": "부산항만공사, 안전보건 상생협력 2년 연속 우수기업…중대재해 예방 강..."
+    },
+    {
+     "source": "머니투데이",
+     "url": "https://n.news.naver.com/mnews/article/008/0005460103?sid=102",
+     "orig": "https://www.mt.co.kr/policy/2026/12/24/2026122416442073527",
+     "title": "부산항만공사 안전보건 상생협력 2년 연속 '우수기업'"
     }
    ],
    "day": "2026-12-24",
@@ -1254,7 +1415,14 @@
    "published": "2026-12-24T11:34+09:00",
    "cat": "tech",
    "id": "46f32d4352cd",
-   "related": [],
+   "related": [
+    {
+     "source": "financialpost.co.kr",
+     "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=308705",
+     "orig": "https://www.financialpost.co.kr/news/articleView.html?idxno=308705",
+     "title": "포항제철소, 한파 대비 근로자·설비 보호 총력"
+    }
+   ],
    "day": "2026-12-24",
    "watch": []
   },
@@ -1628,6 +1796,12 @@
      "url": "https://news.dealsitetv.com/articles/180490",
      "orig": "https://news.dealsitetv.com/articles/180490",
      "title": "DL이앤씨, 안전·플랜트 강화 위한 인사 단행"
+    },
+    {
+     "source": "srtimes.kr",
+     "url": "http://www.srtimes.kr/news/articleView.html?idxno=221321",
+     "orig": "http://www.srtimes.kr/news/articleView.html?idxno=221321",
+     "title": "DL이앤씨, 안전·플랜트 임원인사 단행… 안전감독원 격상"
     }
    ],
    "day": "2026-12-24",
@@ -2261,6 +2435,12 @@
      "url": "https://www.todayenergy.kr/news/articleView.html?idxno=307501",
      "orig": "https://www.todayenergy.kr/news/articleView.html?idxno=307501",
      "title": "서부발전, 어린이 등굣길 교통안전 캠페인 진행"
+    },
+    {
+     "source": "thebigdata.co.kr",
+     "url": "https://www.thebigdata.co.kr/view.php?ud=202612241556467728d0a8833aad_23",
+     "orig": "https://www.thebigdata.co.kr/view.php?ud=202612241556467728d0a8833aad_23",
+     "title": "서부발전, 태안경찰서와 어린이 등굣길 교통안전 캠페인...발전 5사 중 ..."
     }
    ],
    "day": "2026-12-24",
