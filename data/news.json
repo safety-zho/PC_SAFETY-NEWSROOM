@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T08:53+09:00",
+ "updatedAt": "2026-12-24T09:54+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,6 +25,15 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
+   "id": "91a0504ccf8f",
+   "title": "서부발전, 태안경찰서와 어린이 등굣길 교통안전 캠페인",
+   "url": "https://n.news.naver.com/mnews/article/119/0003170215?sid=101",
+   "source": "데일리안",
+   "cat": "tech",
+   "day": "2026-12-24",
+   "count": 5
+  },
+  {
    "id": "0751834115f4",
    "title": "반복되는 철도사고 막는다…선로작업 통합관리·운전실 CCTV 의무화",
    "url": "https://www.etoday.co.kr/news/view/2664717",
@@ -34,29 +43,20 @@
    "count": 3
   },
   {
-   "id": "511bf94a9020",
-   "title": "\"안전모 안 써도 신고 대상\"…중대재해 위험 제보하면 최대 500만 원 포...",
-   "url": "https://n.news.naver.com/mnews/article/660/0000124326?sid=101",
-   "source": "ikbc.co.kr",
-   "cat": "law",
-   "day": "2026-12-24",
-   "count": 1
-  },
-  {
-   "id": "ff10076207ac",
-   "title": "울산시, 2차 공공기관 지방이전 12곳 유치… 도시 경쟁력 강화",
-   "url": "https://n.news.naver.com/mnews/article/382/0001312313?sid=102",
-   "source": "동아일보",
-   "cat": "tech",
-   "day": "2026-12-24",
-   "count": 1
-  },
-  {
-   "id": "e536c4961f21",
-   "title": "HD현대중공업 이주노동자가 말하지 못할 때, 안전도 위태로워진다",
-   "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=238415",
-   "source": "매일노동뉴스",
+   "id": "4ab2505ce451",
+   "title": "대전소방본부, 내년 예산 2331억 원…현장 대응·시민 안전 강화",
+   "url": "https://n.news.naver.com/mnews/article/629/0000565011?sid=102",
+   "source": "tf.co.kr",
    "cat": "hlt",
+   "day": "2026-12-24",
+   "count": 1
+  },
+  {
+   "id": "f9e05e0b55a1",
+   "title": "'안전 전담 임원 둬도 대표 책임 명시?'…건설업계, 중대재해처벌법 개...",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=308580",
+   "source": "financialpost.co.kr",
+   "cat": "law",
    "day": "2026-12-24",
    "count": 1
   },
@@ -71,6 +71,291 @@
   }
  ],
  "articles": [
+  {
+   "title": "[초점] 고위험 업종 200명부터 안전관리 전담 추진…풍력 작업·화재 대...",
+   "summary": "고위험 업종의 안전관리자 전담 기준을 상시근로자 300명 이상에서 200명 이상으로 낮추는 방안이 추진된다.... 계획서에는 작업 순서와 인력별 역할, 장비 성능, 추락·낙하·끼임·전도·감전 등의 예방대책을 반영한다....",
+   "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206504",
+   "orig": "https://www.energydaily.co.kr/news/articleView.html?idxno=206504",
+   "source": "energydaily.co.kr",
+   "published": "2026-12-24T09:50+09:00",
+   "cat": "acc",
+   "id": "ecdea58a2f79",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "우림씨엠, 품질·안전보건경영 강화… ESG 기반 기업 경쟁력 제고",
+   "summary": "최근 건설 및 플랜트 산업에서 협력기업의 ESG 관리 역량과 안전보건 수준에 대한 요구가 높아지는 만큼, 이번 진단평가와 국제표준 인증 취득은 거래처 신뢰도 향상과 공급망 ESG 대응, 신규 수주 경쟁력 확보에도...",
+   "url": "https://www.gokorea.kr/news/articleView.html?idxno=890369",
+   "orig": "https://www.gokorea.kr/news/articleView.html?idxno=890369",
+   "source": "gokorea.kr",
+   "published": "2026-12-24T09:50+09:00",
+   "cat": "tech",
+   "id": "048d0252ac5a",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "대전소방본부, 내년 예산 2331억 원…현장 대응·시민 안전 강화",
+   "summary": "소방공무원 특수건강진단에는 6억 5840만 원을 편성했다. 출동 대원 급식비는 실제 현장 활동 인원을 반영하도록 산정 기준을 바꿨다. 기존 출동차량 대수에서 현장 활동 대원 수를 기준으로 변경하면서 본부와...",
+   "url": "https://n.news.naver.com/mnews/article/629/0000565011?sid=102",
+   "orig": "https://news.tf.co.kr/read/national/2405147.htm",
+   "source": "tf.co.kr",
+   "published": "2026-12-24T09:46+09:00",
+   "cat": "hlt",
+   "id": "4ab2505ce451",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "'안전관리도 스마트하게'…삼천리, 첨단기술로 도시가스 사고 예방",
+   "summary": "디지털 기술을 활용한 사전 예방에도 주력하고 있다. 삼천리는 지리정보 기반 통합시설물관리시스템(GIS)을 통해 공급권역 내 도시가스 시설을 관리하고 있으며 2017년 국내 최초로 도입한 IoT 기반 스마트안전관리시스템...",
+   "url": "https://n.news.naver.com/mnews/article/123/0002396867?sid=101",
+   "orig": "http://www.joseilbo.com/news/news_read.php?uid=582537&class=17&grp=",
+   "source": "joseilbo.com",
+   "published": "2026-12-24T09:39+09:00",
+   "cat": "tech",
+   "id": "fef2c64cbc20",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "철도 선로작업 전 과정 실시간 공유…정부, 사고 예방체계 전환",
+   "summary": "국토교통부는 반복적으로 발생하는 철도장애·사고를 근절하기 위해 관계기관 합동 '철도안전 강화... 소통장치로 작업자의 선로 진입을 줄인다. 운전실 CCTV 의무화는 2029년까지 추진하며 기관사의 운전 중 휴대전화...",
+   "url": "https://www.bizwork.co.kr/news/articleView.html?idxno=422097",
+   "orig": "https://www.bizwork.co.kr/news/articleView.html?idxno=422097",
+   "source": "bizwork.co.kr",
+   "published": "2026-12-24T09:38+09:00",
+   "cat": "tech",
+   "id": "d81b71e5d3ba",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "서부발전, 혁신경영대상 수상·교통안전 캠페인으로 내실과 상생 행보 ...",
+   "summary": "한국서부발전(사장 이정복)이 본사가 위치한 태안 지역에서 어린이 교통안전 캠페인을 펼치는 한편, 친환경 에너지전환과 인공지능(AI) 기술 활용 성과를 인정받아 경영학계 시상을 받았다. 서부발전은 지난 23일 충남...",
+   "url": "https://www.pressman.kr/news/articleView.html?idxno=105118",
+   "orig": "https://www.pressman.kr/news/articleView.html?idxno=105118",
+   "source": "pressman.kr",
+   "published": "2026-12-24T09:36+09:00",
+   "cat": "tech",
+   "id": "f0ced2b979f0",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "'안전 전담 임원 둬도 대표 책임 명시?'…건설업계, 중대재해처벌법 개...",
+   "summary": "명시하는 중대재해처벌법 개정안에 반대했다. 대표이사가 회사 전체의 안전 예산을 정하고 현장별 집행... 서 의원 등이 입법 배경으로 든 건설 현장 사망 사고에서는 안전 관련 서류의 최종 결재자도 법원의 판단 근거가...",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=308580",
+   "orig": "https://www.financialpost.co.kr/news/articleView.html?idxno=308580",
+   "source": "financialpost.co.kr",
+   "published": "2026-12-24T09:32+09:00",
+   "cat": "law",
+   "id": "f9e05e0b55a1",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "[위클리오늘] 산업일반 소식_GC녹십자, 동아제약(12.24)",
+   "summary": "천안공장이 고용노동부장관상을 수상하고 기념사진을 촬영하고 있다. (왼쪽부터) 이성재 동아제약... 천안공장은 노사 간 소통을 통해 근로자 의견을 현장에 반영하고 근무환경과 안전보건 개선을 추진해 왔다. 노후...",
+   "url": "http://www.weeklytoday.com/news/articleView.html?idxno=806786",
+   "orig": "http://www.weeklytoday.com/news/articleView.html?idxno=806786",
+   "source": "weeklytoday.com",
+   "published": "2026-12-24T09:32+09:00",
+   "cat": "law",
+   "id": "e88cabe0c41d",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "국토부, 첨단 장비 활용 등 통해 철도 사고에 사전 대응키로",
+   "summary": "철도 사고가 최근 들어 감소세를 보이고 있으나 작업자 사망, 탈선 등 동일 유형의 피해가 반복되고 있는... 선로 작업자 간 충돌을 막고자 중앙·지역관제실의 실시간 소통을 지원하는 자동화 시스템도 이달 중...",
+   "url": "https://n.news.naver.com/mnews/article/658/0000164819?sid=101",
+   "orig": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261224.99099008091",
+   "source": "국제신문",
+   "published": "2026-12-24T09:27+09:00",
+   "cat": "acc",
+   "id": "42b196497e53",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "中 산시성 화학공장 폭발…근로자 5명 실종·1명 경상",
+   "summary": "는 사고 당시 공장에서 근무하던 15명 중 9명이 구조됐다고 전했다. 현지 당국은 소방과 공안 등을 동원해 인근 주민들을 대피시키고 공장 주변의 환경 오염 여부를 점검했다. 신장현 응급관리국은 현장에서 구조 작업과...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009363116?sid=104",
+   "orig": "https://www.news1.kr/world/northeast-asia/6397502",
+   "source": "뉴스1",
+   "published": "2026-12-24T09:26+09:00",
+   "cat": "acc",
+   "id": "749b9636b0d9",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "김동민 한전 안전혁신단장 \"설계자부터 작업자까지 제 역할 다하면 중대...",
+   "summary": "오를 작업자도 알고 있는지가 사고 예방의 관건이라는 얘기다. 김 단장은 전기공사 현장의 안전을 좌우하는... 한 현장에서도 감전과 추락, 끼임 등 여러 위험에 동시에 노출될 수 있다. 같은 배전선로 공사라도 날씨와...",
+   "url": "https://www.electimes.com/news/articleView.html?idxno=376481",
+   "orig": "https://www.electimes.com/news/articleView.html?idxno=376481",
+   "source": "electimes.com",
+   "published": "2026-12-24T09:24+09:00",
+   "cat": "tech",
+   "id": "6a32ae85c8e8",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "약사회 \"안전상비약 품목 확대 철회…공공심야약국 확충해야\"",
+   "summary": "구성과 고시 개정 추진을 즉각 중단해야 한다. 판매업소 전수조사와 종업원 교육 등 현행 제도의 실효성 있는 안전관리 대책부터 마련해야 한다. 야간·휴일 의약품 이용 공백 해소를 국가의 중점 보건의료사업으로 삼고...",
+   "url": "https://www.dailypharm.com/user/news/346086?REFERER=NP",
+   "orig": "https://www.dailypharm.com/user/news/346086?REFERER=NP",
+   "source": "데일리팜",
+   "published": "2026-12-24T09:22+09:00",
+   "cat": "law",
+   "id": "83edfc4739b0",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "서부발전, 태안경찰서와 어린이 등굣길 교통안전 캠페인",
+   "summary": "이번 캠페인은 지역사회 안전문화 확산과 공기업의 사회적 책임 이행을 통한 환경·사회·지배구조(ESG) 경영 실천의 일환으로 마련됐다. 참가자들은 등교하는 백화초등학교 학생 600여명에게 횡단보도를 건널 때 지켜야 할...",
+   "url": "https://n.news.naver.com/mnews/article/119/0003170215?sid=101",
+   "orig": "https://www.dailian.co.kr/news/view/1731524/?sc=Naver",
+   "source": "데일리안",
+   "published": "2026-12-24T09:16+09:00",
+   "cat": "tech",
+   "id": "91a0504ccf8f",
+   "related": [
+    {
+     "source": "뉴스1",
+     "url": "https://n.news.naver.com/mnews/article/421/0009363126?sid=102",
+     "orig": "https://www.news1.kr/local/daejeon-chungnam/6397519",
+     "title": "서부발전, 태안서 초등생 600여명 대상 등굣길 교통안전 캠페인"
+    },
+    {
+     "source": "매일경제",
+     "url": "https://n.news.naver.com/mnews/article/009/0005782162?sid=101",
+     "orig": "https://www.mk.co.kr/article/12241955",
+     "title": "“지역사회 안전문화 확산”…서부발전, 어린이 등굣길 교통안전 캠페인"
+    },
+    {
+     "source": "한스경제",
+     "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898026",
+     "orig": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898026",
+     "title": "서부발전, 태안경찰서와 어린이 등굣길 안전 지킨다"
+    },
+    {
+     "source": "epj.co.kr",
+     "url": "http://www.epj.co.kr/news/articleView.html?idxno=40104",
+     "orig": "http://www.epj.co.kr/news/articleView.html?idxno=40104",
+     "title": "서부발전, 태안경찰서와 어린이 등굣길 교통안전 캠페인 전개"
+    }
+   ],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "동아제약 천안공장 2026년 노사문화대상 장관상 수상",
+   "summary": "우수기업, 에스티팜은 2021년 노사문화대상 대통령상을 수상한 바 있습니다. 제약·제조업계 전반에서 중대재해 예방과 ESG 경영 강화를 위해 노사 협력으로 현장 안전보건 체계를 다지는 움직임이 늘고 있습니다.",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088309",
+   "orig": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088309",
+   "source": "뉴스클레임",
+   "published": "2026-12-24T09:12+09:00",
+   "cat": "tech",
+   "id": "c42bb777ff04",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "철도사고 반복에 안전관리체계 전면 손질…관제 통합·자동화 추진",
+   "summary": "하지만 작업자 사망사고와 열차 탈선이 이어지고 있으며 운행장애도 매년 130~140회 발생하고 있다. 최근... 차량과 작업자 간 의사소통을 돕는 웨어러블 장치도 시범 도입한다. 기관사의 운전 중 휴대전화 사용을...",
+   "url": "https://www.asiatime.co.kr/article/20261224500031",
+   "orig": "https://www.asiatime.co.kr/article/20261224500031",
+   "source": "asiatime.co.kr",
+   "published": "2026-12-24T09:10+09:00",
+   "cat": "acc",
+   "id": "96e5c25eb3a1",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "안산시 노사민정, 중대재해 예방과 안전한 일터 조성 위한 공동선언문 ...",
+   "summary": "정원희 고용노동부 안산지청장, 이성균 안산상공회의소 사무처장 등 노사민정 대표와 노동조합·기업 관계자 100여 명이 참석했다. 공동선언은 노동자의 생명과 안전을 최우선 가치로 삼고 산업현장에 안전문화를...",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2034959",
+   "orig": "https://www.m-i.kr/news/articleView.html?idxno=2034959",
+   "source": "m-i.kr",
+   "published": "2026-12-24T09:10+09:00",
+   "cat": "law",
+   "id": "83ab51aa00a4",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "안전보건공단, 17개국 외국인 근로자 참여 ‘안전보건교육 교재’ 현장...",
+   "summary": "산업 현장의 외국인 근로자 비중이 늘어나면서 언어 장벽으로 인한 안전사고 예방이 핵심 과제로 떠오른 가운데, 한국산업안전보건공단(이하 안전보건공단)이 번역된 안전보건교육 교재를 실제 외국인 근로자에게 직접...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002741243?sid=101",
+   "orig": "https://biz.heraldcorp.com/article/10979265?ref=naver",
+   "source": "헤럴드경제",
+   "published": "2026-12-24T09:10+09:00",
+   "cat": "tech",
+   "id": "1ca19d338591",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "무사고 안전운행 다짐부터 동료 응원까지…서울 지하철 로비에 걸린 202...",
+   "summary": "정종엽 서울교통공사 경영지원실장은 각양각색의 바람 사이로 시민의 안전을 우선하고 동료의 행복을 기원하는 진심을 확인할 수 있었다며 앞으로도 부서와 직급의 벽을 허물고 서로 소통하며 즐겁게 일하는 근무 환경을...",
+   "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98742",
+   "orig": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98742",
+   "source": "더페어",
+   "published": "2026-12-24T09:10+09:00",
+   "cat": "tech",
+   "id": "a92fe0257177",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "휴머노이드 동료에 다칠 뻔한 김과장… 사고는 누가 책임지나",
+   "summary": "작업장에는 휴머노이드 로봇 5대가 대기하고 있다. 사측이 생산성을 높이겠다며 3개월 전 도입한 ‘기계... 특히 인간과 휴머노이드 로봇이 협업하는 과정에서 물리적 충돌 등 인간 노동자의 부상 가능성이 커질 수 있다는...",
+   "url": "https://n.news.naver.com/mnews/article/005/0001893189?sid=102",
+   "orig": "https://www.kmib.co.kr/article/20261223502038",
+   "source": "국민일보",
+   "published": "2026-12-24T09:03+09:00",
+   "cat": "acc",
+   "id": "431bf6ba20bf",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "[초동시각]방파제 낚시 금지, 안전도 어촌도 못 지킨다",
+   "summary": "2022년 중대재해처벌법 시행으로 대형 방파제에서 사망사고가 나면 관리기관장이 징역형을 받을 수 있게 되자 많은 곳에서 방파제를 폐쇄했다. 이후 거제 등 방파제가 막힌 일부 지역에서는 상권 매출이 절반으로 줄었다....",
+   "url": "https://n.news.naver.com/mnews/article/277/0005860585?sid=110",
+   "orig": "https://view.asiae.co.kr/article/2026122317010531610",
+   "source": "아시아경제",
+   "published": "2026-12-24T09:00+09:00",
+   "cat": "law",
+   "id": "2adf55da3a54",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
   {
    "title": "\"안전모 안 써도 신고 대상\"…중대재해 위험 제보하면 최대 500만 원 포...",
    "summary": "떨어짐, 끼임, 부딪힘, 깔림·뒤집힘, 맞음, 화재 등 6대 중대재해 유형으로 신고 유형을 구체화했습니다. 건물... 기본적인 안전조치이자 떨어짐 사고에서 노동자의 생명을 지키는 마지막 수단인 만큼 현장 이행을...",
@@ -678,7 +963,14 @@
    "published": "2026-12-23T19:14+09:00",
    "cat": "tech",
    "id": "6ea1eaba2fcd",
-   "related": [],
+   "related": [
+    {
+     "source": "eroun.net",
+     "url": "https://www.eroun.net/news/articleView.html?idxno=100367",
+     "orig": "https://www.eroun.net/news/articleView.html?idxno=100367",
+     "title": "고창지역자활센터, 중대재해 예방 안전교육…\"안심하고 일하는 일터 조..."
+    }
+   ],
    "day": "2026-12-23",
    "watch": []
   },
@@ -1826,7 +2118,14 @@
    "published": "2026-12-23T15:24+09:00",
    "cat": "tech",
    "id": "a3a03e3681a0",
-   "related": [],
+   "related": [
+    {
+     "source": "국제뉴스",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3791616",
+     "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3791616",
+     "title": "음성군, 2027년 농작업 안전관리자 공개 채용…농가 안전 컨설팅"
+    }
+   ],
    "day": "2026-12-23",
    "watch": []
   },
@@ -3213,6 +3512,12 @@
      "url": "https://www.cbci.co.kr/news/articleView.html?idxno=638796",
      "orig": "https://www.cbci.co.kr/news/articleView.html?idxno=638796",
      "title": "'안전일터 포상금' 내년 1월 28일 시행…중대재해 위험 신고에 5만~500만..."
+    },
+    {
+     "source": "impacton.net",
+     "url": "https://www.impacton.net/news/articleView.html?idxno=31255",
+     "orig": "https://www.impacton.net/news/articleView.html?idxno=31255",
+     "title": "【데일리 ESG 정책 브리핑】중대재해 위험 신고 포상금 최대 500만원·대..."
     }
    ],
    "day": "2026-12-23",
@@ -3337,7 +3642,14 @@
    "published": "2026-12-23T11:55+09:00",
    "cat": "tech",
    "id": "b1f1e6722e08",
-   "related": [],
+   "related": [
+    {
+     "source": "FETV",
+     "url": "https://www.fetv.co.kr/news/articleView.html?idxno=315903",
+     "orig": "https://www.fetv.co.kr/news/articleView.html?idxno=315903",
+     "title": "중흥그룹, 품질·안전 우수한 협력사 28곳 포상금·입찰 기회 확대"
+    }
+   ],
    "day": "2026-12-23",
    "watch": []
   },
@@ -3772,6 +4084,12 @@
      "url": "https://n.news.naver.com/mnews/article/629/0000564646?sid=101",
      "orig": "https://news.tf.co.kr/read/economy/2404719.htm",
      "title": "롯데바이오로직스, 안전보건·환경경영 국제표준인증 획득"
+    },
+    {
+     "source": "medigatenews.com",
+     "url": "https://www.medigatenews.com/news/711877997",
+     "orig": "https://www.medigatenews.com/news/711877997",
+     "title": "롯데바이오로직스, ISO 45001·14001 인증 획득…안전보건·환경경영 체..."
     }
    ],
    "day": "2026-12-23",
