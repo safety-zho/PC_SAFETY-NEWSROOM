@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T09:54+09:00",
+ "updatedAt": "2026-12-24T10:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "데일리안",
    "cat": "tech",
    "day": "2026-12-24",
-   "count": 5
+   "count": 7
   },
   {
    "id": "0751834115f4",
@@ -43,34 +43,406 @@
    "count": 3
   },
   {
-   "id": "4ab2505ce451",
-   "title": "대전소방본부, 내년 예산 2331억 원…현장 대응·시민 안전 강화",
-   "url": "https://n.news.naver.com/mnews/article/629/0000565011?sid=102",
-   "source": "tf.co.kr",
-   "cat": "hlt",
-   "day": "2026-12-24",
-   "count": 1
-  },
-  {
-   "id": "f9e05e0b55a1",
-   "title": "'안전 전담 임원 둬도 대표 책임 명시?'…건설업계, 중대재해처벌법 개...",
-   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=308580",
-   "source": "financialpost.co.kr",
+   "id": "55a18335751c",
+   "title": "국토부, 철도안전 강화 종합대책 발표…내년 7월부터 선로작업 전 과정...",
+   "url": "https://idsn.co.kr/news/view/1065576329471354",
+   "source": "idsn.co.kr",
    "cat": "law",
    "day": "2026-12-24",
-   "count": 1
+   "count": 2
   },
   {
-   "id": "456a5dc1831d",
-   "title": "사망·탈선 사고 반복…국토부, 철도안전 구조 손질",
-   "url": "https://n.news.naver.com/mnews/article/629/0000564971?sid=101",
-   "source": "tf.co.kr",
-   "cat": "sev",
+   "id": "d6e543f30b8b",
+   "title": "부산항만공사, 하반기 민·관 합동 안전점검 완료… 중대재해 예방 강화",
+   "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331258",
+   "source": "포인트데일리",
+   "cat": "hlt",
    "day": "2026-12-24",
-   "count": 1
+   "count": 2
+  },
+  {
+   "id": "d2aeecf74f59",
+   "title": "울산과학대, 4개 대학 연합 복합재난 대응 '세이프톤' 개최",
+   "url": "https://news.unn.net/news/articleView.html?idxno=603239",
+   "source": "unn.net",
+   "cat": "tech",
+   "day": "2026-12-24",
+   "count": 2
   }
  ],
  "articles": [
+  {
+   "title": "반복되는 철도사고 막는다…국토부, 안전관리 체계 전면 개편",
+   "summary": "철도사고가 전반적인 감소세를 보이고 있지만 작업자 사망과 열차 탈선 등 유사 사고가 반복되면서 정부가... 차량 제작기간 중 현장검사를 의무화하고 고장이 잦은 주요 부품의 정비 기준도 강화한다. 이와 함께 트램...",
+   "url": "https://n.news.naver.com/mnews/article/138/0002253266?sid=101",
+   "orig": "https://www.ddaily.co.kr/page/view/2026122410261268078",
+   "source": "디지털데일리",
+   "published": "2026-12-24T10:50+09:00",
+   "cat": "acc",
+   "id": "2037150076c5",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "스펀지 제조공장서 ‘끼임 사고’…50대 지게차 운전기사 사망",
+   "summary": "경기 시흥시의 한 스펀지 제조공장에서 적재 작업을 하던 지게차 운전기사가 끼임 사고로 사망했다. 23일 시흥경찰서에 따르면 전날 오전 5시 15분쯤 시흥시 정왕동에 있는 스펀지 제조공장에서 50대 남성 A씨가...",
+   "url": "https://n.news.naver.com/mnews/article/021/0002842320?sid=102",
+   "orig": "https://www.munhwa.com/article/11641027?ref=naver",
+   "source": "문화일보",
+   "published": "2026-12-24T10:49+09:00",
+   "cat": "sev",
+   "id": "10dc807e073a",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "DL이앤씨, 안전·플랜트사업 경쟁력 강화 위한 임원인사 단행",
+   "summary": "건설업은 다수의 협력업체와 근로자가 여러 공정에 참여하는 산업인 만큼 본사 차원의 안전관리 정책이 개별 건설현장에서도 실질적으로 이행될 수 있도록 관리·감독 체계를 구축하는 것이 중요하다. 플랜트사업...",
+   "url": "http://www.econonews.co.kr/news/articleView.html?idxno=449142",
+   "orig": "http://www.econonews.co.kr/news/articleView.html?idxno=449142",
+   "source": "econonews.co.kr",
+   "published": "2026-12-24T10:46+09:00",
+   "cat": "law",
+   "id": "00c6a84abaec",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "아톤, 삼동보이스타운에 디지털 안전 후원금 전달",
+   "summary": "아동복지시설 내 아이들이 스마트폰과 태블릿을 안전하게 사용할 수 있도록 후원금이 전달됐다. 유해정보... 아톤은 1999년 설립된 디지털 금융 신뢰 인프라 기술 기업이다. 국내 최초 모바일 증권거래(MTS) 서비스를...",
+   "url": "https://n.news.naver.com/mnews/article/092/0002450859?sid=105",
+   "orig": "https://zdnet.co.kr/view/?no=20261224103813",
+   "source": "지디넷코리아",
+   "published": "2026-12-24T10:39+09:00",
+   "cat": "tech",
+   "id": "4cf4af457ac8",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "DL이앤씨 \"안전 강화 차원 강형구 안전감독원장 승진\"",
+   "summary": "한편 DL이앤씨에선 지난달 국립새만금수목원조성사업 현장서 노동자 1명이 사망하는 사고가 났다. 해당 현장 중수처리시설에서 기계설비 기자재를 설치하기 위해 천공 작업 중 PIT(개구부)로 추락한 노동자 1명이 숨진...",
+   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=252288",
+   "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=252288",
+   "source": "안전신문",
+   "published": "2026-12-24T10:38+09:00",
+   "cat": "law",
+   "id": "a725d38b4c3f",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "동아제약 천안공장, 50여년 무분규 노사관계 결실…고용부 장관상 수상",
+   "summary": "동아제약은 천안공장이 지난 23일 고용노동부가 주관하는 '2026년 노사문화대상'에서 고용노동부장관상을... 노사 간 협의를 기반으로 근로환경 개선과 산업현장 안전관리 수준을 높여온 점에서 높은 평가를 받았다....",
+   "url": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134561",
+   "orig": "http://www.dailysmart.co.kr/news/articleView.html?idxno=134561",
+   "source": "dailysmart.co.kr",
+   "published": "2026-12-24T10:36+09:00",
+   "cat": "law",
+   "id": "1e6c4993b63f",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "부산항만공사, 하반기 민·관 합동점검 마무리…후속 시정 관리 돌입",
+   "summary": "이번 조사는 중대재해처벌법상 의무 이행은 물론 산업안전보건법·전기안전관리법 등 관계 법령 준수 여부와 위기 대응 매뉴얼 작동성을 함께 검증했다. 국제·연안여객터미널 대피 체계와 작업장 안전조치 이행...",
+   "url": "https://www.betanews.net/article/view/beta202612240062",
+   "orig": "https://www.betanews.net/article/view/beta202612240062",
+   "source": "betanews.net",
+   "published": "2026-12-24T10:36+09:00",
+   "cat": "hlt",
+   "id": "b404c8598c67",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "한국사회보장정보원, 광진구 자율방범대에 400만 원 상당 방한·안전용...",
+   "summary": "한국사회보장정보원 김정수 경영기획본부장(왼쪽 첫 번째)이 23일 광진구 자율방범대에 400만 원 상당의... (한국사회보장정보원) 한국사회보장정보원(원장 김현준)이 겨울철 지역 주민의 안전을 위해 야간 순찰에 나서는...",
+   "url": "http://www.queen.co.kr/news/articleView.html?idxno=468484",
+   "orig": "http://www.queen.co.kr/news/articleView.html?idxno=468484",
+   "source": "queen.co.kr",
+   "published": "2026-12-24T10:36+09:00",
+   "cat": "tech",
+   "id": "038fec7caef9",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "추락·끼임부터 시민 대피훈련까지…BPA, 부산항 전역 ‘안전 그물망’...",
+   "summary": "근로자가 상주하는 작업장에서는 추락·끼임·감전 등 현장 사고 위험 요인이 제대로 통제되고 있는지 집중적으로 살폈고, 국제·연안여객터미널 등 다중이용시설에서는 설비 유지관리 상태와 비상 대피훈련이 실제...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004696267?sid=102",
+   "orig": "https://www.sedaily.com/article/20130656?ref=naver",
+   "source": "서울경제",
+   "published": "2026-12-24T10:33+09:00",
+   "cat": "hlt",
+   "id": "22c333db362a",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "강원랜드, 한국승강기안전공단과 업무협약…안전관리 강화",
+   "summary": "ESG 경영 실천 등을 공동 추진한다. 특히 한국승강기안전공단이 자체 개발한 AIoT 기반 승강기 원격관리 장치 50대를 하이원리조트에 이전 설치해 승강기 운행 상태를 상시 모니터링하고, 현장 실증을 통해 다중이용시설에...",
+   "url": "https://swtvnews.com/news/newsview.php?ncode=1065574756829206",
+   "orig": "https://swtvnews.com/news/newsview.php?ncode=1065574756829206",
+   "source": "swtvnews.com",
+   "published": "2026-12-24T10:32+09:00",
+   "cat": "tech",
+   "id": "31994fbf8183",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "국토부, 철도안전 강화 종합대책 발표…내년 7월부터 선로작업 전 과정...",
+   "summary": "주요 사고 원인으로 꼽았다. 이에 따라 열차 운행을 담당하는 중앙관제와 역·선로 작업을 승인하는 지역관제 간 정보 공유 방식을 바꾼다. 이달 중 두 관제실을 연결하는 자동화 시스템을 구축하고 시범운영을 거쳐...",
+   "url": "https://idsn.co.kr/news/view/1065576329471354",
+   "orig": "https://idsn.co.kr/news/view/1065576329471354",
+   "source": "idsn.co.kr",
+   "published": "2026-12-24T10:30+09:00",
+   "cat": "law",
+   "id": "55a18335751c",
+   "related": [
+    {
+     "source": "뉴데일리",
+     "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450100.html",
+     "orig": "https://biz.newdaily.co.kr/site/data/html/2026/12/24/2026122450100.html",
+     "title": "내년 7월부터 선로 작업 실시간 공유 … 국토부, 철도안전 종합대책 발..."
+    }
+   ],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "전철변전소 11곳에 5042억 투입·관제 자동화…전력·신호 안전 강화",
+   "summary": "반복되는 철도사고와 운행장애를 막기 위해 정부가 관제·신호 자동화와 노후 전력설비 개량에 나선다.... 자동 발광형 조끼, 핸즈프리 이어마이크, 작업자 위치전송 기능을 갖춘 웨어러블 장치도 시범 지급한다....",
+   "url": "https://www.electimes.com/news/articleView.html?idxno=376602",
+   "orig": "https://www.electimes.com/news/articleView.html?idxno=376602",
+   "source": "electimes.com",
+   "published": "2026-12-24T10:30+09:00",
+   "cat": "tech",
+   "id": "eab9e3dc8461",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "AI를 통제하고 있다는 믿음은 검증됐는가…초지능 시대, 기업 자체 안전...",
+   "summary": "에이전트에 작업을 위임할 경우, 최종 결과물만 검토하는 방식으로는 전체 행동 과정의 안전성을 판단하기... 자신의 사고 과정(Chain of Thought, CoT)을 조절하거나 다른 모델에 그러한 행동을 지시한 사례가 수백 건...",
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43405",
+   "orig": "https://www.aitimes.kr/news/articleView.html?idxno=43405",
+   "source": "aitimes.kr",
+   "published": "2026-12-24T10:30+09:00",
+   "cat": "tech",
+   "id": "c8b7f430c26f",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "서울 강동구약, 안전상비약 확대 방침에 반발 \"국민건강 위협\"",
+   "summary": "특히 규제합리화위원회의 정책 방향이 보건복지부의 전문적 판단을 제약하고, 안전상비의약품 지정 고시 개정을 압박하는 결과로 이어질 가능성도 경계했다. 보건복지부가 규제완화 정책의 이행에 앞서 국민 건강과...",
+   "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=552052",
+   "orig": "https://www.kpanews.co.kr/news/articleView.html?idxno=552052",
+   "source": "kpanews.co.kr",
+   "published": "2026-12-24T10:30+09:00",
+   "cat": "law",
+   "id": "39c563475640",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "가스안전공사, 고위험 용기 운반 로봇 실증…AI 안전관리·산업 적용 가...",
+   "summary": "공사는 이를 통해 AI를 개별 정보화 사업에서 기관 차원의 경영·안전관리 과제로 확대하고 있다고 설명했다. 지난 16일에는 사장과 외부 전문가가 공동위원장을 맡은 제2차 AI 전략위원회에서 주요 추진실적 11건을...",
+   "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206507",
+   "orig": "https://www.energydaily.co.kr/news/articleView.html?idxno=206507",
+   "source": "energydaily.co.kr",
+   "published": "2026-12-24T10:28+09:00",
+   "cat": "tech",
+   "id": "f0b6e3600a26",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "창원시설공단, 연말 나눔∙체험과 스마트 안전 혁신 '온기∙도약'",
+   "summary": "공단은 지난 18일 본부 회의실에서 경영진과 위원 등 11명이 참석한 가운데 '2026년 거니어보드 5기 성과보고회'를 가졌다. 거니어보드 5기는 열린혁신 아이디어 공모전에서 'AI 기반 스마트 안전관리 플랫폼 구축...",
+   "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725904",
+   "orig": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=725904",
+   "source": "뉴스프리존",
+   "published": "2026-12-24T10:26+09:00",
+   "cat": "tech",
+   "id": "9c5bb234c847",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "부산항만공사, 하반기 민·관 합동 안전점검 완료… 중대재해 예방 강화",
+   "summary": "작업장에서는 근로자의 추락·끼임·감전 등 주요 재해 유형별 안전조치 이행 여부와 현장 위험요인 개선 상태를 집중적으로 살폈다. 국제여객터미널과 연안여객터미널 등 대국민 이용시설에서는 주요 시설물의 안전점검...",
+   "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331258",
+   "orig": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331258",
+   "source": "포인트데일리",
+   "published": "2026-12-24T10:24+09:00",
+   "cat": "hlt",
+   "id": "d6e543f30b8b",
+   "related": [
+    {
+     "source": "아시아경제",
+     "url": "https://n.news.naver.com/mnews/article/277/0005860706?sid=102",
+     "orig": "https://view.asiae.co.kr/article/2026122410304772613",
+     "title": "'안전 사각지대 제로' 부산항… 부산항만공사, 하반기 민·관 합동점검..."
+    }
+   ],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "울산과학대, 4개 대학 연합 복합재난 대응 '세이프톤' 개최",
+   "summary": "유관기관에서도 울산광역시 시민안전실 김은영 팀장, 국립재난안전연구원 정도준 연구관, 낙동강유역환경청 울산화학재난합동방재센터 권혜옥 센터장, 한국산업안전보건공단 박준형 차장이 행사에 참석했다. 1박...",
+   "url": "https://news.unn.net/news/articleView.html?idxno=603239",
+   "orig": "https://news.unn.net/news/articleView.html?idxno=603239",
+   "source": "unn.net",
+   "published": "2026-12-24T10:24+09:00",
+   "cat": "tech",
+   "id": "d2aeecf74f59",
+   "related": [
+    {
+     "source": "뉴시스",
+     "url": "https://n.news.naver.com/mnews/article/003/0014404647?sid=102",
+     "orig": "https://www.newsis.com/view/NISX20261224_0003922631",
+     "title": "4개大 학생들, 복합재난 해법 모색…울산과학대서 '세이프톤' 개최"
+    }
+   ],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "식품안전 전문인력 양성… 해썹인증원·건양대 현장형 교육 협력",
+   "summary": "관리와 스마트 해썹 분야 공동연구 ▲지역·국방식품 관련 기업의 식품안전관리 역량 강화를 위한 교육·기술지원 및 시험·분석 협력 등을 추진한다. 특히 교육과 연구를 산업 현장과 연결해 학생들에게 실질적인 직무...",
+   "url": "https://www.youngnong.co.kr/news/articleView.html?idxno=73107",
+   "orig": "https://www.youngnong.co.kr/news/articleView.html?idxno=73107",
+   "source": "youngnong.co.kr",
+   "published": "2026-12-24T10:24+09:00",
+   "cat": "tech",
+   "id": "632f770ab1fd",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "[사고와 보상 10] 누수 손해방지비용, 내 집 공사비는 어디까지 받을 수...",
+   "summary": "이처럼 예기치 못한 사고가 발생했을 때 피해를 구제하고 손실을 보전하기 위한 제도가 바로 배상과 보상... 선고 2021다201085 판결 누수 부위나 원인을 찾는 작업과 관련된 탐지비용, 누수를 직접적인 원인으로 해서...",
+   "url": "http://www.lec.co.kr/news/articleView.html?idxno=753249",
+   "orig": "http://www.lec.co.kr/news/articleView.html?idxno=753249",
+   "source": "lec.co.kr",
+   "published": "2026-12-24T10:18+09:00",
+   "cat": "acc",
+   "id": "00d6eecfad5d",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "강원랜드, 연 700만 명 찾는 하이원리조트에 AI 승강기 안전관리 도입",
+   "summary": "어린이 안전교육부터 폐광지역 사회공헌까지 협력 확대 양 기관은 안전문화 확산과 지역사회 상생을 위한 ESG(환경·사회·지배구조) 경영에도 협력한다. 하이원리조트 가족축제와 연계해 어린이 안전체험차량을 활용한...",
+   "url": "https://www.sentv.co.kr/article/view/sentv202612240048",
+   "orig": "https://www.sentv.co.kr/article/view/sentv202612240048",
+   "source": "서울경제TV",
+   "published": "2026-12-24T10:18+09:00",
+   "cat": "tech",
+   "id": "3eacc2d7891d",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "쿠폰을 안전하게 사고파는 웹3 인프라…NHN KCP, STO 시대 겨냥해 블록체...",
+   "summary": "안전장치도 촘촘하게 설계됐다. 이용자가 전자지갑 속 쿠폰을 타인에게 판매하거나 교환할 때 스마트... 복잡한 기술적 이해 없이 토큰화된 상품과 서비스를 손쉽게 주고받을 수 있다. NHN KCP는 대금 지급의 안전성을...",
+   "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98768",
+   "orig": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98768",
+   "source": "더페어",
+   "published": "2026-12-24T10:16+09:00",
+   "cat": "acc",
+   "id": "cc2efcefd72d",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "국토부, 반복되는 열차 탈선·운행장애에 칼 댄다…철도안전 '사후 대응...",
+   "summary": "기관사의 운전 중 휴대전화 사용을 방지하기 위한 휴대전화 반출입 이력 관리도 추진한다. 차량정리... # 육안점검 최소화…첨단 검측장비·데이터 중심 안전관리 국토부는 신뢰도가 낮고 작업자의 사고 위험이 크다는...",
+   "url": "https://www.newsian.co.kr/news/articleView.html?idxno=103809",
+   "orig": "https://www.newsian.co.kr/news/articleView.html?idxno=103809",
+   "source": "뉴시안",
+   "published": "2026-12-24T10:12+09:00",
+   "cat": "law",
+   "id": "9e16b01bf3a2",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "산재 막겠다며 청년들한테 ‘안전 패트롤’ 시킨다는데...실효성 있을까",
+   "summary": "고용노동부가 산업 재해를 줄이겠다면서 소규모 사업장의 안전을 점검하는 ‘청년 안전 패트롤(Patrol·순찰대)’ 인력 150명을 뽑기로 했다. 기계·건설·보건 등 관련 학과 졸업 후 첫 직장을 구하는 청년들이 채용...",
+   "url": "https://n.news.naver.com/mnews/article/023/0004017338?sid=102",
+   "orig": "https://www.chosun.com/national/labor/2026/12/24/VOXN36WA3BBPNOGYZOPG6VWPPQ/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "source": "조선일보",
+   "published": "2026-12-24T10:08+09:00",
+   "cat": "law",
+   "id": "f60d11f980b9",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "경북 상주·봉화·안동서 잇단 안전사고…4명 부상",
+   "summary": "상주 밭 철골작업 중 5m 아래 추락…봉화 택시·SUV 충돌, 안동 코란도 차량 전복 경북 상주와 봉화, 안동에서 작업자 추락과 차량 충돌·전복 사고가 잇따라 4명이 다쳤다. 24일 소방당국에 따르면 전날 오후 1시 23분쯤...",
+   "url": "https://n.news.naver.com/mnews/article/629/0000565032?sid=102",
+   "orig": "https://news.tf.co.kr/read/national/2405187.htm",
+   "source": "tf.co.kr",
+   "published": "2026-12-24T10:06+09:00",
+   "cat": "acc",
+   "id": "4dffb59a0356",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "강동구약 \"정부는 안전상비약 확대 추진 중단하라\"",
+   "summary": "제약하고, 안전상비의약품 지정 고시 개정을 사실상 압박하는 결과로 이어질 가능성에 대해 엄중히 경고한다\"며 \"의약품 접근성의 사각지대가 존재한다면 정부는 그 원인을 파악하고, 국가의 보건의료 책임을 강화해야...",
+   "url": "https://new.dailypharm.com/user/news/346098?REFERER=NP",
+   "orig": "https://new.dailypharm.com/user/news/346098?REFERER=NP",
+   "source": "데일리팜",
+   "published": "2026-12-24T10:04+09:00",
+   "cat": "law",
+   "id": "99ee335c5b28",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "4년 연속 무분규·산재율 1% 미만…유병선 SM벡셀 대표, 노사문화유공 ...",
+   "summary": "고용노동부가 주관하는 노사문화유공 정부포상은 협력적 노사관계 정착에 기여한 노사 대표와... 가동하면서 산업재해율을 1% 미만으로 유지한 점이 안전하고 생산적인 일터 조성의 모범 사례로 꼽혔다. 포용적 고용과...",
+   "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98763",
+   "orig": "https://www.thefairnews.co.kr/news/articleView.html?idxno=98763",
+   "source": "더페어",
+   "published": "2026-12-24T09:54+09:00",
+   "cat": "law",
+   "id": "226ec20372cc",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
   {
    "title": "[초점] 고위험 업종 200명부터 안전관리 전담 추진…풍력 작업·화재 대...",
    "summary": "고위험 업종의 안전관리자 전담 기준을 상시근로자 300명 이상에서 200명 이상으로 낮추는 방안이 추진된다.... 계획서에는 작업 순서와 인력별 역할, 장비 성능, 추락·낙하·끼임·전도·감전 등의 예방대책을 반영한다....",
@@ -197,7 +569,14 @@
    "published": "2026-12-24T09:26+09:00",
    "cat": "acc",
    "id": "749b9636b0d9",
-   "related": [],
+   "related": [
+    {
+     "source": "KBS",
+     "url": "https://n.news.naver.com/mnews/article/056/0012319625?sid=104",
+     "orig": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747332&ref=A",
+     "title": "중국 산시성 화학공장 폭발…5명 실종·1000명 이상 대피"
+    }
+   ],
    "day": "2026-12-24",
    "watch": []
   },
@@ -260,6 +639,18 @@
      "url": "http://www.epj.co.kr/news/articleView.html?idxno=40104",
      "orig": "http://www.epj.co.kr/news/articleView.html?idxno=40104",
      "title": "서부발전, 태안경찰서와 어린이 등굣길 교통안전 캠페인 전개"
+    },
+    {
+     "source": "핀포인트뉴스",
+     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517615",
+     "orig": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517615",
+     "title": "서부발전·태안경찰서, 백화초 등굣길 교통안전 캠페인"
+    },
+    {
+     "source": "천지일보",
+     "url": "https://www.newscj.com/news/articleView.html?idxno=3460239",
+     "orig": "https://www.newscj.com/news/articleView.html?idxno=3460239",
+     "title": "서부발전·태안경찰서, 어린이 보행 안전수칙 안내"
     }
    ],
    "day": "2026-12-24",
@@ -1812,7 +2203,14 @@
    "published": "2026-12-23T16:00+09:00",
    "cat": "tech",
    "id": "3619adecb3d6",
-   "related": [],
+   "related": [
+    {
+     "source": "지디넷코리아",
+     "url": "https://n.news.naver.com/mnews/article/092/0002450864?sid=105",
+     "orig": "https://zdnet.co.kr/view/?no=20261224104815",
+     "title": "SK쉴더스, 협력사 안전체계 점검 결과 공유"
+    }
+   ],
    "day": "2026-12-23",
    "watch": []
   },
@@ -1981,7 +2379,14 @@
    "published": "2026-12-23T15:42+09:00",
    "cat": "tech",
    "id": "c0f52dea8282",
-   "related": [],
+   "related": [
+    {
+     "source": "cnbnews.com",
+     "url": "https://www.cnbnews.com/news/articleView.html?idxno=1030211",
+     "orig": "https://www.cnbnews.com/news/articleView.html?idxno=1030211",
+     "title": "울산시, 2차 공공기관 12개 유치 확정…에너지·노동·복지 동반 성장 기..."
+    }
+   ],
    "day": "2026-12-23",
    "watch": []
   },
