@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T13:54+09:00",
+ "updatedAt": "2026-12-24T14:40+09:00",
  "categories": [
   {
    "id": "sev",
@@ -49,7 +49,7 @@
    "source": "포인트데일리",
    "cat": "hlt",
    "day": "2026-12-24",
-   "count": 4
+   "count": 5
   },
   {
    "id": "ead7c4742500",
@@ -58,19 +58,240 @@
    "source": "연합뉴스",
    "cat": "law",
    "day": "2026-12-24",
-   "count": 3
+   "count": 4
   },
   {
-   "id": "5a2081629211",
-   "title": "포스코 포항제철소, 한파 대비 현장 안전관리 강화…난방 쉼터 마련",
-   "url": "https://n.news.naver.com/mnews/article/079/0004223680?sid=102",
-   "source": "노컷뉴스",
-   "cat": "tech",
+   "id": "a725d38b4c3f",
+   "title": "DL이앤씨 \"안전 강화 차원 강형구 안전감독원장 승진\"",
+   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=252288",
+   "source": "안전신문",
+   "cat": "law",
    "day": "2026-12-24",
-   "count": 3
+   "count": 4
   }
  ],
  "articles": [
+  {
+   "title": "'근면의 나라' 일본 노동생산성 OECD 31위 추락…한국에 2계단 뒤져",
+   "summary": "일본 근로자의 노동생산성이 한국과 폴란드에 밀리며 역대 최저 수준으로 추락했습니다. 일본생산성본부가 오늘(24일) 발표한 노동생산성 국제 비교 자료에 따르면 2025년 일본의 시간당 노동생산성은 62.5달러(약...",
+   "url": "https://n.news.naver.com/mnews/article/422/0000939473?sid=101",
+   "orig": "http://www.yonhapnewstv.co.kr/news/AKR20261224143737sZO",
+   "source": "yonhapnewstv.co.kr",
+   "published": "2026-12-24T14:38+09:00",
+   "cat": "acc",
+   "id": "0c19f20bac7e",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "태안군, 치유농업·농작업 안전·여성농업인 육성 '성과'",
+   "summary": "안전망 구축, 여성농업인 역량 강화 등 생활자원 분야에서 괄목할 만한 성과를 거뒀다. 태안군농업기술센터... 치유농업과 스마트팜, 농산물 가공 분야의 협력 기반을 마련했다. 또 6개 초등학교에서 온돌봄 연계...",
+   "url": "https://www.ccdailynews.com/news/articleView.html?idxno=2458367",
+   "orig": "https://www.ccdailynews.com/news/articleView.html?idxno=2458367",
+   "source": "충청일보",
+   "published": "2026-12-24T14:36+09:00",
+   "cat": "tech",
+   "id": "2d0e8dd3b970",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "대전시약, \"상비약·약배송 확대보다 안전강화가 먼저\"",
+   "summary": "대전시약사회는 \"그동안 판매 현장의 관리·감독과 안전관리 체계가 충분히 정착되었는지부터 돌아봐야 한다... 있는 안전 문제를 충분히 고려해야 한다는 것이다. 또한 의약품 배송을 산업적 편의나 중개 플랫폼의 영업...",
+   "url": "https://www.kpanews.co.kr/news/articleView.html?idxno=552111",
+   "orig": "https://www.kpanews.co.kr/news/articleView.html?idxno=552111",
+   "source": "kpanews.co.kr",
+   "published": "2026-12-24T14:26+09:00",
+   "cat": "law",
+   "id": "0e0e4b73e73a",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "대구 수성구, 안전·일자리·복지·주민자치까지...지역 공동체 기반 다...",
+   "summary": "내관지에 AI 지능형 CCTV·자동 경고방송 등 안전망 구축...산책로 사고 예방 대일자리 우수기업 3곳 선정... 구는 1년 이상 정상 가동 중인 관내 기업을 대상으로 지난달 신청을 받아 일자리 성장성과 고용의 질, 경영 건전성...",
+   "url": "https://n.news.naver.com/mnews/article/002/0002471990?sid=102",
+   "orig": "https://www.pressian.com/pages/articles/2026122411423683034?utm_source=naver&utm_medium=search",
+   "source": "프레시안",
+   "published": "2026-12-24T14:25+09:00",
+   "cat": "tech",
+   "id": "127d2cb413f6",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "고양경찰서 견인차량 2차 사고 예방 간담회",
+   "summary": "관내에서 사고 차량을 견인하던 중 뒤따르던 차량이 견인차량을 들이받아 인명... 유사 사고를 막고 견인 작업 현장의 안전관리 실태를 점검하기 위해 마련됐다....",
+   "url": "http://www.breaknews.com/1263780",
+   "orig": "http://www.breaknews.com/1263780",
+   "source": "브레이크뉴스",
+   "published": "2026-12-24T14:24+09:00",
+   "cat": "tech",
+   "id": "50668ba5e479",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "이상일 용인시장 \"노동자와 기업이 함께 성장하는 노동환경 조성하겠다...",
+   "summary": "보호와 산업재해 예방, 노동약자 지원 등을 추진한 성과를 인정받아 고용노동부장관 표창을 수상했다.... 특히 노사민정협의회의 운영 내실화와 노동법률 상담을 통한 노동자 권익 보호, 산업재해 예방을 위한 안전한...",
+   "url": "http://www.fieldnews.kr/news/articleView.html?idxno=34210",
+   "orig": "http://www.fieldnews.kr/news/articleView.html?idxno=34210",
+   "source": "fieldnews.kr",
+   "published": "2026-12-24T14:24+09:00",
+   "cat": "law",
+   "id": "723259406fbd",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "안전의 원칙 위에 혁신을 더하다…전기안전공사의 2026년",
+   "summary": "취약시설 사고 예방에 이르기까지 산업과 국민이 체감할 수 있는 변화에 속도를 냈다. ◆ 국가 핵심산업... 시각화하는 작업을 추진한다. 현장 전문가와 사내 기술사, 산·학·연 전문가 등이 참여하는 5단계 내·외부...",
+   "url": "https://www.electimes.com/news/articleView.html?idxno=376412",
+   "orig": "https://www.electimes.com/news/articleView.html?idxno=376412",
+   "source": "electimes.com",
+   "published": "2026-12-24T14:22+09:00",
+   "cat": "tech",
+   "id": "e73310204bc4",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "서부발전, 연말 발전소 안전점검…현장 소통 강화",
+   "summary": "서부발전 제공 | 서울=한스경제 김혜지 기자 | 한국서부발전이 연말연시 발전설비 정비현장의 안전사고를... 이 사장은 \"정비공사의 마지막 작업이 끝나는 순간까지 안전을 최우선에 둬야 한다\"며 \"작업 중 위험요인을...",
+   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898117",
+   "orig": "http://www.hansbiz.co.kr/news/articleView.html?idxno=898117",
+   "source": "한스경제",
+   "published": "2026-12-24T14:16+09:00",
+   "cat": "tech",
+   "id": "a16a766fcaa8",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "흔들린 일상, 드러난 안전의 빈틈… 변화의 갈림길에 선 2026년 '경인매일...",
+   "summary": "5월 | 서소문고가 철거 중 붕괴…되풀이된 건설현장 참사 5월 26일 서울 서소문고가차도 철거공사 현장에서... 사고 뒤 수습을 넘어 위험 징후를 작업 중단과 예방 조치로 연결하는 현장 안전관리의 실효성이 과제로...",
+   "url": "https://www.kmaeil.com/news/articleView.html?idxno=663418",
+   "orig": "https://www.kmaeil.com/news/articleView.html?idxno=663418",
+   "source": "경인매일",
+   "published": "2026-12-24T14:14+09:00",
+   "cat": "tech",
+   "id": "1c5310a693f0",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "한국도로공사, 고속도로 사고 피해가정 장학금 8.56억 전달",
+   "summary": "자동차손해배상진흥원은 자동차사고로 사망하거나 중증후유장애를 입은 피해자와 그 가족을 대상으로... 포스코그룹은 지난 4월 산업재해 노동자와 가족을 지원하는 '포스코 희망이음 산재가족돌봄재단'의 안정적인...",
+   "url": "http://www.choicenews.co.kr/news/articleView.html?idxno=174323",
+   "orig": "http://www.choicenews.co.kr/news/articleView.html?idxno=174323",
+   "source": "choicenews.co.kr",
+   "published": "2026-12-24T14:12+09:00",
+   "cat": "acc",
+   "id": "927ebcb4a315",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "주경야독, 산업안전 최상위 자격 ‘산업안전지도사’ 대비 과정 오픈",
+   "summary": "산업안전지도사는 큐넷이 종목별로 공시하는 출제기준이 따로 없고, 출제과목과 범위가 산업안전보건법 시행령 별표 32에 직접 규정돼 있다. 법령이 개정되면 그것이 곧 출제범위 변경이 되는 구조여서 최신 개정...",
+   "url": "http://www.segyebiz.com/newsView/20261224509259?OutUrl=naver",
+   "orig": "http://www.segyebiz.com/newsView/20261224509259?OutUrl=naver",
+   "source": "segyebiz.com",
+   "published": "2026-12-24T14:12+09:00",
+   "cat": "law",
+   "id": "979ae1a3c55f",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "[의령 24시] 의령군, 주민참여예산 평가 전국 군 단위 1위…특교세 4억원...",
+   "summary": "◇ 의령군, 중대재해 예방 안전보건교육…민간사업장 대상 경남 의령군이 산업안전보건 관련 제도에 대한... 에스엠안전컨설팅 대표는 중대재해처벌법에 따른 안전보건 확보 의무와 이행사항, 위험성평가 절차서 개정...",
+   "url": "https://n.news.naver.com/mnews/article/586/0000145060?sid=102",
+   "orig": "https://www.sisajournal.com/news/articleView.html?idxno=398736",
+   "source": "시사저널",
+   "published": "2026-12-24T14:12+09:00",
+   "cat": "law",
+   "id": "a6adca4b3a78",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "BPA, 대·중소기업 안전보건 상생협력 우수기업 2년 연속 선정",
+   "summary": "부산항만공사(사장 송상근, BPA)는 고용노동부와 한국산업안전보건공단이 주관하는 ‘2026년 대·중소기업 안전보건 상생협력사업’ 평가에서 우수기업으로 뽑혀 고용노동부 장관상을 받는다고 24일 밝혔다. ‘대...",
+   "url": "https://n.news.naver.com/mnews/article/119/0003170389?sid=101",
+   "orig": "https://www.dailian.co.kr/news/view/1731743/?sc=Naver",
+   "source": "데일리안",
+   "published": "2026-12-24T14:01+09:00",
+   "cat": "law",
+   "id": "aaf9eef5ceba",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "순창군, 산업안전보건위원회 열고 내년도 재해 예방 대책 논의",
+   "summary": "순창군이 올해 산업안전보건 분야 추진 실적을 점검하고 내년도 산업재해 예방과 근로환경 개선을 위한 안전보건관리 방안을 논의했다. 군은 지난 23일 군청 2층 영상회의실에서 사용자위원과 근로자위원이 참석한 가운데...",
+   "url": "http://www.jeollailbo.com/news/articleView.html?idxno=820841",
+   "orig": "http://www.jeollailbo.com/news/articleView.html?idxno=820841",
+   "source": "jeollailbo.com",
+   "published": "2026-12-24T14:00+09:00",
+   "cat": "hlt",
+   "id": "3a6d0920b332",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "정부서울청사 지붕서 시위하던 남성 추락... 구조하려던 소방대원도 부...",
+   "summary": "소방당국은 낮 12시 43분쯤 현장에 에어매트를 설치하고 구조 작업에 나섰다. 그러나 구조 과정에서 해당 남성이 화단으로 떨어지는 사고가 발생했고, 남성은 곧바로 병원으로 이송됐다. 남성을 구조하기 위해 출입구에...",
+   "url": "https://www.insight.co.kr/news/587417",
+   "orig": "https://www.insight.co.kr/news/587417",
+   "source": "인사이트",
+   "published": "2026-12-24T13:58+09:00",
+   "cat": "acc",
+   "id": "410fb1e24127",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "공우석 시의원, 해체공사 감리비 갈등에 공사 지연·안전관리 차질 우려...",
+   "summary": "안전사고 위험이 수반되는 작업으로, 감리자의 철저한 현장 확인과 관리·감독이 필수적이다. 그러나 감리비... 특히 중·소규모 해체공사 현장에서는 예상하지 못한 공사기간 연장이나 추가 작업이 발생할 경우 비용...",
+   "url": "https://www.dailyt.co.kr/article/view/dlt202612240013",
+   "orig": "https://www.dailyt.co.kr/article/view/dlt202612240013",
+   "source": "dailyt.co.kr",
+   "published": "2026-12-24T13:56+09:00",
+   "cat": "law",
+   "id": "db086aa4771c",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "[월요칼럼] 농기계는 진화하는데 농업인의 안전은",
+   "summary": "관리하는 기술은 빠르게 발전하고 있다. 그러나 정작 시설과 장비를 관리하는 작업자의 안전에는 얼마나 관심을 기울이고 있는지 돌아볼 필요가 있다. 농축산업의 스마트화가 생산성 향상과 노동력 절감을 넘어 안전한...",
+   "url": "https://www.chukkyung.co.kr/news/articleView.html?idxno=84453",
+   "orig": "https://www.chukkyung.co.kr/news/articleView.html?idxno=84453",
+   "source": "chukkyung.co.kr",
+   "published": "2026-12-24T13:54+09:00",
+   "cat": "tech",
+   "id": "9e6fab3a5ca4",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
   {
    "title": "예산군, 산업재해 예방 현장관리 강화…개선사항 342건 중 262건 조치",
    "summary": "이를 위해 산업안전보건 전문기관이 사업장을 방문해 법정 안전보건 의무 이행 실태를 진단하고, 관리감독자가 현장에서 활용할 수 있는 구체적인 개선방안과 작업 유형별 표준 매뉴얼을 마련할 계획이다. 이와 함께...",
@@ -145,7 +366,14 @@
    "published": "2026-12-24T13:36+09:00",
    "cat": "law",
    "id": "ba293e7d439b",
-   "related": [],
+   "related": [
+    {
+     "source": "아시아경제",
+     "url": "https://n.news.naver.com/mnews/article/277/0005860810?sid=102",
+     "orig": "https://view.asiae.co.kr/article/2026122413525679979",
+     "title": "부산항만공사, 대·중소기업 안전보건 상생협력 우수기업 선정… 2년 연..."
+    }
+   ],
    "day": "2026-12-24",
    "watch": []
   },
@@ -197,7 +425,20 @@
    "published": "2026-12-24T13:18+09:00",
    "cat": "tech",
    "id": "3b5fbf085ba9",
-   "related": [],
+   "related": [
+    {
+     "source": "프라임경제",
+     "url": "http://www.newsprime.co.kr/news/article.html?no=760704",
+     "orig": "http://www.newsprime.co.kr/news/article.html?no=760704",
+     "title": "서부발전, 연말연시 발전설비 정비현장 안전점검…교대근무자 소통 강화"
+    },
+    {
+     "source": "핀포인트뉴스",
+     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517720",
+     "orig": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=517720",
+     "title": "서부발전, 연말 발전소 안전점검…교대근무자 소통 강화"
+    }
+   ],
    "day": "2026-12-24",
    "watch": []
   },
@@ -613,6 +854,12 @@
      "url": "https://www.getnews.co.kr/news/articleView.html?idxno=891895",
      "orig": "https://www.getnews.co.kr/news/articleView.html?idxno=891895",
      "title": "DL이앤씨, 안전·플랜트 신규 임원 인사... 안전감독원으로 격상"
+    },
+    {
+     "source": "public25.com",
+     "url": "https://www.public25.com/news/articleView.html?idxno=60865",
+     "orig": "https://www.public25.com/news/articleView.html?idxno=60865",
+     "title": "DL이앤씨, 안전·플랜트 신규 임원 인사... 안전원→안전감독원 격상"
     }
    ],
    "day": "2026-12-24",
@@ -905,6 +1152,12 @@
      "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=308662",
      "orig": "https://www.financialpost.co.kr/news/articleView.html?idxno=308662",
      "title": "DL이앤씨, 안전·플랜트 임원 인사…강형구 안전감독원장 승진"
+    },
+    {
+     "source": "dealsite.co.kr",
+     "url": "https://dealsite.co.kr/articles/175291",
+     "orig": "https://dealsite.co.kr/articles/175291",
+     "title": "DL이앤씨, 안전감독원 이사회 직할로…강형구 CSO 승진"
     }
    ],
    "day": "2026-12-24",
@@ -1106,6 +1359,12 @@
      "url": "https://n.news.naver.com/mnews/article/382/0001312359?sid=102",
      "orig": "https://sports.donga.com/region/article/all/20261224/135261104/1",
      "title": "부산항만공사, 하반기 중대재해 예방 합동점검 마무리"
+    },
+    {
+     "source": "비즈월드",
+     "url": "http://www.bizwnews.com/news/articleView.html?idxno=156447",
+     "orig": "http://www.bizwnews.com/news/articleView.html?idxno=156447",
+     "title": "부산항만공사, 하반기 중대재해 예방 합동점검 마무리"
     }
    ],
    "day": "2026-12-24",
@@ -1146,7 +1405,14 @@
    "published": "2026-12-24T10:24+09:00",
    "cat": "tech",
    "id": "632f770ab1fd",
-   "related": [],
+   "related": [
+    {
+     "source": "chukkyung.co.kr",
+     "url": "https://www.chukkyung.co.kr/news/articleView.html?idxno=84411",
+     "orig": "https://www.chukkyung.co.kr/news/articleView.html?idxno=84411",
+     "title": "해썹인증원·건양대, 식품안전 협약 체결"
+    }
+   ],
    "day": "2026-12-24",
    "watch": []
   },
@@ -1500,6 +1766,12 @@
      "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7200481",
      "orig": "https://weekly.hankooki.com/news/articleView.html?idxno=7200481",
      "title": "동아제약 천안공장, 노사문화대상 고용노동부장관상 수상"
+    },
+    {
+     "source": "mdtoday.co.kr",
+     "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633630",
+     "orig": "https://www.mdtoday.co.kr/news/articleView.html?idxno=633630",
+     "title": "동아제약 천안공장, 50년 무분규 결실…노사문화대상 장관상 수상"
     }
    ],
    "day": "2026-12-24",
@@ -1527,7 +1799,14 @@
    "published": "2026-12-24T09:10+09:00",
    "cat": "law",
    "id": "83ab51aa00a4",
-   "related": [],
+   "related": [
+    {
+     "source": "브레이크뉴스",
+     "url": "http://www.breaknews.com/1263738",
+     "orig": "http://www.breaknews.com/1263738",
+     "title": "안산시, 안전한 일터 공동선언 발표"
+    }
+   ],
    "day": "2026-12-24",
    "watch": []
   },
