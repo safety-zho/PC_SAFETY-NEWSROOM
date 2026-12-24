@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-24T12:12+09:00",
+ "updatedAt": "2026-12-24T12:54+09:00",
  "categories": [
   {
    "id": "sev",
@@ -34,6 +34,15 @@
    "count": 8
   },
   {
+   "id": "7a8ee40abff2",
+   "title": "DL이앤씨, 안전조직 이사회 직할로 격상…강형구 CSO 승진·플랜트 임원...",
+   "url": "https://thetracker.co.kr/View.aspx?No=4372959",
+   "source": "thetracker.co.kr",
+   "cat": "tech",
+   "day": "2026-12-24",
+   "count": 4
+  },
+  {
    "id": "d6e543f30b8b",
    "title": "부산항만공사, 하반기 민·관 합동 안전점검 완료… 중대재해 예방 강화",
    "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331258",
@@ -41,15 +50,6 @@
    "cat": "hlt",
    "day": "2026-12-24",
    "count": 4
-  },
-  {
-   "id": "7a8ee40abff2",
-   "title": "DL이앤씨, 안전조직 이사회 직할로 격상…강형구 CSO 승진·플랜트 임원...",
-   "url": "https://thetracker.co.kr/View.aspx?No=4372959",
-   "source": "thetracker.co.kr",
-   "cat": "tech",
-   "day": "2026-12-24",
-   "count": 3
   },
   {
    "id": "55a18335751c",
@@ -71,6 +71,45 @@
   }
  ],
  "articles": [
+  {
+   "title": "음성군, 농가 안전 지킴이 '농작업 안전관리자' 모집",
+   "summary": "지원 자격은 산업안전·보건 관련 국가기술자격증 소지자, 농작업 안전보건 관련 업무 경력자, 관련 학과 전공자 등이며, 자세한 내용은 세부 기준을 확인해야 한다. 원서 접수는 오는 28일부터 2027년 1월 20일 오후...",
+   "url": "https://www.ccreview.co.kr/news/articleView.html?idxno=365979",
+   "orig": "https://www.ccreview.co.kr/news/articleView.html?idxno=365979",
+   "source": "ccreview.co.kr",
+   "published": "2026-12-24T12:40+09:00",
+   "cat": "hlt",
+   "id": "ffd4fc19b404",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "중 산시성 공장 폭발…5명 실종·주민 대피",
+   "summary": "어젯밤 10시쯤 중국 산시성 원청시의 한 화학공장에서 폭발 사고가 발생해 작업 중이던 5명이 실종되고 주민 천여 명이 대피했습니다. 중국 관영 신화통신은 어젯밤 10시쯤 대규모 폭발이 일어나 작업 중이던 근로자 15명...",
+   "url": "https://n.news.naver.com/mnews/article/056/0012319695?sid=104",
+   "orig": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8747450&ref=A",
+   "source": "KBS",
+   "published": "2026-12-24T12:19+09:00",
+   "cat": "acc",
+   "id": "00afe18fa285",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
+  {
+   "title": "[공기업 센터] 코레일유통·국민체육진흥공단·한국식품안전관리인증원",
+   "summary": "체육공단은 선정 기업에 우수 스포츠 용품 현판을 전달했으며 내년 스포츠산업 관련 지원 사업 참여 시... 이러한 성과를 인정받아 보건복지부와 한국사회복지협의회가 주관하는 지역사회공헌 인정제에서 6년 연속...",
+   "url": "http://www.iminju.net/news/articleView.html?idxno=174648",
+   "orig": "http://www.iminju.net/news/articleView.html?idxno=174648",
+   "source": "iminju.net",
+   "published": "2026-12-24T12:16+09:00",
+   "cat": "tech",
+   "id": "14629c54ebfe",
+   "related": [],
+   "day": "2026-12-24",
+   "watch": []
+  },
   {
    "title": "자영업자 대출 연체율 사상 첫 1% 돌파…평균 빚은 3년째 감소",
    "summary": "산업별 평균 대출액은 보건·사회복지업이 6억 5380만 원으로 가장 많았고, 농림어업(3억 3039만 원), 제조업(2억 7569만 원) 순이었다. 연체율은 건설업(2.08%), 사업지원·임대업(1.52%), 농림어업(1.50%) 순으로 높았다....",
@@ -451,6 +490,12 @@
      "url": "https://n.news.naver.com/mnews/article/018/0006430573?sid=101",
      "orig": "https://www.edaily.co.kr/News/Read?newsId=03562086645681800&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "title": "DL이앤씨, 안전조직 이사회 직할로 격상…플랜트 임원 3명 발탁"
+    },
+    {
+     "source": "뉴스웨이",
+     "url": "https://www.newsway.co.kr/news/view?ud=2026122411140071917",
+     "orig": "https://www.newsway.co.kr/news/view?ud=2026122411140071917",
+     "title": "DL이앤씨, 안전조직 이사회 직속 격상…플랜트 임원 3명 발탁"
     }
    ],
    "day": "2026-12-24",
