@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T16:53+09:00",
+ "updatedAt": "2026-12-25T17:54+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "연합뉴스",
    "cat": "acc",
    "day": "2026-12-25",
-   "count": 2
+   "count": 3
   },
   {
    "id": "82b24878b230",
@@ -52,6 +52,15 @@
    "count": 1
   },
   {
+   "id": "8bc7437025f9",
+   "title": "성탄절 부모가 장 보러 간 사이 불···장흥 초등생 삼남매 숨져",
+   "url": "https://n.news.naver.com/mnews/article/032/0003491288?sid=102",
+   "source": "경향신문",
+   "cat": "sev",
+   "day": "2026-12-25",
+   "count": 1
+  },
+  {
    "id": "e2070a3f846e",
    "title": "사법 리스크·중대재해·전북대 탈락…2026 전북 뒤흔든 이슈",
    "url": "https://n.news.naver.com/mnews/article/079/0004223970?sid=102",
@@ -59,18 +68,48 @@
    "cat": "law",
    "day": "2026-12-25",
    "count": 1
-  },
-  {
-   "id": "fa51fd71b95c",
-   "title": "[쇼츠] 中 산시성 화학공장 대형 폭발… 최소 2명 사망·5명 실종",
-   "url": "https://www.newscj.com/news/articleView.html?idxno=3460631",
-   "source": "천지일보",
-   "cat": "sev",
-   "day": "2026-12-25",
-   "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "韓총리, 송파구 다세대주택 화재에 \"가용 소방력·장비 총동원\" 긴급 지...",
+   "summary": "2차 사고 방지 등 안전 유의\" 오후 4시 26분께 삼전동서 불 나 진화 중…송파구, 다량 연기 발생에 주민 주의... 현재 소방 당국이 진화 작업을 벌이고 있으며, 현장에서는 불길과 함께 짙은 연기가 솟구치고 있다. 송파구도...",
+   "url": "https://www.ajunews.com/view/20261225174133590",
+   "orig": "https://www.ajunews.com/view/20261225174133590",
+   "source": "아주경제",
+   "published": "2026-12-25T17:44+09:00",
+   "cat": "acc",
+   "id": "4f4a1cd0194a",
+   "related": [],
+   "day": "2026-12-25",
+   "watch": []
+  },
+  {
+   "title": "“아이들 웃음소리 들리던 유일한 집”…성탄절 화재로 3남매 잃은 마을...",
+   "summary": "가족이 낡은 집을 고치며 생활해 온 사정을 잘 아는 주민들에게는 더욱 안타까운 사고였다.25일 오후... 낮 12시 30분께 신고를 접수한 소방 당국은 현장에 출동해 진화 작업에 나섰으나 불길은 거셌다.화재가 발생한...",
+   "url": "https://www.wikitree.co.kr/articles/1186411",
+   "orig": "https://www.wikitree.co.kr/articles/1186411",
+   "source": "위키트리",
+   "published": "2026-12-25T17:20+09:00",
+   "cat": "acc",
+   "id": "befa5a8dbed0",
+   "related": [],
+   "day": "2026-12-25",
+   "watch": []
+  },
+  {
+   "title": "일본, 폐배터리 화재 관련 사고 70% 급증…수거·보관 규제 강화",
+   "summary": "발생 장소별 복수응답 집계에서는 파쇄·선별·압축 작업을 하는 재자원화시설과 그 보관 장소가 3만5694건으로 가장 많았다. 소각시설은 2565건, 수거·운반 차량은 297건이었다. 사고 발생 품목 중에서는 보조배터리가...",
+   "url": "https://www.dailyt.co.kr/article/view/dlt202612250013",
+   "orig": "https://www.dailyt.co.kr/article/view/dlt202612250013",
+   "source": "dailyt.co.kr",
+   "published": "2026-12-25T16:52+09:00",
+   "cat": "acc",
+   "id": "821d0eda3760",
+   "related": [],
+   "day": "2026-12-25",
+   "watch": []
+  },
   {
    "title": "고양경찰서, 견인차량 2차 사고 예방 간담회",
    "summary": "간담회는 최근 지역에서 사고 차량 견인 작업 중 후방 차량이 견인차량을 들이받아 사망사고가 발생함에 따라 유사 사고를 예방하고 현장 안전관리 체계를 점검하기 위해 마련됐다. 고양경찰서가 지역 견인업체 대표와...",
@@ -176,6 +215,19 @@
    "watch": []
   },
   {
+   "title": "성탄절 부모가 장 보러 간 사이 불···장흥 초등생 삼남매 숨져",
+   "summary": "이후 잔불 정리 작업을 벌여 오후 3시3분쯤 불을 완전히 껐다. 경찰과 소방당국은 26일 오전 합동 현장 감식을 벌여 정확한 화재 원인을 조사할 방침이다. 사고 경위와 재산 피해 규모도 확인할 예정이다.",
+   "url": "https://n.news.naver.com/mnews/article/032/0003491288?sid=102",
+   "orig": "https://www.khan.co.kr/article/202612251341001",
+   "source": "경향신문",
+   "published": "2026-12-25T13:41+09:00",
+   "cat": "sev",
+   "id": "8bc7437025f9",
+   "related": [],
+   "day": "2026-12-25",
+   "watch": []
+  },
+  {
    "title": "사법 리스크·중대재해·전북대 탈락…2026 전북 뒤흔든 이슈",
    "summary": "전북CBS 김대한·심동훈 기자도지사·교육감 줄기소에 단체장 13명 수사 정치·교육계 사법 리스크…\"결국 부담은 도민 몫\" 계속되는 중대재해 사망사고 1심서 '전원 집행유예' 이주노동자 임금체불·추방 협박 여전 \"교권...",
    "url": "https://n.news.naver.com/mnews/article/079/0004223970?sid=102",
@@ -268,6 +320,12 @@
      "url": "https://n.news.naver.com/mnews/article/015/0005369733?sid=102",
      "orig": "https://www.hankyung.com/article/2026122520627",
      "title": "진도해역 대형운반선 충돌…누출 벙커C유 방제 작업 난항"
+    },
+    {
+     "source": "매일경제",
+     "url": "https://n.news.naver.com/mnews/article/057/0001984216?sid=102",
+     "orig": "http://mbn.mk.co.kr/pages/news/newsView.php?category=mbn00009&news_seq_no=5238287",
+     "title": "진도 해상 대형 화물선 충돌로 기름 누출…악천후에 방제 작업 난항"
     }
    ],
    "day": "2026-12-25",
