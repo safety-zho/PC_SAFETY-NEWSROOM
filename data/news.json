@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T17:54+09:00",
+ "updatedAt": "2026-12-25T18:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -34,6 +34,15 @@
    "count": 3
   },
   {
+   "id": "4f4a1cd0194a",
+   "title": "韓총리, 송파구 다세대주택 화재에 \"가용 소방력·장비 총동원\" 긴급 지...",
+   "url": "https://www.ajunews.com/view/20261225174133590",
+   "source": "아주경제",
+   "cat": "acc",
+   "day": "2026-12-25",
+   "count": 2
+  },
+  {
    "id": "82b24878b230",
    "title": "나주 포장지 제조공장서 60대 노동자 '손 끼임'…병원행",
    "url": "https://n.news.naver.com/mnews/article/003/0014406525?sid=102",
@@ -41,36 +50,48 @@
    "cat": "acc",
    "day": "2026-12-25",
    "count": 2
-  },
-  {
-   "id": "59c06901591d",
-   "title": "고양경찰서, 견인차량 2차 사고 예방 간담회",
-   "url": "http://www.mygoyang.com/news/articleView.html?idxno=91849",
-   "source": "mygoyang.com",
-   "cat": "tech",
-   "day": "2026-12-25",
-   "count": 1
-  },
-  {
-   "id": "8bc7437025f9",
-   "title": "성탄절 부모가 장 보러 간 사이 불···장흥 초등생 삼남매 숨져",
-   "url": "https://n.news.naver.com/mnews/article/032/0003491288?sid=102",
-   "source": "경향신문",
-   "cat": "sev",
-   "day": "2026-12-25",
-   "count": 1
-  },
-  {
-   "id": "e2070a3f846e",
-   "title": "사법 리스크·중대재해·전북대 탈락…2026 전북 뒤흔든 이슈",
-   "url": "https://n.news.naver.com/mnews/article/079/0004223970?sid=102",
-   "source": "노컷뉴스",
-   "cat": "law",
-   "day": "2026-12-25",
-   "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "서부발전, 태안경찰서와 ‘어린이 등굣길 교통안전 캠페인’…지역사회...",
+   "summary": "이번 캠페인은 지역사회 안전문화 확산과 공기업의 사회적 책임 이행을 통한 ESG(환경·사회·지배구조)경영 실천의 일환으로, 서부발전은 이번 캠페인을 계기로 태안발전본부로 교통안전 활동을 확대함으로써 지역사회...",
+   "url": "https://n.news.naver.com/mnews/article/082/0001413513?sid=101",
+   "orig": "https://www.busan.com/view/busan/view.php?code=2026122518155498890",
+   "source": "부산일보",
+   "published": "2026-12-25T18:19+09:00",
+   "cat": "tech",
+   "id": "d03d3ecec153",
+   "related": [],
+   "day": "2026-12-25",
+   "watch": []
+  },
+  {
+   "title": "[속보] 서울 송파구 빌라 화재…2명 병원 이송, 20여명 옥상 대피",
+   "summary": "소방당국은 25일 오후 4시26분께 화재 신고를 접수한 뒤 진화 작업 중이다. 이 화재로 2명이 병원으로 이송됐고 20여명은 옥상으로 대피했다. 송파구는 안전재난문자를 통해 “다세대주택 화재 사고로 다량의 연기...",
+   "url": "https://n.news.naver.com/mnews/article/028/0002838590?sid=102",
+   "orig": "https://www.hani.co.kr/arti/society/society_general/1293719.html",
+   "source": "한겨레",
+   "published": "2026-12-25T17:56+09:00",
+   "cat": "acc",
+   "id": "cc8509816065",
+   "related": [],
+   "day": "2026-12-25",
+   "watch": []
+  },
+  {
+   "title": "한 총리, 송파구 빌라 화재에 “화재진압·인명구조 최선” 긴급지시",
+   "summary": "또 “현장에서 화재 진압 중인 소방공무원의 현장 활동 시 2차 사고 발생 방지 등 안전에 유의해 달라”고 주문했습니다. 앞서 오늘 오후 4시 반쯤 서울 송파구 삼전동의 한 빌라에서 불이 나 소방 당국이 진화 작업에...",
+   "url": "https://n.news.naver.com/mnews/article/056/0012320506?sid=100",
+   "orig": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748531&ref=A",
+   "source": "KBS",
+   "published": "2026-12-25T17:52+09:00",
+   "cat": "acc",
+   "id": "8d760dc70b3e",
+   "related": [],
+   "day": "2026-12-25",
+   "watch": []
+  },
   {
    "title": "韓총리, 송파구 다세대주택 화재에 \"가용 소방력·장비 총동원\" 긴급 지...",
    "summary": "2차 사고 방지 등 안전 유의\" 오후 4시 26분께 삼전동서 불 나 진화 중…송파구, 다량 연기 발생에 주민 주의... 현재 소방 당국이 진화 작업을 벌이고 있으며, 현장에서는 불길과 함께 짙은 연기가 솟구치고 있다. 송파구도...",
@@ -80,7 +101,14 @@
    "published": "2026-12-25T17:44+09:00",
    "cat": "acc",
    "id": "4f4a1cd0194a",
-   "related": [],
+   "related": [
+    {
+     "source": "서울신문",
+     "url": "https://n.news.naver.com/mnews/article/081/0003712424?sid=100",
+     "orig": "https://www.seoul.co.kr/news/politics/2026/12/25/20261225500156?wlog_tag3=naver",
+     "title": "한 총리, 송파 다세대주택 화재에 “가용 소방력 총동원” 긴급지시"
+    }
+   ],
    "day": "2026-12-25",
    "watch": []
   },
