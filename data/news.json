@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T09:53+09:00",
+ "updatedAt": "2026-12-25T10:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,38 +25,38 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
-   "id": "316e9b0615ad",
-   "title": "GS건설 안산 주상복합 현장서 60대 운전기사 사망",
-   "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=70273",
-   "source": "newsroad.co.kr",
-   "cat": "sev",
-   "day": "2026-12-25",
-   "count": 1
-  },
-  {
-   "id": "a8566de4d98a",
-   "title": "근로자 1542만명 속한 35개 산업 ‘승계 공백’…정년 연장만으론 못 메...",
-   "url": "https://www.thepowernews.co.kr/view.php?ud=202612231333322015de3f0aa1be_7",
-   "source": "thepowernews.co.kr",
+   "id": "1491986cf3a2",
+   "title": "AI 전환·산재 예방에도 성인지 관점 필요… 노동부 양평위, 첫 정책제언",
+   "url": "https://n.news.naver.com/mnews/article/310/0000142974?sid=101",
+   "source": "womennews.co.kr",
    "cat": "law",
    "day": "2026-12-25",
    "count": 1
   },
   {
-   "id": "a237731a9d1b",
-   "title": "[2026결산⑧/모빌리티] 로보택시 시대 활짝...안전성·공급망 승부처로",
-   "url": "https://www.digitaltoday.co.kr/news/articleView.html?idxno=723099",
-   "source": "digitaltoday.co.kr",
+   "id": "14387b45db93",
+   "title": "[기고] 교정청 독립, 더 안전한 대한민국을 위한 국가적 결단이다",
+   "url": "https://www.eroun.net/news/articleView.html?idxno=100346",
+   "source": "eroun.net",
    "cat": "tech",
    "day": "2026-12-25",
    "count": 1
   },
   {
-   "id": "6c87572ba959",
-   "title": "나주 공장서 60대 작업자 기계 롤러에 양손 끼여 중상",
-   "url": "https://n.news.naver.com/mnews/article/421/0009364851?sid=102",
-   "source": "뉴스1",
+   "id": "82b24878b230",
+   "title": "나주 포장지 제조공장서 60대 노동자 '손 끼임'…병원행",
+   "url": "https://n.news.naver.com/mnews/article/003/0014406525?sid=102",
+   "source": "뉴시스",
    "cat": "acc",
+   "day": "2026-12-25",
+   "count": 1
+  },
+  {
+   "id": "b556956d4812",
+   "title": "안전관리 '우수' 평가받은 GS건설, 8일 만에 현장 사망사고",
+   "url": "https://www.greened.kr/news/articleView.html?idxno=358666",
+   "source": "greened.kr",
+   "cat": "sev",
    "day": "2026-12-25",
    "count": 1
   },
@@ -71,6 +71,97 @@
   }
  ],
  "articles": [
+  {
+   "title": "AI 전환·산재 예방에도 성인지 관점 필요… 노동부 양평위, 첫 정책제언",
+   "summary": "고용노동부 양성평등위원회(양평위)는 23일 서울 중구 서울지방고용노동청에서 열린 제4차 회의에서 이러한 내용을 담은 '성평등 AI전환을 위한 정책제언'과 '성인지적 산업안전보건을 위한 정책제언'을 심의·의결했다....",
+   "url": "https://n.news.naver.com/mnews/article/310/0000142974?sid=101",
+   "orig": "https://www.womennews.co.kr/news/articleView.html?idxno=286128",
+   "source": "womennews.co.kr",
+   "published": "2026-12-25T10:50+09:00",
+   "cat": "law",
+   "id": "1491986cf3a2",
+   "related": [],
+   "day": "2026-12-25",
+   "watch": []
+  },
+  {
+   "title": "[기고] 교정청 독립, 더 안전한 대한민국을 위한 국가적 결단이다",
+   "summary": "넷째, 교정공무원의 전문교육과 안전관리, 정신건강 지원, 합리적인 인력운용 체계를 강화해야 한다. 다섯째, 인공지능과 디지털 기술을 활용한 스마트 교정행정을 추진하되 개인정보 보호와 인권침해 방지, 기술 활용에...",
+   "url": "https://www.eroun.net/news/articleView.html?idxno=100346",
+   "orig": "https://www.eroun.net/news/articleView.html?idxno=100346",
+   "source": "eroun.net",
+   "published": "2026-12-25T10:50+09:00",
+   "cat": "tech",
+   "id": "14387b45db93",
+   "related": [],
+   "day": "2026-12-25",
+   "watch": []
+  },
+  {
+   "title": "나주 포장지 제조공장서 60대 노동자 '손 끼임'…병원행",
+   "summary": "전남광주 나주의 한 포장지 제조 공장에서 60대 노동자의 한쪽 손이 기계에 끼이는 사고가 발생했다. 25일 전남광주통합특별시 소방안전본부에 따르면 지난 24일 오후 3시24분께 전남광주 나주시의 한 식품 포장지...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014406525?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261225_0003923940",
+   "source": "뉴시스",
+   "published": "2026-12-25T10:49+09:00",
+   "cat": "acc",
+   "id": "82b24878b230",
+   "related": [],
+   "day": "2026-12-25",
+   "watch": []
+  },
+  {
+   "title": "한준호, 진도 해상 선박 충돌 사고에 “해양 오염 확산 방지 만전” 지...",
+   "summary": "25일 오전 전남광주 진도군 동거차도 남쪽 해상에서 석유 제품 운반선과 케미컬 운반선이 충돌해 벙커C유가 유출된 사고 현장에서 해경이 방제 작업을 하고 있다. 목포해양경찰서 제공, 진도=뉴스1 한 장관은 이날 인근...",
+   "url": "https://n.news.naver.com/mnews/article/022/0004185843?sid=102",
+   "orig": "https://www.segye.com/newsView/20261225502380?OutUrl=naver",
+   "source": "세계일보",
+   "published": "2026-12-25T10:37+09:00",
+   "cat": "acc",
+   "id": "0127ed69d076",
+   "related": [],
+   "day": "2026-12-25",
+   "watch": []
+  },
+  {
+   "title": "듣고 싶은 말 해주는 AI 의료상담…환자 안전은 뒷전?",
+   "summary": "세계보건기구(WHO)가 생성형 AI의 보건의료 활용에 따른 부정확하거나 편향된 정보의 위험성을 경고해 온... 의료AI 산업의 안전관리 기반을 강화하고 있다. 그러나 의료기기로 개발돼 안전성과 유효성에 대한 검증을...",
+   "url": "https://www.medipana.com/news/articleView.html?idxno=425131",
+   "orig": "https://www.medipana.com/news/articleView.html?idxno=425131",
+   "source": "medipana.com",
+   "published": "2026-12-25T10:30+09:00",
+   "cat": "tech",
+   "id": "c45dd586305c",
+   "related": [],
+   "day": "2026-12-25",
+   "watch": []
+  },
+  {
+   "title": "안전관리 '우수' 평가받은 GS건설, 8일 만에 현장 사망사고",
+   "summary": "25일 금융감독원 전자공시시스템에 따르면 GS건설은 전날 경기 안산 성포지구 주상복합 개발사업 현장에서 화물차 운전원 1명이 사망하는 중대재해가 발생했다고 공시했다. 사망자는 자재 하역을 준비하던 중 무게 6....",
+   "url": "https://www.greened.kr/news/articleView.html?idxno=358666",
+   "orig": "https://www.greened.kr/news/articleView.html?idxno=358666",
+   "source": "greened.kr",
+   "published": "2026-12-25T10:23+09:00",
+   "cat": "sev",
+   "id": "b556956d4812",
+   "related": [],
+   "day": "2026-12-25",
+   "watch": []
+  },
+  {
+   "title": "12월 25일 오늘의 안전 상황",
+   "summary": "(사업장사고) 12.24. 13:23경 / 경기 안산시 성포동 / 아파트 공사 현장에서 트레일러에 적재된 건설장비(항타기 부품, 약 1.5톤)가 하역 중 굴러떨어져 작업자를 충격 / 사망 1명(남, 60대) ▲ (행안부)...",
+   "url": "http://fpn119.co.kr/261447",
+   "orig": "http://fpn119.co.kr/261447",
+   "source": "fpn119.co.kr",
+   "published": "2026-12-25T09:54+09:00",
+   "cat": "law",
+   "id": "105e8728de4b",
+   "related": [],
+   "day": "2026-12-25",
+   "watch": []
+  },
   {
    "title": "GS건설 안산 주상복합 현장서 60대 운전기사 사망",
    "summary": "깔려 사망했다고 공시했다. 사고는 이날 오후 1시 26분께 안산시 상록구 성포동 공사현장에서 발생했다.... 안산상록경찰서는 사고 경위와 안전조치 이행 여부 등을 조사한 뒤 경기남부경찰청 중대재해수사팀에 사건을...",
