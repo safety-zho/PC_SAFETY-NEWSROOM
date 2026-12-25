@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T10:53+09:00",
+ "updatedAt": "2026-12-25T11:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,29 +25,29 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
-   "id": "1491986cf3a2",
-   "title": "AI 전환·산재 예방에도 성인지 관점 필요… 노동부 양평위, 첫 정책제언",
-   "url": "https://n.news.naver.com/mnews/article/310/0000142974?sid=101",
-   "source": "womennews.co.kr",
-   "cat": "law",
-   "day": "2026-12-25",
-   "count": 1
-  },
-  {
-   "id": "14387b45db93",
-   "title": "[기고] 교정청 독립, 더 안전한 대한민국을 위한 국가적 결단이다",
-   "url": "https://www.eroun.net/news/articleView.html?idxno=100346",
-   "source": "eroun.net",
-   "cat": "tech",
-   "day": "2026-12-25",
-   "count": 1
-  },
-  {
    "id": "82b24878b230",
    "title": "나주 포장지 제조공장서 60대 노동자 '손 끼임'…병원행",
    "url": "https://n.news.naver.com/mnews/article/003/0014406525?sid=102",
    "source": "뉴시스",
    "cat": "acc",
+   "day": "2026-12-25",
+   "count": 2
+  },
+  {
+   "id": "6ec5ca4044b4",
+   "title": "전국 15곳에 이름 올렸다..전남개발공사, 국토부 안전관리 수준평가 '우...",
+   "url": "https://kpenews.com/View.aspx?No=4374416",
+   "source": "kpenews.com",
+   "cat": "tech",
+   "day": "2026-12-25",
+   "count": 1
+  },
+  {
+   "id": "1491986cf3a2",
+   "title": "AI 전환·산재 예방에도 성인지 관점 필요… 노동부 양평위, 첫 정책제언",
+   "url": "https://n.news.naver.com/mnews/article/310/0000142974?sid=101",
+   "source": "womennews.co.kr",
+   "cat": "law",
    "day": "2026-12-25",
    "count": 1
   },
@@ -71,6 +71,58 @@
   }
  ],
  "articles": [
+  {
+   "title": "진도 해역 누출 벙커C유, 악천후에 방제 작업 난항",
+   "summary": "초속 16ｍ 강풍·파고 3ｍ…해경 \"누출량 확인 안 돼\" 전남광주 진도 앞바다에서 화물선 충돌 사고로 누출된 벙커C유에 대한 방제 작업과 오염 규모 파악이 기상 여건으로 어려움을 겪고 있다. 25일 목포해양경찰서에...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016520217?sid=102",
+   "orig": "https://www.yna.co.kr/view/AKR20261225028800054?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-25T11:44+09:00",
+   "cat": "acc",
+   "id": "f58e54dfe313",
+   "related": [],
+   "day": "2026-12-25",
+   "watch": []
+  },
+  {
+   "title": "전국 15곳에 이름 올렸다..전남개발공사, 국토부 안전관리 수준평가 '우...",
+   "summary": "발주청 부문은 39개 세부지표를 적용해 안전경영 체계와 법적 요건 준수 여부 등을 심사한 뒤 건설현장 사망자 수까지 반영해 최종 등급을 결정한다. 전남개발공사는 전국 지자체 및 공직유관단체 등 124개 발주청...",
+   "url": "https://kpenews.com/View.aspx?No=4374416",
+   "orig": "https://kpenews.com/View.aspx?No=4374416",
+   "source": "kpenews.com",
+   "published": "2026-12-25T11:26+09:00",
+   "cat": "tech",
+   "id": "6ec5ca4044b4",
+   "related": [],
+   "day": "2026-12-25",
+   "watch": []
+  },
+  {
+   "title": "성탄절 아침 남양주 터널서 버스 충돌 사고…탑승자 19명 전원 부상",
+   "summary": "소방당국은 터널 진입 차단을 요청하는 한편 사고 현장에 임시의료소를 설치해 부상자들을 응급처치한 뒤 인근 병원으로 분산 이송했다.사고 수습과 버스 견인 작업으로 덕릉터널 서울 방향 2개 차로가 1시간 넘게 전면...",
+   "url": "https://www.wikitree.co.kr/articles/1186363",
+   "orig": "https://www.wikitree.co.kr/articles/1186363",
+   "source": "위키트리",
+   "published": "2026-12-25T11:22+09:00",
+   "cat": "acc",
+   "id": "09a6595c0941",
+   "related": [],
+   "day": "2026-12-25",
+   "watch": []
+  },
+  {
+   "title": "울산 온다는 공공기관 12곳, 숫자 너머 따져보니",
+   "summary": "근로복지공단·한국산업안전보건공단·한국산업인력공단이 있는 울산에 노사 상생과 직업훈련, 사회적기업 지원 기능이 더해진다. 특히 한국폴리텍은 전국 대학의 학과 개편과 훈련 방향을 정하는 본부여서, 제조업 AX에...",
+   "url": "https://www.tournews21.com/news/articleView.html?idxno=151155",
+   "orig": "https://www.tournews21.com/news/articleView.html?idxno=151155",
+   "source": "tournews21.com",
+   "published": "2026-12-25T11:04+09:00",
+   "cat": "tech",
+   "id": "6c1b6d644716",
+   "related": [],
+   "day": "2026-12-25",
+   "watch": []
+  },
   {
    "title": "AI 전환·산재 예방에도 성인지 관점 필요… 노동부 양평위, 첫 정책제언",
    "summary": "고용노동부 양성평등위원회(양평위)는 23일 서울 중구 서울지방고용노동청에서 열린 제4차 회의에서 이러한 내용을 담은 '성평등 AI전환을 위한 정책제언'과 '성인지적 산업안전보건을 위한 정책제언'을 심의·의결했다....",
@@ -106,7 +158,14 @@
    "published": "2026-12-25T10:49+09:00",
    "cat": "acc",
    "id": "82b24878b230",
-   "related": [],
+   "related": [
+    {
+     "source": "남도일보",
+     "url": "https://www.namdonews.com/news/articleView.html?idxno=933170",
+     "orig": "https://www.namdonews.com/news/articleView.html?idxno=933170",
+     "title": "나주 식품 포장지 공장서 60대 노동자 손 끼임 사고"
+    }
+   ],
    "day": "2026-12-25",
    "watch": []
   },
@@ -1525,6 +1584,12 @@
      "url": "https://www.cnbnews.com/news/articleView.html?idxno=1030320",
      "orig": "https://www.cnbnews.com/news/articleView.html?idxno=1030320",
      "title": "용인특례시, 노사민정 상생협력 성과로 고용노동부장관상 수상"
+    },
+    {
+     "source": "뉴스1",
+     "url": "https://n.news.naver.com/mnews/article/421/0009364942?sid=102",
+     "orig": "https://www.news1.kr/local/gyeonggi/6398716",
+     "title": "용인시, 노사민정 협력 유공 고용노동부 장관 표창"
     }
    ],
    "day": "2026-12-24",
