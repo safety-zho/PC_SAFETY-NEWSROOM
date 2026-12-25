@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T12:02+09:00",
+ "updatedAt": "2026-12-25T12:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -34,10 +34,10 @@
    "count": 2
   },
   {
-   "id": "d3fa96810cec",
-   "title": "로블록스 FTC 소송, '안전하다'더니 채팅 필터 구멍…CEO까지 법정에",
-   "url": "https://www.jemin.com/news/articleView.html?idxno=855107",
-   "source": "jemin.com",
+   "id": "79d0c658d56e",
+   "title": "경북도개발공사, 동절기 건설현장 안전점검",
+   "url": "https://www.viva100.com/article/20261225500136",
+   "source": "브릿지경제",
    "cat": "tech",
    "day": "2026-12-25",
    "count": 1
@@ -71,6 +71,32 @@
   }
  ],
  "articles": [
+  {
+   "title": "경북도개발공사, 동절기 건설현장 안전점검",
+   "summary": "임성근 경북도개발공사 안전경영실장은 “안전경영실을 중심으로 현장과의 지속적인 합동점검을 실시하고 한파안전 5대 기본수칙을 철저히 이행해 동절기 중대재해 예방과 안전한 일터 조성에 최선을 다하겠다”고...",
+   "url": "https://www.viva100.com/article/20261225500136",
+   "orig": "https://www.viva100.com/article/20261225500136",
+   "source": "브릿지경제",
+   "published": "2026-12-25T12:48+09:00",
+   "cat": "tech",
+   "id": "79d0c658d56e",
+   "related": [],
+   "day": "2026-12-25",
+   "watch": []
+  },
+  {
+   "title": "밴쿠버 공항서 여객기 접촉사고... 뉴질랜드행 결항",
+   "summary": "영국 런던으로 향하던 에어캐나다 여객기가 탑승 게이트에서 후진하던 중 에어뉴질랜드 여객기와... 사고는 지상 견인차를 이용해 항공기를 뒤로 이동시키는 '푸시백' 작업 도중 발생했다. 에어뉴질랜드는 사고 직후...",
+   "url": "https://www.koreadaily.com/article/20261224194525033",
+   "orig": "https://www.koreadaily.com/article/20261224194525033",
+   "source": "koreadaily.com",
+   "published": "2026-12-25T12:46+09:00",
+   "cat": "acc",
+   "id": "708eda4e4aab",
+   "related": [],
+   "day": "2026-12-25",
+   "watch": []
+  },
   {
    "title": "로블록스 FTC 소송, '안전하다'더니 채팅 필터 구멍…CEO까지 법정에",
    "summary": "최고경영자를 유타 연방지방법원에 제소했다고 밝혔다. 소장은 전날인 21일 일부 비공개로 제출됐고, FTC 위원회는 2대 0으로 제소를 의결했다. 연방정부가 아동 안전 문제로 로블록스를 직접 제소한 것은 이번이...",
@@ -386,7 +412,14 @@
    "published": "2026-12-24T23:54+09:00",
    "cat": "tech",
    "id": "556035811d0a",
-   "related": [],
+   "related": [
+    {
+     "source": "기호일보",
+     "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045188",
+     "orig": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045188",
+     "title": "이천시, 농업인 재해 안전망 강화 성과… 농식품부 장관 표창 수상"
+    }
+   ],
    "day": "2026-12-24",
    "watch": []
   },
