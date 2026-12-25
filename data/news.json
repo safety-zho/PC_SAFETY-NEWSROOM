@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-25T12:53+09:00",
+ "updatedAt": "2026-12-25T13:54+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,6 +25,15 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
+   "id": "f58e54dfe313",
+   "title": "진도 해역 누출 벙커C유, 악천후에 방제 작업 난항",
+   "url": "https://n.news.naver.com/mnews/article/001/0016520217?sid=102",
+   "source": "연합뉴스",
+   "cat": "acc",
+   "day": "2026-12-25",
+   "count": 2
+  },
+  {
    "id": "82b24878b230",
    "title": "나주 포장지 제조공장서 60대 노동자 '손 끼임'…병원행",
    "url": "https://n.news.naver.com/mnews/article/003/0014406525?sid=102",
@@ -34,43 +43,73 @@
    "count": 2
   },
   {
-   "id": "79d0c658d56e",
-   "title": "경북도개발공사, 동절기 건설현장 안전점검",
-   "url": "https://www.viva100.com/article/20261225500136",
-   "source": "브릿지경제",
-   "cat": "tech",
-   "day": "2026-12-25",
-   "count": 1
-  },
-  {
-   "id": "1491986cf3a2",
-   "title": "AI 전환·산재 예방에도 성인지 관점 필요… 노동부 양평위, 첫 정책제언",
-   "url": "https://n.news.naver.com/mnews/article/310/0000142974?sid=101",
-   "source": "womennews.co.kr",
+   "id": "e2070a3f846e",
+   "title": "사법 리스크·중대재해·전북대 탈락…2026 전북 뒤흔든 이슈",
+   "url": "https://n.news.naver.com/mnews/article/079/0004223970?sid=102",
+   "source": "노컷뉴스",
    "cat": "law",
    "day": "2026-12-25",
    "count": 1
   },
   {
-   "id": "b556956d4812",
-   "title": "안전관리 '우수' 평가받은 GS건설, 8일 만에 현장 사망사고",
-   "url": "https://www.greened.kr/news/articleView.html?idxno=358666",
-   "source": "greened.kr",
+   "id": "fa51fd71b95c",
+   "title": "[쇼츠] 中 산시성 화학공장 대형 폭발… 최소 2명 사망·5명 실종",
+   "url": "https://www.newscj.com/news/articleView.html?idxno=3460631",
+   "source": "천지일보",
    "cat": "sev",
    "day": "2026-12-25",
    "count": 1
   },
   {
-   "id": "51fc63c2897b",
-   "title": "선물은 한가득, 허리는 뻐근…산타의 직업병은? [김효경의 데일리 헬스...",
-   "url": "https://n.news.naver.com/mnews/article/119/0003170623?sid=103",
-   "source": "데일리안",
+   "id": "e472493bbb7d",
+   "title": "‘산타’도 피해갈 수 없는 직업병… 선물 자루에 허리·어깨·무릎 비상",
+   "url": "https://n.news.naver.com/mnews/article/346/0000120888?sid=103",
+   "source": "조선일보",
    "cat": "hlt",
    "day": "2026-12-25",
    "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "사법 리스크·중대재해·전북대 탈락…2026 전북 뒤흔든 이슈",
+   "summary": "전북CBS 김대한·심동훈 기자도지사·교육감 줄기소에 단체장 13명 수사 정치·교육계 사법 리스크…\"결국 부담은 도민 몫\" 계속되는 중대재해 사망사고 1심서 '전원 집행유예' 이주노동자 임금체불·추방 협박 여전 \"교권...",
+   "url": "https://n.news.naver.com/mnews/article/079/0004223970?sid=102",
+   "orig": "https://www.nocutnews.co.kr/news/6624151?utm_source=naver&utm_medium=article&utm_campaign=20261225133026",
+   "source": "노컷뉴스",
+   "published": "2026-12-25T13:31+09:00",
+   "cat": "law",
+   "id": "e2070a3f846e",
+   "related": [],
+   "day": "2026-12-25",
+   "watch": []
+  },
+  {
+   "title": "[쇼츠] 中 산시성 화학공장 대형 폭발… 최소 2명 사망·5명 실종",
+   "summary": "중국 공안 당국은 공장 대표와 관리 책임자 등 관련자 3명을 붙잡아 정확한 사고 원인을 조사하는 한편, 현장 수색 작업을 이어가고 있다. (편집: , 출처: X @whyyoutouzhele, X @LittleLee_x)",
+   "url": "https://www.newscj.com/news/articleView.html?idxno=3460631",
+   "orig": "https://www.newscj.com/news/articleView.html?idxno=3460631",
+   "source": "천지일보",
+   "published": "2026-12-25T13:14+09:00",
+   "cat": "sev",
+   "id": "fa51fd71b95c",
+   "related": [],
+   "day": "2026-12-25",
+   "watch": []
+  },
+  {
+   "title": "‘산타’도 피해갈 수 없는 직업병… 선물 자루에 허리·어깨·무릎 비상",
+   "summary": "만약 산타에게도 직업병이 있다면 가장 먼저 허리와 어깨, 무릎을 걱정해야 할 것이다. 무거운 짐을 반복해서 들고 나르고 계단을 오르내리는 산타의 업무는 연말 배송 물량이 늘어나는 택배·물류업 종사자들의 작업...",
+   "url": "https://n.news.naver.com/mnews/article/346/0000120888?sid=103",
+   "orig": "https://health.chosun.com/site/data/html_dir/2026/12/23/2026122302887.html",
+   "source": "조선일보",
+   "published": "2026-12-25T13:01+09:00",
+   "cat": "hlt",
+   "id": "e472493bbb7d",
+   "related": [],
+   "day": "2026-12-25",
+   "watch": []
+  },
   {
    "title": "경북도개발공사, 동절기 건설현장 안전점검",
    "summary": "임성근 경북도개발공사 안전경영실장은 “안전경영실을 중심으로 현장과의 지속적인 합동점검을 실시하고 한파안전 5대 기본수칙을 철저히 이행해 동절기 중대재해 예방과 안전한 일터 조성에 최선을 다하겠다”고...",
@@ -119,7 +158,14 @@
    "published": "2026-12-25T11:44+09:00",
    "cat": "acc",
    "id": "f58e54dfe313",
-   "related": [],
+   "related": [
+    {
+     "source": "한국경제",
+     "url": "https://n.news.naver.com/mnews/article/015/0005369733?sid=102",
+     "orig": "https://www.hankyung.com/article/2026122520627",
+     "title": "진도해역 대형운반선 충돌…누출 벙커C유 방제 작업 난항"
+    }
+   ],
    "day": "2026-12-25",
    "watch": []
   },
@@ -751,7 +797,14 @@
    "published": "2026-12-24T17:54+09:00",
    "cat": "tech",
    "id": "72c99bd73799",
-   "related": [],
+   "related": [
+    {
+     "source": "globalepic.co.kr",
+     "url": "https://www.globalepic.co.kr/view.php?ud=2026122417164030275f69d33b22_29",
+     "orig": "https://www.globalepic.co.kr/view.php?ud=2026122417164030275f69d33b22_29",
+     "title": "추미애 경기도지사, \"안전사고, 설마가 부른다\"…예방행정 강화"
+    }
+   ],
    "day": "2026-12-24",
    "watch": []
   },
