@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T12:53+09:00",
+ "updatedAt": "2026-12-26T13:54+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,29 +25,29 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
-   "id": "8efc0ae48e50",
-   "title": "안양시, 노동자 보호부터 AI 고용안정까지…국무총리 표창",
-   "url": "http://www.newstown.co.kr/news/articleView.html?idxno=726817",
-   "source": "newstown.co.kr",
-   "cat": "law",
-   "day": "2026-12-26",
-   "count": 1
-  },
-  {
-   "id": "f1d5b030f71c",
-   "title": "한화오션 거제조선소서 성탄절 사망 사고…운반 장비 충돌에 40대 노동...",
-   "url": "https://www.jemin.com/news/articleView.html?idxno=855287",
-   "source": "jemin.com",
+   "id": "2a3433e99157",
+   "title": "거제 한화오션에서 40대 하청 노동자 사망 중대재해 발생",
+   "url": "https://www.viva100.com/article/20261226500194",
+   "source": "브릿지경제",
    "cat": "sev",
    "day": "2026-12-26",
    "count": 1
   },
   {
-   "id": "39f40a2d63e5",
-   "title": "부평남부체육센터, 위험성평가 우수사업장 재인정…3년 연속 무재해 성...",
-   "url": "https://www.viva100.com/article/20261226500095",
-   "source": "브릿지경제",
+   "id": "5a4fee996709",
+   "title": "경복대, 외국인 유학생 대상 산업안전 진로-취업 특강 개최",
+   "url": "https://www.ekn.kr/web/view.php?key=20261226024028288",
+   "source": "에너지경제",
    "cat": "tech",
+   "day": "2026-12-26",
+   "count": 1
+  },
+  {
+   "id": "8efc0ae48e50",
+   "title": "안양시, 노동자 보호부터 AI 고용안정까지…국무총리 표창",
+   "url": "http://www.newstown.co.kr/news/articleView.html?idxno=726817",
+   "source": "newstown.co.kr",
+   "cat": "law",
    "day": "2026-12-26",
    "count": 1
   },
@@ -71,6 +71,45 @@
   }
  ],
  "articles": [
+  {
+   "title": "거제 한화오션에서 40대 하청 노동자 사망 중대재해 발생",
+   "summary": "경남 거제시 한화오션에서 40대 하청 노동자가 사망하는 중대산업재해가 발생해 정부가 사고 원인 조사 및 중대재해처벌법 위반 여부 조사에 착수했다. 26일 고용노동부의 설명에 따르면 지난 25일 거제 한화오션에서...",
+   "url": "https://www.viva100.com/article/20261226500194",
+   "orig": "https://www.viva100.com/article/20261226500194",
+   "source": "브릿지경제",
+   "published": "2026-12-26T13:42+09:00",
+   "cat": "sev",
+   "id": "2a3433e99157",
+   "related": [],
+   "day": "2026-12-26",
+   "watch": []
+  },
+  {
+   "title": "인도 불법 '쥐구멍 탄광' 또 폭발…최소 8명 사망·매몰 우려",
+   "summary": "2014년 불법 지정된 '쥐구멍' 채굴이 이어지는 이 지역에서 지난 24일 폭발 사고가 발생했다. (자료 사진... 가운데, PTI통신은 26일 수습 시신 36구의 DNA 확인을 마쳤고 침수 갱도 배수 작업이 13일째 진행 중이라고 전했다.",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=855303",
+   "orig": "https://www.jemin.com/news/articleView.html?idxno=855303",
+   "source": "jemin.com",
+   "published": "2026-12-26T13:20+09:00",
+   "cat": "sev",
+   "id": "e483288870dd",
+   "related": [],
+   "day": "2026-12-26",
+   "watch": []
+  },
+  {
+   "title": "경복대, 외국인 유학생 대상 산업안전 진로-취업 특강 개최",
+   "summary": "▷ 다국어 소통력-취업 경쟁력 입체적 조명= 여기에 정부와 안전보건공단이 '외국인 안전리더' 제도를 확대하고, 산업안전보건법 개정에 따라 내년 1월8일부터 외국인 노동자 신규 채용 시 기초안전보건교육 이수가...",
+   "url": "https://www.ekn.kr/web/view.php?key=20261226024028288",
+   "orig": "https://www.ekn.kr/web/view.php?key=20261226024028288",
+   "source": "에너지경제",
+   "published": "2026-12-26T13:08+09:00",
+   "cat": "tech",
+   "id": "5a4fee996709",
+   "related": [],
+   "day": "2026-12-26",
+   "watch": []
+  },
   {
    "title": "안양시, 노동자 보호부터 AI 고용안정까지…국무총리 표창",
    "summary": "보호와 산업현장의 안전 문제에 이어 인공지능(AI) 기술 확산에 따른 고용환경 변화까지 지역 노사민정의... 고용노동부는 지역 노사민정의 협력을 활성화하고 상생의 노사문화를 확산하기 위해 매년 유공자와 우수...",
@@ -506,6 +545,12 @@
      "url": "https://www.viva100.com/article/20261226500166",
      "orig": "https://www.viva100.com/article/20261226500166",
      "title": "한화오션 거제조선소서 근로자 추락사…고용노동부 수사 착수"
+    },
+    {
+     "source": "국제뉴스",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793284",
+     "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3793284",
+     "title": "한화오션 거제조선소 도크서 43세 근로자 추락…약 10m 아래로 떨어져"
     }
    ],
    "day": "2026-12-25",
