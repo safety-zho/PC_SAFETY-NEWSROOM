@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T14:53+09:00",
+ "updatedAt": "2026-12-26T15:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,38 +25,38 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
-   "id": "79b9a7152ba4",
-   "title": "시흥 고무공장 화재 완진...부산에서는 강풍 피해",
-   "url": "https://n.news.naver.com/mnews/article/052/0002452118?sid=102",
-   "source": "YTN",
-   "cat": "acc",
-   "day": "2026-12-26",
-   "count": 1
-  },
-  {
-   "id": "2a3433e99157",
-   "title": "거제 한화오션에서 40대 하청 노동자 사망 중대재해 발생",
-   "url": "https://www.viva100.com/article/20261226500194",
-   "source": "브릿지경제",
-   "cat": "sev",
-   "day": "2026-12-26",
-   "count": 1
-  },
-  {
-   "id": "5a4fee996709",
-   "title": "경복대, 외국인 유학생 대상 산업안전 진로-취업 특강 개최",
-   "url": "https://www.ekn.kr/web/view.php?key=20261226024028288",
-   "source": "에너지경제",
+   "id": "c1a18cdc9dea",
+   "title": "포스코 포항제철소 한파 대비 근로자 지키기 총력… 난방 쉼터 설치",
+   "url": "https://www.joongdo.co.kr/web/view.php?key=20261224010008648",
+   "source": "중도일보",
    "cat": "tech",
    "day": "2026-12-26",
    "count": 1
   },
   {
-   "id": "8efc0ae48e50",
-   "title": "안양시, 노동자 보호부터 AI 고용안정까지…국무총리 표창",
-   "url": "http://www.newstown.co.kr/news/articleView.html?idxno=726817",
-   "source": "newstown.co.kr",
+   "id": "34c0452bfd61",
+   "title": "부산항만공사, 2년 연속 안전보건 상생협력 우수기업",
+   "url": "https://www.joongdo.co.kr/web/view.php?key=20261225010008773",
+   "source": "중도일보",
    "cat": "law",
+   "day": "2026-12-26",
+   "count": 1
+  },
+  {
+   "id": "5a7e12d33ec3",
+   "title": "[인터뷰] 조상진 위원장, 사상~하단선 안전·보상 챙긴다",
+   "url": "https://www.joongdo.co.kr/web/view.php?key=20261226010008907",
+   "source": "중도일보",
+   "cat": "sev",
+   "day": "2026-12-26",
+   "count": 1
+  },
+  {
+   "id": "79b9a7152ba4",
+   "title": "시흥 고무공장 화재 완진...부산에서는 강풍 피해",
+   "url": "https://n.news.naver.com/mnews/article/052/0002452118?sid=102",
+   "source": "YTN",
+   "cat": "acc",
    "day": "2026-12-26",
    "count": 1
   },
@@ -71,6 +71,71 @@
   }
  ],
  "articles": [
+  {
+   "title": "포스코 포항제철소 한파 대비 근로자 지키기 총력… 난방 쉼터 설치",
+   "summary": "지키고 근로자 건강을 세심히 살피겠다\"며 \"주요 설비도 꼼꼼히 점검해 안정적인 조업에 만전을 기하겠다\"고 말했다. 한편 포항제철소는 AI CCTV를 설치하는 등 스마트 안전관리 기술을 현장에 도입했다. 포항=김규동 기자",
+   "url": "https://www.joongdo.co.kr/web/view.php?key=20261224010008648",
+   "orig": "https://www.joongdo.co.kr/web/view.php?key=20261224010008648",
+   "source": "중도일보",
+   "published": "2026-12-26T15:38+09:00",
+   "cat": "tech",
+   "id": "c1a18cdc9dea",
+   "related": [],
+   "day": "2026-12-26",
+   "watch": []
+  },
+  {
+   "title": "부산항만공사, 2년 연속 안전보건 상생협력 우수기업",
+   "summary": "공사는 24일 고용노동부와 한국산업안전보건공단이 주관한 '2026년 대·중소기업 안전보건 상생협력사업' 평가 결과에 따라 고용노동부 장관상을 받게 됐다고 밝혔다. 사업에 참여한 지 4년째인 공사는 올해 협력업체 6곳과...",
+   "url": "https://www.joongdo.co.kr/web/view.php?key=20261225010008773",
+   "orig": "https://www.joongdo.co.kr/web/view.php?key=20261225010008773",
+   "source": "중도일보",
+   "published": "2026-12-26T15:36+09:00",
+   "cat": "law",
+   "id": "34c0452bfd61",
+   "related": [],
+   "day": "2026-12-26",
+   "watch": []
+  },
+  {
+   "title": "[인터뷰] 조상진 위원장, 사상~하단선 안전·보상 챙긴다",
+   "summary": "부산시 특별조사 결과가 공사 현장에 반영됐는지를 확인하고 감리단과 시공사에 대한 감독을 강화하도록... 조 위원장은 부산시 건설본부의 장기계속공사 13개 사업에서 보험료와 산업안전보건관리비 등의 실제 집행...",
+   "url": "https://www.joongdo.co.kr/web/view.php?key=20261226010008907",
+   "orig": "https://www.joongdo.co.kr/web/view.php?key=20261226010008907",
+   "source": "중도일보",
+   "published": "2026-12-26T15:36+09:00",
+   "cat": "sev",
+   "id": "5a7e12d33ec3",
+   "related": [],
+   "day": "2026-12-26",
+   "watch": []
+  },
+  {
+   "title": "돌봄교실 옮길 때 출입구와 대피로 확인해야",
+   "summary": "학교안전사고 예방 및 보상에 관한 법률 시행령 별표의 학교시설안전관리기준은 피난로의 문이 대피에 장애가 되지 않도록 하고, 현관 유리문에는 손 끼임 방지장치를 두도록 정하고 있다. 문 자체뿐 아니라 문 주변에...",
+   "url": "https://www.vegannews.co.kr/news/article.html?no=430755",
+   "orig": "https://www.vegannews.co.kr/news/article.html?no=430755",
+   "source": "vegannews.co.kr",
+   "published": "2026-12-26T15:32+09:00",
+   "cat": "law",
+   "id": "3062e9dd0f4e",
+   "related": [],
+   "day": "2026-12-26",
+   "watch": []
+  },
+  {
+   "title": "[르포] 안전제일주의의 '초보 기사'···레벨4 자율주행 택시 타보니",
+   "summary": "지난 21일 오후, 눈발이 날리는 서울 상암동 길거리에서 하염없이 스마트폰을 바라보고 있었다. 12월 15일부터... 탑승 전 불안감을 덜어줘야 이용이 늘어날 수 있는 만큼 기술 안전성과 안전관리에 공을 들이고 있다고...",
+   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508645",
+   "orig": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2508645",
+   "source": "이뉴스투데이",
+   "published": "2026-12-26T15:00+09:00",
+   "cat": "tech",
+   "id": "93e815146759",
+   "related": [],
+   "day": "2026-12-26",
+   "watch": []
+  },
   {
    "title": "시흥 고무공장 화재 완진...부산에서는 강풍 피해",
    "summary": "부산에서는 강한 바람에 건물 가림막이 넘어지는 사고가 났습니다. 취재기자 연결해 자세한 내용... 해당 공장은 오늘 가동되지 않아 건물 안에는 작업자가 없었고, 다친 사람도 없는 것으로 파악됐습니다. 소방 당국은...",
