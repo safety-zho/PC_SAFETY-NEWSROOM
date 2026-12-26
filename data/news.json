@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T17:53+09:00",
+ "updatedAt": "2026-12-26T18:54+09:00",
  "categories": [
   {
    "id": "sev",
@@ -24,6 +24,15 @@
  ],
  "watchLabel": "SPC그룹",
  "highlights": [
+  {
+   "id": "be7862c3ce2c",
+   "title": "성탄절에 일하던 거제 조선소 40대 추락 사망…노조 \"엄중 처벌하라\"",
+   "url": "https://n.news.naver.com/mnews/article/079/0004224090?sid=102",
+   "source": "노컷뉴스",
+   "cat": "sev",
+   "day": "2026-12-26",
+   "count": 1
+  },
   {
    "id": "2546eec00649",
    "title": "\"위험 감지부터 현장 대응까지\"...대구 수성구, 내관지 스마트 안전망 ...",
@@ -52,15 +61,6 @@
    "count": 1
   },
   {
-   "id": "5a7e12d33ec3",
-   "title": "[인터뷰] 조상진 위원장, 사상~하단선 안전·보상 챙긴다",
-   "url": "https://www.joongdo.co.kr/web/view.php?key=20261226010008907",
-   "source": "중도일보",
-   "cat": "sev",
-   "day": "2026-12-26",
-   "count": 1
-  },
-  {
    "id": "136ca88b676e",
    "title": "경기도 전역 한파특보…26일 09시부터 재난안전대책본부 비상 1단계 가동",
    "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=734130",
@@ -71,6 +71,19 @@
   }
  ],
  "articles": [
+  {
+   "title": "성탄절에 일하던 거제 조선소 40대 추락 사망…노조 \"엄중 처벌하라\"",
+   "summary": "크리스마스에 한화오션 조선소에서 작업하던 40대 노동자가 차량 사고로 고소차에서 추락해 사망하는 중대재해가 발생했다. 26일 한화오션과 노조에 따르면 크리스마스인 지난 25일 오후 3시 29분쯤 경남 거제시 한화오션...",
+   "url": "https://n.news.naver.com/mnews/article/079/0004224090?sid=102",
+   "orig": "https://www.nocutnews.co.kr/news/6627376?utm_source=naver&utm_medium=article&utm_campaign=20261226182541",
+   "source": "노컷뉴스",
+   "published": "2026-12-26T18:26+09:00",
+   "cat": "sev",
+   "id": "be7862c3ce2c",
+   "related": [],
+   "day": "2026-12-26",
+   "watch": []
+  },
   {
    "title": "\"위험 감지부터 현장 대응까지\"...대구 수성구, 내관지 스마트 안전망 ...",
    "summary": "앞서 수성구는 2011년 대구 최초로 CCTV 통합관제센터를 구축했으며, 2020년부터 AI 영상분석 시스템을 지속적으로 도입하는 등 스마트 안전관리 역량을 강화해 왔다. 이번 사업은 그동안 축적한 스마트 관제 기술을 수변...",
