@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T15:53+09:00",
+ "updatedAt": "2026-12-26T16:55+09:00",
  "categories": [
   {
    "id": "sev",
@@ -24,6 +24,15 @@
  ],
  "watchLabel": "SPC그룹",
  "highlights": [
+  {
+   "id": "9e4695b99eaf",
+   "title": "남부발전 하동본부, 경남 노후아파트 화재감지기 설치 지원",
+   "url": "https://www.sentv.co.kr/article/view/sentv202612260022",
+   "source": "서울경제TV",
+   "cat": "acc",
+   "day": "2026-12-26",
+   "count": 1
+  },
   {
    "id": "c1a18cdc9dea",
    "title": "포스코 포항제철소 한파 대비 근로자 지키기 총력… 난방 쉼터 설치",
@@ -52,15 +61,6 @@
    "count": 1
   },
   {
-   "id": "79b9a7152ba4",
-   "title": "시흥 고무공장 화재 완진...부산에서는 강풍 피해",
-   "url": "https://n.news.naver.com/mnews/article/052/0002452118?sid=102",
-   "source": "YTN",
-   "cat": "acc",
-   "day": "2026-12-26",
-   "count": 1
-  },
-  {
    "id": "136ca88b676e",
    "title": "경기도 전역 한파특보…26일 09시부터 재난안전대책본부 비상 1단계 가동",
    "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=734130",
@@ -71,6 +71,19 @@
   }
  ],
  "articles": [
+  {
+   "title": "남부발전 하동본부, 경남 노후아파트 화재감지기 설치 지원",
+   "summary": "기존 사다리 작업 과정에서 발생할 수 있는 작업자의 추락 등 안전사고를 줄이기 위한 것이다. 이 장치는 경남소방본부가 현장 작업자의 부상 위험을 낮추기 위해 자체 개발했으며 디자인 등록도 신청한 상태다. 지난...",
+   "url": "https://www.sentv.co.kr/article/view/sentv202612260022",
+   "orig": "https://www.sentv.co.kr/article/view/sentv202612260022",
+   "source": "서울경제TV",
+   "published": "2026-12-26T16:26+09:00",
+   "cat": "acc",
+   "id": "9e4695b99eaf",
+   "related": [],
+   "day": "2026-12-26",
+   "watch": []
+  },
   {
    "title": "포스코 포항제철소 한파 대비 근로자 지키기 총력… 난방 쉼터 설치",
    "summary": "지키고 근로자 건강을 세심히 살피겠다\"며 \"주요 설비도 꼼꼼히 점검해 안정적인 조업에 만전을 기하겠다\"고 말했다. 한편 포항제철소는 AI CCTV를 설치하는 등 스마트 안전관리 기술을 현장에 도입했다. 포항=김규동 기자",
