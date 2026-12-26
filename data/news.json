@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T18:54+09:00",
+ "updatedAt": "2026-12-27T08:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,52 +25,351 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
-   "id": "be7862c3ce2c",
-   "title": "성탄절에 일하던 거제 조선소 40대 추락 사망…노조 \"엄중 처벌하라\"",
-   "url": "https://n.news.naver.com/mnews/article/079/0004224090?sid=102",
-   "source": "노컷뉴스",
-   "cat": "sev",
-   "day": "2026-12-26",
-   "count": 1
-  },
-  {
-   "id": "2546eec00649",
-   "title": "\"위험 감지부터 현장 대응까지\"...대구 수성구, 내관지 스마트 안전망 ...",
-   "url": "https://www.hidomin.com/news/articleView.html?idxno=735438",
-   "source": "경북도민일보",
+   "id": "296856b94ece",
+   "title": "성탄절 연휴 전남광주 덮친 폭설…제설작업·안전관리 집중",
+   "url": "https://n.news.naver.com/mnews/article/421/0009366033?sid=102",
+   "source": "뉴스1",
    "cat": "tech",
-   "day": "2026-12-26",
+   "day": "2026-12-27",
    "count": 1
   },
   {
-   "id": "9e4695b99eaf",
-   "title": "남부발전 하동본부, 경남 노후아파트 화재감지기 설치 지원",
-   "url": "https://www.sentv.co.kr/article/view/sentv202612260022",
-   "source": "서울경제TV",
-   "cat": "acc",
-   "day": "2026-12-26",
+   "id": "dee1316a3211",
+   "title": "중장비 사고 예방 TF까지 꾸린 한화오션…성탄절에 또 사망사고",
+   "url": "https://www.greened.kr/news/articleView.html?idxno=358687",
+   "source": "greened.kr",
+   "cat": "sev",
+   "day": "2026-12-27",
    "count": 1
   },
   {
-   "id": "34c0452bfd61",
-   "title": "부산항만공사, 2년 연속 안전보건 상생협력 우수기업",
-   "url": "https://www.joongdo.co.kr/web/view.php?key=20261225010008773",
-   "source": "중도일보",
+   "id": "4c59baf48de5",
+   "title": "교통체증 해소하려던 광양항 배후도로…공사 중 시민 안전은?",
+   "url": "https://www.newswhoplus.com/news/articleView.html?idxno=78110",
+   "source": "newswhoplus.com",
    "cat": "law",
-   "day": "2026-12-26",
+   "day": "2026-12-27",
    "count": 1
   },
   {
-   "id": "136ca88b676e",
-   "title": "경기도 전역 한파특보…26일 09시부터 재난안전대책본부 비상 1단계 가동",
-   "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=734130",
-   "source": "the-biz.co.kr",
+   "id": "9d081e607a03",
+   "title": "[단독] 삼성SDI 괴드 공장 6900V 사고 4년…피해자, 수배 중인 한국인 작...",
+   "url": "https://www.the-today.com/news/articleView.html?idxno=95765",
+   "source": "the-today.com",
+   "cat": "acc",
+   "day": "2026-12-27",
+   "count": 1
+  },
+  {
+   "id": "4a9119a0f585",
+   "title": "하이로컬, 하이워커도 뚫려…TBM 대화·유해물질 기록까지 샜다",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029749",
+   "source": "nbntv.co.kr",
    "cat": "hlt",
-   "day": "2026-12-26",
+   "day": "2026-12-27",
    "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "성탄절 연휴 전남광주 덮친 폭설…제설작업·안전관리 집중",
+   "summary": "성탄절 연휴 동안 전남광주 곳곳에 20㎝ 이상의 폭설이 내리면서 전남광주시가 도로 결빙 등으로 인한 안전사고 예방을 위한 제설작업을 이어가고 있다. 27일 전남광주시와 광주지방기상청에 따르면 이날 오전 6시 기준...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009366033?sid=102",
+   "orig": "https://www.news1.kr/local/gwangju-jeonnam/6399243",
+   "source": "뉴스1",
+   "published": "2026-12-27T08:47+09:00",
+   "cat": "tech",
+   "id": "296856b94ece",
+   "related": [],
+   "day": "2026-12-27",
+   "watch": []
+  },
+  {
+   "title": "중장비 사고 예방 TF까지 꾸린 한화오션…성탄절에 또 사망사고",
+   "summary": "다만 한화오션은 지난해부터 중장비 충돌과 2m 이상 높이에서의 추락 등을 중대재해로 이어질 가능성이... 올해 한화오션과 자회사 사업장에서 사망사고가 발생한 것은 이번이 처음이 아니다. 지난 1월과 3월 자회사인...",
+   "url": "https://www.greened.kr/news/articleView.html?idxno=358687",
+   "orig": "https://www.greened.kr/news/articleView.html?idxno=358687",
+   "source": "greened.kr",
+   "published": "2026-12-27T08:25+09:00",
+   "cat": "sev",
+   "id": "dee1316a3211",
+   "related": [],
+   "day": "2026-12-27",
+   "watch": []
+  },
+  {
+   "title": "장윤기·제주항공 참사…끝나지 않은 책임 규명[해넘기는 현안]",
+   "summary": "구조물 안전진단은 내년 3월께 마무리될 전망이다. 2022년 1월 노동자 6명이 숨진 광주 화정아이파크 붕괴 사고 항소심도 해를 넘긴다. 1심에서 현장 책임자들은 실형을 선고받았지만 원·하청 경영진 일부는 무죄를...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014407813?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261225_0003924116",
+   "source": "뉴시스",
+   "published": "2026-12-27T08:04+09:00",
+   "cat": "sev",
+   "id": "260baf229f07",
+   "related": [],
+   "day": "2026-12-27",
+   "watch": []
+  },
+  {
+   "title": "'여객기참사 2년' 안전불감증 그대로?…소방인력 부족, 충원 0명",
+   "summary": "구조·수색 작업에 어려움을 겪었다. 유가족들은 소방 당국의 대응이 미흡했던 것 아니냐는 문제를 제기했고, 국회에서도 대형 항공기 사고에 대응하기에 공항소방대의 인력과 장비 규모가 적절한지 검증해야 한다는...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016521375?sid=102",
+   "orig": "https://www.yna.co.kr/view/AKR20261226040500004?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-27T08:00+09:00",
+   "cat": "sev",
+   "id": "a470e8fbd08c",
+   "related": [],
+   "day": "2026-12-27",
+   "watch": []
+  },
+  {
+   "title": "교통체증 해소하려던 광양항 배후도로…공사 중 시민 안전은?",
+   "summary": "특히 포스코 대수리 작업에 따른 교통량 증가가 예상되는 상황에서 공사 시기 조정 의견까지 제시됐던... 혼선도 사고로 이어질 수 있다. 임시도로를 개통하기 전부터 운전자들이 변경된 도로 구조를 충분히 인식할 수...",
+   "url": "https://www.newswhoplus.com/news/articleView.html?idxno=78110",
+   "orig": "https://www.newswhoplus.com/news/articleView.html?idxno=78110",
+   "source": "newswhoplus.com",
+   "published": "2026-12-27T07:00+09:00",
+   "cat": "law",
+   "id": "4c59baf48de5",
+   "related": [],
+   "day": "2026-12-27",
+   "watch": []
+  },
+  {
+   "title": "[단독] 삼성SDI 괴드 공장 6900V 사고 4년…피해자, 수배 중인 한국인 작...",
+   "summary": "삼성SDI 헝가리 괴드 배터리 공장에서 2022년 작업 중 6900V에 감전돼 중화상을 입은 헝가리인 전기기사가... 사고의 성격은 두 매체가 달리 기술했다. 텔렉스는 6900V 감전으로 적었고, 인덱스는 2022년 괴드 공장에서 일어난...",
+   "url": "https://www.the-today.com/news/articleView.html?idxno=95765",
+   "orig": "https://www.the-today.com/news/articleView.html?idxno=95765",
+   "source": "the-today.com",
+   "published": "2026-12-27T06:08+09:00",
+   "cat": "acc",
+   "id": "9d081e607a03",
+   "related": [],
+   "day": "2026-12-27",
+   "watch": []
+  },
+  {
+   "title": "“바퀴가 책상 다리에 걸려요”…의자 받침 폭부터 확인",
+   "summary": "한국산업안전보건공단의 KOSHA GUIDE E-G-4-2025는 기계장치 작업용 의자를 고를 때 무릎과 다리 공간을 고려하도록 제시한다. IKEA 코리아의 사무용 가구 안내도 책상 아래에서 다리를 펴고 좌우로 움직일 공간을 살피도록...",
+   "url": "https://www.vegannews.co.kr/news/article.html?no=431121",
+   "orig": "https://www.vegannews.co.kr/news/article.html?no=431121",
+   "source": "vegannews.co.kr",
+   "published": "2026-12-27T03:36+09:00",
+   "cat": "tech",
+   "id": "5c5cd1cd8695",
+   "related": [],
+   "day": "2026-12-27",
+   "watch": []
+  },
+  {
+   "title": "박지원, 진도 상황실서 선박사고 점검…해경함정 14척 벙커C유 방제",
+   "summary": "사고 진도군 대책 상황실!\"이라며 \"현재도 기상악화로 해경함정만 14척이 422kl 유출된 벙커 c유를 제거 작업... 해경의 잠정 조사로는 두 배가 서로 교차해 항행하던 중 뉴챌린지호가 왼쪽으로 방향을 튼 것이...",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088562",
+   "orig": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088562",
+   "source": "뉴스클레임",
+   "published": "2026-12-27T00:58+09:00",
+   "cat": "acc",
+   "id": "5e2f37d372bc",
+   "related": [],
+   "day": "2026-12-27",
+   "watch": []
+  },
+  {
+   "title": "하이로컬, 하이워커도 뚫려…TBM 대화·유해물질 기록까지 샜다",
+   "summary": "회사는 지난 21일 사고를 인지했으며 자세한 경위는 계속 조사 중이라고 설명했다. 유출된 항목은 이용자... 일부 이용자는 작업 전 안전점검회의(TBM) 등 세션의 제목·시각·진행자와 텍스트 대화 내용, 음성 재생 링크...",
+   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029749",
+   "orig": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029749",
+   "source": "nbntv.co.kr",
+   "published": "2026-12-27T00:48+09:00",
+   "cat": "hlt",
+   "id": "4a9119a0f585",
+   "related": [],
+   "day": "2026-12-27",
+   "watch": []
+  },
+  {
+   "title": "서부발전, 태안경찰서와 '어린이 등굣길 교통안전 캠페인' 진행",
+   "summary": "지역사회 안전문화 확산과 공기업의 사회적 책임 이행을 통한 환경·사회·지배구조(ESG·이에스지) 경영 실천의 일환으로 기획된 이날 행사에는 박득원 서부발전 미래사업부사장을 비롯한 서부발전 관계자와 태안경찰서...",
+   "url": "https://www.cstimes.com/news/articleView.html?idxno=733412",
+   "orig": "https://www.cstimes.com/news/articleView.html?idxno=733412",
+   "source": "컨슈머타임스",
+   "published": "2026-12-26T23:02+09:00",
+   "cat": "tech",
+   "id": "40ae49ad0aa8",
+   "related": [],
+   "day": "2026-12-26",
+   "watch": []
+  },
+  {
+   "title": "\"체감하는 가스안전 실현\" 가스안전공사, 가스안전 AI 성과 가시화",
+   "summary": "사장이 직접 AI 전략과 주요 투자, 위험 요인에 대한 최종 의사결정을 총괄하게 되면서 AI 활용이 개별 정보화 사업 차원을 넘어 기관 전체의 경영혁신 과제로 격상됐다. 가시적인 성과 가운데 하나는 근로자 안전...",
+   "url": "https://www.cstimes.com/news/articleView.html?idxno=733396",
+   "orig": "https://www.cstimes.com/news/articleView.html?idxno=733396",
+   "source": "컨슈머타임스",
+   "published": "2026-12-26T23:02+09:00",
+   "cat": "tech",
+   "id": "add3714b55fc",
+   "related": [],
+   "day": "2026-12-26",
+   "watch": []
+  },
+  {
+   "title": "한전KDN, '협력사 인권·안전 안심 동행' 성과공유회…생명 존중 문화 정...",
+   "summary": "인권·안전 경영 파트너십을 공고히 하고 생명 존중 문화를 정착시키기 위해 머리를 맞댔다. 한전KDN은 지난 23일 전남광주통합특별시 나주시 본사 대회의실에서 '협력사 인권·안전 안심 동행' 성과공유회를 열었다....",
+   "url": "https://www.cstimes.com/news/articleView.html?idxno=733402",
+   "orig": "https://www.cstimes.com/news/articleView.html?idxno=733402",
+   "source": "컨슈머타임스",
+   "published": "2026-12-26T23:02+09:00",
+   "cat": "tech",
+   "id": "a5d5cf0af487",
+   "related": [
+    {
+     "source": "부산일보",
+     "url": "https://n.news.naver.com/mnews/article/082/0001413542?sid=101",
+     "orig": "https://www.busan.com/view/busan/view.php?code=2026122518213673372",
+     "title": "한전KDN, ‘협력사 인권·안전 안심 동행’ 성과공유회…“생명 존중 문..."
+    }
+   ],
+   "day": "2026-12-26",
+   "watch": []
+  },
+  {
+   "title": "한화오션 거제조선소서 40대 노동자 추락 사망…작업장 안전관리 또 도...",
+   "summary": "안전장구 착용에도 사망…현장 안전관리 실효성 따져야 이번 사고는 노동자 개인의 안전장구 착용 여부를... 중대재해처벌법 적용 여부 주목 중대재해처벌법은 사업주와 경영책임자에게 안전보건관리체계 구축과 재해...",
+   "url": "https://www.dailyt.co.kr/article/view/dlt202612260004",
+   "orig": "https://www.dailyt.co.kr/article/view/dlt202612260004",
+   "source": "dailyt.co.kr",
+   "published": "2026-12-26T22:28+09:00",
+   "cat": "sev",
+   "id": "08ebb71bbc53",
+   "related": [],
+   "day": "2026-12-26",
+   "watch": []
+  },
+  {
+   "title": "경기 시흥 아파트서 화재… 10대 여학생 숨지고 주민 50여 명 대피",
+   "summary": "화재로 아파트 주민 50여 명이 한때 대피했으며 다른 부상자는 없는 것으로 전해졌다.경찰과 소방 당국은... 화재 당시 공장 내부에 남아 있던 작업자는 없었던 것으로 전해졌다. 인명 피해도 발생하지 않았다.경찰과...",
+   "url": "https://www.wikitree.co.kr/articles/1186601",
+   "orig": "https://www.wikitree.co.kr/articles/1186601",
+   "source": "위키트리",
+   "published": "2026-12-26T22:16+09:00",
+   "cat": "sev",
+   "id": "2c83bdaaffe7",
+   "related": [],
+   "day": "2026-12-26",
+   "watch": []
+  },
+  {
+   "title": "노동계 “한화오션 사망사고…안전관리 수사해야”",
+   "summary": "어제(25일) 한화오션에서 일어난 40대 노동자 추락 사망사고와 관련해 민주노총 경남본부와 금속노조 경남지부가 성명을 내고 철저한 수사를 촉구했습니다. 노조는 노사가 고소작업차와 작업공간 사이 안전거리를...",
+   "url": "https://n.news.naver.com/mnews/article/056/0012320796?sid=102",
+   "orig": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748931&ref=A",
+   "source": "KBS",
+   "published": "2026-12-26T21:57+09:00",
+   "cat": "sev",
+   "id": "b844fac17d33",
+   "related": [],
+   "day": "2026-12-26",
+   "watch": []
+  },
+  {
+   "title": "울산 북구, 지역노사민정 협력 유공 국무총리 표창",
+   "summary": "또 비정규직노동자지원센터를 중심으로 노동상담과 권리구제, 노동인권 및 산업안전보건교육을 진행하고, 공동주택 경비·청소노동자와 배달·플랫폼노동자, 이주노동자 등으로 지원 대상을 확대해 왔다. 올해도 4개...",
+   "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076175",
+   "orig": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1076175",
+   "source": "경상일보",
+   "published": "2026-12-26T21:16+09:00",
+   "cat": "hlt",
+   "id": "b958946cc790",
+   "related": [],
+   "day": "2026-12-26",
+   "watch": []
+  },
+  {
+   "title": "멈추지 못하고 차량 3대 연달아…눈길에 잇단 교통사고",
+   "summary": "오전 8시 25분쯤, 경기 시흥시 신미산업단지에서 고무와 알루미늄 부품을 생산하는 공장에서 불이 났습니다.... 이 사고로 40대 고소차 작업자가 10m 아래로 떨어져 병원으로 옮겨졌으나 숨졌습니다. [한화오션 거제조선소...",
+   "url": "https://n.news.naver.com/mnews/article/055/0001413293?sid=102",
+   "orig": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910581&plink=ORI&cooper=NAVER",
+   "source": "SBS",
+   "published": "2026-12-26T20:23+09:00",
+   "cat": "acc",
+   "id": "21b3590d565f",
+   "related": [],
+   "day": "2026-12-26",
+   "watch": []
+  },
+  {
+   "title": "반도건설, 전 현장 대상 간식 지원…안전문화 확산",
+   "summary": "반도건설은 현장별 공정에 맞춘 안전보건경영 방침을 세우고 협력사의 안전관리 체계 구축을 지원하고 있다. 매년 위험성평가 우수사례 발표대회와 우수협력사 선발을 이어가며, 2019년 이후 중대재해 제로 기록 달성을...",
+   "url": "https://www.news2day.co.kr/article/20261224500288",
+   "orig": "https://www.news2day.co.kr/article/20261224500288",
+   "source": "뉴스투데이",
+   "published": "2026-12-26T20:04+09:00",
+   "cat": "tech",
+   "id": "a3a04e1fc2a2",
+   "related": [],
+   "day": "2026-12-26",
+   "watch": []
+  },
+  {
+   "title": "인도 북동부 불법 탄광서 폭발…노동자 최소 8명 사망",
+   "summary": "이에 따라 당국은 재난 대응 인력을 사고 현장에 투입, 수색·구조 작업을 벌이면서 실종자 수 등 정확한 인명 피해 규모를 파악 중이다. 아삼주 총리실은 엑스(X·옛 트위터)를 통해 발표한 성명에서 \"이 사안을...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016521080?sid=104",
+   "orig": "https://www.yna.co.kr/view/AKR20261226048200084?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-26T19:58+09:00",
+   "cat": "sev",
+   "id": "877342367cd1",
+   "related": [
+    {
+     "source": "KBS",
+     "url": "https://n.news.naver.com/mnews/article/056/0012320739?sid=104",
+     "orig": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748855&ref=A",
+     "title": "인도 북동부 불법 탄광서 폭발…노동자 최소 8명 사망"
+    },
+    {
+     "source": "천지일보",
+     "url": "https://www.newscj.com/news/articleView.html?idxno=3460839",
+     "orig": "https://www.newscj.com/news/articleView.html?idxno=3460839",
+     "title": "인도 불법 탄광서 또 폭발 사고… 노동자 8명 사망"
+    },
+    {
+     "source": "SBS",
+     "url": "https://n.news.naver.com/mnews/article/055/0001413308?sid=104",
+     "orig": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910671&plink=ORI&cooper=NAVER",
+     "title": "인도 북동부 불법 탄광서 폭발…노동자 최소 8명 사망"
+    }
+   ],
+   "day": "2026-12-26",
+   "watch": []
+  },
+  {
+   "title": "영동고속도로서 잇따라 추돌 사고…홍천서 작업 중 화상 입기도",
+   "summary": "공장에서 작업 중 화상을 입는 사고도 발생했다. 이날 오전 10시 38분쯤 홍천군 영귀미면 방량리의 한 목재 가공공장에서 난로에 기름을 넣던 중 튄 기름에 불이 붙었다. 이 사고로 B(30대·남)씨가 오른쪽 허벅지와 손...",
+   "url": "https://n.news.naver.com/mnews/article/654/0000219120?sid=102",
+   "orig": "https://www.kado.net/news/articleView.html?idxno=2093818",
+   "source": "강원도민일보",
+   "published": "2026-12-26T19:10+09:00",
+   "cat": "acc",
+   "id": "8fef0f3c5c4c",
+   "related": [],
+   "day": "2026-12-26",
+   "watch": []
+  },
+  {
+   "title": "시흥·포천 공장에서 화재...터널 안 추돌 사고도 잇달아",
+   "summary": "있는 공장에서 잇달아 불이 났습니다. 성남에서는 터널 안에서 1시간 간격으로 추돌 사고가 연이어... 공장을 가동하지 않는 휴일이라 작업자는 없었고, 다친 사람도 없었습니다. 주변 공장으로 불이 번질 것을 우려해...",
+   "url": "https://n.news.naver.com/mnews/article/052/0002452197?sid=102",
+   "orig": "https://www.ytn.co.kr/_ln/0103_202612261900528008",
+   "source": "YTN",
+   "published": "2026-12-26T19:00+09:00",
+   "cat": "acc",
+   "id": "b3104cdeefc4",
+   "related": [],
+   "day": "2026-12-26",
+   "watch": []
+  },
   {
    "title": "성탄절에 일하던 거제 조선소 40대 추락 사망…노조 \"엄중 처벌하라\"",
    "summary": "크리스마스에 한화오션 조선소에서 작업하던 40대 노동자가 차량 사고로 고소차에서 추락해 사망하는 중대재해가 발생했다. 26일 한화오션과 노조에 따르면 크리스마스인 지난 25일 오후 3시 29분쯤 경남 거제시 한화오션...",
@@ -574,7 +873,14 @@
    "published": "2026-12-25T21:47+09:00",
    "cat": "sev",
    "id": "0598f314ad5f",
-   "related": [],
+   "related": [
+    {
+     "source": "knn.co.kr",
+     "url": "https://news.knn.co.kr/news/article/196312",
+     "orig": "https://news.knn.co.kr/news/article/196312",
+     "title": "경남 거제 대형 조선소에서 40대 근로자 숨져"
+    }
+   ],
    "day": "2026-12-25",
    "watch": []
   },
@@ -606,6 +912,12 @@
      "url": "https://n.news.naver.com/mnews/article/082/0001413524?sid=102",
      "orig": "https://www.busan.com/view/busan/view.php?code=2026122523584599038",
      "title": "거제 대형조선소서 40대 노동자 추락사"
+    },
+    {
+     "source": "gokorea.kr",
+     "url": "https://www.gokorea.kr/news/articleView.html?idxno=890617",
+     "orig": "https://www.gokorea.kr/news/articleView.html?idxno=890617",
+     "title": "성탄절 거제 한화오션서 40대 노동자 추락 숨져…노조 전사 작업중지"
     }
    ],
    "day": "2026-12-25",
@@ -239699,42 +240011,6 @@
    "id": "98a8b001e526",
    "related": [],
    "day": "2026-09-28",
-   "watch": []
-  },
-  {
-   "title": "울산 남구, 산업 근로자 안전보건위",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1YSTFGX251N2ZlemRIT3A3LWUzZk1pN0luQVloTEpCNk9oM0pkUmRZbEllc01tZlh1YUtNRzJtWXd4UmRseGY3OU4yTnJVRTIwTHd4YjRtNlhzbGZTaWJyVnllZjVHVk1CQmN4cTBB0gFyQVVfeXFMTU1TaE0zWkxZcjhScVlBTmdDSzFUdWpvUTlXZTItZlNlR0ZMVFlCcGxmOE5HUFBDdDlKUzdnUG41cjE2aEJ6MkVSa19RS3AwU185bGNUWDJOSExoSE5CbURtTlg4MDZxazlFblQ3cjBzNWpn?oc=5",
-   "source": "울산신문",
-   "published": "2026-09-27T20:10+09:00",
-   "cat": "hlt",
-   "id": "b570065325db",
-   "related": [],
-   "day": "2026-09-27",
-   "watch": []
-  },
-  {
-   "title": "좋은땅출판사 ‘재난안전관리론’ 출간",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5XMkU3YlRCdk1CZkIyNXViVDgzWXV2WkJlSU5RU0gwb2oyR2Iyc2tSLUpKR1I4MjU5MUtIR3YtckFQb1Rva1JIR1Rsamd3S3NQUTd0S0FBTHZ5STkxYXZjY3JaS1lCMnPSAWdBVV95cUxOVzJFN2JUQnZNQmZCMjV1YlQ4M1l1dlpCZUlOUVNIMG9qMkdiMnNrUi1KSkdSODI1OTFLSEd2LXJBUG9Ub2tSSEdUbGpnd0tzUFE3dEtBQUx2eUk5MWF2Y2NyWktZQjJz?oc=5",
-   "source": "국민기자뉴스",
-   "published": "2026-09-27T19:27+09:00",
-   "cat": "law",
-   "id": "8efb8925daac",
-   "related": [],
-   "day": "2026-09-27",
-   "watch": []
-  },
-  {
-   "title": "퇴직 소방공무원도 특수건강진단 지원하나…경기도 조례 제정 논의",
-   "summary": "",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBBSXJjbHJXalNnZTlZYjBzREhXMDVXT20xV3VEWFNwYm40azIyZ1VRV1Nod2xlZG53RnBHSjlsaGVkME5VZ3dqWWZ2TDR6b2RUWlF2RTJMeFJkNTF4QzdOclJzRWlral9BN2V1UjR3?oc=5",
-   "source": "부천신문",
-   "published": "2026-09-27T19:24+09:00",
-   "cat": "hlt",
-   "id": "df32dc9623c6",
-   "related": [],
-   "day": "2026-09-27",
    "watch": []
   }
  ]
