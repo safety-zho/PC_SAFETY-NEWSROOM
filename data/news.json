@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T10:53+09:00",
+ "updatedAt": "2026-12-26T11:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,11 +25,38 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
-   "id": "1bb2e6ca404b",
-   "title": "오늘의뉴스 - 전국 최강 한파에서 연말정산 절세까지",
-   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16309712",
-   "source": "topstarnews.net",
+   "id": "f6df0d7fa42b",
+   "title": "12월 26일 오늘의 안전 상황",
+   "url": "http://fpn119.co.kr/261448",
+   "source": "fpn119.co.kr",
    "cat": "law",
+   "day": "2026-12-26",
+   "count": 1
+  },
+  {
+   "id": "f1d5b030f71c",
+   "title": "한화오션 거제조선소서 성탄절 사망 사고…운반 장비 충돌에 40대 노동...",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=855287",
+   "source": "jemin.com",
+   "cat": "sev",
+   "day": "2026-12-26",
+   "count": 1
+  },
+  {
+   "id": "39f40a2d63e5",
+   "title": "부평남부체육센터, 위험성평가 우수사업장 재인정…3년 연속 무재해 성...",
+   "url": "https://www.viva100.com/article/20261226500095",
+   "source": "브릿지경제",
+   "cat": "tech",
+   "day": "2026-12-26",
+   "count": 1
+  },
+  {
+   "id": "136ca88b676e",
+   "title": "경기도 전역 한파특보…26일 09시부터 재난안전대책본부 비상 1단계 가동",
+   "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=734130",
+   "source": "the-biz.co.kr",
+   "cat": "hlt",
    "day": "2026-12-26",
    "count": 1
   },
@@ -41,36 +68,61 @@
    "cat": "acc",
    "day": "2026-12-26",
    "count": 1
-  },
-  {
-   "id": "26e464ba0bf8",
-   "title": "광주대 대학원, 반도체안전·품질공학과 신설…내년 1월 11~14일 석사과정...",
-   "url": "https://n.news.naver.com/mnews/article/030/0003500857?sid=102",
-   "source": "전자신문",
-   "cat": "hlt",
-   "day": "2026-12-26",
-   "count": 1
-  },
-  {
-   "id": "c1d3cb3768c5",
-   "title": "[AI 프리즘] 'AI 슬롭'에 지친 사람들, 상사가 된 봇…2026년 노동자들이...",
-   "url": "https://www.wikileaks-kr.org/news/articleView.html?idxno=196860",
-   "source": "wikileaks-kr.org",
-   "cat": "tech",
-   "day": "2026-12-26",
-   "count": 1
-  },
-  {
-   "id": "5e523bbc84d6",
-   "title": "한화오션 성탄절에도 '죽음의 작업장'…김희철 체제서 최소 7명 숨져",
-   "url": "http://www.4th.kr/news/articleView.html?idxno=2124955",
-   "source": "포쓰저널",
-   "cat": "sev",
-   "day": "2026-12-26",
-   "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "12월 26일 오늘의 안전 상황",
+   "summary": "15:25경 / 경남 거제시 아주동 / 조선소에서 트랜스포터가 이동하던 중 트랜스포터 적재물이 고소작업차를 충격하여 작업자 추락(약 10m) / 사망 1명(남, 40대) ○(교통사고) 12.25. 07:40경/경기 남양주시 별내동...",
+   "url": "http://fpn119.co.kr/261448",
+   "orig": "http://fpn119.co.kr/261448",
+   "source": "fpn119.co.kr",
+   "published": "2026-12-26T11:44+09:00",
+   "cat": "law",
+   "id": "f6df0d7fa42b",
+   "related": [],
+   "day": "2026-12-26",
+   "watch": []
+  },
+  {
+   "title": "한화오션 거제조선소서 성탄절 사망 사고…운반 장비 충돌에 40대 노동...",
+   "summary": "의료진의 응급조치에도 불구하고 이날 오후 6시 12분께 사망한 것으로 전해졌다. 피해 노동자는 사고 당시... 산업안전보건법과 중대재해처벌법 등 관련 법령 위반 여부 역시 구체적인 사실관계가 확인된 이후 판단할...",
+   "url": "https://www.jemin.com/news/articleView.html?idxno=855287",
+   "orig": "https://www.jemin.com/news/articleView.html?idxno=855287",
+   "source": "jemin.com",
+   "published": "2026-12-26T11:42+09:00",
+   "cat": "sev",
+   "id": "f1d5b030f71c",
+   "related": [],
+   "day": "2026-12-26",
+   "watch": []
+  },
+  {
+   "title": "부평남부체육센터, 위험성평가 우수사업장 재인정…3년 연속 무재해 성...",
+   "summary": "인천시 부평구시설관리공단은 공단이 운영하는 부평남부체육센터가 한국산업안전보건공단 인천광역본부의 심사를 거쳐 ‘위험성평가 우수사업장‘ 재인정을 받았다고 26일 밝혔다. 이번 심사에서 센터는 100점 만점에...",
+   "url": "https://www.viva100.com/article/20261226500095",
+   "orig": "https://www.viva100.com/article/20261226500095",
+   "source": "브릿지경제",
+   "published": "2026-12-26T11:10+09:00",
+   "cat": "tech",
+   "id": "39f40a2d63e5",
+   "related": [],
+   "day": "2026-12-26",
+   "watch": []
+  },
+  {
+   "title": "경기도 전역 한파특보…26일 09시부터 재난안전대책본부 비상 1단계 가동",
+   "summary": "또 특별교부세 17억 7000만 원을 활용해 온열의자·방풍시설 등 한파 저감시설 8126곳을 운영·정비하고... ◆ 이주·이동노동자 보호…한랭질환 피해 보상 경기도는 한파에 취약한 이주노동자 보호를 위해 시군 및...",
+   "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=734130",
+   "orig": "http://www.the-biz.co.kr/news/articleView.html?idxno=734130",
+   "source": "the-biz.co.kr",
+   "published": "2026-12-26T10:58+09:00",
+   "cat": "hlt",
+   "id": "136ca88b676e",
+   "related": [],
+   "day": "2026-12-26",
+   "watch": []
+  },
   {
    "title": "오늘의뉴스 - 전국 최강 한파에서 연말정산 절세까지",
    "summary": "한화오션 거제사업장 노동자 사망…산업현장 안전관리 과제 성탄절인 25일 경남 거제시 한화오션 거제사업장에서 작업 중 사고가 발생해 40대 노동자가 숨졌다. 대형 구조물을 운반하는 차량과 고소작업 장비가...",
@@ -423,6 +475,18 @@
      "url": "https://n.news.naver.com/mnews/article/003/0014407093?sid=102",
      "orig": "https://www.newsis.com/view/NISX20261226_0003924162",
      "title": "한화오션 거제조선소, 블록 운반 차량 충돌…40대 근로자 숨져"
+    },
+    {
+     "source": "헤럴드경제",
+     "url": "https://n.news.naver.com/mnews/article/016/0002741776?sid=101",
+     "orig": "https://biz.heraldcorp.com/article/10980513?ref=naver",
+     "title": "성탄절 한화오션 거제조선소서 40대 근로자 추락사…노동부 수사 착수"
+    },
+    {
+     "source": "글로벌이코노믹",
+     "url": "https://www.g-enews.com/view.php?ud=20261226114251193112616b072_1",
+     "orig": "https://www.g-enews.com/view.php?ud=20261226114251193112616b072_1",
+     "title": "한화오션 거제조선소서 40대 근로자 추락사…노동부 수사 착수"
     }
    ],
    "day": "2026-12-25",
@@ -491,6 +555,18 @@
      "url": "https://www.knnews.co.kr/news/articleView.php?idxno=1558342",
      "orig": "https://www.knnews.co.kr/news/articleView.php?idxno=1558342",
      "title": "거제 조선소서 40대 노동자 추락해 숨져"
+    },
+    {
+     "source": "yonhapnewstv.co.kr",
+     "url": "https://n.news.naver.com/mnews/article/422/0000939900?sid=102",
+     "orig": "http://www.yonhapnewstv.co.kr/news/MYH20261226110924qsb",
+     "title": "경남 거제 한화오션서 40대 근로자 추락해 숨져"
+    },
+    {
+     "source": "디지털데일리",
+     "url": "https://n.news.naver.com/mnews/article/138/0002253370?sid=101",
+     "orig": "https://www.ddaily.co.kr/page/view/2026122610522586565",
+     "title": "성탄절 한화오션 거제조선소서 40대 근로자 추락사…전사 작업 중지"
     }
    ],
    "day": "2026-12-25",
