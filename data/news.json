@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T09:53+09:00",
+ "updatedAt": "2026-12-26T10:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,10 +25,28 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
-   "id": "dbc7220544fd",
-   "title": "[청년발언대] 폭염·홍수 넘어 건강·일자리까지 흔드는 '온난화'…한국...",
-   "url": "https://www.youthdaily.co.kr/news/article.html?no=231639",
-   "source": "youthdaily.co.kr",
+   "id": "1bb2e6ca404b",
+   "title": "오늘의뉴스 - 전국 최강 한파에서 연말정산 절세까지",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16309712",
+   "source": "topstarnews.net",
+   "cat": "law",
+   "day": "2026-12-26",
+   "count": 1
+  },
+  {
+   "id": "c0054d10f34f",
+   "title": "충남·대전서 눈길 사고 등 교통사고 잇따라",
+   "url": "https://n.news.naver.com/mnews/article/056/0012320679?sid=102",
+   "source": "KBS",
+   "cat": "acc",
+   "day": "2026-12-26",
+   "count": 1
+  },
+  {
+   "id": "26e464ba0bf8",
+   "title": "광주대 대학원, 반도체안전·품질공학과 신설…내년 1월 11~14일 석사과정...",
+   "url": "https://n.news.naver.com/mnews/article/030/0003500857?sid=102",
+   "source": "전자신문",
    "cat": "hlt",
    "day": "2026-12-26",
    "count": 1
@@ -43,15 +61,6 @@
    "count": 1
   },
   {
-   "id": "cab7d22f26f1",
-   "title": "밤새 13.7㎝ 쌓인 광주…눈길 사고·차량 고립 잇따라",
-   "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000098417",
-   "source": "전남일보",
-   "cat": "acc",
-   "day": "2026-12-26",
-   "count": 1
-  },
-  {
    "id": "5e523bbc84d6",
    "title": "한화오션 성탄절에도 '죽음의 작업장'…김희철 체제서 최소 7명 숨져",
    "url": "http://www.4th.kr/news/articleView.html?idxno=2124955",
@@ -62,6 +71,71 @@
   }
  ],
  "articles": [
+  {
+   "title": "오늘의뉴스 - 전국 최강 한파에서 연말정산 절세까지",
+   "summary": "한화오션 거제사업장 노동자 사망…산업현장 안전관리 과제 성탄절인 25일 경남 거제시 한화오션 거제사업장에서 작업 중 사고가 발생해 40대 노동자가 숨졌다. 대형 구조물을 운반하는 차량과 고소작업 장비가...",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16309712",
+   "orig": "https://www.topstarnews.net/news/articleView.html?idxno=16309712",
+   "source": "topstarnews.net",
+   "published": "2026-12-26T10:30+09:00",
+   "cat": "law",
+   "id": "1bb2e6ca404b",
+   "related": [],
+   "day": "2026-12-26",
+   "watch": []
+  },
+  {
+   "title": "충남·대전서 눈길 사고 등 교통사고 잇따라",
+   "summary": "앞서 어제저녁 7시쯤 서천군 시초면 서천공주고속도로 공주 방향에서는, SUV가 제설 작업을 하던 제설차를 들이받았습니다. 이어 뒤따르던 승용차가 사고로 멈춰 선 SUV를 들이받으면서, SUV 운전자 등 2명이 병원으로...",
+   "url": "https://n.news.naver.com/mnews/article/056/0012320679?sid=102",
+   "orig": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8748787&ref=A",
+   "source": "KBS",
+   "published": "2026-12-26T10:30+09:00",
+   "cat": "acc",
+   "id": "c0054d10f34f",
+   "related": [],
+   "day": "2026-12-26",
+   "watch": []
+  },
+  {
+   "title": "성탄절에도 일하던 조선소 작업자 추락사…트레일러·고소차 충돌",
+   "summary": "성탄절인 지난 25일 경남 거제시의 한 조선소에서 트레일러와 고소차가 충돌해 작업자가 10m 아래로 추락해 숨졌다. 26일 거제경찰서에 따르면 전날 오후 3시 28분쯤 거제시의 한 조선소에서 선박 블록을 운반하던...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009365468?sid=102",
+   "orig": "https://www.news1.kr/local/busan-gyeongnam/6398964",
+   "source": "뉴스1",
+   "published": "2026-12-26T10:13+09:00",
+   "cat": "acc",
+   "id": "f046fabef1de",
+   "related": [],
+   "day": "2026-12-26",
+   "watch": []
+  },
+  {
+   "title": "안산시 노사민정, 중대재해 예방 공동선언…10대 실천사항 발표",
+   "summary": "정원희 고용노동부 안산지청장, 이성균 안산상공회의소 사무처장 등 노사민정 대표, 노동조합·기업 관계자 100여 명이 자리했다. 공동선언은 노동자의 생명과 안전을 우선하고 산업현장에 안전문화를 확산하자는 취지로...",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793234",
+   "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3793234",
+   "source": "국제뉴스",
+   "published": "2026-12-26T10:04+09:00",
+   "cat": "law",
+   "id": "3d7ab9b86b24",
+   "related": [],
+   "day": "2026-12-26",
+   "watch": []
+  },
+  {
+   "title": "광주대 대학원, 반도체안전·품질공학과 신설…내년 1월 11~14일 석사과정...",
+   "summary": "산업안전보건법과 중대재해처벌법에 대한 이해부터 반도체 사업장 재해 사례 분석, 공정 최적화 및 수율 개선, 제조데이터 기반 불량 원인 분석 등 산업현장 중심의 전문교육을 실시한다. 특히 4학기에는 '반도체 안전...",
+   "url": "https://n.news.naver.com/mnews/article/030/0003500857?sid=102",
+   "orig": "https://www.etnews.com/20261225000065",
+   "source": "전자신문",
+   "published": "2026-12-26T10:01+09:00",
+   "cat": "hlt",
+   "id": "26e464ba0bf8",
+   "related": [],
+   "day": "2026-12-26",
+   "watch": []
+  },
   {
    "title": "[청년발언대] 폭염·홍수 넘어 건강·일자리까지 흔드는 '온난화'…한국...",
    "summary": "냉방시설이 부족한 쪽방촌 주민은 폭염을 피하기 어렵고, 야외 노동자는 작업을 중단하기 어려워 건강 위험에 노출될 수 있다. 질병관리청의 2026년 온열질환 응급실 감시체계(5월 15일~9월 30일)에서는 온열질환자...",
