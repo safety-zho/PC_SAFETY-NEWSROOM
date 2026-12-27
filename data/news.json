@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T15:53+09:00",
+ "updatedAt": "2026-12-27T16:54+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "연합뉴스",
    "cat": "sev",
    "day": "2026-12-27",
-   "count": 10
+   "count": 11
   },
   {
    "id": "3d8830a170a2",
@@ -40,7 +40,16 @@
    "source": "뉴시스",
    "cat": "law",
    "day": "2026-12-27",
-   "count": 8
+   "count": 10
+  },
+  {
+   "id": "845690a19d6b",
+   "title": "천안 BIT산단 공장 신축 현장서 작업자 2명 10ｍ 아래 추락…심정지 이...",
+   "url": "https://n.news.naver.com/mnews/article/081/0003712523?sid=102",
+   "source": "서울신문",
+   "cat": "sev",
+   "day": "2026-12-27",
+   "count": 4
   },
   {
    "id": "090e824e2ef9",
@@ -50,15 +59,6 @@
    "cat": "hlt",
    "day": "2026-12-27",
    "count": 4
-  },
-  {
-   "id": "845690a19d6b",
-   "title": "천안 BIT산단 공장 신축 현장서 작업자 2명 10ｍ 아래 추락…심정지 이...",
-   "url": "https://n.news.naver.com/mnews/article/081/0003712523?sid=102",
-   "source": "서울신문",
-   "cat": "sev",
-   "day": "2026-12-27",
-   "count": 3
   },
   {
    "id": "412d3a8cb234",
@@ -71,6 +71,71 @@
   }
  ],
  "articles": [
+  {
+   "title": "포항 칠포해변 수중 폐가두리양식장 긴급 인양…선박 사고 위험 해소 나...",
+   "summary": "안전사고로 이어질 수 있어 매우 위험한 상황이었다. 한국해양안전협회 영일만지부와 칠이선후회는... 현장 봉사자들은 즉시 커팅기를 투입해 구조물을 여러 등분으로 절단하는 작업을 진행한 뒤, 파도가 닿지 않는 안전한...",
+   "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095663",
+   "orig": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095663",
+   "source": "경북일보",
+   "published": "2026-12-27T16:46+09:00",
+   "cat": "acc",
+   "id": "b6ba3c243d36",
+   "related": [],
+   "day": "2026-12-27",
+   "watch": []
+  },
+  {
+   "title": "의령군, 4분기 산업안전보건위원회 개최",
+   "summary": "의령군은 지난 22일 '2026년 4분기 산업안전보건위원회'를 열고 지난 3분기 제시된 의견의 추진 상황을 점검하는 한편, 산업재해 예방 대책을 집중 논의했다고 밝혔다. 이날 회의에서는 △위험성평가 절차서 개정에 따른...",
+   "url": "https://www.newsgn.com/news/articleView.html?idxno=593312",
+   "orig": "https://www.newsgn.com/news/articleView.html?idxno=593312",
+   "source": "newsgn.com",
+   "published": "2026-12-27T16:34+09:00",
+   "cat": "law",
+   "id": "d17fa0082405",
+   "related": [],
+   "day": "2026-12-27",
+   "watch": []
+  },
+  {
+   "title": "안홍기 행복안전 대표, 2200만원 나눔 결실…사회공헌 우수기업 선정",
+   "summary": "ESG 경영과 사회적 가치 실현에 힘쓰겠다\"고 말했다. 한편, 안홍기 대표는 건설·안전 분야 전문성도 갖추고 있다. 최근 제6회 건설감정사 시험에 합격해 건축시공기술사, 산업안전지도사에 이어 전문자격 3관왕에...",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1439082",
+   "orig": "https://daily.hankooki.com/news/articleView.html?idxno=1439082",
+   "source": "한국아이닷컴",
+   "published": "2026-12-27T16:22+09:00",
+   "cat": "tech",
+   "id": "13bb938539fd",
+   "related": [],
+   "day": "2026-12-27",
+   "watch": []
+  },
+  {
+   "title": "온라인 유통 '미인증·불량' 산업용 보호구 2만3천여 건 적발",
+   "summary": "27일 고용노동부와 한국산업안전보건공단은 네이버·쿠팡 등 주요 온라인 유통사 22곳과 협의체를 구성하고, 안전모·안전화·안전대 등 산업용 보호구 18개 품목을 모니터링했다고 밝혔다. 최근 온라인 거래와...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005624968?sid=101",
+   "orig": "https://www.fnnews.com/news/202612271559129296",
+   "source": "파이낸셜뉴스",
+   "published": "2026-12-27T16:06+09:00",
+   "cat": "tech",
+   "id": "0f9362897c9c",
+   "related": [],
+   "day": "2026-12-27",
+   "watch": []
+  },
+  {
+   "title": "전남광주 사흘간 36㎝ 폭설···안전사고 속출·교통 차질",
+   "summary": "제설작업에 나선 차량마저 전도되는 사고가 발생했다. 지난 25일 오후 9시26분께 목포 옥암동 만남의폭포... 해상 기상 악화로 전남권역 전체 51개 여객선 항로 중 14개 항로 18척의 운항이 통제됐다. 광주특별시는 지난...",
+   "url": "http://www.mdilbo.com/detail/c3QycN/761728",
+   "orig": "http://www.mdilbo.com/detail/c3QycN/761728",
+   "source": "무등일보",
+   "published": "2026-12-27T16:02+09:00",
+   "cat": "acc",
+   "id": "ffb126faeffa",
+   "related": [],
+   "day": "2026-12-27",
+   "watch": []
+  },
   {
    "title": "한국마사회, 안전경영 강화…노사 합동 ESS 화재 예방 점검",
    "summary": "이날 산업안전보건위원회에서는 최근 산업안전보건법 개정 사항을 반영한 안전보건관리규정 일부개정안과 2027년 안전경영책임계획안을 심의·의결했다. 이를 통해 내년도 안전경영 추진을 위한 제도적 기반을...",
@@ -238,6 +303,12 @@
      "url": "https://n.news.naver.com/mnews/article/005/0001893619?sid=102",
      "orig": "https://www.kmib.co.kr/article/20261227500692",
      "title": "반도체 검사공장 신축 현장서 노동자 2명 추락해 숨져"
+    },
+    {
+     "source": "segyebiz.com",
+     "url": "http://www.segyebiz.com/newsView/20261227507550?OutUrl=naver",
+     "orig": "http://www.segyebiz.com/newsView/20261227507550?OutUrl=naver",
+     "title": "천안 반도체 검사공장 신축 현장서 노동자 2명 추락사"
     }
    ],
    "day": "2026-12-27",
@@ -368,6 +439,12 @@
      "url": "https://n.news.naver.com/mnews/article/052/0002452447?sid=102",
      "orig": "https://www.ytn.co.kr/_ln/0115_202612271546427544",
      "title": "충남 천안 반도체 공장 신축 현장서 작업자 2명 추락해 사망"
+    },
+    {
+     "source": "뉴시스",
+     "url": "https://n.news.naver.com/mnews/article/003/0014408380?sid=102",
+     "orig": "https://www.newsis.com/view/NISX20261227_0003924861",
+     "title": "천안 성환읍 공장 신축 현장서 작업자 2명 추락사"
     }
    ],
    "day": "2026-12-27",
@@ -567,6 +644,18 @@
      "url": "https://n.news.naver.com/mnews/article/050/0000114966?sid=101",
      "orig": "https://magazine.hankyung.com/business/article/202612273883b",
      "title": "“위험성 평가 의무화” 내년부터 과태료 문다"
+    },
+    {
+     "source": "경북일보",
+     "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095641",
+     "orig": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4095641",
+     "title": "내년부터 50인 이상 사업장 위험성평가 안 하면 과태료 최대 1000만원"
+    },
+    {
+     "source": "경북도민일보",
+     "url": "https://www.hidomin.com/news/articleView.html?idxno=735554",
+     "orig": "https://www.hidomin.com/news/articleView.html?idxno=735554",
+     "title": "내년부터 50인 이상 사업장 위험성평가 안 하면 과태료"
     }
    ],
    "day": "2026-12-27",
@@ -660,7 +749,14 @@
    "published": "2026-12-27T11:04+09:00",
    "cat": "tech",
    "id": "f316790f0909",
-   "related": [],
+   "related": [
+    {
+     "source": "포인트데일리",
+     "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331416",
+     "orig": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331416",
+     "title": "한국마사회, 산업안전보건위원회 개최… ESS 설비 합동안전점검"
+    }
+   ],
    "day": "2026-12-27",
    "watch": []
   },
