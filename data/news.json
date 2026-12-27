@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T13:55+09:00",
+ "updatedAt": "2026-12-27T14:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -34,6 +34,33 @@
    "count": 8
   },
   {
+   "id": "090e824e2ef9",
+   "title": "음성군, 농가 안전 지킴이 '농작업 안전관리자' 모집",
+   "url": "https://www.ggilbo.com/news/articleView.html?idxno=1201727",
+   "source": "금강일보",
+   "cat": "hlt",
+   "day": "2026-12-27",
+   "count": 4
+  },
+  {
+   "id": "fe9d848b677b",
+   "title": "천안 반도체 검사공장 신축 현장서 노동자 2명 추락해 사망",
+   "url": "https://n.news.naver.com/mnews/article/001/0016521819?sid=102",
+   "source": "연합뉴스",
+   "cat": "sev",
+   "day": "2026-12-27",
+   "count": 3
+  },
+  {
+   "id": "412d3a8cb234",
+   "title": "50인 이상 사업장, 새해부터 위험성평가 안 하면 과태료",
+   "url": "https://www.ajunews.com/view/20261227113230506",
+   "source": "아주경제",
+   "cat": "law",
+   "day": "2026-12-27",
+   "count": 3
+  },
+  {
    "id": "94b82523cf0e",
    "title": "해수부, '2026 해사안전 우수사업자·리더' 시상…쌍용씨앤이 등 선정",
    "url": "https://n.news.naver.com/mnews/article/421/0009366145?sid=101",
@@ -41,36 +68,126 @@
    "cat": "tech",
    "day": "2026-12-27",
    "count": 3
-  },
-  {
-   "id": "bb681dff25f2",
-   "title": "예산군, 현장 중심 산업재해 예방 강화… 안전보건관리체계 내실화",
-   "url": "http://www.cctimes.kr/news/articleView.html?idxno=944189",
-   "source": "cctimes.kr",
-   "cat": "hlt",
-   "day": "2026-12-27",
-   "count": 2
-  },
-  {
-   "id": "7b7bbfe89d33",
-   "title": "해사안전 우수사업자에 쌍용C&E·새한선관…28일 시상식",
-   "url": "https://n.news.naver.com/mnews/article/003/0014407991?sid=101",
-   "source": "뉴시스",
-   "cat": "tech",
-   "day": "2026-12-27",
-   "count": 2
-  },
-  {
-   "id": "dedf1b092d5e",
-   "title": "서울 관악구, 관악클린센터 작업환경 개선…근로자 안전 강화",
-   "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127212",
-   "source": "bbsi.co.kr",
-   "cat": "tech",
-   "day": "2026-12-27",
-   "count": 2
   }
  ],
  "articles": [
+  {
+   "title": "용인특례시, ‘노·사·민·정 협력 유공’ 고용노동부장관상 수상",
+   "summary": "△노사민정협의회 운영 내실화 △노동법률 상담을 통한 노동자 권익 보호 △산업재해 예방과 안전한 노동환경 조성 △노동약자 보호·지원 등 지역 특성에 맞춘 협력사업을 진행한 점이 평가됐다. 앞서 시는 고용노동부의...",
+   "url": "https://www.kgnews.co.kr/news/article.html?no=925148",
+   "orig": "https://www.kgnews.co.kr/news/article.html?no=925148",
+   "source": "경기신문",
+   "published": "2026-12-27T14:46+09:00",
+   "cat": "law",
+   "id": "7c2a5dfe9a09",
+   "related": [],
+   "day": "2026-12-27",
+   "watch": []
+  },
+  {
+   "title": "충남 아산, 농업기계 안전교육·수리 지원…안전한 영농환경 조성",
+   "summary": "이를 통해 농업인의 교육비 부담을 줄이고 농업기계의 안전한 조작과 운용 역량을 높였다.아울러 농업인의 경영비 부담을 줄이고 농업기계의 적기 수리를 지원하기 위해 수리부품대금 지원사업을 추진했다. 총...",
+   "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119915",
+   "orig": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119915",
+   "source": "ccdn.co.kr",
+   "published": "2026-12-27T14:46+09:00",
+   "cat": "tech",
+   "id": "b83d64ae526d",
+   "related": [],
+   "day": "2026-12-27",
+   "watch": []
+  },
+  {
+   "title": "천안 반도체 검사공장 신축 현장서 노동자 2명 추락해 사망",
+   "summary": "경찰은 에이치빔 계단 설치 작업을 하던 중 알 수 없는 이유로 계단이 분리되면서 이들이 추락한 것으로 보고 있다. 충남경찰청 중대재해수사팀은 현장 관계자 등을 상대로 안전 수칙 위반 여부 등을 수사할 방침이다.",
+   "url": "https://n.news.naver.com/mnews/article/001/0016521819?sid=102",
+   "orig": "https://www.yna.co.kr/view/AKR20261227036800063?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-27T14:33+09:00",
+   "cat": "sev",
+   "id": "fe9d848b677b",
+   "related": [
+    {
+     "source": "중앙일보",
+     "url": "https://n.news.naver.com/mnews/article/025/0003575390?sid=102",
+     "orig": "https://www.joongang.co.kr/article/25491050",
+     "title": "반도체 검사공장 신축 현장서 노동자 2명 추락해 사망"
+    },
+    {
+     "source": "경향신문",
+     "url": "https://n.news.naver.com/mnews/article/032/0003491446?sid=102",
+     "orig": "https://www.khan.co.kr/article/202612271450001",
+     "title": "천안 반도체공장 신축 현장서 계단 분리···노동자 2명 추락사"
+    }
+   ],
+   "day": "2026-12-27",
+   "watch": []
+  },
+  {
+   "title": "전현무 '조작 논란' →김민 '대반전'→구성환 '안전 논란'까지…울고 웃...",
+   "summary": "현행 산업안전보건법은 높이 2m 이상 추락 위험이 있는 곳에서 일하는 근로자에게 안전모와 안전대 착용을 의무로 정하고 있다. 처분 대상은 업체였지만, 해당 장면을 그대로 내보낸 제작진에게도 '안전불감증'이라는...",
+   "url": "https://mhnse.com/news/articleView.html?idxno=1749283",
+   "orig": "https://mhnse.com/news/articleView.html?idxno=1749283",
+   "source": "mhnse.com",
+   "published": "2026-12-27T14:31+09:00",
+   "cat": "hlt",
+   "id": "b66320410d42",
+   "related": [],
+   "day": "2026-12-27",
+   "watch": []
+  },
+  {
+   "title": "대전소방, 2027년 예산 2천331억 원 확정…현장 대응·시민 안전 강화",
+   "summary": "소방공무원 특수건강진단에는 6억5천840만원을 편성했다. 출동으로 제때 식사하기 어려운 대원에게는 1인당 9천원의 급식비를 지원한다. 급식비 산정 기준도 기존 출동차량 대수에서 실제 현장 활동 대원 수로...",
+   "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119806",
+   "orig": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119806",
+   "source": "ccdn.co.kr",
+   "published": "2026-12-27T14:12+09:00",
+   "cat": "hlt",
+   "id": "103f429ca179",
+   "related": [],
+   "day": "2026-12-27",
+   "watch": []
+  },
+  {
+   "title": "[기획] 사람의 손끝에서 로봇의 미래를 찾다, 전북 피지컬 AI 이끄는 아...",
+   "summary": "인도는 산업안전보건법(OSH Code) 시행으로 대규모 노동자 안전교육 수요가 늘고 있지만 실제 장비만으로 교육하기에는 한계가 있다. 아이팝은 기술과 데이터, 전북대는 교육과정, AFC India는 현지 사업 발굴을 맡는다....",
+   "url": "https://www.domin.co.kr/news/articleView.html?idxno=1579970",
+   "orig": "https://www.domin.co.kr/news/articleView.html?idxno=1579970",
+   "source": "전북도민일보",
+   "published": "2026-12-27T14:08+09:00",
+   "cat": "tech",
+   "id": "0be1f9d6e7f1",
+   "related": [],
+   "day": "2026-12-27",
+   "watch": []
+  },
+  {
+   "title": "산업용 보호구 미인증 의심 온라인 판매 2만3850건 시정·차단",
+   "summary": "고용노동부와 한국산업안전보건공단은 산업용 보호구 등 미인증·불량제품의 유통을 근절하기 위해 온라인 모니터링, 관계기관 협업, 유통제품 수거 및 성능시험...",
+   "url": "http://www.breaknews.com/1264313",
+   "orig": "http://www.breaknews.com/1264313",
+   "source": "브레이크뉴스",
+   "published": "2026-12-27T14:04+09:00",
+   "cat": "tech",
+   "id": "beb58f6137ec",
+   "related": [],
+   "day": "2026-12-27",
+   "watch": []
+  },
+  {
+   "title": "거제 한화오션 추락사에 노동계 \"생산제일주의가 원인\"",
+   "summary": "이들은 과거에도 한화오션에서 고소차 작업 중 중대재해가 발생했을 때 노사가 안전을 위해 블록과 안전거리 확보를 합의했던 점을 들어 \"이번 사고 현장 역시 블록이 작업공간 바로 옆에 적치돼 있어 고소차가 안전통로...",
+   "url": "https://www.idomin.com/news/articleView.html?idxno=2023165",
+   "orig": "https://www.idomin.com/news/articleView.html?idxno=2023165",
+   "source": "경남도민일보",
+   "published": "2026-12-27T13:56+09:00",
+   "cat": "acc",
+   "id": "3f06cb5b0a83",
+   "related": [],
+   "day": "2026-12-27",
+   "watch": []
+  },
   {
    "title": "안전모·안전화 등 미인증 의심제품 온라인 판매 1만7000여건 차단",
    "summary": "고용노동부와 한국산업안전보건공단은 올해 11월까지 네이버·쿠팡 등 주요 온라인 유통업체 22개사와 함께 안전인증 및 자율안전확인신고 대상 18개 품목에 대한 모니터링을 실시한 결과 이같이 나타났다고 밝혔다....",
@@ -223,7 +340,20 @@
    "published": "2026-12-27T12:02+09:00",
    "cat": "law",
    "id": "412d3a8cb234",
-   "related": [],
+   "related": [
+    {
+     "source": "브레이크뉴스",
+     "url": "http://www.breaknews.com/1264312",
+     "orig": "http://www.breaknews.com/1264312",
+     "title": "고용부 \"내년부터 50인 이상 사업장, 위험성평가 안 하면 과태료\""
+    },
+    {
+     "source": "mtnews.net",
+     "url": "https://www.mtnews.net/news/articleView.html?idxno=26942",
+     "orig": "https://www.mtnews.net/news/articleView.html?idxno=26942",
+     "title": "2027년 1월 1일부터 50인 이상 사업장 위험성평가 위반 시 과태료 부과"
+    }
+   ],
    "day": "2026-12-27",
    "watch": []
   },
@@ -482,7 +612,26 @@
    "published": "2026-12-27T10:51+09:00",
    "cat": "hlt",
    "id": "090e824e2ef9",
-   "related": [],
+   "related": [
+    {
+     "source": "동양일보",
+     "url": "https://www.dynews.co.kr/news/articleView.html?idxno=880037",
+     "orig": "https://www.dynews.co.kr/news/articleView.html?idxno=880037",
+     "title": "음성군, 농작업 안전관리자 1명 공개 채용"
+    },
+    {
+     "source": "충북일보",
+     "url": "https://www.inews365.com/news/article.html?no=949445",
+     "orig": "https://www.inews365.com/news/article.html?no=949445",
+     "title": "음성군, '농작업 안전관리자' 모집…농가 안전 지킴이"
+    },
+    {
+     "source": "ccdn.co.kr",
+     "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119917",
+     "orig": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119917",
+     "title": "음성군, 농작업 안전관리자 공개 채용…오는 28일부터 내년 1월 20일까지..."
+    }
+   ],
    "day": "2026-12-27",
    "watch": []
   },
