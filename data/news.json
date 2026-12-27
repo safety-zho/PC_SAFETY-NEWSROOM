@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T16:54+09:00",
+ "updatedAt": "2026-12-27T17:54+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "연합뉴스",
    "cat": "sev",
    "day": "2026-12-27",
-   "count": 11
+   "count": 12
   },
   {
    "id": "3d8830a170a2",
@@ -49,7 +49,7 @@
    "source": "서울신문",
    "cat": "sev",
    "day": "2026-12-27",
-   "count": 4
+   "count": 6
   },
   {
    "id": "090e824e2ef9",
@@ -71,6 +71,71 @@
   }
  ],
  "articles": [
+  {
+   "title": "먼지 섞인 배기가스 돌려 분리하는 사이클론 집진기",
+   "summary": "한국산업안전보건공단의 「집진공정의 화재폭발 예방 및 개선방안 연구」에 따르면 먼지 섞인 기류는 장치 안쪽 벽을 따라 나선형으로 내려간다. 하단에 이르면 기류 일부가 방향을 바꿔 중심부를 따라 위로 올라가고...",
+   "url": "https://www.vegannews.co.kr/news/article.html?no=431552",
+   "orig": "https://www.vegannews.co.kr/news/article.html?no=431552",
+   "source": "vegannews.co.kr",
+   "published": "2026-12-27T17:50+09:00",
+   "cat": "tech",
+   "id": "fb46b389c5fb",
+   "related": [],
+   "day": "2026-12-27",
+   "watch": []
+  },
+  {
+   "title": "온라인서 파는 안전모·안전화, 인증받았나…1만7239건 판매 차단",
+   "summary": "고용노동부와 한국산업안전보건공단은 네이버·쿠팡 등 온라인 유통사 22곳과 함께 18개 품목을 점검한 결과, 제품이 안전인증을 받지 않았거나 판매자가 인증정보를 빠뜨린 것으로 의심되는 게시물 2만3850건을...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002741996?sid=101",
+   "orig": "https://biz.heraldcorp.com/article/10980969?ref=naver",
+   "source": "헤럴드경제",
+   "published": "2026-12-27T17:22+09:00",
+   "cat": "tech",
+   "id": "11bfc23b846b",
+   "related": [],
+   "day": "2026-12-27",
+   "watch": []
+  },
+  {
+   "title": "전남에 농·수산양식업 외국인 계절근로자 가장 많아",
+   "summary": "외국인 근로자는 대부분의 지역에서 제조업을 중심으로 분포하고 있으나, 지역별 산업구조에 따라... 주거·교육·보건·복지 등 다양한 행정·재정 수요를 수반할 수 있다. 예컨데 최근 외국인 유학생의 급증은...",
+   "url": "http://www.jndn.com/article.php?aid=1798358949445620001",
+   "orig": "http://www.jndn.com/article.php?aid=1798358949445620001",
+   "source": "jndn.com",
+   "published": "2026-12-27T17:12+09:00",
+   "cat": "hlt",
+   "id": "17f045bc6cfb",
+   "related": [],
+   "day": "2026-12-27",
+   "watch": []
+  },
+  {
+   "title": "[위클리오늘] 경북 영천 폐기물공장 또 화재…올해만 6번째, 최근 7년간...",
+   "summary": "27일 오전 10시 50분께 경북 영천시 대창면 구지리 한 폐기물 처리공장에서 불이 나 플라스틱 칩과 폐비닐 등... 특히 올해에는 화재로 인한 인명피해도 3명 발생한 것으로 집계돼 재산 피해를 넘어 작업자와 인근 주민의...",
+   "url": "http://www.weeklytoday.com/news/articleView.html?idxno=806939",
+   "orig": "http://www.weeklytoday.com/news/articleView.html?idxno=806939",
+   "source": "weeklytoday.com",
+   "published": "2026-12-27T17:02+09:00",
+   "cat": "acc",
+   "id": "2e331ac2ef5d",
+   "related": [],
+   "day": "2026-12-27",
+   "watch": []
+  },
+  {
+   "title": "[2026 건설업계 10대 뉴스-下] 10대 건설사 절반 수장 교체…안전·노무...",
+   "summary": "(사진=IPARK현대산업개발) 사망자 줄었지만 처벌은 세졌다…영업이익 5% 과징금 1~9월 건설업 사고사망자가 150명으로 집계됐다. 지난해 같은 기간보다 60명 줄었다. 작은 현장은 여전히 취약했다. 사망자 중 108명은...",
+   "url": "https://www.asiatime.co.kr/article/20261223500203",
+   "orig": "https://www.asiatime.co.kr/article/20261223500203",
+   "source": "asiatime.co.kr",
+   "published": "2026-12-27T17:02+09:00",
+   "cat": "law",
+   "id": "c280865e4b43",
+   "related": [],
+   "day": "2026-12-27",
+   "watch": []
+  },
   {
    "title": "포항 칠포해변 수중 폐가두리양식장 긴급 인양…선박 사고 위험 해소 나...",
    "summary": "안전사고로 이어질 수 있어 매우 위험한 상황이었다. 한국해양안전협회 영일만지부와 칠이선후회는... 현장 봉사자들은 즉시 커팅기를 투입해 구조물을 여러 등분으로 절단하는 작업을 진행한 뒤, 파도가 닿지 않는 안전한...",
@@ -309,6 +374,12 @@
      "url": "http://www.segyebiz.com/newsView/20261227507550?OutUrl=naver",
      "orig": "http://www.segyebiz.com/newsView/20261227507550?OutUrl=naver",
      "title": "천안 반도체 검사공장 신축 현장서 노동자 2명 추락사"
+    },
+    {
+     "source": "한국일보",
+     "url": "https://n.news.naver.com/mnews/article/469/0000973833?sid=102",
+     "orig": "https://www.hankookilbo.com/news/article/A2026122715220004996?did=NA",
+     "title": "천안 반도체 검사공장 신축 현장서 추락사고... 노동자 2명 사망"
     }
    ],
    "day": "2026-12-27",
@@ -401,7 +472,14 @@
    "published": "2026-12-27T13:40+09:00",
    "cat": "acc",
    "id": "4234fc2b919b",
-   "related": [],
+   "related": [
+    {
+     "source": "헤럴드경제",
+     "url": "https://n.news.naver.com/mnews/article/016/0002741995?sid=101",
+     "orig": "https://biz.heraldcorp.com/article/10980967?ref=naver",
+     "title": "사무직만 50명인 회사도…위험성평가 안 하면 과태료 최대 1000만원"
+    }
+   ],
    "day": "2026-12-27",
    "watch": []
   },
@@ -445,6 +523,18 @@
      "url": "https://n.news.naver.com/mnews/article/003/0014408380?sid=102",
      "orig": "https://www.newsis.com/view/NISX20261227_0003924861",
      "title": "천안 성환읍 공장 신축 현장서 작업자 2명 추락사"
+    },
+    {
+     "source": "뉴스프리존",
+     "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726130",
+     "orig": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726130",
+     "title": "천안 공장 건물 신축 현장서 작업자 2명 추락사"
+    },
+    {
+     "source": "천지일보",
+     "url": "https://www.newscj.com/news/articleView.html?idxno=3460988",
+     "orig": "https://www.newscj.com/news/articleView.html?idxno=3460988",
+     "title": "천안 반도체 공장 신축 현장서 작업자 2명 숨져"
     }
    ],
    "day": "2026-12-27",
