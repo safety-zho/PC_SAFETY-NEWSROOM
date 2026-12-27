@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-27T09:53+09:00",
+ "updatedAt": "2026-12-27T10:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,6 +25,42 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
+   "id": "090e824e2ef9",
+   "title": "음성군, 농가 안전 지킴이 '농작업 안전관리자' 모집",
+   "url": "https://www.ggilbo.com/news/articleView.html?idxno=1201727",
+   "source": "금강일보",
+   "cat": "hlt",
+   "day": "2026-12-27",
+   "count": 1
+  },
+  {
+   "id": "cd5b5b33f906",
+   "title": "제주항 코앞서 실종된 60대 선장…닷새째 숨진 채 발견",
+   "url": "https://www.jejusori.net/news/articleView.html?idxno=509683",
+   "source": "제주의소리",
+   "cat": "sev",
+   "day": "2026-12-27",
+   "count": 1
+  },
+  {
+   "id": "9fca2111811a",
+   "title": "안산시 노사민정, 중대재해 예방 위한 공동선언문 채택",
+   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099433",
+   "source": "shinailbo.co.kr",
+   "cat": "law",
+   "day": "2026-12-27",
+   "count": 1
+  },
+  {
+   "id": "49269de39a0e",
+   "title": "GS건설, 부산 하역 사고 뒤 '운전원 접근 금지'...안산서 화물차 기사 또...",
+   "url": "https://www.insight.co.kr/news/587576",
+   "source": "인사이트",
+   "cat": "acc",
+   "day": "2026-12-27",
+   "count": 1
+  },
+  {
    "id": "b2ea0b4625e4",
    "title": "관악구, 재활용선별장 작업환경 개선…근로자 안전한 일터 조성",
    "url": "https://n.news.naver.com/mnews/article/016/0002741906?sid=102",
@@ -32,45 +68,74 @@
    "cat": "tech",
    "day": "2026-12-27",
    "count": 1
-  },
-  {
-   "id": "58c3b22fed1d",
-   "title": "2027년 철도안전에 3조원 투입... 2030년까지 사고 30% 감축",
-   "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=929000",
-   "source": "chungnamilbo.co.kr",
-   "cat": "acc",
-   "day": "2026-12-27",
-   "count": 1
-  },
-  {
-   "id": "980d4c98979c",
-   "title": "입항 중 실종된 제주 60대 선장, 나흘 만에 숨진 채 발견",
-   "url": "https://n.news.naver.com/mnews/article/005/0001893578?sid=102",
-   "source": "국민일보",
-   "cat": "sev",
-   "day": "2026-12-27",
-   "count": 1
-  },
-  {
-   "id": "4c59baf48de5",
-   "title": "교통체증 해소하려던 광양항 배후도로…공사 중 시민 안전은?",
-   "url": "https://www.newswhoplus.com/news/articleView.html?idxno=78110",
-   "source": "newswhoplus.com",
-   "cat": "law",
-   "day": "2026-12-27",
-   "count": 1
-  },
-  {
-   "id": "4a9119a0f585",
-   "title": "하이로컬, 하이워커도 뚫려…TBM 대화·유해물질 기록까지 샜다",
-   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4029749",
-   "source": "nbntv.co.kr",
-   "cat": "hlt",
-   "day": "2026-12-27",
-   "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "음성군, 농가 안전 지킴이 '농작업 안전관리자' 모집",
+   "summary": "지원 자격은 산업안전·보건 관련 국가기술자격증 소지자, 농작업 안전보건 관련 업무 경력자, 관련 학과 전공자 등이며 자세한 내용은 세부 기준을 확인해야 한다. 원서 접수는 오는 28일부터 2027년 1월 20일 오후...",
+   "url": "https://www.ggilbo.com/news/articleView.html?idxno=1201727",
+   "orig": "https://www.ggilbo.com/news/articleView.html?idxno=1201727",
+   "source": "금강일보",
+   "published": "2026-12-27T10:51+09:00",
+   "cat": "hlt",
+   "id": "090e824e2ef9",
+   "related": [],
+   "day": "2026-12-27",
+   "watch": []
+  },
+  {
+   "title": "제주항 코앞서 실종된 60대 선장…닷새째 숨진 채 발견",
+   "summary": "제주항에서 출항해 조업을 마치고 돌아오던 길이었다. 당시 선원 5명은 선수 갑판에서 어획물 선별 작업을 하던 중 A씨가 보이지 않자 같은 날 오전 6시26분께 해경에 신고했다. 해경은 자세한 사고 경위를 조사 중이다.",
+   "url": "https://www.jejusori.net/news/articleView.html?idxno=509683",
+   "orig": "https://www.jejusori.net/news/articleView.html?idxno=509683",
+   "source": "제주의소리",
+   "published": "2026-12-27T10:36+09:00",
+   "cat": "sev",
+   "id": "cd5b5b33f906",
+   "related": [],
+   "day": "2026-12-27",
+   "watch": []
+  },
+  {
+   "title": "안산시 노사민정, 중대재해 예방 위한 공동선언문 채택",
+   "summary": "정원희 고용노동부 안산지청장 등 노사민정 대표와 기업·노동조합 관계자 100여명이 참석했다. 공동선언문에는 사업장 내 위험 요인 사전 파악과 안전보건교육 강화, 노동자 중심의 위험성평가 및 안전점검, 산업안전보...",
+   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099433",
+   "orig": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5099433",
+   "source": "shinailbo.co.kr",
+   "published": "2026-12-27T10:06+09:00",
+   "cat": "law",
+   "id": "9fca2111811a",
+   "related": [],
+   "day": "2026-12-27",
+   "watch": []
+  },
+  {
+   "title": "GS건설, 부산 하역 사고 뒤 '운전원 접근 금지'...안산서 화물차 기사 또...",
+   "summary": "중 근처에 있던 70대 화물차 기사가 자재에 맞아 숨졌다.건설공사 안전관리 종합정보망(CSI)에 등록된 부산 사고의 원인은 '위험장소 출입 통제 미흡'이다. GS건설이 전 현장에 적용하는 필수안전수칙에도 장비로 작업할...",
+   "url": "https://www.insight.co.kr/news/587576",
+   "orig": "https://www.insight.co.kr/news/587576",
+   "source": "인사이트",
+   "published": "2026-12-27T10:04+09:00",
+   "cat": "acc",
+   "id": "49269de39a0e",
+   "related": [],
+   "day": "2026-12-27",
+   "watch": []
+  },
+  {
+   "title": "산재 보고 누락하고 채용 규정 위반…경북농업자원관리원 6건 적발",
+   "summary": "지난 5월 21일 농업자원관리원 소속 기간제 근로자 A 씨가 작업 중 넘어져 왼팔이 골절돼 6월 4일까지 입원 치료를 받았다. 그러나 관리원은 경북도 산업재해 담당 부서에 사고 사실을 보고하지 않았으며, 관할...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009366108?sid=102",
+   "orig": "https://www.news1.kr/local/daegu-gyeongbuk/6399286",
+   "source": "뉴스1",
+   "published": "2026-12-27T10:03+09:00",
+   "cat": "acc",
+   "id": "dd1d7593bb91",
+   "related": [],
+   "day": "2026-12-27",
+   "watch": []
+  },
   {
    "title": "관악구, 재활용선별장 작업환경 개선…근로자 안전한 일터 조성",
    "summary": "재활용품 상차 작업 중 추락사고를 예방하기 위한 천장 레일형 안전대 부착설비도 마련했다. 작업자가 착용한 안전대를 천장 레일에 연결된 로프에 체결한 상태로 작업하도록 해 추락 위험을 낮추는 방식이다. 화재 예방과...",
