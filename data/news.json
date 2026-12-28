@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T13:53+09:00",
+ "updatedAt": "2026-12-28T14:43+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "서울경제TV",
    "cat": "tech",
    "day": "2026-12-28",
-   "count": 10
+   "count": 14
   },
   {
    "id": "a18955c40d1f",
@@ -43,13 +43,22 @@
    "count": 8
   },
   {
+   "id": "fd9b97fdac3b",
+   "title": "노동부, 신규화학물질 65종 공표…25종서 급성 독성 등 유해성 확인",
+   "url": "https://n.news.naver.com/mnews/article/421/0009367100?sid=101",
+   "source": "뉴스1",
+   "cat": "law",
+   "day": "2026-12-28",
+   "count": 6
+  },
+  {
    "id": "8dab2ad1f72e",
    "title": "국토안전원, 지속가능경영 평가 2년 연속 최우수",
    "url": "https://www.bizwork.co.kr/news/articleView.html?idxno=422172",
    "source": "bizwork.co.kr",
    "cat": "tech",
    "day": "2026-12-28",
-   "count": 4
+   "count": 5
   },
   {
    "id": "d0b21aeadb02",
@@ -59,18 +68,230 @@
    "cat": "sev",
    "day": "2026-12-28",
    "count": 4
-  },
-  {
-   "id": "994e05d0d56a",
-   "title": "평택 창고 선반 붕괴 2명 사망…노동부·경찰, 본사 등 압수수색",
-   "url": "https://n.news.naver.com/mnews/article/001/0016522568?sid=102",
-   "source": "연합뉴스",
-   "cat": "sev",
-   "day": "2026-12-28",
-   "count": 4
   }
  ],
  "articles": [
+  {
+   "title": "교통안전공단 노사 한뜻…임단협 타결·안전경영 결의",
+   "summary": "기간제근로자 처우 개선…노사 합동 안전경영 한국교통안전공단(TS)이 38년 연속 무분규 임금·단체협약 타결 기록을 이어갔다. TS는 28일 경북 김천 본사에서 '2026년도 임금·단체협약'을 체결했다고 밝혔다. 노사는 정부...",
+   "url": "https://n.news.naver.com/mnews/article/629/0000565751?sid=101",
+   "orig": "https://news.tf.co.kr/read/economy/2406090.htm",
+   "source": "tf.co.kr",
+   "published": "2026-12-28T14:41+09:00",
+   "cat": "tech",
+   "id": "8ffc884508d1",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "TS, 38년 연속 무분규 임금·단체협약 타결…노사 합동 안전경영 결의",
+   "summary": "한국교통안전공단(TS)이 38년 연속 무분규로 임금과 단체협약을 타결하고 노사 합동 안전경영을 결의했습니다. TS는 28일 경북 김천 본사에서 2026년도 임금과 단체협약을 체결했다고 밝혔습니다. 노사는 정부 지침에 따라...",
+   "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127436",
+   "orig": "https://news.bbsi.co.kr/news/articleView.html?idxno=4127436",
+   "source": "bbsi.co.kr",
+   "published": "2026-12-28T14:40+09:00",
+   "cat": "tech",
+   "id": "593d512faeab",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "기후부, 기업 자율 화학물질 관리 돕는다",
+   "summary": "확인하고, 산업현장의 특성에 맞게 평가 항목과 배점 체계를 다듬어 이번 안내서를 확정했다. 안내서는... 박륜민 기후에너지환경부 환경보건국장은 \"유해물질을 줄이는 가장 효과적인 방법은 제품과 공정을 설계하는...",
+   "url": "https://www.todayenergy.kr/news/articleView.html?idxno=307577",
+   "orig": "https://www.todayenergy.kr/news/articleView.html?idxno=307577",
+   "source": "투데이에너지",
+   "published": "2026-12-28T14:36+09:00",
+   "cat": "hlt",
+   "id": "1b27a4e2674e",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "글로벌본부장 정영미·재난안전실장 손창환…강원도 1211명 규모 인사 발...",
+   "summary": "미래산업국장이 각각 자리한다. 유지영 복지보건국장 직무대리는 승진과 함께 복지보건국장으로 확정됐다. 시·군 전입을 통해 지역성장국장에는 김광철 삼척부시장, 문화체육국장에는 곽일규 정선부군수...",
+   "url": "https://n.news.naver.com/mnews/article/654/0000219370?sid=100",
+   "orig": "https://www.kado.net/news/articleView.html?idxno=2094106",
+   "source": "강원도민일보",
+   "published": "2026-12-28T14:34+09:00",
+   "cat": "hlt",
+   "id": "1b51426428f6",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "산재 보상 두 달 앞당기고 체불임금 보장 확대…노동부 혁신 성과 소개",
+   "summary": "따른 산업재해 처리기간이 직종별 조사 절차 간소화로 평균 두 달 가까이 단축됐다. 고용노동부는 28일... 소규모 사업장 노동자가 휴대전화로 작업장 안전을 직접 점검할 수 있도록 개발한 ‘오늘의 안전’...",
+   "url": "https://n.news.naver.com/mnews/article/119/0003171293?sid=102",
+   "orig": "https://www.dailian.co.kr/news/view/1732703/?sc=Naver",
+   "source": "데일리안",
+   "published": "2026-12-28T14:33+09:00",
+   "cat": "law",
+   "id": "76bca72012aa",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "李대통령 \"정부 출범 후 산재·재난 사망 1000명 이상 줄여\"",
+   "summary": "정부는 자살·산재 등 15개 분야의 사망자 수를 상시 관리하고 대통령이 감축 대책의 이행 상황을 정기적으로 점검하는 체계를 추진하고 있다. 한편 이 대통령은 별도의 글에서 박영립 친일반민족행위자재산조사위원회...",
+   "url": "https://www.ajunews.com/view/20261228142322911",
+   "orig": "https://www.ajunews.com/view/20261228142322911",
+   "source": "아주경제",
+   "published": "2026-12-28T14:30+09:00",
+   "cat": "sev",
+   "id": "18810365c34d",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "안전보건공단, 온라인서 유통되던 ‘미인증 제품’ 무더기 적발",
+   "summary": "한국산업안전보건공단은 올해 11월까지 안전 인증과 자율안전확인신고 대상 18개 품목에 대한 모니터링을 실시한 결과 미인증 또는 인증 정보를 기재하지 않은 것으로 의심되는 판매 페이지 2만3850건을 확인했다고...",
+   "url": "https://n.news.naver.com/mnews/article/009/0005783559?sid=102",
+   "orig": "https://www.mk.co.kr/article/12244115",
+   "source": "매일경제",
+   "published": "2026-12-28T14:27+09:00",
+   "cat": "tech",
+   "id": "fe460ead162b",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "롯데지주, 바이오 수주총액 8억달러 돌파…CDMO 특별법 시행 앞두고 글...",
+   "summary": "여기에 롯데바이오로직스는 23일 안전보건경영시스템인 ISO 45001과 환경경영시스템인 ISO 14001 인증을 동시에 획득했다고 밝혔다. 산업재해 예방과 근로자의 안전 및 건강 보호, 사업활동에 따른 환경영향 관리 등을 위한...",
+   "url": "https://www.upkoreanews.kr/news/articleView.html?idxno=101908",
+   "orig": "https://www.upkoreanews.kr/news/articleView.html?idxno=101908",
+   "source": "upkoreanews.kr",
+   "published": "2026-12-28T14:22+09:00",
+   "cat": "tech",
+   "id": "a4104ee8d7b7",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "샘표 태양초 고추장, 장류업계 최초 KFS 인증…해외 식품 안전 기준 강화",
+   "summary": "식품안전국가인증은 기존 식품안전관리인증기준(HACCP)을 바탕으로 국제 식품안전경영시스템과 식품 방어, 식품 사기 예방, 알레르기 유발물질 관리, 공급망 관리 등을 심사 항목에 포함한다. 제품의 제조 과정뿐 아니라...",
+   "url": "https://www.e-science.co.kr/news/articleView.html?idxno=143251",
+   "orig": "https://www.e-science.co.kr/news/articleView.html?idxno=143251",
+   "source": "e-science.co.kr",
+   "published": "2026-12-28T14:22+09:00",
+   "cat": "tech",
+   "id": "440aee4c3f5a",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "고용노동부-안전보건공단, 안전모 등 미인증 · 불량제품 유통 원천 차...",
+   "summary": "고용노동부와 한국산업안전보건공단(KOSHA)이 현장 근로자들 안전을 위협하는 미인증·불량제품 유통을 근절하기 위해 온라인 모니터링을 시작으로 관계기관 간 협업 체계를 가동했다. 이를 통해 시중에 유통 중인 미인증...",
+   "url": "https://www.todayenergy.kr/news/articleView.html?idxno=307575",
+   "orig": "https://www.todayenergy.kr/news/articleView.html?idxno=307575",
+   "source": "투데이에너지",
+   "published": "2026-12-28T14:20+09:00",
+   "cat": "tech",
+   "id": "6903cb395762",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "충주 물류센터서 60대 운전자 트레일러·컨테이너에 끼여 심정지",
+   "summary": "A씨는 트레일러에 적재된 원통형 탱크를 분리하는 작업을 하던 중 차량이 앞으로 밀리자 급하게 운전석에 올라타려다 사고를 당한 것으로 전해졌다. 경찰은 정확한 사고 경위를 조사하고 있다.",
+   "url": "https://n.news.naver.com/mnews/article/001/0016523398?sid=102",
+   "orig": "https://www.yna.co.kr/view/AKR20261228094700064?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-28T14:17+09:00",
+   "cat": "sev",
+   "id": "212c10478cb0",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "한화오션 거제조선소 추락사…신호수 3명 배치에도 사고 발생",
+   "summary": "적재된 블록 모서리가 고소작업차의 붐대(작업대를 지탱하는 장치)와 충돌하면서 고소작업차가 넘어졌고 탑승 중이던 A씨가 추락했다. A씨는 협력업체 소속이 아닌 한화오션 직영 근로자로 확인됐다. 사고 당시 현장에는...",
+   "url": "https://www.ezyeconomy.com/news/articleView.html?idxno=243292",
+   "orig": "https://www.ezyeconomy.com/news/articleView.html?idxno=243292",
+   "source": "ezyeconomy.com",
+   "published": "2026-12-28T14:16+09:00",
+   "cat": "acc",
+   "id": "e9e676b00bdc",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "'2명 사망' 평택 위험물창고 붕괴…경찰, 안전관리 실태 규명 강제수사",
+   "summary": "28일 경기남부경찰청에 따르면 광역수사대 중대재해수사팀은 이날 오전 9시부터 고용노동부, 소방당국과 함께 수사인력 16명을 투입해 사고 관련 업체 4곳에 대한 압수수색을 진행 중이다. 압수수색 대상은 물류창고...",
+   "url": "https://n.news.naver.com/mnews/article/002/0002472298?sid=102",
+   "orig": "https://www.pressian.com/pages/articles/2026122814001818454?utm_source=naver&utm_medium=search",
+   "source": "프레시안",
+   "published": "2026-12-28T14:11+09:00",
+   "cat": "sev",
+   "id": "cbc7fff32157",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "삼표자원개발, 스마트 광산 기술로 안전관리 강화…김태진 대표 국무총...",
+   "summary": "원료인 석회석 등을 생산하는 기업으로, 안정적인 원료 공급과 광산 운영의 안전성이 사업 경쟁력과도 연결된다. 회사는 앞으로 스마트 광산 기술 적용을 확대하고 예방 중심의 안전관리와 친환경 개발을 이어갈 방침이다.",
+   "url": "https://www.e-science.co.kr/news/articleView.html?idxno=143249",
+   "orig": "https://www.e-science.co.kr/news/articleView.html?idxno=143249",
+   "source": "e-science.co.kr",
+   "published": "2026-12-28T14:06+09:00",
+   "cat": "tech",
+   "id": "33d993f4a0de",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "안전보건공단, 산업용 보호구 미인증품 유통 차단 나서",
+   "summary": "고용노동부와 한국산업안전보건공단은 온라인 판매 모니터링과 관계기관 협업, 유통제품 수거 및 성능시험 등 미인증·불량제품의 국내 유통을 방지하기 위한 활동을 추진했다고 오늘(28일) 밝혔다. 안전모와 안전화...",
+   "url": "http://www.ikld.kr/news/articleView.html?idxno=346475",
+   "orig": "http://www.ikld.kr/news/articleView.html?idxno=346475",
+   "source": "국토일보",
+   "published": "2026-12-28T14:02+09:00",
+   "cat": "tech",
+   "id": "1e50a8cdd0d3",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "장수소방서, 천천 농공단지 화재 예방 화재안전협의체 간담회 실시",
+   "summary": "장수소방서(서장 정지현)는 28일 산업단지 화재 예방과 자율적인 안전관리 체계 구축을 위해 천천 농공단지... 관리·감독을 강화해 줄 것을 당부했다. 정지현 소방서장은 \"농공단지 화재는 지역 경제에 막대한 영향을 미칠...",
+   "url": "http://www.jeollailbo.com/news/articleView.html?idxno=821022",
+   "orig": "http://www.jeollailbo.com/news/articleView.html?idxno=821022",
+   "source": "jeollailbo.com",
+   "published": "2026-12-28T14:02+09:00",
+   "cat": "tech",
+   "id": "124bd327b7a5",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "李대통령 \"위기 예방하면 체감 안 된다지만…'불의의 사망' 1000명 이상 ...",
+   "summary": "같은 기간 고용노동부의 재해조사 대상 산재 사고 사망자는 457명에서 366명으로 91명(19.9%) 감소했다. 이 대통령은 \"살아 있어야 재산도 복지도, 갈등도 다툼도 있는 것\"이라며 \"귀한 것이야 많고 많겠지만 사람 목숨만큼...",
+   "url": "https://n.news.naver.com/mnews/article/277/0005861544?sid=100",
+   "orig": "https://view.asiae.co.kr/article/2026122813453195846",
+   "source": "아시아경제",
+   "published": "2026-12-28T14:01+09:00",
+   "cat": "sev",
+   "id": "a5d0c87cf4d4",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
   {
    "title": "삼성전자 김치엽 연구원 산재 불승인 유족 “업무상 스트레스 외면”",
    "summary": "삼성전자에 입사한 지 1년이 채 되지 않아 숨진 김치엽 연구원의 사망을 업무상 재해로 인정하지 않은... 등 중대한 업무상 스트레스가 확인되지 않았다는 점 등을 불승인 근거로 들었다. 입사 11개월 차 신입사원으로...",
@@ -243,6 +464,19 @@
    "published": "2026-12-28T13:02+09:00",
    "cat": "acc",
    "id": "5fc3f0e17bf2",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "겨울철 안전사고, 예방부터 피해보상까지 [K-정책 사용법]",
+   "summary": "출근 중 빙판길 낙상사고, 산재 인정될까? Q. 블랙아이스 교통사고, 운전자만의 책임일까? Q. 올겨울 제설... 한파 속 작업중지권 행사와 임금은? Q. 난방용품 화재 피해, 배상받을 수 있나? Q. 우리 집 화재 위험, 방문 점검...",
+   "url": "https://www.ktv.go.kr/content/view?content_id=766223",
+   "orig": "https://www.ktv.go.kr/content/view?content_id=766223",
+   "source": "ktv.go.kr",
+   "published": "2026-12-28T13:00+09:00",
+   "cat": "tech",
+   "id": "4ebf27458554",
    "related": [],
    "day": "2026-12-28",
    "watch": []
@@ -561,6 +795,19 @@
    "watch": []
   },
   {
+   "title": "‘반도체’ 키운 이상일 시장, 이번엔 ‘골목·수출·일자리’ 살린다",
+   "summary": "이동노동자의 근무 여건 개선과 산업현장 안전관리도 강화한다. 시는 1억3300만원을 들여 편의점 등... 또 경기도에서 가장 많은 8명의 노동안전지킴이를 투입해 건설·제조 현장 안전 점검을 벌이고 있다. 올해 1771개...",
+   "url": "https://n.news.naver.com/mnews/article/277/0005861494?sid=102",
+   "orig": "https://view.asiae.co.kr/article/2026122811320886050",
+   "source": "아시아경제",
+   "published": "2026-12-28T11:32+09:00",
+   "cat": "tech",
+   "id": "92e50cc51657",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
    "title": "[위클리오늘] 이천시, 체육시설 두 곳 2월까지 공사 중지",
    "summary": "미끄러짐과 추락 등 현장 안전사고 위험도 커진다. 이에 체육진흥과는 동절기 공사중지 시행에 앞서 지난 12월 23일 각 현장을 방문해 근로자들의 방한용품 착용과 현장 안전관리 등을 점검했다. 이날 안전점검 대상이자...",
    "url": "http://www.weeklytoday.com/news/articleView.html?idxno=807002",
@@ -717,6 +964,12 @@
      "url": "http://www.ikld.kr/news/articleView.html?idxno=346472",
      "orig": "http://www.ikld.kr/news/articleView.html?idxno=346472",
      "title": "국토안전관리원, 지속가능경영 2년 연속 최우수 그룹 선정"
+    },
+    {
+     "source": "cnbnews.com",
+     "url": "https://www.cnbnews.com/news/articleView.html?idxno=1030461",
+     "orig": "https://www.cnbnews.com/news/articleView.html?idxno=1030461",
+     "title": "국토안전관리원, 지속가능경영 평가 2년 연속 최우수 그룹"
     }
    ],
    "day": "2026-12-28",
@@ -952,7 +1205,14 @@
    "published": "2026-12-28T10:22+09:00",
    "cat": "law",
    "id": "6241759e2a71",
-   "related": [],
+   "related": [
+    {
+     "source": "getnews.co.kr",
+     "url": "https://www.getnews.co.kr/news/articleView.html?idxno=892167",
+     "orig": "https://www.getnews.co.kr/news/articleView.html?idxno=892167",
+     "title": "경북 노사민정, 안전한 일터 조성 위해 4대 주체 실천 과제 확정"
+    }
+   ],
    "day": "2026-12-28",
    "watch": []
   },
@@ -1393,6 +1653,30 @@
      "url": "https://www.fetv.co.kr/news/articleView.html?idxno=316025",
      "orig": "https://www.fetv.co.kr/news/articleView.html?idxno=316025",
      "title": "유안타증권, 안전보건경영시스템 ISO45001 인증"
+    },
+    {
+     "source": "biztribune.co.kr",
+     "url": "http://www.biztribune.co.kr/news/articleView.html?idxno=365162",
+     "orig": "http://www.biztribune.co.kr/news/articleView.html?idxno=365162",
+     "title": "유안타증권, 안전경영 내실 다진다… ISO 45001 인증 획득"
+    },
+    {
+     "source": "파이낸셜뉴스",
+     "url": "https://n.news.naver.com/mnews/article/014/0005625362?sid=101",
+     "orig": "https://www.fnnews.com/news/202612281354079033",
+     "title": "유안타증권, 안전보건 국제표준 인증 획득…예방 중심 관리체계 구축"
+    },
+    {
+     "source": "연합뉴스",
+     "url": "https://n.news.naver.com/mnews/article/001/0016523342?sid=101",
+     "orig": "https://www.yna.co.kr/view/AKR20261228095100008?input=1195m",
+     "title": "유안타증권, 안전보건경영시스템 국제표준 인증 획득"
+    },
+    {
+     "source": "전자신문",
+     "url": "https://n.news.naver.com/mnews/article/030/0003501382?sid=101",
+     "orig": "https://www.etnews.com/20261228000277",
+     "title": "유안타증권, 안전보건경영시스템 'ISO45001' 인증 획득"
     }
    ],
    "day": "2026-12-28",
@@ -1581,6 +1865,18 @@
      "url": "https://www.naeil.com/news/read/613787?ref=naver",
      "orig": "https://www.naeil.com/news/read/613787?ref=naver",
      "title": "노동부, 4분기 신규화학물질 65종 공표"
+    },
+    {
+     "source": "전자신문",
+     "url": "https://n.news.naver.com/mnews/article/030/0003501379?sid=100",
+     "orig": "https://www.etnews.com/20261228000275",
+     "title": "노동부, 4분기 신규화학물질 65종 공표…25종서 유해성 확인"
+    },
+    {
+     "source": "thepowernews.co.kr",
+     "url": "https://www.thepowernews.co.kr/view.php?ud=202612281411214172de3f0aa1be_7",
+     "orig": "https://www.thepowernews.co.kr/view.php?ud=202612281411214172de3f0aa1be_7",
+     "title": "노동부, 신규화학물질 65종 중 25종 유해성 확인…2종은 발암성 물질"
     }
    ],
    "day": "2026-12-28",
@@ -1699,6 +1995,12 @@
      "url": "https://news.ifm.kr/news/articleView.html?idxno=488453",
      "orig": "https://news.ifm.kr/news/articleView.html?idxno=488453",
      "title": "[서울in] 관악구, '스마트 복지안전망'으로 중앙부처 평가·경진대회 2관..."
+    },
+    {
+     "source": "cnbizm.com",
+     "url": "https://www.cnbizm.com/news/articleView.html?idxno=326163",
+     "orig": "https://www.cnbizm.com/news/articleView.html?idxno=326163",
+     "title": "관악구, 데이터·주민 참여 복지안전망으로 중앙부처 평가 2관왕"
     }
    ],
    "day": "2026-12-28",
@@ -2395,6 +2697,12 @@
      "url": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2431448",
      "orig": "https://www.webeconomy.co.kr/news/articleView.html?idxno=2431448",
      "title": "한국마사회, 산업안전보건위원회 개최 및 CEO 주관 합동안전점검 실시"
+    },
+    {
+     "source": "경인매일",
+     "url": "https://www.kmaeil.com/news/articleView.html?idxno=663565",
+     "orig": "https://www.kmaeil.com/news/articleView.html?idxno=663565",
+     "title": "김포시, '4분기 산업안전보건위원회' 열어"
     }
    ],
    "day": "2026-12-27",
