@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-28T08:55+09:00",
+ "updatedAt": "2026-12-28T09:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,52 +25,514 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
-   "id": "06a8ea21feab",
-   "title": "반도체 검사공장 건설 중 계단 분리돼 노동자 2명 추락사",
-   "url": "https://n.news.naver.com/mnews/article/002/0002472217?sid=102",
-   "source": "프레시안",
-   "cat": "acc",
+   "id": "ec7e60a8571a",
+   "title": "유안타증권, 안전보건 국제표준 'ISO45001' 획득",
+   "url": "https://www.sentv.co.kr/article/view/sentv202612280028",
+   "source": "서울경제TV",
+   "cat": "tech",
+   "day": "2026-12-28",
+   "count": 7
+  },
+  {
+   "id": "50f7e18c18b7",
+   "title": "제조공장 사고사망자 77%가 50인 미만…새해 집중감독 실시",
+   "url": "https://n.news.naver.com/mnews/article/003/0014408878?sid=102",
+   "source": "뉴시스",
+   "cat": "sev",
+   "day": "2026-12-28",
+   "count": 3
+  },
+  {
+   "id": "a18955c40d1f",
+   "title": "'근로자 2명 사망' 평택 물류창고 붕괴사고, 경찰 압수수색 돌입",
+   "url": "https://n.news.naver.com/mnews/article/666/0000138400?sid=102",
+   "source": "kyeonggi.com",
+   "cat": "sev",
    "day": "2026-12-28",
    "count": 2
   },
   {
-   "id": "bc5262448d0c",
-   "title": "국지도 84호선 융건릉 앞, 삭고 깨진 PE방호벽 방치… LH '안전조치' 시...",
-   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793954",
-   "source": "국제뉴스",
-   "cat": "law",
-   "day": "2026-12-28",
-   "count": 1
-  },
-  {
-   "id": "8e61ecd28db9",
-   "title": "이가ACM, 국토부 안전관리 수준평가 '우수' 등급 획득… 예방 중심 안전...",
-   "url": "http://www.ikld.kr/news/articleView.html?idxno=346449",
-   "source": "국토일보",
-   "cat": "tech",
-   "day": "2026-12-28",
-   "count": 1
-  },
-  {
-   "id": "9ccfd2ac65c9",
-   "title": "산재 사망 3명 땐…기업 과징금, 영업이익 최대 5%",
-   "url": "https://www.cstimes.com/news/articleView.html?idxno=733363",
-   "source": "컨슈머타임스",
+   "id": "8b93db8e52a5",
+   "title": "노동부, '노동자 2명 사망' 평택 파운드리더블유 압수수색",
+   "url": "https://www.etoday.co.kr/news/view/2665661",
+   "source": "이투데이",
    "cat": "sev",
    "day": "2026-12-28",
-   "count": 1
+   "count": 2
   },
   {
-   "id": "6120e83f3694",
-   "title": "에이쓰리, \"멕시코 테신과 '에너지옵스' 라이선스 계약했어요\"",
-   "url": "https://www.gametoc.co.kr/news/articleView.html?idxno=114329",
-   "source": "gametoc.co.kr",
-   "cat": "hlt",
+   "id": "2aff00c6347e",
+   "title": "새해 첫 집중감독 50인 미만 제조업 대상…1월 11일부터 2주간 실시",
+   "url": "https://n.news.naver.com/mnews/article/421/0009367103?sid=101",
+   "source": "뉴스1",
+   "cat": "law",
    "day": "2026-12-28",
-   "count": 1
+   "count": 2
   }
  ],
  "articles": [
+  {
+   "title": "서부발전, 연말 발전소 정비현장 안전점검··· 교대근무자 소통 강화",
+   "summary": "한국서부발전(사장 이정복)은 연말연시 안전사고 예방을 위해 발전설비 정비현장의 위험요인을 점검하고... 이정복 서부발전 사장은 \"정비공사의 마지막 작업이 끝나는 순간까지 안전을 최우선에 둬야 한다\"며 \"작업 중...",
+   "url": "http://www.epj.co.kr/news/articleView.html?idxno=40115",
+   "orig": "http://www.epj.co.kr/news/articleView.html?idxno=40115",
+   "source": "epj.co.kr",
+   "published": "2026-12-28T09:48+09:00",
+   "cat": "tech",
+   "id": "634fad123cfc",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "AI 비전 기반 인체감지 기술로, 건설현장 안전 사각지대 해소",
+   "summary": "건설현장은 다양한 중장비와 작업자가 혼재하고 여러 공정이 동시에 진행되는 복합적인 작업환경을 가진 특성으로 인해 장비와 작업자 간 충돌·협착, 추락 등 각종 안전사고 위험이 상존해 있다. 특히 중장비의...",
+   "url": "http://www.engjournal.co.kr/news/articleView.html?idxno=4114",
+   "orig": "http://www.engjournal.co.kr/news/articleView.html?idxno=4114",
+   "source": "engjournal.co.kr",
+   "published": "2026-12-28T09:46+09:00",
+   "cat": "tech",
+   "id": "41e6bbe99161",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "산업현장 안전관리, AI·로봇으로 사각지대 해소",
+   "summary": "건설현장이나 조선소, 대규모 제조시설은 작업 공간이 넓고 공정에 따라 작업자와 장비의 위치가 수시로... 고소작업 추락, 밀폐공간 질식과 화재 등 산업재해 유형별 안전관리 기술을 개발해 왔다. 현재 건설·조선·제조...",
+   "url": "http://www.engjournal.co.kr/news/articleView.html?idxno=4107",
+   "orig": "http://www.engjournal.co.kr/news/articleView.html?idxno=4107",
+   "source": "engjournal.co.kr",
+   "published": "2026-12-28T09:46+09:00",
+   "cat": "tech",
+   "id": "1126f068b64b",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "현대차그룹, 3년 연속 글로벌 안전평가 최다 수상···차량 신뢰성 입증",
+   "summary": "| 스마트비즈 = 양대규 기자 | 현대자동차그룹이 글로벌 안전성 평가에서 3년 연속 최다 수상 기록을 세우며... 충돌 발생 이후 탑승자를 보호하는 차체 구조뿐 아니라 사고 자체를 예방하는 능동형 안전 기술까지...",
+   "url": "https://www.smartbizn.com/news/articleView.html?idxno=163584",
+   "orig": "https://www.smartbizn.com/news/articleView.html?idxno=163584",
+   "source": "smartbizn.com",
+   "published": "2026-12-28T09:44+09:00",
+   "cat": "tech",
+   "id": "a352922c5dfb",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "유안타증권, ISO45001 인증… 예방 중심 안전관리 강화",
+   "summary": "산업안전보건 활동도 펼치며 예방 중심의 관리체계를 구축해 왔다. 뤄즈펑 유안타증권 대표는 \"이번 인증 획득은 본사 사업장의 안전보건 관리체계를 지속적으로 점검하고 보완해 온 노력의 결실\"이라며 \"앞으로도...",
+   "url": "http://www.newslock.co.kr/news/articleView.html?idxno=143485",
+   "orig": "http://www.newslock.co.kr/news/articleView.html?idxno=143485",
+   "source": "newslock.co.kr",
+   "published": "2026-12-28T09:42+09:00",
+   "cat": "tech",
+   "id": "ae32094bd2db",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "작업자 2명 숨진 '평택 창고 붕괴' 사고…11일 만에 강제수사",
+   "summary": "당시 창고 내부에서 지게차로 하역작업을 하던 중 철제 선반을 건드리면서 높이 20m에 달하는 7단 선반이 무너진 것으로 파악됐다. 이 사고로 30대 작업자 A씨와 40대 지게차 운전자 B씨가 고립됐다. 소방당국은 사고...",
+   "url": "https://n.news.naver.com/mnews/article/079/0004224305?sid=102",
+   "orig": "https://www.nocutnews.co.kr/news/6627627?utm_source=naver&utm_medium=article&utm_campaign=20261228093901",
+   "source": "노컷뉴스",
+   "published": "2026-12-28T09:40+09:00",
+   "cat": "sev",
+   "id": "ad45e98fe481",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "노동부·경찰, 노동자 2명 매몰사망사고 강제수사",
+   "summary": "고용노동부와 경찰이 최근 노동자 2명이 매몰사고로 사망한 사건에 대해 강제수사에 나섰다. 노동부는 28일... 소재를 명백히 밝혀 산업안전보건법 및 중대재해처벌법 위반 여부를 엄정하게 수사할 예정”이라고 말했다.",
+   "url": "https://n.news.naver.com/mnews/article/011/0004697033?sid=102",
+   "orig": "https://www.sedaily.com/article/20131485?ref=naver",
+   "source": "서울경제",
+   "published": "2026-12-28T09:34+09:00",
+   "cat": "sev",
+   "id": "978639ebe63b",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "새해 벽두 소규모 제조업체 정조준…노동부, 6+1 위험요인 집중감독",
+   "summary": "사고사망자 수.[사진=고용노동부] 고용노동부가 2027년 첫 현장 감독의 초점을 영세 제조업체에 맞춘다. 근로자 50인 미만 제조 사업장이 대상이며, 기간은 1월 11일부터 22일까지다. 28일 노동부의 산재승인통계를 보면...",
+   "url": "https://www.ajunews.com/view/20261228092813848",
+   "orig": "https://www.ajunews.com/view/20261228092813848",
+   "source": "아주경제",
+   "published": "2026-12-28T09:34+09:00",
+   "cat": "law",
+   "id": "e94534aa2d3f",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "평택 창고 선반 붕괴 2명 사망…노동부·경찰, 본사 등 압수수색",
+   "summary": "산업안전보건법과 중대재해처벌법 위반 여부를 엄정히 수사한다는 방침이다. 나아가 노동부는 대형 사망사고가 발생하거나 최소한의 안전수칙을 지키지 않아 같은 유형의 사고가 반복될 경우 압수수색과 구속 등...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016522568?sid=102",
+   "orig": "https://www.yna.co.kr/view/AKR20261228038900530?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-28T09:31+09:00",
+   "cat": "sev",
+   "id": "994e05d0d56a",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "'근로자 2명 사망' 평택 물류창고 붕괴사고, 경찰 압수수색 돌입",
+   "summary": "사고는 창고 내부에서 작업 중이던 지게차가 철제 적재 선반과 충돌하면서 발생했다. 20m 높이의 7단 철제 적재 선반이 무너진 여파로 30대 근로자 A씨와 40대 근로자 B씨가 매몰됐고, 이튿날 숨진 채로 발견됐다.",
+   "url": "https://n.news.naver.com/mnews/article/666/0000138400?sid=102",
+   "orig": "https://www.kyeonggi.com/article/20261228580030",
+   "source": "kyeonggi.com",
+   "published": "2026-12-28T09:28+09:00",
+   "cat": "sev",
+   "id": "a18955c40d1f",
+   "related": [
+    {
+     "source": "연합뉴스",
+     "url": "https://n.news.naver.com/mnews/article/001/0016522595?sid=102",
+     "orig": "https://www.yna.co.kr/view/AKR20261228038100061?input=1195m",
+     "title": "'2명 사망' 평택 위험물 창고 붕괴 강제수사…경찰, 압수수색"
+    }
+   ],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "노동부, '노동자 2명 사망' 평택 파운드리더블유 압수수색",
+   "summary": "산업안전보건법과 중대재해처벌법 위반 여부를 엄정하게 수사할 예정이다. 노동부는 앞으로도 대형 사망사고가 발생하거나 최소한의 안전수칙을 준수하지 않아 같은 유형의 사고가 반복될 경우 압수수색과 구속 등...",
+   "url": "https://www.etoday.co.kr/news/view/2665661",
+   "orig": "https://www.etoday.co.kr/news/view/2665661",
+   "source": "이투데이",
+   "published": "2026-12-28T09:22+09:00",
+   "cat": "sev",
+   "id": "8b93db8e52a5",
+   "related": [
+    {
+     "source": "헤럴드경제",
+     "url": "https://n.news.naver.com/mnews/article/016/0002742129?sid=101",
+     "orig": "https://biz.heraldcorp.com/article/10981258?ref=naver",
+     "title": "‘노동자 2명 사망’ 평택 파운드리더블유 본사 등 압수수색"
+    }
+   ],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "주말 대전·충남서 사건사고 잇따라…2명 사망·6명 부상",
+   "summary": "주말 사이 대전과 충남에서 노동자 추락 사고와 음주운전 사고 등 사건 사고가 잇따랐다. 27일 오전 10시 44분쯤 충남 천안시 서북구 성환읍의 한 반도체 검사공장 신축 현장에서 계단 설치 작업을 하던 60대와 30대...",
+   "url": "https://n.news.naver.com/mnews/article/079/0004224289?sid=102",
+   "orig": "https://www.nocutnews.co.kr/news/6627605?utm_source=naver&utm_medium=article&utm_campaign=20261228092001",
+   "source": "노컷뉴스",
+   "published": "2026-12-28T09:21+09:00",
+   "cat": "sev",
+   "id": "69030752ade7",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "공동주택 휴게시설 기준 위반 사항에 과태료 부과",
+   "summary": "대해서도 고용노동부의 점검과 과태료 부과가 이뤄지고 있어 관리현장의 각별한 주의가 요구된다.... 휴게시설에 대한 점검 과정에서 산업안전보건법상 다른 의무사항의 위반 여부까지 확인된 만큼 공동주택 관리현장뿐...",
+   "url": "https://www.aptn.co.kr/news/articleView.html?idxno=113607",
+   "orig": "https://www.aptn.co.kr/news/articleView.html?idxno=113607",
+   "source": "aptn.co.kr",
+   "published": "2026-12-28T09:20+09:00",
+   "cat": "acc",
+   "id": "dc4fae7df8b6",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "[사건사고] 마약범 협박한 배달기사...천안 공사장서 2명 추락사 등",
+   "summary": "어제 오전 충남 천안의 한 공사 현장에서 작업자 2명이 건물 4층 높이에서 추락해 숨졌습니다. 앞서 강원 삼척에서는 사고로 멈춰있던 SUV를 탱크로리가 들이받으면서 20대 운전자가 목숨을 잃었는데요. 이 밖에도 전국...",
+   "url": "https://n.news.naver.com/mnews/article/422/0000940335?sid=102",
+   "orig": "http://www.yonhapnewstv.co.kr/news/MYH20261228091707Apj",
+   "source": "yonhapnewstv.co.kr",
+   "published": "2026-12-28T09:18+09:00",
+   "cat": "acc",
+   "id": "ed1e4fdc421b",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "유안타증권, 안전보건 국제표준 'ISO45001' 획득",
+   "summary": "아울러 산업안전보건 활동을 전개하며 예방 중심의 안전보건 관리체계를 구축해 왔다고 회사 측은 설명했다. 뤄즈펑 유안타증권 대표이사는 \"이번 인증 획득은 본사 사업장의 안전보건 관리체계를 지속적으로...",
+   "url": "https://www.sentv.co.kr/article/view/sentv202612280028",
+   "orig": "https://www.sentv.co.kr/article/view/sentv202612280028",
+   "source": "서울경제TV",
+   "published": "2026-12-28T09:18+09:00",
+   "cat": "tech",
+   "id": "ec7e60a8571a",
+   "related": [
+    {
+     "source": "press9.kr",
+     "url": "https://www.press9.kr/news/articleView.html?idxno=91068",
+     "orig": "https://www.press9.kr/news/articleView.html?idxno=91068",
+     "title": "유안타증권, 국제표준 안전보건경영 인증 획득"
+    },
+    {
+     "source": "newsmap.co.kr",
+     "url": "https://www.newsmap.co.kr/news/articleView.html?idxno=7394",
+     "orig": "https://www.newsmap.co.kr/news/articleView.html?idxno=7394",
+     "title": "유안타증권, 안전보건경영시스템 'ISO 45001' 인증 획득"
+    },
+    {
+     "source": "아시아경제",
+     "url": "https://n.news.naver.com/mnews/article/277/0005861377?sid=101",
+     "orig": "https://view.asiae.co.kr/article/2026122809273037689",
+     "title": "유안타증권, 안전보건경영시스템 'ISO45001' 인증 획득"
+    },
+    {
+     "source": "글로벌이코노믹",
+     "url": "https://www.g-enews.com/view.php?ud=202612280931389199153ddfb15a_1",
+     "orig": "https://www.g-enews.com/view.php?ud=202612280931389199153ddfb15a_1",
+     "title": "유안타증권, 안전보건경영시스템 국제표준 ‘ISO45001’ 인증 획득"
+    },
+    {
+     "source": "srtimes.kr",
+     "url": "http://www.srtimes.kr/news/articleView.html?idxno=221425",
+     "orig": "http://www.srtimes.kr/news/articleView.html?idxno=221425",
+     "title": "유안타증권, 안전보건경영시스템 국제표준 인증 획득"
+    },
+    {
+     "source": "ftoday.co.kr",
+     "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=372989",
+     "orig": "http://www.ftoday.co.kr/news/articleView.html?idxno=372989",
+     "title": "유안타증권, 안전보건경영시스템 'ISO45001' 인증 획득"
+    }
+   ],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "\"정비·청소 땐 멈추고 잠그기\"…고용노동부, 소규모 제조업 집중감독",
+   "summary": "최근 6년간(2020∼2025년) 제조업 사업장에서 발생한 사고사망자는 총 1013명이다. 이 중 779명(76.9%)이 50인 미만... 제조업 끼임·추락 위험요인과 한파 예방조치를 함께 살필 예정이다. 류현철 노동부 산업안전보건본부장은...",
+   "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000099387",
+   "orig": "https://www.jnilbo.com/news/articleView.html?idxno=90000099387",
+   "source": "전남일보",
+   "published": "2026-12-28T09:17+09:00",
+   "cat": "law",
+   "id": "a696d8b7093a",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "서울시설공단, 건설현장 근로자 휴게시설 표준모델 마련",
+   "summary": "공단은 근로자들이 작업 중 적절한 휴식을 취할 수 있는 환경이 조성되면 한랭질환과 온열질환 예방은 물론 피로 누적으로 발생할 수 있는 안전사고를 줄이는 데도 도움이 될 것으로 보고 있다. 건설근로자 복지 접근성을...",
+   "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1326386",
+   "orig": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1326386",
+   "source": "jeonmae.co.kr",
+   "published": "2026-12-28T09:12+09:00",
+   "cat": "tech",
+   "id": "523ad1f80d1e",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "배터리 양극재 원료 등 2종 ‘발암성’ 분류…각각 연 1000톤 이상 제조...",
+   "summary": "고용노동부가 이차전지 양극재 원료로 쓰이는 ‘수산화 코발트 망간 니켈’ 등 신규화학물질 2종을 발암성... 홍경의 노동부 산업안전보건정책실장은 “사업장에서도 통보받은 내용을 바탕으로 화학물질 안전관리에...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002742105?sid=101",
+   "orig": "https://biz.heraldcorp.com/article/10981201?ref=naver",
+   "source": "헤럴드경제",
+   "published": "2026-12-28T09:09+09:00",
+   "cat": "law",
+   "id": "fafec20a91e7",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "[2026 건설 결산②] 일감도 수장도 바뀌었다…첨단산업 중심 재편",
+   "summary": "1건의 사망사고가 발생했다. 건설사들은 올해 중대재해 예방을 위해 안전관리 체계를 정비하고 현장 안전기술 도입에도 힘써왔다. 현대건설은 이달 최고안전책임자(CSO)를 교체하고 안전품질본부를 재편했다....",
+   "url": "https://www.newspost.kr/news/articleView.html?idxno=228798",
+   "orig": "https://www.newspost.kr/news/articleView.html?idxno=228798",
+   "source": "newspost.kr",
+   "published": "2026-12-28T09:06+09:00",
+   "cat": "tech",
+   "id": "8aa4e5496031",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "정부, 새해 영세 제조업 위험요인 집중감독…산재 감소세 이어간다",
+   "summary": "김영훈노동부 장관은 최근 학교 건설 현장에서 노동자가 사망한 것과 관련해 \"올해 어렵게 만들어 온 중대재해 감소 흐름이 내년에도 이어질 수 있도록 불시점검과 감독 등 현장 예방 활동을 강화하겠다\"고 말했다.",
+   "url": "https://n.news.naver.com/mnews/article/277/0005861346?sid=102",
+   "orig": "https://view.asiae.co.kr/article/2026122808373211022",
+   "source": "아시아경제",
+   "published": "2026-12-28T09:06+09:00",
+   "cat": "law",
+   "id": "0ce0051cae12",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "삼표자원개발, 광산 안전에 디지털 기술 접목…국무총리 표창",
+   "summary": "회사는 앞으로도 스마트 광산 기술과 친환경 경영을 바탕으로 안정적인 원료 공급과 광업 경쟁력 강화에 나설 계획이다. 김 대표는 “앞으로도 예방 중심의 안전관리와 책임 있는 광산개발로 지속가능한 광업의 미래를...",
+   "url": "https://www.sentv.co.kr/article/view/sentv202612280017",
+   "orig": "https://www.sentv.co.kr/article/view/sentv202612280017",
+   "source": "서울경제TV",
+   "published": "2026-12-28T09:02+09:00",
+   "cat": "tech",
+   "id": "1726c407a280",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "새해 첫 집중감독 50인 미만 제조업 대상…1월 11일부터 2주간 실시",
+   "summary": "2025년 통계는 산재승인통계 기준 잠정치다. 노동부는 안전관리 여건이 취약한 50인 미만 제조업 사업장의 사고사망자를 줄이기 위해 사망사고가 잦은 작업과 위험요인을 분석해 '제조업 6+1 핵심 위험요인과 안전조치...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009367103?sid=101",
+   "orig": "https://www.news1.kr/economy/employment-labor/6399779",
+   "source": "뉴스1",
+   "published": "2026-12-28T09:00+09:00",
+   "cat": "law",
+   "id": "2aff00c6347e",
+   "related": [
+    {
+     "source": "MBC",
+     "url": "https://n.news.naver.com/mnews/article/214/0001544743?sid=102",
+     "orig": "https://imnews.imbc.com/news/2026/society/article/10003525_36918.html",
+     "title": "노동부, 50인 미만 제조업체 대상 새해 첫 집중감독"
+    }
+   ],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "제조공장 사고사망자 77%가 50인 미만…새해 집중감독 실시",
+   "summary": "한국산업안전보건공단 역시 현장점검과 기술지도 과정에서 제조업 끼임·추락 위험요인과 한파 예방조치를 확인할 계획이다. 류현철 노동부 산업안전보건본부장은 \"제조업 사고사망자 4명 중 3명 이상이 50인 미만...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014408878?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261228_0003925143",
+   "source": "뉴시스",
+   "published": "2026-12-28T09:00+09:00",
+   "cat": "sev",
+   "id": "50f7e18c18b7",
+   "related": [
+    {
+     "source": "헤럴드경제",
+     "url": "https://n.news.naver.com/mnews/article/016/0002742093?sid=101",
+     "orig": "https://biz.heraldcorp.com/article/10981144?ref=naver",
+     "title": "제조공장 사고 사망자 4명 중 3명은 ‘50인 미만’…노동부, 내달 집중감..."
+    },
+    {
+     "source": "widedaily.com",
+     "url": "https://www.widedaily.com/news/articleView.html?idxno=306926",
+     "orig": "https://www.widedaily.com/news/articleView.html?idxno=306926",
+     "title": "제조공장 사고사망자 77%, 50인 미만서 발생…노동부 새해 집중감독"
+    }
+   ],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "[2026 조선·해운 결산] 수익성 높아진 조선사…운임 급등에 실적 뛴 해...",
+   "summary": "노동자 5명이 목숨을 잃었다. 4월에는 정비하던 잠수함에서 불이 났고, 7월에는 울산과 군산에서 끼임... 노동자가 11톤화물차에 치여 숨졌다. 삼성중공업 노조는 2018년과 2024년에도 조선소 안에서 비슷한 사망사고가...",
+   "url": "http://www.srtimes.kr/news/articleView.html?idxno=220976",
+   "orig": "http://www.srtimes.kr/news/articleView.html?idxno=220976",
+   "source": "srtimes.kr",
+   "published": "2026-12-28T09:00+09:00",
+   "cat": "law",
+   "id": "462fe13c2067",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "50인 미만 제조업 내달 집중감독…정비·청소시 '멈추고 잠그기'",
+   "summary": "6년간 제조업 사고사망자 77%가 50인 미만 사업장서 발생 크레인·지게차 등 6대 위험요인 점검…2월 붕괴... 제조업 끼임·추락 위험요인과 한파 예방조치를 함께 살필 예정이다. 류현철 노동부 산업안전보건본부장은...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016522467?sid=102",
+   "orig": "https://www.yna.co.kr/view/AKR20261226025000530?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-28T09:00+09:00",
+   "cat": "law",
+   "id": "23e0561c62b5",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "노동부, 신규화학물질 65종 공표…25종서 급성 독성 등 유해성 확인",
+   "summary": "조사보고서를 고용노동부에 내야 한다. 노동부 지방관서는 사업주의 조치사항 이행 여부를 지도·점검한다. 홍경의 산업안전보건정책실장은 \"물질별 위험성을 정확히 알고 현장의 예방 조치를 빈틈없이 실행하는 것이...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009367100?sid=101",
+   "orig": "https://www.news1.kr/economy/employment-labor/6399788",
+   "source": "뉴스1",
+   "published": "2026-12-28T09:00+09:00",
+   "cat": "law",
+   "id": "fd9b97fdac3b",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "4분기 신규화학물질 25종 유해성 확인…일부는 발암성도",
+   "summary": "고용노동부는 2026년 4분기 신규화학물질 65종의 명칭과 유해성·위험성, 노동자 건강장해 예방을 위한 사업장 조치사항 등을 28일 공표했다. 현행 산업안전보건법에 따르면 신규화학물질을 제조하거나 수입하려는...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014408881?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261228_0003925127",
+   "source": "뉴시스",
+   "published": "2026-12-28T09:00+09:00",
+   "cat": "law",
+   "id": "227e7f10a05e",
+   "related": [
+    {
+     "source": "widedaily.com",
+     "url": "https://www.widedaily.com/news/articleView.html?idxno=306911",
+     "orig": "https://www.widedaily.com/news/articleView.html?idxno=306911",
+     "title": "고용부, 4분기 신규화학물질 25종 유해성 확인…발암성·생식독성 포함"
+    }
+   ],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "노동부, 신규화학물질 65종 유해·위험성 공표…안전조치 통보",
+   "summary": "25종서 급성 독성, 피부 자극성 등 유해성 확인 고용노동부가 올해 4분기 제조·수입된 신규화학물질 65종의... 홍경의 노동부 산업안전보건정책실장은 \"신규화학물질을 안전하게 다루기 위해서는 물질별 위험성을 정확히...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016522469?sid=102",
+   "orig": "https://www.yna.co.kr/view/AKR20261226025800530?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-28T09:00+09:00",
+   "cat": "law",
+   "id": "e8dd7ac99fc9",
+   "related": [
+    {
+     "source": "아시아경제",
+     "url": "https://n.news.naver.com/mnews/article/277/0005861341?sid=102",
+     "orig": "https://view.asiae.co.kr/article/2026122808450754077",
+     "title": "4분기 퍼플루오로 등 신규화학물질 65종 유해성·위험성 공표"
+    }
+   ],
+   "day": "2026-12-28",
+   "watch": []
+  },
+  {
+   "title": "국토부 FSD 빗장, 안전인가 현대차 시간벌기인가… 테슬라 18만대 묶였다",
+   "summary": "국토교통부의 중국산 테슬라 감독형 FSD 심사가 안전 검증을 넘어 '현대차 보호' 논란으로 번지고 있다. 9월... 안전이 이유라면 미국산에도 같은 질문을 던져야 한다. 불신에 기름을 부은 것은 산업 보호 발언이다....",
+   "url": "https://www.goodkyung.com/news/articleView.html?idxno=294867",
+   "orig": "https://www.goodkyung.com/news/articleView.html?idxno=294867",
+   "source": "goodkyung.com",
+   "published": "2026-12-28T08:54+09:00",
+   "cat": "law",
+   "id": "683bd50edc1a",
+   "related": [],
+   "day": "2026-12-28",
+   "watch": []
+  },
   {
    "title": "국지도 84호선 융건릉 앞, 삭고 깨진 PE방호벽 방치… LH '안전조치' 시...",
    "summary": "및 작업 구역 분리를 위한 PE방호벽이 설치돼 있다. 그러나 현장의 다수 PE방호벽은 장기간 외부 자외선과... 일부 구간에는 이미 파손된 플라스틱 파편이 도로변에 방치돼 있어 주행 차량에 의한 2차 비산 사고 우려까지...",
@@ -119,7 +581,14 @@
    "published": "2026-12-28T08:26+09:00",
    "cat": "law",
    "id": "746725a55f18",
-   "related": [],
+   "related": [
+    {
+     "source": "ifm.kr",
+     "url": "https://news.ifm.kr/news/articleView.html?idxno=488453",
+     "orig": "https://news.ifm.kr/news/articleView.html?idxno=488453",
+     "title": "[서울in] 관악구, '스마트 복지안전망'으로 중앙부처 평가·경진대회 2관..."
+    }
+   ],
    "day": "2026-12-28",
    "watch": []
   },
@@ -1351,6 +1820,12 @@
      "url": "https://www.mtnews.net/news/articleView.html?idxno=26942",
      "orig": "https://www.mtnews.net/news/articleView.html?idxno=26942",
      "title": "2027년 1월 1일부터 50인 이상 사업장 위험성평가 위반 시 과태료 부과"
+    },
+    {
+     "source": "impacton.net",
+     "url": "https://www.impacton.net/news/articleView.html?idxno=31275",
+     "orig": "https://www.impacton.net/news/articleView.html?idxno=31275",
+     "title": "【데일리 ESG 정책 브리핑】50인 이상 사업장 위험성평가 과태료 부과·..."
     }
    ],
    "day": "2026-12-27",
