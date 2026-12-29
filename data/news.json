@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T11:53+09:00",
+ "updatedAt": "2026-12-29T12:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -34,11 +34,11 @@
    "count": 9
   },
   {
-   "id": "1945321a428f",
-   "title": "대전TP, 안전보건경영시스템 국제표준 'ISO45001' 획득",
-   "url": "https://www.wikitree.co.kr/articles/1187252",
+   "id": "87eb7e646561",
+   "title": "[속보] 충남 예산 화학 공장서 폭발과 함께 불…1명 사망·2명 중상",
+   "url": "https://www.wikitree.co.kr/articles/1187282",
    "source": "위키트리",
-   "cat": "tech",
+   "cat": "sev",
    "day": "2026-12-29",
    "count": 3
   },
@@ -49,28 +49,139 @@
    "source": "노컷뉴스",
    "cat": "sev",
    "day": "2026-12-29",
-   "count": 2
+   "count": 3
   },
   {
-   "id": "5978f0a111b8",
-   "title": "제주도, 내년 1월 소규모 사업장 25곳 노동감독",
-   "url": "https://n.news.naver.com/mnews/article/001/0016524764?sid=102",
-   "source": "연합뉴스",
-   "cat": "law",
+   "id": "c16a978b5277",
+   "title": "동국제강, 이치광 대표 선임…\"안전 최우선, 전 사업장 풀가동 체제 구...",
+   "url": "https://n.news.naver.com/mnews/article/277/0005861962?sid=101",
+   "source": "아시아경제",
+   "cat": "tech",
    "day": "2026-12-29",
-   "count": 2
+   "count": 3
   },
   {
-   "id": "2ede6db11aa9",
-   "title": "휴머노이드 로봇, 울타리 없이 사람과 일한다…안전가이드 마련",
-   "url": "https://n.news.naver.com/mnews/article/008/0005461197?sid=101",
-   "source": "머니투데이",
-   "cat": "law",
+   "id": "1945321a428f",
+   "title": "대전TP, 안전보건경영시스템 국제표준 'ISO45001' 획득",
+   "url": "https://www.wikitree.co.kr/articles/1187252",
+   "source": "위키트리",
+   "cat": "tech",
    "day": "2026-12-29",
-   "count": 2
+   "count": 3
   }
  ],
  "articles": [
+  {
+   "title": "고용보험 가입 기준, 월 '60시간'→월 '80만원'…N잡러는 합산 신청",
+   "summary": "고용노동부는 이 같은 내용을 담은 고용보험법 시행령 등 개정 시행령 6건을 내년 1월부터 차례로... 같은 날부터 외국인노동자를 채용할 때 기초안전보건교육 의무도 새로 생긴다. 이에 앞서 1월 1일부터는 산업재해...",
+   "url": "https://n.news.naver.com/mnews/article/030/0003501827?sid=100",
+   "orig": "https://www.etnews.com/20261229000270",
+   "source": "전자신문",
+   "published": "2026-12-29T12:36+09:00",
+   "cat": "law",
+   "id": "0d5a6e5a1f1e",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "고용보험 기준 '시간'→'소득' 개편…실업급여 보험료율 인상",
+   "summary": "산재보험 대상에 교통사고조사원 추가…산재사망 1명만 나도 사업장 공표 내년부터 노동자의 고용보험 적용 기준이 현행 '월 60시간 이상 근로'에서 '월 보수 80만원 이상'으로 바뀐다. 고용노동부는 29일 국무회의에서...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016525441?sid=102",
+   "orig": "https://www.yna.co.kr/view/AKR20261229064100530?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-29T12:35+09:00",
+   "cat": "law",
+   "id": "21c7c94374e1",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "고용보험, 내년부터 한달 80만원 이상 벌면 누구나 가입 가능해진다",
+   "summary": "고용노동부는 29일 국무회의에서 이런 내용을 담은 고용보험법 시행령 등 총 6개의 시행령 개정안을 심의... 또한 산업안전보건법 시행령으로는 내년 1월8일부터 이주노동자를 채용할 경우 기초안전보건교육을...",
+   "url": "https://n.news.naver.com/mnews/article/028/0002839012?sid=102",
+   "orig": "https://www.hani.co.kr/arti/society/labor/1294140.html",
+   "source": "한겨레",
+   "published": "2026-12-29T12:34+09:00",
+   "cat": "law",
+   "id": "1b4952b977f4",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "내년부터 월 80만원 벌면 고용보험 가입…실업급여 보험료율 1.8→2.0%",
+   "summary": "이밖에 단기취업(C-4) 등 8개 체류자격까지 기초안전보건 교육의무를 적용하도록 하는 산업안전보건법 시행령 개정안이 국무회의에서 의결됐다. 상시근로자 50명 이상을 사용하는 소프트웨어 개발 및 공급업 등 10개...",
+   "url": "https://www.newspim.com/news/view/20261229000567",
+   "orig": "https://www.newspim.com/news/view/20261229000567",
+   "source": "뉴스핌",
+   "published": "2026-12-29T12:23+09:00",
+   "cat": "law",
+   "id": "b5f39e63ac35",
+   "related": [
+    {
+     "source": "SBS",
+     "url": "https://n.news.naver.com/mnews/article/374/0000551873?sid=101",
+     "orig": "https://biz.sbs.co.kr/article_hub/20000355584?division=NAVER",
+     "title": "고용보험 가입기준, 내년부터 '월 보수 80만원 이상'"
+    }
+   ],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "추미애 지사 '철도망 확대 도민과 이룬 성과,신속한 사업추진과 안전확...",
+   "summary": "추 지사는 \"신속한 공사와 공사 안전은 동시에 추구해야 하는 것이지 신속하게 공사한다고 부실공사를 해서는 안 된다\"며 공사 과정에 대한 엄정한 관리와 감독을 강조했다. 이 같은 기술을 공사 재개를 추진 중인 고양...",
+   "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=734282",
+   "orig": "http://www.the-biz.co.kr/news/articleView.html?idxno=734282",
+   "source": "the-biz.co.kr",
+   "published": "2026-12-29T12:16+09:00",
+   "cat": "law",
+   "id": "d921d737a5c0",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "소방안전관리자 선임 신고도 '정부24'서 가능해진다",
+   "summary": "비롯해 건설현장 소방안전관리자 선임 신고, 소방시설 작동·종합점검 결과보고, 소방시설공사 착공·변경... 향후 양 기관은 '정부24'의 AI 국민비서를 활용해 건물 규모와 용도, 과거 점검 이력 등을 토대로 소방시설 점검...",
+   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=252352",
+   "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=252352",
+   "source": "안전신문",
+   "published": "2026-12-29T12:08+09:00",
+   "cat": "tech",
+   "id": "f8ce20e0836f",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "예산 화학공장 폭발 화재 신고…노동자 1명 사망·2명 화상",
+   "summary": "충남 예산군의 한 화학물질 제조공장에서 화재가 발생해 노동자 1명이 숨지고 2명이 다쳤다. 29일 오전 10시 46분께 예산군 고덕면에 위치한 화학물질 제조 업체에서 불이 났다. 신고를 받고 출동한 소방당국은 오전 10시...",
+   "url": "https://www.mediafine.co.kr/news/articleView.html?idxno=97621",
+   "orig": "https://www.mediafine.co.kr/news/articleView.html?idxno=97621",
+   "source": "mediafine.co.kr",
+   "published": "2026-12-29T12:06+09:00",
+   "cat": "sev",
+   "id": "97014b4fa459",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "남양주시, 교차로 안전시스템 구축 완료…'스마트 교통안전' 강화",
+   "summary": "백희진 남양주시 스마트도시과장은 \"보행자와 운전자 모두가 안심하고 도로를 이용할 수 있는 환경을 만드는 데 초점을 맞췄다\"며 \"앞으로도 시민 시선에서 교통안전 취약 지점을 꼼꼼히 살피고, 첨단기술을 더해...",
+   "url": "https://www.eroun.net/news/articleView.html?idxno=100877",
+   "orig": "https://www.eroun.net/news/articleView.html?idxno=100877",
+   "source": "eroun.net",
+   "published": "2026-12-29T12:04+09:00",
+   "cat": "tech",
+   "id": "749551ad1ff0",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
   {
    "title": "포항제철소, 근로자 건강 위한 데일리 요가·필라테스 강좌 운영",
    "summary": "위해 산업보건센터에서 ‘데일리 요가 프로그램’을 운영하고 있다. 지난 1일부터 본격적으로 시작된 이번 프로그램은 제철소 특유의 다양한 근무 형태와 현장 피로를 고려해 기획됐다. 직원들이 업무 시간 외에 부담 없이...",
@@ -132,7 +243,20 @@
    "published": "2026-12-29T11:44+09:00",
    "cat": "sev",
    "id": "87eb7e646561",
-   "related": [],
+   "related": [
+    {
+     "source": "뉴시스",
+     "url": "https://n.news.naver.com/mnews/article/003/0014412119?sid=102",
+     "orig": "https://www.newsis.com/view/NISX20261229_0003927370",
+     "title": "예산 고덕면 화학공장서 폭발·화재…1명 사망·2명 부상(종합)"
+    },
+    {
+     "source": "YTN",
+     "url": "https://n.news.naver.com/mnews/article/052/0002453383?sid=102",
+     "orig": "https://www.ytn.co.kr/_ln/0115_202612291228117907",
+     "title": "충남 예산 화학공장 폭발 화재...1명 사망·2명 중상, 추가 수색 중"
+    }
+   ],
    "day": "2026-12-29",
    "watch": []
   },
@@ -184,7 +308,14 @@
    "published": "2026-12-29T11:32+09:00",
    "cat": "tech",
    "id": "3fe234b0007b",
-   "related": [],
+   "related": [
+    {
+     "source": "kor.theasian.asia",
+     "url": "http://kor.theasian.asia/archives/427782",
+     "orig": "http://kor.theasian.asia/archives/427782",
+     "title": "동국제강, 이치광 대표이사 선임…생산·안전 중심 경영 강화"
+    }
+   ],
    "day": "2026-12-29",
    "watch": []
   },
@@ -216,6 +347,12 @@
      "url": "https://n.news.naver.com/mnews/article/001/0016525299?sid=102",
      "orig": "https://www.yna.co.kr/view/AKR20261229084800063?input=1195m",
      "title": "예산군 화학물질 제조 업체서 불…1명 사망·2명 부상"
+    },
+    {
+     "source": "경향신문",
+     "url": "https://n.news.naver.com/mnews/article/032/0003491880?sid=102",
+     "orig": "https://www.khan.co.kr/article/202612291159001",
+     "title": "충남 예산 화학물질 제조공장서 화재···1명 사망·2명 부상"
     }
    ],
    "day": "2026-12-29",
@@ -230,7 +367,14 @@
    "published": "2026-12-29T11:26+09:00",
    "cat": "tech",
    "id": "59c433a2dd55",
-   "related": [],
+   "related": [
+    {
+     "source": "m-economynews.com",
+     "url": "https://www.m-economynews.com/news/article.html?no=74901",
+     "orig": "https://www.m-economynews.com/news/article.html?no=74901",
+     "title": "전기안전공사·국민연금공단·LX, 전북 난방 취약계층 85가구에 탄소매..."
+    }
+   ],
    "day": "2026-12-29",
    "watch": []
   },
@@ -256,7 +400,20 @@
    "published": "2026-12-29T11:20+09:00",
    "cat": "tech",
    "id": "c16a978b5277",
-   "related": [],
+   "related": [
+    {
+     "source": "조선일보",
+     "url": "https://n.news.naver.com/mnews/article/366/0001214588?sid=101",
+     "orig": "https://biz.chosun.com/industry/company/2026/12/29/UX2VMMYMGFHDPPIBFQMMQHVABU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+     "title": "동국제강, 이치광 대표이사 선임… 안전 경영 ‘강화’"
+    },
+    {
+     "source": "서울경제",
+     "url": "https://n.news.naver.com/mnews/article/011/0004697522?sid=101",
+     "orig": "https://www.sedaily.com/article/20132058?ref=naver",
+     "title": "동국제강, 이치광 대표이사 선임…“안전 최우선 가치로”"
+    }
+   ],
    "day": "2026-12-29",
    "watch": []
   },
@@ -1080,7 +1237,14 @@
    "published": "2026-12-29T06:00+09:00",
    "cat": "law",
    "id": "2bc6da893c11",
-   "related": [],
+   "related": [
+    {
+     "source": "전자신문",
+     "url": "https://n.news.naver.com/mnews/article/030/0003501826?sid=100",
+     "orig": "https://www.etnews.com/20261229000269",
+     "title": "휴머노이드 안전기준 첫 마련…펜스 없이 사람과 일한다"
+    }
+   ],
    "day": "2026-12-29",
    "watch": []
   },
