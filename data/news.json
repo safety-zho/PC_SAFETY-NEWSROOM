@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T14:54+09:00",
+ "updatedAt": "2026-12-29T15:44+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "연합뉴스",
    "cat": "tech",
    "day": "2026-12-29",
-   "count": 13
+   "count": 14
   },
   {
    "id": "87eb7e646561",
@@ -40,7 +40,7 @@
    "source": "위키트리",
    "cat": "sev",
    "day": "2026-12-29",
-   "count": 8
+   "count": 9
   },
   {
    "id": "39276e6108d8",
@@ -49,7 +49,7 @@
    "source": "노컷뉴스",
    "cat": "sev",
    "day": "2026-12-29",
-   "count": 6
+   "count": 7
   },
   {
    "id": "ec2e06dd7772",
@@ -58,19 +58,240 @@
    "source": "medical-tribune.co.kr",
    "cat": "tech",
    "day": "2026-12-29",
-   "count": 4
+   "count": 6
   },
   {
-   "id": "b5f39e63ac35",
-   "title": "내년부터 월 80만원 벌면 고용보험 가입…실업급여 보험료율 1.8→2.0%",
-   "url": "https://www.newspim.com/news/view/20261229000567",
-   "source": "뉴스핌",
+   "id": "0d5a6e5a1f1e",
+   "title": "고용보험 가입 기준, 월 '60시간'→월 '80만원'…N잡러는 합산 신청",
+   "url": "https://n.news.naver.com/mnews/article/030/0003501827?sid=100",
+   "source": "전자신문",
    "cat": "law",
    "day": "2026-12-29",
    "count": 4
   }
  ],
  "articles": [
+  {
+   "title": "“안전 최우선 문화 정착”…남부발전, 노사합동 안전보건경영방침 서...",
+   "summary": "남부발전은 29일 부산 본사 대회의실에서 노사합동 안전보건경영방침 서명식을 개최했다고 밝혔다. 이날 행사에는 남부발전 경영진과 노조 위원장 등 노사 대표자들이 참석해 ‘안전·보건 최우선’이라는 핵심 가치를...",
+   "url": "https://n.news.naver.com/mnews/article/009/0005784156?sid=101",
+   "orig": "https://www.mk.co.kr/article/12245086",
+   "source": "매일경제",
+   "published": "2026-12-29T15:40+09:00",
+   "cat": "tech",
+   "id": "afb59f67bacc",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "조상범 제주도 안전건강실장 홍조근정훈장… 도민·공무원 93명 포상",
+   "summary": "제주지역 재난 대응과 보건의료 정책을 총괄하고 있다. 정부 우수공무원 15명 가운데 조 실장을 제외한 14명은... 첨단산업과 지방전산주사보 △이진환 노동일자리과 지방행정주사보 △이현진 복지정책과 지방행정주사보...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005626085?sid=102",
+   "orig": "https://www.fnnews.com/news/202612291532422980",
+   "source": "파이낸셜뉴스",
+   "published": "2026-12-29T15:38+09:00",
+   "cat": "hlt",
+   "id": "bba1207f1582",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "사고 원인 의문속…공항 안전시설 확충 여전히 더뎌 [12·29 여객기 참사...",
+   "summary": "참사 발생 2년이 지나도록 사고 원인이 명확히 규명되지 않은 가운데 재발 방지를 위한 공항 안전시설 개선 작업도 더디게 진행되고 있는 것으로 나타났다. 한국공항공사는 지난 11일 전국 민간공항에 조류탐지레이더...",
+   "url": "https://n.news.naver.com/mnews/article/138/0002253646?sid=101",
+   "orig": "https://www.ddaily.co.kr/page/view/2026122816272929003",
+   "source": "디지털데일리",
+   "published": "2026-12-29T15:37+09:00",
+   "cat": "sev",
+   "id": "95dc98389abf",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "한화오션, 중대재해에 거제조선소 생산 중단…안전예산 7700억 살펴보니",
+   "summary": "한화오션이 근로자 사망사고가 발생한 거제사업장의 생산을 한시적으로 중단하고 안전관리 체계 점검에... 중대재해에 따른 특별안전교육과 위험성평가를 하기 위해서다. 거제사업장은 한화오션의 핵심 생산 거점이다....",
+   "url": "https://n.news.naver.com/mnews/article/293/0000095546?sid=101",
+   "orig": "https://www.bloter.net/news/articleView.html?idxno=682664",
+   "source": "블로터",
+   "published": "2026-12-29T15:36+09:00",
+   "cat": "tech",
+   "id": "5f69a22f3538",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "서소문고가, 붕괴 12시간 전 이미 위험 … 강선 단면 최대 96% 줄었다",
+   "summary": "뉴데일리 임준환 기자 = 지난 5월 해체공사 중 무너져 6명의 사상자를 낸 서울 서소문고가가 사고 약 12시간... ◆높이 차 35㎜에서 작업 멈췄지만 … 점검반 9명 진입 뒤 붕괴 건설사고조사위원회에 따르면 사고 당일 오전...",
+   "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950234.html",
+   "orig": "https://biz.newdaily.co.kr/site/data/html/2026/12/29/2026122950234.html",
+   "source": "뉴데일리",
+   "published": "2026-12-29T15:36+09:00",
+   "cat": "acc",
+   "id": "7b4e9176dbcd",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "8m 맨홀 속 작업자 2명 구한 소방관들... 생명 구하고 받은 상금, 다시 ...",
+   "summary": "이번 기부금은 지난 6월 19일 오전 10시 55분쯤 서해구 청라동에서 발생한 맨홀 추락 사고 당시 작업자 2명을 구조하고 받은 포상금이다. 당시 8m 깊이의 맨홀에서 청소 작업을 하던 60대 근로자 A씨가 유독가스에 노출돼...",
+   "url": "https://www.insight.co.kr/news/587877",
+   "orig": "https://www.insight.co.kr/news/587877",
+   "source": "인사이트",
+   "published": "2026-12-29T15:30+09:00",
+   "cat": "law",
+   "id": "186ce8ceed46",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "[보험톡톡] 빙판길·화재 예방부터 펫보험까지…보험업계, 생활밀착형 ...",
+   "summary": "보험연구원은 내년 보험산업 성장률이 올해 전망치인 8.0%에서 3.5%로 둔화할 것으로 내다봤다. 판매수수료 체계 개편과 보험사·GA에 대한 관리감독 강화도 예정된 만큼 외형 확대를 넘어 위험관리와 소비자 보호...",
+   "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=908452",
+   "orig": "https://www.newsworks.co.kr/news/articleView.html?idxno=908452",
+   "source": "newsworks.co.kr",
+   "published": "2026-12-29T15:30+09:00",
+   "cat": "law",
+   "id": "4eebed660600",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "쌍용C&E, 해양수산부 해사안전 우수사업자로 지정",
+   "summary": "준사고 사례 102건을 발굴해 이 중 우수사례 54건에 포상했으며, 선박 안전관리의 취약 분야를 선정해 집중 개선하는 활동을 펼쳤다. 이와 함께 선내에서 이뤄지는 주요 작업 76종에 대한 안전작업 매뉴얼북을 제작해...",
+   "url": "https://n.news.naver.com/mnews/article/009/0005784141?sid=101",
+   "orig": "https://www.mk.co.kr/article/12245062",
+   "source": "매일경제",
+   "published": "2026-12-29T15:22+09:00",
+   "cat": "law",
+   "id": "82d2c7f59487",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "충남도, 수산식품산업 육성 제도화…농업기계 안전관리 강화",
+   "summary": "주요 지원사업은 수산물 가공·유통시설 현대화 및 스마트화, 수산식품클러스터 조성, 해외시장 개척과... 충남도농업기술원이 지난 4년간 추진한 농업기계 안전사고 예방 경고판 지원사업을 올해 마무리하고 내년부터...",
+   "url": "https://www.aflnews.co.kr/news/articleView.html?idxno=334548",
+   "orig": "https://www.aflnews.co.kr/news/articleView.html?idxno=334548",
+   "source": "aflnews.co.kr",
+   "published": "2026-12-29T15:18+09:00",
+   "cat": "tech",
+   "id": "0888dfb5b5bf",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "화학물질 수거 작업 중 '펑'…예산 공장서 1명 숨지고 2명 전신화상",
+   "summary": "부상자들은 공장 내 화학물질을 소분해 수거하는 작업을 하던 중 사고를 당한 것으로 파악됐다. 소방 당국은 대응 1단계를 발령하고 인력 41명과 소방차 25대를 투입해 약 25분 만에 불을 완전히 껐다. 불이 난 공장은...",
+   "url": "https://n.news.naver.com/mnews/article/008/0005461485?sid=102",
+   "orig": "https://www.mt.co.kr/society/2026/12/29/2026122913521565843",
+   "source": "머니투데이",
+   "published": "2026-12-29T15:16+09:00",
+   "cat": "sev",
+   "id": "73ceefe5b6a7",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "'잠들지 않는 김제의 눈' 마을 골목부터 새만금까지 시민 안전 지킨다",
+   "summary": "정성주 김제시장은 \"마을 골목부터 새만금까지 빈틈없는 안전 인프라를 구축하고 AI 기술과 유관기관 협력을 강화해 시민이 안심하고 생활할 수 있는 스마트 안전도시 김제를 만들어 가겠다\"고 말했다.",
+   "url": "https://www.domin.co.kr/news/articleView.html?idxno=1580232",
+   "orig": "https://www.domin.co.kr/news/articleView.html?idxno=1580232",
+   "source": "전북도민일보",
+   "published": "2026-12-29T15:10+09:00",
+   "cat": "tech",
+   "id": "6675a79e7cdd",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "천안 반도체 공장 추락사고…노동당국 조사·천안시 안전관리 점검",
+   "summary": "충남 천안시 서북구 성환읍 북부BIT 일반산업단지 내 반도체 검사공장 신축 현장에서 근로자 2명이 추락해 숨진 가운데 고용노동부가 산업안전보건법 위반 여부에 대한 조사에 나섰다. 지난 27일 오전 10시 44분께 해당...",
+   "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1120459",
+   "orig": "https://www.ccdn.co.kr/news/articleView.html?idxno=1120459",
+   "source": "ccdn.co.kr",
+   "published": "2026-12-29T15:04+09:00",
+   "cat": "acc",
+   "id": "0016bf139260",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "서소문고가 붕괴사고, '노후화·구조검토 없는 시공계획 변경·이상징후...",
+   "summary": "지난 5월 26일 서울시 서대문구에서 발생한 서소문고가 해체공사 붕괴사고. 해체공사 중 교량 거더에 단차가... 시공사는 당일 작업의 완료 사실만을 통보한 것으로 확인됐다. 시공사는 발주청이 안전관리계획을 승인하기...",
+   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=252356",
+   "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=252356",
+   "source": "안전신문",
+   "published": "2026-12-29T15:02+09:00",
+   "cat": "acc",
+   "id": "d9cd96b7f668",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "\"오픈AI·앤트로픽, 출시 일정 맞추려 졸속 안전 검증\"",
+   "summary": "위증 시 처벌을 감수한다는 것을 전제로 한 진술서에는 기업들이 안전성 검토를 생략하고 산업 스파이에... 이에 앤트로픽 대변인은 \"AI에 강력한 정부 감독이 있어야 하고, 최첨단 모델에 대한 독립적 평가가 법으로...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016525860?sid=101",
+   "orig": "https://www.yna.co.kr/view/AKR20261229122100009?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-29T15:02+09:00",
+   "cat": "tech",
+   "id": "bb29b84e7cec",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "N잡러도 월 80만원 벌면 고용보험…건설·조선 임금체불 막는다",
+   "summary": "산업재해 사업장 공표 기준은 연간 산재 사망자 2명 이상에서 1명 이상으로 강화된다. 미등록 업체가 등록 안전보건교육기관을 사칭하면 500만원의 과태료를 부과한다. 자동차 사고 현장에서 조사 업무를 수행하는...",
+   "url": "https://n.news.naver.com/mnews/article/277/0005862095?sid=101",
+   "orig": "https://view.asiae.co.kr/article/2026122909215962771",
+   "source": "아시아경제",
+   "published": "2026-12-29T15:01+09:00",
+   "cat": "tech",
+   "id": "5627b58a7b22",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "서소문고가 붕괴 사고는 人災…노후화에 부실 대응 겹쳐",
+   "summary": "지난 5월 서울 서소문고가 해체공사 중 발생한 붕괴사고는 노후화된 구조물의 상태를 충분히 파악하지 못한... 사고 당일 오전 2시 30분께 거더 사이에 10㎜가량의 단차가 생겼지만 작업은 1분가량 더 이어졌다. 그사이...",
+   "url": "https://n.news.naver.com/mnews/article/011/0004697591?sid=101",
+   "orig": "https://www.sedaily.com/article/20132147?ref=naver",
+   "source": "서울경제",
+   "published": "2026-12-29T14:59+09:00",
+   "cat": "acc",
+   "id": "3a433eb2f622",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "충남 예산 화학물질 제조 공장서 폭발 화재…3명 사상",
+   "summary": "오늘(29일) 오전 10시 40분쯤 충남 예산군 고덕면의 한 화학물질 제조 공장에서 폭발과 함께 불이 났습니다. 이 불로 화재 현장에서 작업 중이던 근로자 1명이 숨졌고, 2명이 전신화상을 입고 병원으로 옮겨졌습니다....",
+   "url": "https://n.news.naver.com/mnews/article/056/0012322156?sid=102",
+   "orig": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750810&ref=A",
+   "source": "KBS",
+   "published": "2026-12-29T14:57+09:00",
+   "cat": "sev",
+   "id": "c6f08e9e0f8c",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
   {
    "title": "성탄절 한화오션 노동자 추락사…금속노조 “생산 우선이 참사 불렀다”",
    "summary": "전국금속노동조합과 민주노총 경남지역본부는 29일 고용노동부 통영지청 앞에서 열기로 한 중대재해 규탄... 반복되는 사망사고도 문제로 제기했다. 금속노조는 지난 8월 온열질환으로 숨진 노동자와 이번 사고 사망자 등...",
@@ -294,6 +515,12 @@
      "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518777",
      "orig": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518777",
      "title": "전기안전공사, 중대재해처벌법 준수 인증 A등급 획득"
+    },
+    {
+     "source": "이투데이",
+     "url": "https://www.etoday.co.kr/news/view/2666435",
+     "orig": "https://www.etoday.co.kr/news/view/2666435",
+     "title": "전기안전공사, 중대재해처벌법 준수 인증 ‘A등급’ 획득"
     }
    ],
    "day": "2026-12-29",
@@ -459,7 +686,14 @@
    "published": "2026-12-29T14:00+09:00",
    "cat": "acc",
    "id": "11cb814a0cec",
-   "related": [],
+   "related": [
+    {
+     "source": "segyebiz.com",
+     "url": "http://www.segyebiz.com/newsView/20261229511504?OutUrl=naver",
+     "orig": "http://www.segyebiz.com/newsView/20261229511504?OutUrl=naver",
+     "title": "서소문고가 붕괴, 노후화·부실 대응 겹쳐... 사고 12시간 전 사실상 붕..."
+    }
+   ],
    "day": "2026-12-29",
    "watch": []
   },
@@ -601,6 +835,18 @@
      "url": "https://www.lawissue.co.kr/view.php?ud=202612291441066358204ead0791_12",
      "orig": "https://www.lawissue.co.kr/view.php?ud=202612291441066358204ead0791_12",
      "title": "고려대 구로병원·한국산업보건연구재단, 환자 진료 연계 협력"
+    },
+    {
+     "source": "medipana.com",
+     "url": "https://www.medipana.com/news/articleView.html?idxno=425369",
+     "orig": "https://www.medipana.com/news/articleView.html?idxno=425369",
+     "title": "고대구로병원, 한국산업보건연구재단과 업무협약 체결"
+    },
+    {
+     "source": "마이데일리",
+     "url": "https://n.news.naver.com/mnews/article/117/0004136855?sid=102",
+     "orig": "https://www.mydaily.co.kr/page/view/2026122915290219756",
+     "title": "고려대 구로병원·산업보건연구재단, 진료협력 업무협약"
     }
    ],
    "day": "2026-12-29",
@@ -803,6 +1049,12 @@
      "url": "https://n.news.naver.com/mnews/article/119/0003171746?sid=102",
      "orig": "https://www.dailian.co.kr/news/view/1733200/?sc=Naver",
      "title": "고용보험 가입 기준 ‘월 60시간→월 80만원’…내년부터 시행"
+    },
+    {
+     "source": "세계일보",
+     "url": "https://n.news.naver.com/mnews/article/022/0004186613?sid=102",
+     "orig": "https://www.segye.com/newsView/20261229511873?OutUrl=naver",
+     "title": "고용보험 가입 기준 ‘월 60시간’→‘월 80만원’"
     }
    ],
    "day": "2026-12-29",
@@ -1028,6 +1280,12 @@
      "url": "https://www.ajunews.com/view/20261229143430908",
      "orig": "https://www.ajunews.com/view/20261229143430908",
      "title": "예산 화학 공장서 폭발 후 화재…1명 숨지고 2명 중상"
+    },
+    {
+     "source": "한국일보",
+     "url": "https://n.news.naver.com/mnews/article/469/0000974251?sid=102",
+     "orig": "https://www.hankookilbo.com/news/article/A2026122912130005945?did=NA",
+     "title": "예산 화학공장서 화재··· 1명 사망, 2명 전신 화상"
     }
    ],
    "day": "2026-12-29",
@@ -1156,6 +1414,12 @@
      "url": "https://n.news.naver.com/mnews/article/003/0014412418?sid=102",
      "orig": "https://www.newsis.com/view/NISX20261229_0003927648",
      "title": "예산 화학공장서 폭발·화재…1명 사망·2명 부상(영상)"
+    },
+    {
+     "source": "idsn.co.kr",
+     "url": "https://idsn.co.kr/news/view/1065593760396858",
+     "orig": "https://idsn.co.kr/news/view/1065593760396858",
+     "title": "충남 예산 화학물질 제조업체서 폭발 신고 잇따른 화재···노동자 1명 ..."
     }
    ],
    "day": "2026-12-29",
@@ -1364,6 +1628,12 @@
      "url": "https://www.newspim.com/news/view/20261229000498",
      "orig": "https://www.newspim.com/news/view/20261229000498",
      "title": "대전테크노파크, 안전보건경영시스템 국제인증 획득"
+    },
+    {
+     "source": "ccdn.co.kr",
+     "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1120476",
+     "orig": "https://www.ccdn.co.kr/news/articleView.html?idxno=1120476",
+     "title": "대전TP, 안전보건 국제표준 'ISO 45001' 인증 획득"
     }
    ],
    "day": "2026-12-29",
@@ -1546,6 +1816,12 @@
      "url": "https://www.jejumaeil.net/news/articleView.html?idxno=408196",
      "orig": "https://www.jejumaeil.net/news/articleView.html?idxno=408196",
      "title": "제주도, 소규모 사업장 25곳 노동감독 추진"
+    },
+    {
+     "source": "samdailbo.com",
+     "url": "https://www.samdailbo.com/news/articleView.html?idxno=300451",
+     "orig": "https://www.samdailbo.com/news/articleView.html?idxno=300451",
+     "title": "제주도 내년 1월 소규모 사업장 25곳 노동감독"
     }
    ],
    "day": "2026-12-29",
@@ -2068,6 +2344,12 @@
      "url": "https://m.skyedaily.com/news_view.html?ID=316929",
      "orig": "https://m.skyedaily.com/news_view.html?ID=316929",
      "title": "산업부·노동부, 휴머노이드 로봇 안전가이드 선제 마련"
+    },
+    {
+     "source": "매일경제",
+     "url": "https://n.news.naver.com/mnews/article/009/0005784137?sid=105",
+     "orig": "https://www.mk.co.kr/article/12245059",
+     "title": "국제표준 앞서 ‘휴머노이드 로봇 안전가이드’ 마련... 기준 충족하면..."
     }
    ],
    "day": "2026-12-29",
