@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T18:54+09:00",
+ "updatedAt": "2026-12-30T00:44+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,52 +25,363 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
-   "id": "22e8d9f3c7de",
-   "title": "정부, 국제표준에 앞서 휴머노이드 로봇 안전가이드 마련",
-   "url": "https://n.news.naver.com/mnews/article/001/0016524468?sid=101",
-   "source": "연합뉴스",
+   "id": "3491b3c73796",
+   "title": "산재 처리기간 국정과제 목표는 왜 120일인가[기고/박승흡]",
+   "url": "https://n.news.naver.com/mnews/article/020/0003773308?sid=101",
+   "source": "동아일보",
    "cat": "tech",
-   "day": "2026-12-29",
-   "count": 15
+   "day": "2026-12-30",
+   "count": 1
   },
   {
-   "id": "87eb7e646561",
-   "title": "[속보] 충남 예산 화학 공장서 폭발과 함께 불…1명 사망·2명 중상",
-   "url": "https://www.wikitree.co.kr/articles/1187282",
-   "source": "위키트리",
+   "id": "c53425318998",
+   "title": "월소득 80만원부터 고용보험 가입… 산재로 1명 사망해도 사업장 공개",
+   "url": "https://n.news.naver.com/mnews/article/005/0001894182?sid=102",
+   "source": "국민일보",
    "cat": "sev",
-   "day": "2026-12-29",
-   "count": 9
-  },
-  {
-   "id": "59cbabe34d4b",
-   "title": "전기안전공사, 현장 중심 안전경영 결실… 중대재해처벌법 준수 인증 A...",
-   "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206640",
-   "source": "energydaily.co.kr",
-   "cat": "tech",
-   "day": "2026-12-29",
-   "count": 8
-  },
-  {
-   "id": "39276e6108d8",
-   "title": "[속보] 충남 예산 화학물질 제조업체서 불…1명 사망·2명 부상",
-   "url": "https://n.news.naver.com/mnews/article/079/0004224806?sid=102",
-   "source": "노컷뉴스",
-   "cat": "sev",
-   "day": "2026-12-29",
-   "count": 8
-  },
-  {
-   "id": "1945321a428f",
-   "title": "대전TP, 안전보건경영시스템 국제표준 'ISO45001' 획득",
-   "url": "https://www.wikitree.co.kr/articles/1187252",
-   "source": "위키트리",
-   "cat": "tech",
-   "day": "2026-12-29",
-   "count": 7
+   "day": "2026-12-30",
+   "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "산재 처리기간 국정과제 목표는 왜 120일인가[기고/박승흡]",
+   "summary": "소음성 난청과 직업성 암의 거점형 처리체계를 강화하고, 산업안전보건연구원 등 외부 전문기관과의 협력을 확대해 역학조사 대기 시간도 줄이겠다. 인공지능(AI)을 활용해 반복 업무를 줄이고 담당자가 조사와 판단에...",
+   "url": "https://n.news.naver.com/mnews/article/020/0003773308?sid=101",
+   "orig": "https://www.donga.com/news/Economy/article/all/20261229/135285635/2",
+   "source": "동아일보",
+   "published": "2026-12-30T00:32+09:00",
+   "cat": "tech",
+   "id": "3491b3c73796",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "월소득 80만원부터 고용보험 가입… 산재로 1명 사망해도 사업장 공개",
+   "summary": "산재 사망 사업장 공개를 확대하는 산업안전보건법 시행령 개정안도 국무회의를 통과했다. 사망자 수에 따른 명단 공개 기준이 한 해 2명 이상에서 내년부터 1명 이상으로 강화된다. 자동차 사고 현장에 출동하는...",
+   "url": "https://n.news.naver.com/mnews/article/005/0001894182?sid=102",
+   "orig": "https://www.kmib.co.kr/article/20261229502017",
+   "source": "국민일보",
+   "published": "2026-12-30T00:17+09:00",
+   "cat": "sev",
+   "id": "c53425318998",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "[시사천국] 비대면진료 정식 시행…약사회 \"약국 처방 늘지만 안전 우려...",
+   "summary": "그리고 실제로 해외에도 안전장치들이 이미 예전부터 했으니까 있는데, 그럼에도 불구하고 오배송이라든지... 그래서 거기에 대해서 빠르게 보건복지부랑 공단이 하셨으면 좋겠다. ▷예. 비대면 진료가 첫발을 뗐는데요....",
+   "url": "https://news.cpbc.co.kr/article/1178069?division=NAVER",
+   "orig": "https://news.cpbc.co.kr/article/1178069?division=NAVER",
+   "source": "cpbc.co.kr",
+   "published": "2026-12-29T23:18+09:00",
+   "cat": "tech",
+   "id": "c2d9b0eb5972",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "[안전파수꾼] 더 안전한 2027년을 준비하자!",
+   "summary": "대한 산재 처리 기간 단축 등이다. 이러한 뉴스에는 우리 사회가 안전을 위해 노력해 온 성과와 여전히 해결해야 할 과제가 함께 담겨 있다. 산업재해 사고사망자가 감소하는 흐름은 반가운 소식이다. 정부와 기업...",
+   "url": "http://www.ujeil.com/news/articleView.html?idxno=397685",
+   "orig": "http://www.ujeil.com/news/articleView.html?idxno=397685",
+   "source": "ujeil.com",
+   "published": "2026-12-29T22:41+09:00",
+   "cat": "hlt",
+   "id": "1fd9fc8c2ed4",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "동해 추암동서 승용차가 신호수 2명 덮쳐…1명 사망·1명 중상",
+   "summary": "이 사고로 50대 여성 신호수가 심정지 상태로 병원에 옮겨졌으나 숨졌다. 함께 작업하던 50대 남성 신호수도 머리를 크게 다치고 발목이 골절되는 등 중상을 입어 소방헬기로 병원에 이송됐다. 운전자는 사고 당시 음주...",
+   "url": "https://n.news.naver.com/mnews/article/654/0000219683?sid=102",
+   "orig": "https://www.kado.net/news/articleView.html?idxno=2094614",
+   "source": "강원도민일보",
+   "published": "2026-12-29T22:33+09:00",
+   "cat": "sev",
+   "id": "f8d4dd6086b3",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "[경기119] 단독주택·제조공장 등 도내 곳곳 잇단 화재",
+   "summary": "새벽에 발생한 공장 화재부터, 전기 공사 중 발생한 주택 화재, 그리고 화목난로 화재까지. 오늘 하루도 도내 곳곳에서 소방 출동이 이어졌는데요, 경기도에서 발생한 주요 사건사고 소식 전해드립니다. == 먼저 파주에서...",
+   "url": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548747",
+   "orig": "https://www.obsnews.co.kr/news/articleView.html?idxno=1548747",
+   "source": "OBS",
+   "published": "2026-12-29T22:28+09:00",
+   "cat": "acc",
+   "id": "cf8a44828e02",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "한수원, 제2기 안전이음단 출범 … 고경력 직원 활용해 산업재해 예방 ...",
+   "summary": "현장 경험을 적극 활용해 위험요인을 사전에 관리하고, 사후 대응보다 예방에 중점을 둔 안전관리체계를 강화할 계획이다. 이를 통해 안전경영을 최우선 가치로 삼는 경영 기조를 현장에 정착시킨다는 방침이다.",
+   "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=94597",
+   "orig": "http://www.worktoday.co.kr/news/articleView.html?idxno=94597",
+   "source": "worktoday.co.kr",
+   "published": "2026-12-29T22:08+09:00",
+   "cat": "tech",
+   "id": "69691abd9964",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "한수원, 고경력 인력 노하우 활용해 현장 안전 증진 노력",
+   "summary": "한수원은 앞으로도 안전이음단의 경험을 적극 활용해 현장의 위험요인을 선제적으로 관리하고, 예방 중심의 안전관리체계를 강화하는 등 '안전경영 최우선' 실천에 지속적으로 힘쓸 방침이다.",
+   "url": "http://www.e-platform.net/news/articleView.html?idxno=108304",
+   "orig": "http://www.e-platform.net/news/articleView.html?idxno=108304",
+   "source": "e-platform.net",
+   "published": "2026-12-29T22:04+09:00",
+   "cat": "tech",
+   "id": "5dce7233751d",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "서울시, 서소문 고가 붕괴에 “설계대로 철거했으면 안전… 시공사 고발...",
+   "summary": "따르면 사고 당일 새벽 2시 30분쯤 상판과 연결 보를 자르던 중 약 10㎜ 단차가 생겼다. 구조물 한쪽이 내려앉아 높이 차가 생긴 것이다. 이후 1분가량 절단 작업이 이어지면서 단차가 더 생겼다. 조사위는 구조 해석 결과 약...",
+   "url": "https://n.news.naver.com/mnews/article/023/0004018191?sid=102",
+   "orig": "https://www.chosun.com/national/national_general/2026/12/29/S5VBNAXZ7NAVPFU5QM2ESKW5P4/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+   "source": "조선일보",
+   "published": "2026-12-29T21:53+09:00",
+   "cat": "acc",
+   "id": "330796d64df3",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "97% 삭았는데 철거도 ‘멋대로’…서소문고가 붕괴 ‘예고된 참사’",
+   "summary": "철거 작업 중 생긴 '단차'를 확인하다 3명이 숨지고, 3명이 다쳤습니다. 조사 결과, 사고 당시 다리를 떠받치는 구조물 일부는 이미 상당수 부식됐던 걸로 드러났습니다. 다리 상판을 받치고 있던 구조물, '거더' 안에...",
+   "url": "https://n.news.naver.com/mnews/article/056/0012322503?sid=101",
+   "orig": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8751222&ref=A",
+   "source": "KBS",
+   "published": "2026-12-29T21:44+09:00",
+   "cat": "sev",
+   "id": "7f553edab115",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "남부발전, 안전 최우선 문화 확산 위해 노-사 '한마음'",
+   "summary": "한국남부발전 김준동 사장(사진 왼쪽)과 한국남부발전노동조합 구순모 위원장(사진 오른쪽)이 29일 부산 본사에서 열린 노사합동 안전보건경영방침 서명식에서 기념 촬영을 하고 있다. 남부발전이 안전 최우선 문화를...",
+   "url": "http://www.e-platform.net/news/articleView.html?idxno=108302",
+   "orig": "http://www.e-platform.net/news/articleView.html?idxno=108302",
+   "source": "e-platform.net",
+   "published": "2026-12-29T21:42+09:00",
+   "cat": "tech",
+   "id": "3c97053d8090",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "교통안전공단, 임단협 타결",
+   "summary": "업무 대행 수당을 신설하는 등 근로자 권익 보호도 강화했다. 이날 노사 합동 안전경영 결의식도 열고 안전한 일터 조성을 위한 투자와 위험요인 선제 발굴, 국민과 협력업체가 함께하는 안전문화 정착에 힘쓰기로 했다.",
+   "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=569833",
+   "orig": "https://www.idaegu.co.kr/news/articleView.html?idxno=569833",
+   "source": "idaegu.co.kr",
+   "published": "2026-12-29T21:34+09:00",
+   "cat": "tech",
+   "id": "334c2eb6e497",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "한국국토정보공사, 영업적자 600억 이상 축소...경영 정상화 발판 마련",
+   "summary": "국민권익위원회의 2026년 공공기관 종합청렴도 평가에서 최고 등급인 1등급을 달성했으며, 현장 중심 안전경영을 통해 14년 연속 중대재해 제로를 이어가고 있다. 산업재해 건수도 2021년 32건에서 올해 11건으로 65% 이상...",
+   "url": "http://www.popcornnews.net/news/articleView.html?idxno=145860",
+   "orig": "http://www.popcornnews.net/news/articleView.html?idxno=145860",
+   "source": "popcornnews.net",
+   "published": "2026-12-29T20:48+09:00",
+   "cat": "tech",
+   "id": "5456174bb196",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "산재 사망, 소규모 사업장 76.9%..내년부터 집중 감독",
+   "summary": "최근 6년간의 제조업 산재 사망자 4명 중 3명 이상이 50인 미만의 사업장에서 발생한 것으로 나타났습니다. 고용노동부 등에 따르면, 최근 6년간 제조업 현장에서 발생한 산재 사망자 수는 총 1013명이며 이 중 50인...",
+   "url": "http://www.phmbc.co.kr/www/news/desk_news?idx=206136&mode=view",
+   "orig": "http://www.phmbc.co.kr/www/news/desk_news?idx=206136&mode=view",
+   "source": "phmbc.co.kr",
+   "published": "2026-12-29T20:42+09:00",
+   "cat": "sev",
+   "id": "8d73e1f7c124",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "서울시 “서소문 고가 붕괴, 철거 방법 변경 보고하지 않은 시공사·감...",
+   "summary": "시는 이에 대해 외부 전문기관 검증을 의뢰해 2027년 1월 중 결과를 발표할 예정이라고 했다. 또 “발주청인... 하지만 시공사·감리단은 관계 기관에 당일 작업 완료 사실만 통보했다는 것이다. 이에 서울시는 붕괴사고를...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002743078?sid=102",
+   "orig": "https://biz.heraldcorp.com/article/10983434?ref=naver",
+   "source": "헤럴드경제",
+   "published": "2026-12-29T20:25+09:00",
+   "cat": "acc",
+   "id": "4453a5c3dda0",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "부승찬 의원, 하청업체 안전관리 역량 검증 강화 산안법 개정안 발의",
+   "summary": "▲부승찬 의원 부승찬 국회의원(더불어민주당, 경기 용인시병)은 적격수급인 제도와 도급 전반의 안전보건관리체계를 보강하는 '산업안전보건법 일부개정법률안'을 29일 대표발의했다. 이번 개정안은 이재명 정부...",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3795931",
+   "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3795931",
+   "source": "국제뉴스",
+   "published": "2026-12-29T20:12+09:00",
+   "cat": "law",
+   "id": "3cce60a5e776",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "“12시간 전 이미 붕괴 상태였다”… 6명 사상 서소문고가 참사, 총체적...",
+   "summary": "사고 당일 오전 2시 30분께 절단 작업 중 거더 사이에 약 10㎜의 단차가 발생했지만, 현장은 약 1분간 작업을 더 진행해 단차가 35㎜까지 벌어졌다. 조사위는 단차가 17㎜에 달했을 때부터 내부 강선이 영구 변형되기 시작해...",
+   "url": "https://n.news.naver.com/mnews/article/022/0004186692?sid=102",
+   "orig": "https://www.segye.com/newsView/20261229517176?OutUrl=naver",
+   "source": "세계일보",
+   "published": "2026-12-29T19:59+09:00",
+   "cat": "sev",
+   "id": "436b40c43af5",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "남부발전, 신세종복합 안전관리 강화 위해 스마트 계측센서 설치",
+   "summary": "이에 남부발전은 지난 10월 'AI 기반 예측진단체계 구축 워크숍'을 개최해 AI 영상분석, 스마트 계측 등 최신 안전점검 기술의 현장 적용 가능성을 검토했다. 그 후속 사업으로 신세종복합 발전소 내 절토사면에 스마트...",
+   "url": "http://www.e-platform.net/news/articleView.html?idxno=108297",
+   "orig": "http://www.e-platform.net/news/articleView.html?idxno=108297",
+   "source": "e-platform.net",
+   "published": "2026-12-29T19:36+09:00",
+   "cat": "tech",
+   "id": "2aa0b15d82f9",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "LX전남광주지역본부, 노사협력 기반 안전한 일터 조성 앞장",
+   "summary": "'4분기 노사간담회 및 산업안전보건위원회' 모습.(사진제공 : LX전남광주지역본부) 한국국토정보공사(LX) 전남광주지역본부가 노사 간 소통을 바탕으로 현장 중심의 안전관리 내실화에 나섰다. LX전남광주지역본부는 지난...",
+   "url": "http://www.ikld.kr/news/articleView.html?idxno=346558",
+   "orig": "http://www.ikld.kr/news/articleView.html?idxno=346558",
+   "source": "국토일보",
+   "published": "2026-12-29T19:30+09:00",
+   "cat": "hlt",
+   "id": "fd108842ac57",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "서부발전, LNG 정산방식 개선·AI 안전관리 성과 포상",
+   "summary": "직원 부문 최우수상은 인공지능(AI) 기반 스마트 안전관리체계 구축을 추진한 에이엑스혁신처... 우수부서에는 구미건설본부 기술부와 본사 에너지효율화사업부, 공주건설본부 전기제어부가 선정됐다. 서부발전은...",
+   "url": "https://www.newscj.com/news/articleView.html?idxno=3461733",
+   "orig": "https://www.newscj.com/news/articleView.html?idxno=3461733",
+   "source": "천지일보",
+   "published": "2026-12-29T19:20+09:00",
+   "cat": "tech",
+   "id": "fed526cf46f9",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "화학공장 화재 1명 사망·2명 중상…사흘동안 노동자 3명 사망",
+   "summary": "향후 중대재해계와 노동청에서 수사할 예정입니다.\"] 앞서 지난 27일 천안의 한 반도체 검사 공장 신축 현장에서도 철제 계단 설치 작업을 하던 하청업체 노동자 2명이 추락해 숨졌습니다. 사흘 동안 충남에서만 외주...",
+   "url": "https://n.news.naver.com/mnews/article/056/0012322325?sid=102",
+   "orig": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8750986&ref=A",
+   "source": "KBS",
+   "published": "2026-12-29T19:18+09:00",
+   "cat": "sev",
+   "id": "3b2e17af4c11",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "남양주시, ‘스마트 교통안전’ 구축…보행신호는 여유롭게, 차량신호는...",
+   "summary": "시 관계자는 “보행자와 운전자 모두가 안심하고 도로를 이용할 수 있는 환경을 만드는 데 중점을 두었다”라며 “앞으로도 시민 눈높이에서 교통안전 취약 요인을 꼼꼼히 살피고 첨단기술을 적극 활용해 안전한...",
+   "url": "https://n.news.naver.com/mnews/article/666/0000138731?sid=102",
+   "orig": "https://www.kyeonggi.com/article/20261229580544",
+   "source": "kyeonggi.com",
+   "published": "2026-12-29T19:09+09:00",
+   "cat": "tech",
+   "id": "a6f2022a9ebb",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "서소문고가 붕괴 원인은 노후 강선·시공 변경…해체공사 관리 강화",
+   "summary": "5월 26일 오전 2시30분 거더와 거더 사이 슬래브와 가로보를 자르던 중 단차가 생겼고, 감리단은 공사를... 시공사는 당일 작업이 끝났다는 사실만 통보했다. 서울시가 코레일에 사고를 알린 것은 붕괴 20여 분 뒤인 오후...",
+   "url": "https://www.redaily.co.kr/news/articleView.html?idxno=18688",
+   "orig": "https://www.redaily.co.kr/news/articleView.html?idxno=18688",
+   "source": "redaily.co.kr",
+   "published": "2026-12-29T19:06+09:00",
+   "cat": "acc",
+   "id": "dd0420ee2c68",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "차량 입환 작업자 또 참변…노후 고속鐵 개량 '청신호' [철도 10대 이슈...",
+   "summary": "2022년 오봉역 사고 이후 입환 작업 안전 대책이 나왔지만 '무용지물'이었다. 탈선사고도 반복적으로... 코레일은 미납분 EMU-150 330칸 중 146칸을 먼저 재발주했지만 다른 제작사와 계약을 맺지 못했다. 서울교통공사에도...",
+   "url": "https://www.redaily.co.kr/news/articleView.html?idxno=18686",
+   "orig": "https://www.redaily.co.kr/news/articleView.html?idxno=18686",
+   "source": "redaily.co.kr",
+   "published": "2026-12-29T19:06+09:00",
+   "cat": "law",
+   "id": "81b5e0c39eb8",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "인천 신항 선광터미널서 크레인에 트랙터·컨테이너 매달림 사고",
+   "summary": "앞서 지난 9월 인천 남항 E1컨테이너터미널(E1CT)에서 크레인에 화물차와 컨테이너가 함께 들려진 후 끼임 사고로 운전자 A(72)씨가 숨졌다. IPA는 구체적인 사고 경위를 확인하고 있다.",
+   "url": "https://www.newspim.com/news/view/20261229001175",
+   "orig": "https://www.newspim.com/news/view/20261229001175",
+   "source": "뉴스핌",
+   "published": "2026-12-29T19:05+09:00",
+   "cat": "acc",
+   "id": "1803c84c82f5",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "한라산 겨울 산행 ‘안전 주의보’… 매년 700명 구조",
+   "summary": "중 건강 이상 등으로 구조된 인원은 총 3603명으로, 연평균 700명에 달한다. 겨울철(12월~3월)에 발생한 사고... 공원관리소는 28일 탐방로 길트기 작업을 마무리하고, 29일부터 입산을 허용했다. 한라산 탐방객 수는...",
+   "url": "https://n.news.naver.com/mnews/article/005/0001894153?sid=102",
+   "orig": "https://www.kmib.co.kr/article/20261229501791",
+   "source": "국민일보",
+   "published": "2026-12-29T19:04+09:00",
+   "cat": "law",
+   "id": "3a94d81464be",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
   {
    "title": "한수원 신입사원 248명, 안전 실천 다짐하며 첫발",
    "summary": "신입사원들은 '안전 실천 다짐' 선서를 통해 업무 수행 과정에서 안전을 최우선으로 하겠다는 의지를 다졌다. 이어 한수원 경영진과 노동조합 간부들이 신입사원 전원에게 직접 휘장을 수여했다. 김회천 한수원 사장은...",
@@ -80,7 +391,26 @@
    "published": "2026-12-29T18:50+09:00",
    "cat": "tech",
    "id": "e9f485c02917",
-   "related": [],
+   "related": [
+    {
+     "source": "부산일보",
+     "url": "https://n.news.naver.com/mnews/article/082/0001414070?sid=101",
+     "orig": "https://www.busan.com/view/busan/view.php?code=2026122921563583525",
+     "title": "한수원, 2026년 신입사원 입사식…안전 실천 다짐"
+    },
+    {
+     "source": "worktoday.co.kr",
+     "url": "http://www.worktoday.co.kr/news/articleView.html?idxno=94598",
+     "orig": "http://www.worktoday.co.kr/news/articleView.html?idxno=94598",
+     "title": "한수원, 신입사원 248명 맞이 … 안전·혁신 이끌 미래 인재 육성"
+    },
+    {
+     "source": "천지일보",
+     "url": "https://www.newscj.com/news/articleView.html?idxno=3461814",
+     "orig": "https://www.newscj.com/news/articleView.html?idxno=3461814",
+     "title": "한수원, 신입사원 248명 맞이...안전·혁신의 미래 연다"
+    }
+   ],
    "day": "2026-12-29",
    "watch": []
   },
@@ -456,6 +786,12 @@
      "url": "https://n.news.naver.com/mnews/article/654/0000219669?sid=102",
      "orig": "https://www.kado.net/news/articleView.html?idxno=2094485",
      "title": "강릉 레미콘 업체서 철골 작업하던 60대 추락…심정지 상태로 이송"
+    },
+    {
+     "source": "데일리안",
+     "url": "https://n.news.naver.com/mnews/article/119/0003171944?sid=102",
+     "orig": "https://www.dailian.co.kr/news/view/1733441/?sc=Naver",
+     "title": "강릉 레미콘 공장서 60대 노동자 추락 중상…심정지 상태로 병원 이송"
     }
    ],
    "day": "2026-12-29",
@@ -970,6 +1306,18 @@
      "url": "https://www.ajunews.com/view/20261229181528118",
      "orig": "https://www.ajunews.com/view/20261229181528118",
      "title": "성심당 작업장서 근로자 손가락 절단…기계 사용 중단·작업 공간 폐쇄"
+    },
+    {
+     "source": "topstarnews.net",
+     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16313034",
+     "orig": "https://www.topstarnews.net/news/articleView.html?idxno=16313034",
+     "title": "성심당 본점, 직원 손가락 절단 사고…작업장 폐쇄"
+    },
+    {
+     "source": "bntnews.co.kr",
+     "url": "https://www.bntnews.co.kr/article/view/bnt202612290212",
+     "orig": "https://www.bntnews.co.kr/article/view/bnt202612290212",
+     "title": "성심당 본점 근로자 손가락 절단 사고"
     }
    ],
    "day": "2026-12-29",
@@ -1583,6 +1931,18 @@
      "url": "https://sjbnews.com/news/news.php?number=896663",
      "orig": "https://sjbnews.com/news/news.php?number=896663",
      "title": "전기안전공사, 중대재해처벌법 준수 인증 ‘A등급’ 획득"
+    },
+    {
+     "source": "에너지신문",
+     "url": "https://www.energy-news.co.kr/news/articleView.html?idxno=230998",
+     "orig": "https://www.energy-news.co.kr/news/articleView.html?idxno=230998",
+     "title": "전기안전공사, 중대재해처벌법 준수 인증 'A등급'"
+    },
+    {
+     "source": "로이슈",
+     "url": "https://www.lawissue.co.kr/view.php?ud=202612291728309618f34b3b3f63_12",
+     "orig": "https://www.lawissue.co.kr/view.php?ud=202612291728309618f34b3b3f63_12",
+     "title": "한국전기안전공사, 중대재해처벌법 준수 인증 A등급 획득"
     }
    ],
    "day": "2026-12-29",
@@ -1741,6 +2101,12 @@
      "url": "https://n.news.naver.com/mnews/article/018/0006432255?sid=101",
      "orig": "https://www.edaily.co.kr/News/Read?newsId=03745766645683440&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
      "title": "\"서소문고가 붕괴, 노후화·이상 징후 대응 미흡 등 복합적 작용\""
+    },
+    {
+     "source": "쿠키뉴스",
+     "url": "https://www.kukinews.com/article/view/kuk202612290196?mtm_campaign=naver",
+     "orig": "https://www.kukinews.com/article/view/kuk202612290196?mtm_campaign=naver",
+     "title": "서소문고가 붕괴 원인은…“노후화·이상 징후 대응 미흡 등 복합적 작..."
     }
    ],
    "day": "2026-12-29",
@@ -1773,6 +2139,12 @@
      "url": "https://n.news.naver.com/mnews/article/009/0005784374?sid=102",
      "orig": "https://www.mk.co.kr/article/12245371",
      "title": "국토부 “서소문고가 사고 12시간 전 사실상 붕괴”…대응 매뉴얼도 없..."
+    },
+    {
+     "source": "MBC",
+     "url": "https://n.news.naver.com/mnews/article/214/0001545185?sid=101",
+     "orig": "https://imnews.imbc.com/replay/2026/nwdesk/article/10004020_37004.html",
+     "title": "서소문 고가, 강철선 97% 부식‥\"12시간 전 사실상 붕괴\""
     }
    ],
    "day": "2026-12-29",
@@ -1935,6 +2307,12 @@
      "url": "https://n.news.naver.com/mnews/article/117/0004136855?sid=102",
      "orig": "https://www.mydaily.co.kr/page/view/2026122915290219756",
      "title": "고려대 구로병원·산업보건연구재단, 진료협력 업무협약"
+    },
+    {
+     "source": "bosa.co.kr",
+     "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3020018",
+     "orig": "https://www.bosa.co.kr/news/articleView.html?idxno=3020018",
+     "title": "고대구로병원, 산업보건연구재단과 진료협력 강화 MOU"
     }
    ],
    "day": "2026-12-29",
@@ -2260,6 +2638,12 @@
      "url": "https://n.news.naver.com/mnews/article/052/0002453530?sid=102",
      "orig": "https://www.ytn.co.kr/_ln/0115_202612291638240968",
      "title": "화학물질 제조공장 폭발 화재...1명 사망·2명 중상"
+    },
+    {
+     "source": "cctimes.kr",
+     "url": "http://www.cctimes.kr/news/articleView.html?idxno=944731",
+     "orig": "http://www.cctimes.kr/news/articleView.html?idxno=944731",
+     "title": "예산 화학물질 공장서 폭발 화재... 노동자 1명 사망·2명 위중"
     }
    ],
    "day": "2026-12-29",
@@ -2387,6 +2771,12 @@
      "url": "https://n.news.naver.com/mnews/article/469/0000974251?sid=102",
      "orig": "https://www.hankookilbo.com/news/article/A2026122912130005945?did=NA",
      "title": "예산 화학공장서 화재··· 1명 사망, 2명 전신 화상"
+    },
+    {
+     "source": "tjmbc.co.kr",
+     "url": "https://tjmbc.co.kr/NewsArticle/881647",
+     "orig": "https://tjmbc.co.kr/NewsArticle/881647",
+     "title": "[리포트]예산 화학공장서 폭발 사고⋯1명 사망·2명 중태"
     }
    ],
    "day": "2026-12-29",
@@ -2773,6 +3163,12 @@
      "url": "https://www.globalepic.co.kr/view.php?ud=2026122913093291155f69d33b22_29",
      "orig": "https://www.globalepic.co.kr/view.php?ud=2026122913093291155f69d33b22_29",
      "title": "경상원, 안전보건경영시스템 국제인증 획득"
+    },
+    {
+     "source": "브레이크뉴스",
+     "url": "http://www.breaknews.com/1265254",
+     "orig": "http://www.breaknews.com/1265254",
+     "title": "대전테크노파크, 국제 안전보건경영시스템 ‘ISO 45001’ 인증 획득"
     }
    ],
    "day": "2026-12-29",
@@ -3501,6 +3897,18 @@
      "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978935&call_from=naver_news",
      "orig": "https://www.korea.kr/news/policyNewsView.do?newsId=148978935&call_from=naver_news",
      "title": "정부, '휴머노이드 로봇 안전 가이드' 마련…국제표준보다 앞서"
+    },
+    {
+     "source": "부산일보",
+     "url": "https://n.news.naver.com/mnews/article/082/0001414073?sid=101",
+     "orig": "https://www.busan.com/view/busan/view.php?code=2026122906090408735",
+     "title": "국제 안전표준 없는 ‘휴머노이드 로봇’…정부, ‘안전가이드’ 선제..."
+    },
+    {
+     "source": "조선일보",
+     "url": "https://n.news.naver.com/mnews/article/023/0004018219?sid=101",
+     "orig": "https://www.chosun.com/economy/economy_general/2026/12/30/5XC23LY2D5CODPVTI36WEOTKOU/?utm_source=naver&utm_medium=referral&utm_campaign=naver-news",
+     "title": "출고 기다리는 로봇… 정부, 휴머노이드 안전 가이드 마련"
     }
    ],
    "day": "2026-12-29",
@@ -242659,2658 +243067,6 @@
    "day": "2026-10-01",
    "watch": [],
    "orig": "https://www.ytn.co.kr/_ln/0101_202610010000106455"
-  },
-  {
-   "title": "경복대, 현장 감각·AI 융합 역량 갖춘 안전보건전문가' 배출",
-   "summary": "경복대학교 산업안전보건과가 현장 중심의 실무 교육과 AI·디지털 기술을 결합한 차별화된 교육과정을 통해 스마트 안전보건관리 분야의 전문 인재를 성공적으로 배출하고 있다. ▲염혜령, 이지원 ㈜신성이엔지 최종...",
-   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3709962",
-   "source": "국제뉴스",
-   "published": "2026-09-30T23:26+09:00",
-   "cat": "tech",
-   "id": "1f8a97ffc648",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "안전보건공단 울산지역본부, 울산공업축제 앞두고 무대 설치현장 합동 ...",
-   "summary": "안전보건공단 울산지역본부가 2026년 울산공업축제를 앞두고 행사 준비 현장의 산업재해 예방과 안전관리 강화에 나섰다. 30일 공단 울산지역본부는 고용노동부 울산지청, 울산광역시와 함께 태화강 일원 무대 설치공사...",
-   "url": "http://www.beyondpost.co.kr/view.php?ud=202609302317127131be44c0aacd_30",
-   "source": "비욘드포스트",
-   "published": "2026-09-30T23:20+09:00",
-   "cat": "tech",
-   "id": "5dd24883fed3",
-   "related": [
-    {
-     "source": "국토일보",
-     "url": "http://www.ikld.kr/news/articleView.html?idxno=341591",
-     "title": "안전보건공단 울산본부, 울산공업축제 무대 설치현장 합동점검"
-    }
-   ],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "AI 통번역부터 건설기계 체크리스트까지… HJ중공업, 중대재해 제로 총...",
-   "summary": "중대재해처벌법의 전면 확대 적용으로 건설 현장의 안전 리스크가 원·하청 상생의 핵심 과제로 부상한 가운데 협력사의 안전 역량을 기업 생존의 본원적 가치로 끌어올리기 위한 원청사의 현장 밀착형 지원책이...",
-   "url": "http://www.ttlnews.com/news/articleView.html?idxno=3148011",
-   "source": "ttlnews.com",
-   "published": "2026-09-30T22:16+09:00",
-   "cat": "tech",
-   "id": "809af15bd3d9",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "[단독] 배터리 작업장서 납 기준치 5.5배 검출…DN오토 역학조사 착수",
-   "summary": "직원들을 대상으로 한 특수건강진단에서도 직업병 유소견자가 없었습니다. KBS가 확보한 한국산업안전보건공단의 정밀 측정 결과는 다릅니다. 납 분말을 가공한 전극판을 쌓아 올리는 적재 공정에서 기준치 5배를 넘는...",
-   "url": "https://n.news.naver.com/mnews/article/056/0012265799?sid=102",
-   "source": "KBS",
-   "published": "2026-09-30T21:30+09:00",
-   "cat": "hlt",
-   "id": "6999ddb50820",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": [],
-   "orig": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8674959&ref=A"
-  },
-  {
-   "title": "산재 신청 늘었지만, 고령 노동자 승인율 73%로 '뚝'...박해철 의원",
-   "summary": "산재 유형별로는 '업무상 질병'의 승인율 하락이 전체 승인율 저하에 영향을 미쳤다. 고령 노동자는 업무상 사고보다 질병에서 업무 관련성을 인정받기 어려운 것으로 나타나, 장기간 노동으로 발생한 질환에 대한...",
-   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3709898",
-   "source": "국제뉴스",
-   "published": "2026-09-30T21:26+09:00",
-   "cat": "hlt",
-   "id": "bdc79ab8ed3e",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "황성주 안양시 공무원 산업안전지도사 합격",
-   "summary": "시는 황 보좌관의 전문성을 활용해 관내 건축 및 대형 공사 현장의 위험 요인을 점검하고 중대재해 예방 활동을 강화할 계획입니다. 건축과 내 지역건축안전센터를 중심으로 공공·민간 건설 현장의 안전관리 전문성을...",
-   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3077007",
-   "source": "뉴스클레임",
-   "published": "2026-09-30T20:48+09:00",
-   "cat": "tech",
-   "id": "1cb8ed657e6c",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "오뚜기 계열사 끼임사고..안전조치 미흡 정황",
-   "summary": "오뚜기에스에프 공장에서 40대 노동자가 로봇에 끼여 숨진 사고와 관련해 현장의 안전관리가 미흡했던 정황이 잇따라 확인되고 있습니다. 고용노동부 조사 결과, 사고 당시 로봇 수리와 점검 때 필요한 잠금*표지 조치가...",
-   "url": "https://news.knn.co.kr/news/article/192733",
-   "source": "knn.co.kr",
-   "published": "2026-09-30T20:48+09:00",
-   "cat": "acc",
-   "id": "37ee91eb186f",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "산단공, 중소기업 안전교육 및 기술 지원 추진",
-   "summary": "특히 안전보건공단 연계사업을 활용할 경우 재직자가 입학부담금만으로 관련 대학원 과정을 이수할 수 있도록 지원하고, 제조업 안전관리자 선임에 필요한 자격 취득을 뒷받침한다. 또한, 한기대의 온라인평생교육원(LMS)...",
-   "url": "https://www.todayenergy.kr/news/articleView.html?idxno=303692",
-   "source": "투데이에너지",
-   "published": "2026-09-30T20:48+09:00",
-   "cat": "tech",
-   "id": "1665604139dc",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "[리포트]\"죽음의 이주화 멈춰야\"⋯천안 대원산업 화재 안전관리 '구멍'",
-   "summary": "안건수/대전충청이주인권운동연대 대표 \"안전 불감증과 관리 감독 부실이 드러난 전형적인 사례이며, 동시에 이주노동자들이 왜 끊임없이 중대재해로 인해 죽어가고 있는지를 여실히 보여주고 있다.\" 필리핀에 있던 조이...",
-   "url": "https://tjmbc.co.kr/NewsArticle/865018",
-   "source": "tjmbc.co.kr",
-   "published": "2026-09-30T20:45+09:00",
-   "cat": "sev",
-   "id": "d647fd5d8b63",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "연세대 중대재해처벌법 전문가과정 6기 입학… 안전리더 47명 참여",
-   "summary": "건설·제조업부터 에너지·금융·공공기관과 법조계까지 산업현장의 중대재해 대응을 담당하는 관계자들이 중대재해처벌법과 안전보건관리체계에 대한 전문성을 높이기 위해 한자리에 모였다. 연세대학교...",
-   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=250790",
-   "source": "안전신문",
-   "published": "2026-09-30T20:18+09:00",
-   "cat": "hlt",
-   "id": "2ee762b2cb93",
-   "related": [
-    {
-     "source": "대한경제",
-     "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202610010838066470043",
-     "title": "연세대 법무대학원, ‘중대재해처벌법 전문가과정’ 6기 입학식 성료"
-    }
-   ],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "[이슈플러스] 국감 앞둔 유통가…홈플러스·설탕 담합·플랫폼 ‘검증대...",
-   "summary": "식품업계의 산업안전 문제가 대표적입니다. 올해 아워홈과 매일유업 사업장에서 사망사고가 발생했고, 최근에는 오뚜기SF 고성공장에서도 도급업체 근로자가 로봇 설비에 끼인 뒤 숨졌습니다. 경찰과 고용노동부가 관련...",
-   "url": "https://www.sentv.co.kr/article/view/sentv202609300157",
-   "source": "서울경제TV",
-   "published": "2026-09-30T20:04+09:00",
-   "cat": "law",
-   "id": "d8222cc07c7a",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "산업현장 끼임사고, 점검·수리 때 재가동 위험 되풀이",
-   "summary": "▶29일·30일 자 1면 보도 민주노총 경남본부가 고용노동부 재해조사 자료를 분석한 결과 경남 중대재해 사망자는 2023년 48명에서 2024년 52명, 지난해 58명으로 늘었다. 사고 건수도 같은 기간 46건에서 49건, 55건으로...",
-   "url": "https://www.idomin.com/news/articleView.html?idxno=2016056",
-   "source": "경남도민일보",
-   "published": "2026-09-30T20:00+09:00",
-   "cat": "acc",
-   "id": "8bd47d811acc",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "[경인어젠다] “고령노동자 산재 문턱 높아… 손질해야”",
-   "summary": "특히 업무상 질병에서 고령 노동자의 산재 인정률이 낮았다. 60세 이상 노동자의 업무상 질병 승인율은 2022년 60.7%에서 지난해 56.7%로 떨어졌다. 지난해 불승인된 업무상 질병 신청만 1만4천522건에 달했다....",
-   "url": "https://www.kyeongin.com/article/1771784",
-   "source": "경인일보",
-   "published": "2026-09-30T19:50+09:00",
-   "cat": "hlt",
-   "id": "a6e6ed56bd80",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "산재 인정 기다리는 시간 막막…치료·생계 공백 메워야",
-   "summary": "그러나 한국의 산업재해 보험은 업무상 재해인지 확인하는 과정이 끝나야 제대로 된 산재보험 급여를 받을... 고용노동부는 지난해 9월 1일 '업무상 질병 산재 처리기간 단축 방안'을 발표했다. 올해 160일, 2027년 120일까지...",
-   "url": "https://www.idomin.com/news/articleView.html?idxno=2016045",
-   "source": "경남도민일보",
-   "published": "2026-09-30T19:26+09:00",
-   "cat": "law",
-   "id": "8fbe6586ca7a",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "\"삼성전자 하청노동자가 노조하는 게 얼마나 어렵냐면요…\"",
-   "summary": "어디가 이렇게 부러진다거나 그러면은, 현장 내에서 조금 가다가 삐끗해가지고 그런 거, 뭐 대차 충돌해가지고 어디를 다쳤다든가 이런 거는 바로 산재가 되는데 근골격계 질환으로 해가지고는 산재 승인받기가 쉽지 않은...",
-   "url": "https://n.news.naver.com/mnews/article/002/0002459004?sid=102",
-   "source": "프레시안",
-   "published": "2026-09-30T18:59+09:00",
-   "cat": "hlt",
-   "id": "cebd537609bb",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": [],
-   "orig": "https://www.pressian.com/pages/articles/2026093014192308587?utm_source=naver&utm_medium=search"
-  },
-  {
-   "title": "전남광주 노동단체 \"대불산단 중대재해 반복…특별감독 해야\"",
-   "summary": "광주전남노동안전보건지킴이는 30일 \"전남광주 영암군 대불국가산업단지에서 반복해 발생하는 중대재해를 근절하기 위해 특별 기획감독을 실시해야 한다\"고 주장했다. 단체는 이날 성명을 내고 \"지난 8일 대불산단 한...",
-   "url": "https://n.news.naver.com/mnews/article/001/0016348343?sid=102",
-   "source": "연합뉴스",
-   "published": "2026-09-30T18:58+09:00",
-   "cat": "law",
-   "id": "2ae00f077bd0",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": [],
-   "orig": "https://www.yna.co.kr/view/AKR20260930182900054?input=1195m"
-  },
-  {
-   "title": "용인 신축 공사 현장서 용접하던 60대 자재에 깔려 숨져",
-   "summary": "사고 직후 고용노동부는 해당 사업장에 작업 중지를 지시하고, 사고 원인 및 중대재해처벌법 위반 여부 등을 조사하고 있습니다. 경찰은 공사 현장 관계자 등을 상대로 조사를 마치는대로 경기남부청...",
-   "url": "https://imnews.imbc.com/news/2026/society/article/6855015_36918.html",
-   "source": "MBC",
-   "published": "2026-09-30T18:40+09:00",
-   "cat": "sev",
-   "id": "cad2ef37b2d9",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "檢지휘 대신 '지도'받는 특사경… 조언 범위가 관건",
-   "summary": "경찰이, 산업안전보건법·중대재해처벌법 위반 혐의는 특사경인 근로감독관이 주로 수사한다. 그동안 근로감독관은 검사의 지휘를 받았지만 앞으로는 지휘 없이 독자적으로 수사를 개시·진행할 수 있다. 대신 개정법은...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005583240?sid=102",
-   "source": "파이낸셜뉴스",
-   "published": "2026-09-30T18:35+09:00",
-   "cat": "law",
-   "id": "f73b1035f42c",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": [],
-   "orig": "https://www.fnnews.com/news/202609301833464673"
-  },
-  {
-   "title": "겨울철 배달사고 예방 나선 쿠팡이츠…전국 19곳서 이륜차 무상점검",
-   "summary": "고용노동부와 국토교통부, 경찰청은 올해 5월 쿠팡이츠를 포함한 8개 배달 플랫폼사와 안전보건 협약을... CES 역시 차량 점검 외 안전교육을 강화하고 있다. 한국도로교통공단과 협력해 올해 4월부터 12월까지 전국 주요...",
-   "url": "http://www.4th.kr/news/articleView.html?idxno=2118943",
-   "source": "포쓰저널",
-   "published": "2026-09-30T18:16+09:00",
-   "cat": "tech",
-   "id": "2e74f09e050c",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "육군 유류시험실 개선 예산 미반영···장병 안전 우려",
-   "summary": "현재 춘천 유류시험실은 일반사무실을 시험공간으로 활용해 산업안전보건법상 작업환경 기준을 충족하지 못하고 있다. 육군은 이에 따라 486㎡ 규모의 신규 시험실 건립을 요구했다. 신규 시설에는 환기설비와...",
-   "url": "https://www.idaegu.co.kr/news/articleView.html?idxno=561074",
-   "source": "idaegu.co.kr",
-   "published": "2026-09-30T18:14+09:00",
-   "cat": "hlt",
-   "id": "cd79e5588fa0",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "전기안전공사, 대학생들에 '에너지저장장치 안전관리' 현장교육",
-   "summary": "한국전기안전공사가 30일 한성대학교 경영 참여단을 대상으로 전북 완주에 위치한 본사와 에너지저장장치 안전성평가센터에서 안전관리 교육을 시행했다. 사진=한국전기안전공사 한국전기안전공사는 한성대학교 대학생...",
-   "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7186758",
-   "source": "한국아이닷컴",
-   "published": "2026-09-30T18:14+09:00",
-   "cat": "tech",
-   "id": "0b51aeba6d19",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "노란봉투법 반년, 사용자성 인정돼도 교섭 불응 원청 6곳 입건…“노동...",
-   "summary": "노동자들이 원청을 고소하는 데 이르기 전에 고용노동부가 적극적인 행정지도 등으로 교섭을 유도해야... 조경숙 플랜트건설노조 선전국장은 “플랜트건설노조는 안전시설 보강 등 산업안전 의제에 대해 교섭을 요청해...",
-   "url": "https://www.hani.co.kr/arti/society/labor/1280236.html",
-   "source": "한겨레",
-   "published": "2026-09-30T18:10+09:00",
-   "cat": "law",
-   "id": "b5db6705fe2b",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "강남구도시관리공단, 지방공공기관 혁신 '최우수상' 수상",
-   "summary": "이 같은 다각적인 안전 혁신을 통해 공단의 안전사고 발생 건수는 9건에서 6건, 다시 2건으로 지속적으로 감소했으며 중대재해 'ZERO'도 달성했다. 고광윤 이사장은 \"이번 최우수상 수상은 구민과 근로자의 안전을 최우선...",
-   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2475820",
-   "source": "이뉴스투데이",
-   "published": "2026-09-30T17:55+09:00",
-   "cat": "tech",
-   "id": "3b54fb1a1b76",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "경기 용인 공사 현장에서 철골 구조물 쓰러져...60대 작업자 사망",
-   "summary": "경찰은 산업현장에서 발생한 사망 사고인 만큼 기초 조사를 마치는 대로 사건을 관할 용인동부경찰서에서 경기남부경찰청 중대재해수사팀으로 이관할 예정입니다. 노동당국도 사고 발생 후 현장에 작업 중지 조치를...",
-   "url": "https://n.news.naver.com/mnews/article/422/0000911283?sid=102",
-   "source": "yonhapnewstv.co.kr",
-   "published": "2026-09-30T17:54+09:00",
-   "cat": "sev",
-   "id": "709a9edaf03e",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": [],
-   "orig": "http://www.yonhapnewstv.co.kr/news/AKR20260930175325Z2G"
-  },
-  {
-   "title": "국정감사 내달 막 오른다…건설안전·공사비 쟁점 부상",
-   "summary": "추락 73명, 끼임 3명, 부딪힘 19명 등 이른바 '3대 재래식 사고'로 숨진 건설근로자는 95명으로 건설업 산재 사망자의 39.1%를 차지했다. 이에 따라 올해 국감에서는 개별 건설현장의 시공·안전관리 문제와 함께 적정...",
-   "url": "https://www.kmecnews.co.kr/news/articleView.html?idxno=52076",
-   "source": "kmecnews.co.kr",
-   "published": "2026-09-30T17:50+09:00",
-   "cat": "law",
-   "id": "2bdf0b8b52a9",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "현대건설 왜 이러나? 잇단 사망사고…이한우 대표 '안전경영' 시험대",
-   "summary": "경찰과 노동당국은 사고 경위를 조사하고 있으며 노동부는 산업안전보건법과 중대재해처벌법 위반 여부를 들여다보고 있다. 중대재해처벌법상 경영책임자의 처벌 여부는 사망사고 자체만으로 결정되지 않는다. 안전...",
-   "url": "https://www.thedailypost.kr/news/articleView.html?idxno=115942",
-   "source": "thedailypost.kr",
-   "published": "2026-09-30T17:46+09:00",
-   "cat": "sev",
-   "id": "936f712d0ab4",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "'노란봉투법' 시행 후 첫 파열음…한화오션 하청노동자 고공농성",
-   "summary": "노조는 \"고용노동부가 원청교섭을 보장하지 않으면 투쟁에 나설 수밖에 없다\"며 \"노동삼권 실현을 위한 이번... 반면 한화오션 측은 \"사법부의 최종 판단 전 강행된 고공농성은 정당성 없는 불법행위\"라며 \"안전을...",
-   "url": "https://www.newsgn.com/news/articleView.html?idxno=576968",
-   "source": "newsgn.com",
-   "published": "2026-09-30T17:44+09:00",
-   "cat": "law",
-   "id": "fcfa83f0f5de",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "안전보건공단 - 하이트진로(주) 마산공장30만병에 새긴 안전메시지, 일...",
-   "summary": "이번 홍보활동은 고용노동부 창원지청과 안전보건공단 경남지역본부가 추진하는 안전문화실천추진단 활동의 일환으로, 국민이 일상에서 자주 접하는 생활밀착형 매체를 활용해 산업재해예방의 중요성을 알리기 위해...",
-   "url": "https://www.newsgn.com/news/articleView.html?idxno=576953",
-   "source": "newsgn.com",
-   "published": "2026-09-30T17:42+09:00",
-   "cat": "law",
-   "id": "2942316c4d90",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "[참사의 재구성에서 내일의 안전으로] ① 학동 참사 그 후 5년…강화된...",
-   "summary": "건설현장 점검이 강화됐고 위험성평가와 노동자 참여 제도도 확대됐다. 기업들은 인공지능(AI)과 스마트 안전장비를 도입하고 원·하청 공동 안전관리에도 나섰다. 그러나 대형 사고는 다시 발생했다. 남도일보는 '그 사건...",
-   "url": "https://www.namdonews.com/news/articleView.html?idxno=924872",
-   "source": "남도일보",
-   "published": "2026-09-30T17:38+09:00",
-   "cat": "sev",
-   "id": "5c8b08f75ea2",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "미추홀구, 직원 대상 중대재해 예방교육 실시",
-   "summary": "미추홀구는 지난 30일 구청 대회의실에서 소속 직원을 대상으로 '2026년 하반기 중대재해 예방 교육'을 실시했다. / 미추홀구 미추홀구가 현장에서 발생할 수 있는 위험요인을 사전에 점검하고 중대재해 예방을 위한...",
-   "url": "http://www.newstown.co.kr/news/articleView.html?idxno=717272",
-   "source": "newstown.co.kr",
-   "published": "2026-09-30T17:37+09:00",
-   "cat": "tech",
-   "id": "11d9173b1ec8",
-   "related": [
-    {
-     "source": "라이브뉴스",
-     "url": "https://www.livesnews.com/news/article.html?no=64620",
-     "title": "미추홀구, 관리감독자·건설현장 담당자 대상 중대재해 예방교육"
-    }
-   ],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "한국산업단지공단·한국기술교육대, 산업단지 안전관리 및 인력양성 업...",
-   "summary": "산업단지 중소기업의 안전관리 인력 부족 문제를 해결하기 위해 한국산업단지공단과 한국기술교육대학교가... 지원하는 산업통상자원부 산하 공공기관이며, 한국기술교육대학교는 고용노동부가 설립해 공학 실습 및...",
-   "url": "https://www.ekn.kr/web/view.php?key=20260930026540682",
-   "source": "에너지경제",
-   "published": "2026-09-30T17:30+09:00",
-   "cat": "law",
-   "id": "5ba99025c8d1",
-   "related": [
-    {
-     "source": "cnbnews.com",
-     "url": "https://www.cnbnews.com/news/articleView.html?idxno=1017750",
-     "title": "한국산업단지공단, '산업단지 안전관리ㆍ인력 양성 협력' 업무협약 체결"
-    },
-    {
-     "source": "kyosu.net",
-     "url": "https://www.kyosu.net/news/articleView.html?idxno=210799",
-     "title": "한기대-한국산업단지공단, 산업단지 안전관리·인력양성 맞손"
-    },
-    {
-     "source": "노컷뉴스",
-     "url": "https://n.news.naver.com/mnews/article/079/0004194720?sid=102",
-     "orig": "https://www.nocutnews.co.kr/news/6585780?utm_source=naver&utm_medium=article&utm_campaign=20261001015912",
-     "title": "한국기술교육대·산업단지공단, 산단 안전관리 및 인재양성 '맞손'"
-    }
-   ],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "동서발전, 울산 본사서 '인권경영 실무회의'·'수소산업 포럼' 연속 개최",
-   "summary": "한국동서발전(사장 권명호)은 30일 오후 1시 울산 중구 본사에서 근로복지공단, 한국산업안전보건공단, 한국산업인력공단, 한국석유공사 등 울산혁신도시 내 4개 공공기관과 함께 '울산혁신도시 공공기관 인권경영...",
-   "url": "https://www.pressman.kr/news/articleView.html?idxno=103841",
-   "source": "pressman.kr",
-   "published": "2026-09-30T17:30+09:00",
-   "cat": "tech",
-   "id": "745ee2586e67",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "대구 서구청, 상반기 이어 하반기 작업환경측정 완수… 산업재해 예방 ...",
-   "summary": "법정 의무 절차인 작업환경측정은 '산업안전보건법' 제125조에 의거해 작업 과정에서 발생하는 소음, 분진... 특히 이번 측정은 신뢰도를 높이기 위해 고용노동부 평가 A등급 이상의 작업환경측정 전문기관과 합동으로...",
-   "url": "https://www.mhns.co.kr/news/articleView.html?idxno=762283",
-   "source": "문화뉴스",
-   "published": "2026-09-30T17:28+09:00",
-   "cat": "law",
-   "id": "3fc47d5b164c",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "인천신항서 30대 노동자 트레일러에 치여 '중상'",
-   "summary": "사고 당시 신호수가 없던 것으로 알려져 중대재해처벌법 적용 가능성까지 제기되는 상황입니다. 인천신항의 한진인천컨테이너터미널 모습. (사진=뉴시스) 30일 경찰에 따르면 전날 오후 3시30분쯤 인천 연수구 송도동의...",
-   "url": "http://www.newstomato.com/ReadNews.aspx?no=1315294&inflow=N",
-   "source": "뉴스토마토",
-   "published": "2026-09-30T17:12+09:00",
-   "cat": "acc",
-   "id": "861776ff59a7",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "경북교육청, 노사 손잡고 산업재해 예방…현장 안전관리 강화",
-   "summary": "경북교육청은 30일 본청 행정지원동 화백관에서 '제16회 산업안전보건위원회'를 열고 현업업무종사자의 안전·보건을 위한 현장 개선 방안을 논의했다. 산업안전보건위원회는 '산업안전보건법'에 따라 사업장의 안전...",
-   "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4085839",
-   "source": "경북일보",
-   "published": "2026-09-30T17:10+09:00",
-   "cat": "hlt",
-   "id": "fda0f41d0fd7",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "상가 공사현장서 용접 중 H빔에 깔려…60대 하청직원 사망",
-   "summary": "경찰은 산업현장에서 발생한 사망 사고인 만큼 부검 등 기초 조사를 마쳐 해당 사건을 경기남부경찰청 중대재해수사팀으로 이관할 예정이다. 노동 당국은 현장에 작업 중지 조치를 내리고, 산업안전보건법과...",
-   "url": "https://n.news.naver.com/mnews/article/079/0004194406?sid=102",
-   "source": "노컷뉴스",
-   "published": "2026-09-30T17:03+09:00",
-   "cat": "sev",
-   "id": "b954c8226023",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": [],
-   "orig": "https://www.nocutnews.co.kr/news/6585325?utm_source=naver&utm_medium=article&utm_campaign=20260930050201"
-  },
-  {
-   "title": "[저탄소·AI안전관리 인증] 탄소는 줄이고 위험은 미리 막고…'실천형 ...",
-   "summary": "기후 위기와 중대재해 대응이 기업과 공공기관 핵심 경영과제로 부상하면서 ESG 경영의 무게중심도 '선언'에서 '실행'으로 이동하고 있다. ESG 보고서를 작성하고 목표를 제시하는 것을 넘어 실제 현장에서 탄소를 얼마나...",
-   "url": "https://www.etnews.com/20260929000228",
-   "source": "전자신문",
-   "published": "2026-09-30T17:01+09:00",
-   "cat": "tech",
-   "id": "bd78d4539cb1",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "[저탄소·AI안전관리 인증] “탄소 줄이고 위험은 미리 찾는다”…복합...",
-   "summary": "도시안전기술박람회에서는 저탄소와 AI 안전 분야 우수기관을 조명할 계획이다. 저탄소인증 2년 연속 획득... 김 부회장은 “앞으로 스마트시티와 국제 도시협력 사업에 참여하려면 탄소 감축 수준과 AI 시스템의 안전성을...",
-   "url": "https://www.etnews.com/20260929000231",
-   "source": "전자신문",
-   "published": "2026-09-30T17:01+09:00",
-   "cat": "tech",
-   "id": "7889ee8c5265",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "[저탄소·AI안전관리 인증] 도시재생안전협회·전자신문, '제1회 대한민...",
-   "summary": "이에 따라 단순한 명예성 시상이 아니라 저탄소 경영 지속성, AI 기반 안전관리 역량, 공공기관의 사회적 책임과 상생 실적을 객관적으로 확인한 기관에 수여된다는 점에서 의미가 크다. 도시재생안전협회 관계자는...",
-   "url": "https://www.etnews.com/20260929000230",
-   "source": "전자신문",
-   "published": "2026-09-30T17:01+09:00",
-   "cat": "tech",
-   "id": "cfab21c1f014",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "동서발전, 울산 공공기관 인권경영 협의체 운영…지역사회 인권경영활...",
-   "summary": "ⓒ한국동서발전 한국동서발전은 30일 오후 1시 울산 중구 본사에서 근로복지공단·한국산업안전보건공단·한국산업인력공단·한국석유공사 5개 기관과 함께 '울산혁신도시 공공기관 인권경영 실무운영회의'를...",
-   "url": "https://sports.hankooki.com/news/articleView.html?idxno=6940911",
-   "source": "한국아이닷컴",
-   "published": "2026-09-30T17:00+09:00",
-   "cat": "tech",
-   "id": "974f6138d478",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "경남 건설업계 \"노후시설 보수 재원 확보·관급자재 발주 개선해야\"",
-   "summary": "경남 건설업계가 노후 기반시설 보수 재원 확보를 위한 법 개정과 불합리한 관급자재 발주 관행 개선을... 또 산업안전보건관리비와 산업재해보험료를 반영하지 않으면 건설업체에 안전관리 비용을 전가하게 된다고...",
-   "url": "https://www.idomin.com/news/articleView.html?idxno=2016017",
-   "source": "경남도민일보",
-   "published": "2026-09-30T16:56+09:00",
-   "cat": "law",
-   "id": "676e3737098d",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "[포토뉴스]축산물품질평가원, '3분기 산업안전보건위원회' 30일 개최",
-   "summary": "박원식 기자 isis1964@naver.com",
-   "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4109596",
-   "source": "bbsi.co.kr",
-   "published": "2026-09-30T16:56+09:00",
-   "cat": "hlt",
-   "id": "e67254c04ae7",
-   "related": [
-    {
-     "source": "bokuennews.com",
-     "url": "http://www.bokuennews.com/news/article.html?no=284996",
-     "orig": "http://www.bokuennews.com/news/article.html?no=284996",
-     "title": "축산물품질평가원, 3분기 산업안전보건위원회 개최"
-    },
-    {
-     "source": "kyeonggi.com",
-     "url": "https://n.news.naver.com/mnews/article/666/0000125740?sid=102",
-     "orig": "https://www.kyeonggi.com/article/20261001580406",
-     "title": "연천군, 2026년 3분기 산업안전보건위원회 개최"
-    }
-   ],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "산림사업장 벌목·집재 안전관리 강화…29개 국유림영림단 대상 교육",
-   "summary": "담당자는 안전관리자나 보건관리자 자격을 갖추거나 고용노동부 장관이 정한 안전보건교육을 이수해야 한다. 벌목작업의 경우 작업자 간 안전거리 확보와 위험구역 통제가 주요 예방수칙으로 제시된다. 한국산업안전보건...",
-   "url": "https://idsn.co.kr/news/view/1065599266707319",
-   "source": "idsn.co.kr",
-   "published": "2026-09-30T16:50+09:00",
-   "cat": "law",
-   "id": "0adbc739cb10",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "‘첫 노동운동가 출신’ 박승흡 복지공단 이사장… 첫 과제는 산재 승인",
-   "summary": "불필요한 절차와 지연을 줄이고, 업무상 질병 조사와 판정 역량을 끌어올리겠습니다.” 30일 제11대 근로복지공단 이사장으로 취임한 박승흡 신임 이사장이 취임 일성으로 산재 승인 제도 개선을 제시했다. 공단 설립...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004666921?sid=102",
-   "source": "서울경제",
-   "published": "2026-09-30T16:48+09:00",
-   "cat": "hlt",
-   "id": "cbcd732f77dc",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": [],
-   "orig": "https://www.sedaily.com/article/20096678?ref=naver"
-  },
-  {
-   "title": "[2026 국감 프리뷰⑤] HD현대중공업 끊이지 않는 중대재해, 정기선표 '안...",
-   "summary": "-글 싣는 순서 ⑤ HD현대중공업 끊이지 않는 중대재해, 정기선표 '안전경영' 국감서 질타받나 ⑥ IBK기업은행 장민영 호된 국감 신고식 예고, 잇단 대형 금융사고에 내부통제 노력 무색 ⑦ KT 개인정보 유출 1년 뒤 보안...",
-   "url": "https://www.businesspost.co.kr/BP?command=article_view&num=448316",
-   "source": "비즈니스포스트",
-   "published": "2026-09-30T16:46+09:00",
-   "cat": "law",
-   "id": "a13744b71b6f",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "용인 상가 신축현장서 H빔 넘어져 60대 작업자 사망",
-   "summary": "경찰은 산업현장에서 발생한 사망 사고인 만큼 기초 조사를 마치는 대로 사건을 관할 용인동부경찰서에서 경기남부경찰청 중대재해수사팀으로 이관할 예정이다. 노동 당국도 사고 발생 후 현장에 작업 중지 조치를...",
-   "url": "https://n.news.naver.com/mnews/article/001/0016347913?sid=102",
-   "source": "연합뉴스",
-   "published": "2026-09-30T16:43+09:00",
-   "cat": "sev",
-   "id": "a6a1faf44fc5",
-   "related": [
-    {
-     "source": "경기신문",
-     "url": "https://www.kgnews.co.kr/news/article.html?no=913613",
-     "title": "용인 상가 신축 공사장서 60대 작업자 사망…H빔에 깔려"
-    },
-    {
-     "source": "gokorea.kr",
-     "url": "https://www.gokorea.kr/news/articleView.html?idxno=880096",
-     "title": "용인 신축 공사 현장서 H빔 붕괴, 60대 작업자 사망…산업안전 수칙 위..."
-    },
-    {
-     "source": "KBS",
-     "url": "https://n.news.naver.com/mnews/article/056/0012265612?sid=102",
-     "title": "용인 상가 신축현장서 H빔 넘어져 60대 작업자 숨져",
-     "orig": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8674693&ref=A"
-    },
-    {
-     "source": "서울경제",
-     "url": "https://n.news.naver.com/mnews/article/011/0004666949?sid=102",
-     "title": "용인 상가 신축현장서 H빔 넘어져…60대 작업자 사망",
-     "orig": "https://www.sedaily.com/article/20096724?ref=naver"
-    },
-    {
-     "source": "kyeonggi.com",
-     "url": "https://n.news.naver.com/mnews/article/666/0000125569?sid=102",
-     "title": "용인 신축 공사장서 철골 구조물 넘어져…60대 작업자 사망",
-     "orig": "https://www.kyeonggi.com/article/20260930580426"
-    },
-    {
-     "source": "세이프타임즈",
-     "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=245975",
-     "title": "[안전상황실·1일] 용인 상가 신축현장서 H빔 전도 … 60대 근로자 '사망..."
-    },
-    {
-     "source": "뉴스1",
-     "url": "https://n.news.naver.com/mnews/article/421/0009201711?sid=102",
-     "title": "용인 아파트 상가 신축현장서 H빔 넘어져…60대 사망",
-     "orig": "https://www.news1.kr/local/gyeonggi/6306532"
-    }
-   ],
-   "day": "2026-09-30",
-   "watch": [],
-   "orig": "https://www.yna.co.kr/view/AKR20260930158500061?input=1195m"
-  },
-  {
-   "title": "예산군, '현장 위험요인 사전 차단'... 사업장 안전보건 협의체 가동",
-   "summary": "충남도 예산군은 근로자의 산업재해와 안전사고를 선제적으로 차단하고 쾌적한 일터 환경을 조성하기 위해... 따른 중대사고 예방을 핵심 안전 관리 과제로 다뤘다. 물품 입출고가 잦은 편의점 현장에서는 상품을 진열하고...",
-   "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=506582",
-   "source": "newsworker.co.kr",
-   "published": "2026-09-30T16:40+09:00",
-   "cat": "tech",
-   "id": "40f43c1734b3",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "국민의힘 김정재 “도로공사, 사망사고 내고도 또 공사 따냈다…5곳 8건...",
-   "summary": "정부는 2025년 10월 '공사계약 종합심사낙찰제 심사기준'을 개정해 중대재해 발생업체에 대한 감점제도를 신설했다. 산업안전보건법상 안전·보건조치 의무 위반이...",
-   "url": "http://www.breaknews.com/1240111",
-   "source": "브레이크뉴스",
-   "published": "2026-09-30T16:34+09:00",
-   "cat": "sev",
-   "id": "6589a7b503c8",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "항만 통합·트램·에너지공기업 재편…울산 현안 줄줄이 '국감대'",
-   "summary": "이어 근로복지공단, 한국산업안전보건공단, 한국산업인력공단 등 울산 우정혁신도시에 본사를 둔 노동 분야 공공기관들도 감사 대상에 포함됐다. 울산시교육청에 대한 국회 교육위원회 감사도 다음 달 20~21일 중 진행될...",
-   "url": "https://www.iusm.co.kr/news/articleView.html?idxno=1068596",
-   "source": "울산매일",
-   "published": "2026-09-30T16:32+09:00",
-   "cat": "law",
-   "id": "a5641ac3662d",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "진보당 경남도당, 오뚜기SF 공장 끼임 사고 철저 조사 촉구",
-   "summary": "또 \"지난 7월 HL만도에서도 설비를 점검하던 하청노동자가 끼임사고로 숨지고 이후 노동부 감독에서는 끼임 위험 관련 안전보건규칙 위반만 26건이 적발됐다. 비슷한 사고가 반복되고 있다\"며 \"AI와 자동화 기술을...",
-   "url": "https://n.news.naver.com/mnews/article/003/0014224705?sid=102",
-   "source": "뉴시스",
-   "published": "2026-09-30T16:26+09:00",
-   "cat": "acc",
-   "id": "04cc9d11f151",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": [],
-   "orig": "https://www.newsis.com/view/NISX20260930_0003809280"
-  },
-  {
-   "title": "사후 처벌에 갇힌 땜질식 산재 대책…면피용 ‘안전 서류’만 수북",
-   "summary": "30일 노동법 전문가들에 따르면 생산 현장의 산재를 줄이기 위한 중대재해처벌법 시행 이후 기업들이 안전 예산을 편성하고 관련 조직을 꾸리는 데 공을 들이고 있지만, 이러한 조치가 현장의 실질적인 사고 예방으로...",
-   "url": "https://www.dt.co.kr/article/12086721?ref=naver",
-   "source": "디지털타임스",
-   "published": "2026-09-30T16:20+09:00",
-   "cat": "acc",
-   "id": "ae573a0e8cbd",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "“다친 곳에서 또 다친다”…동원·하림 ‘산재 지뢰밭’",
-   "summary": "식료품 제조업 산재 승인 건수는 동원F&B에 이어 CJ제일제당(92건), 삼구에프에스(85건), 하림(79건), 하이트진로(73건), 롯데제과(62건), 푸드웨어(49건), 파리크라상(48건), SPC삼립(30건) 순으로 많았다. 동원F&B의 산재...",
-   "url": "https://n.news.naver.com/mnews/article/029/0003050757?sid=101",
-   "source": "디지털타임스",
-   "published": "2026-09-30T16:20+09:00",
-   "cat": "acc",
-   "id": "4e820f5c0ad0",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": [],
-   "orig": "https://www.dt.co.kr/article/12086720?ref=naver"
-  },
-  {
-   "title": "고소작업차 업체 대표, 끼임 사고로 사망…중대재해는 미적용",
-   "summary": "경찰은 사고 발생한 장소가 개인 업장인 점을 토대로 산업재해 법규나 중대재해처벌법 등은 적용되지 않는 것으로 보고, CCTV 등 분석과 현장 감식을 통해 정확한 사고 경위를 파악할 방침이다.",
-   "url": "https://n.news.naver.com/mnews/article/079/0004194372?sid=102",
-   "source": "노컷뉴스",
-   "published": "2026-09-30T16:13+09:00",
-   "cat": "sev",
-   "id": "2cd6d05846c3",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": [],
-   "orig": "https://www.nocutnews.co.kr/news/6585267?utm_source=naver&utm_medium=article&utm_campaign=20260930041300"
-  },
-  {
-   "title": "오뚜기SF 노동자 사망에 진보당 경남도당 \"노동자 안전기술도 강화해야...",
-   "summary": "논평에서는 7월 HL만도에서 설비를 점검하던 하청노동자가 끼임사고로 숨진 사례도 언급했다. 도당은 사고 이후 노동부 감독에서 끼임 위험과 관련한 안전보건규칙 위반 26건이 적발됐다며 비슷한 사고가 반복되는 점을...",
-   "url": "https://www.idomin.com/news/articleView.html?idxno=2016001",
-   "source": "경남도민일보",
-   "published": "2026-09-30T16:12+09:00",
-   "cat": "sev",
-   "id": "cb8f4b6ad884",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "충남교육청, 현장 중심 위험성평가로 학교 안전관리 강화",
-   "summary": "주요 내용으로는 학교 현장 맞춤형 위험 요인 감소 대책, 우수 개선 조치 사례, 산업안전보건법 의무 이행 사항 등이 다뤄졌다. 충남교육청은 위험성평가를 위험요인 발굴에 그치지 않고 개선 조치로 연결하는 데 중점을...",
-   "url": "https://www.newstnt.com/news/articleView.html?idxno=720866",
-   "source": "newstnt.com",
-   "published": "2026-09-30T16:08+09:00",
-   "cat": "hlt",
-   "id": "587a0944fbde",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "현대로템, 항공우주 생산기지 청사진…'AI·로봇' 스마트팩토리로 승부",
-   "summary": "AI 기반 스마트팩토리 기술을 항공우주 생산공정에 적용해 품질과 안전관리 역량을 높이고 고위험 공정을 자동화한다는 계획이다. 작업자의 위험 노출을 줄이는 동시에 안전사고로 인한 개발·생산 차질을 예방하는 데도...",
-   "url": "https://www.asiatoday.co.kr/kn/view.php?key=20260930010010820",
-   "source": "아시아투데이",
-   "published": "2026-09-30T16:06+09:00",
-   "cat": "tech",
-   "id": "9931f51ac82d",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "아에르웍스, 산업현장 화재·한랭질환 예방 FW 안전복 출시",
-   "summary": "고용노동부 통계에 따르면 올해 상반기 제조업 산재 사망자는 92명으로 전년 동기 대비 37.3%(25명) 늘었다. 연속된 화재·폭발 재해가 주요 사유로 지목됐다. 산업계 안전 경각심이 고조되면서 워크웨어 업계도 동절기 방호...",
-   "url": "http://www.beyondpost.co.kr/view.php?ud=202609301404269899aeda69934_30",
-   "source": "비욘드포스트",
-   "published": "2026-09-30T16:02+09:00",
-   "cat": "tech",
-   "id": "b4a003e18d0c",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "3명 숨진 대원산업 화재 조사 한 달째 감감… 유족·지원모임 진상 규명...",
-   "summary": "민주노총 세종충남본부, 대전충청이주인권운동연대, 충남노동건강인권센터 등으로 구성된 ‘대원산업 중대재해 피해자 가족 지원모임’(이하 지원모임)은 30일 오전 고용노동부 천안지청 앞에서 기자회견을 열어...",
-   "url": "https://www.hani.co.kr/arti/area/chungcheong/1280171.html",
-   "source": "한겨레",
-   "published": "2026-09-30T16:00+09:00",
-   "cat": "sev",
-   "id": "5c1b29d2722f",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "롯데웰푸드, 국내 7개 공장 ‘글로벌 해썹’ 인증…수출 식품 안전관리...",
-   "summary": "기존 HACCP 체계가 식품 제조 과정에서 발생할 수 있는 위해요소 관리에 초점을 맞췄다면 글로벌 해썹은 식품방어와 식품사기 예방, 식품안전문화, 식품안전경영 등까지 관리 범위를 확대했다. 고의적이거나 의도적인...",
-   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065595840452098",
-   "source": "megaeconomy.co.kr",
-   "published": "2026-09-30T15:52+09:00",
-   "cat": "tech",
-   "id": "437a6b52ccb9",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "\"군포산업진흥원과 수원병원, 금속가공 소상공인 작업환경 개선",
-   "summary": "개선, 직업병 조기 발견을 위한 ‘통합 건강 보건 지원사업‘으로 산업재해 위험도를 44.8% 감소시키는 성과를 거뒀다. 진흥원과 경기도 노동자건강증진센터는 2023년부터 금속가공 소상공인의 산업재해 및 직업병 예방을...",
-   "url": "https://www.viva100.com/article/20260930501256",
-   "source": "브릿지경제",
-   "published": "2026-09-30T15:48+09:00",
-   "cat": "hlt",
-   "id": "69246cfe4df3",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "충남교육청, 1·2차 현장점검으로 안전망 강화…맞춤형 대책 논의",
-   "summary": "위험성평가는 관내 학교를 대상으로 1·2차 현장점검이 이뤄졌으며, 이를 바탕으로 학교별 맞춤형 위험 요인 감소 대책, 우수 개선 사례, 산업안전보건법 의무 이행 사항 등이 보고회에서 공유됐다. 조성구 안전총괄과장은...",
-   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3709571",
-   "source": "국제뉴스",
-   "published": "2026-09-30T15:40+09:00",
-   "cat": "law",
-   "id": "fe5d48b97fdf",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "[포토뉴스] 동부지방산림청, 국유림영림단 대상 안전보건교육",
-   "summary": "동부지방산림청(청장:남송희)은 30일 정선군 임계면 백두대간생태수목원에서 29개 국유림영림단 단장들을 대상으로 산업재해 예방을 위한 안전보건교육과 소통간담회를 실시했다.",
-   "url": "https://www.kwnews.co.kr/article/20260930500968",
-   "source": "강원일보",
-   "published": "2026-09-30T15:40+09:00",
-   "cat": "hlt",
-   "id": "a50e116eb7e4",
-   "related": [
-    {
-     "source": "뉴스1",
-     "url": "https://www.news1.kr/local/kangwon/6306458",
-     "title": "\"벌목·집재작업 사고 막는다\"…동부산림청, 국유림영림단 안전교육"
-    }
-   ],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "한국청소년활동진흥원, AI로 현장 위험요인 분석…안전관리 방식 개선 ...",
-   "summary": "행정안전부와 한국지능정보사회진흥원(NIA)의 ‘AI 챔피언’ 블루 인증을 받은 직원 3명이 ‘AX 리더’로 참여해 각각 챌린저 4명의 기술·데이터 관련 문제 해결을 돕는다. AX 관련 스타트업 현업 팀장과 최고데이터책임자...",
-   "url": "http://www.beyondpost.co.kr/view.php?ud=2026093015363153646cf2d78c68_30",
-   "source": "비욘드포스트",
-   "published": "2026-09-30T15:40+09:00",
-   "cat": "tech",
-   "id": "e83382bada82",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "대형 건설사 사망사고 3건 중 2건은 상위 7개사···5년간 121명 사망",
-   "summary": "노동자도 최근 3년간 3명에 달했습니다. 김주영 의원은 \"안전을 선도해야 할 대형 건설사 현장에서 추락과 붕괴 같은 사고가 해마다 반복되고 있다는 점을 무겁게 받아들여야 한다\"며 \"특히 같은 기업에서 사망사고...",
-   "url": "https://n.news.naver.com/mnews/article/657/0000055837?sid=102",
-   "source": "dgmbc.com",
-   "published": "2026-09-30T15:36+09:00",
-   "cat": "sev",
-   "id": "338784c670a7",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": [],
-   "orig": "https://dgmbc.com/NewsArticle/864647"
-  },
-  {
-   "title": "울산혁신도시 공공기관, 인권경영 실무회의…내년 운영계획 수립",
-   "summary": "회의에는 동서발전과 근로복지공단, 한국산업안전보건공단, 한국산업인력공단, 한국석유공사의 인권경영 실무담당자 11명이 참석했다. 참석자들은 기관별 올해 인권 분야 운영 사례를 발표하고 개선 방안을 논의해...",
-   "url": "https://www.news1.kr/local/ulsan/6306276",
-   "source": "뉴스1",
-   "published": "2026-09-30T15:35+09:00",
-   "cat": "tech",
-   "id": "7c3a405448c1",
-   "related": [
-    {
-     "source": "뉴시스",
-     "url": "https://www.newsis.com/view/NISX20260930_0003809110",
-     "title": "울산혁신도시 5개 공공기관, 인권경영 계획 머리 맞댔다"
-    },
-    {
-     "source": "천지일보",
-     "url": "https://www.newscj.com/news/articleView.html?idxno=3436813",
-     "title": "동서발전, 공공기관 인권경영 사례 공유… 내년 운영계획 수립"
-    }
-   ],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "대전 중구, AI로 위험성평가 고도화…직원 96명 실무교육",
-   "summary": "이번 교육은 급변하는 업무 환경에 대응해 행정 효율성을 높이고, 중대재해 예방의 핵심 절차인 위험성평가에 AI 기술을 접목하기 위해 마련됐다. 재난안전과 안전관리자가 진행한 집체교육에서는 △작업내용을 활용한...",
-   "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1102589",
-   "source": "ccdn.co.kr",
-   "published": "2026-09-30T15:30+09:00",
-   "cat": "tech",
-   "id": "6ea20b6cc656",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "새 화학물질서 ‘급성독성·눈 손상’ 위험…노동자 노출 주의",
-   "summary": "고용노동부는 오늘(30일) 신규화학물질 63종의 유해성과 위험성을 공표하고 해당 물질을 취급하는... 노동부는 신규 화학물질이 산업현장에 사용되기 전에 유해성과 위험성을 파악하고 이에 맞는 안전수칙을 지키는 것이...",
-   "url": "https://n.news.naver.com/mnews/article/374/0000535603?sid=101",
-   "source": "SBS",
-   "published": "2026-09-30T15:24+09:00",
-   "cat": "law",
-   "id": "27422845f318",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": [],
-   "orig": "https://biz.sbs.co.kr/article_hub/20000337562?division=NAVER"
-  },
-  {
-   "title": "60세 이상 산재 신청 늘지만 승인율 하락…3년 새 7.3%p↓",
-   "summary": "유형별로는 업무상 질병의 승인율 하락이 전체 승인율 감소에 영향을 미친 것으로 나타났다. 고령 노동자의 경우 업무상 사고보다 질병에서 업무 관련성을 인정받는 비율이 낮았다. 박해철 의원은 \"고령 노동자의...",
-   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5067460",
-   "source": "shinailbo.co.kr",
-   "published": "2026-09-30T15:20+09:00",
-   "cat": "hlt",
-   "id": "5094b60c703c",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "청년 산재 집중된 물류 현장…로봇 투자 본격화",
-   "summary": "중대재해처벌법 시행으로 현장책임자를 넘어 경영책임자의 안전보건 확보 의무가 강화되면서다. 법 시행 이후 관련 판결에서는 기업이 안전보건관리체계를 제대로 갖추고 이행됐는지가 주요 쟁점으로 다뤄지고 있다....",
-   "url": "https://www.m-i.kr/news/articleView.html?idxno=2001207",
-   "source": "m-i.kr",
-   "published": "2026-09-30T15:16+09:00",
-   "cat": "tech",
-   "id": "94a7d4ac625d",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "경북교육청, 교원·발명·유아·산업안전 현장 지원체계 강화",
-   "summary": "본청 행정지원동 화백관에서는 '제16회 산업안전보건위원회'를 개최해 현업업무종사자의 안전과 건강 보호 방안을 논의했다. 식생활교육관 조리실 후드․덕트 청소 대행과 현업업무종사자 의약외품 사용 관련 안내...",
-   "url": "http://www.sisafocus.co.kr/news/articleView.html?idxno=365633",
-   "source": "sisafocus.co.kr",
-   "published": "2026-09-30T15:14+09:00",
-   "cat": "hlt",
-   "id": "3b2bd90fe815",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "검찰, '중처법 위반' 징역 김철희 전 대표 5년 구형…세아베스틸, '안전...",
-   "summary": "철강 사업을 하는 세아베스틸이 중대재해 재발 방지를 위해 안전관리 체계를 전면 재정비하고 설비·시스템·인력 투자를 확대하고 있다. 2023~2024년 안전 분야에 1431억원을 집행한 데 이어 2025~2026년에도 1100억원...",
-   "url": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065589555138955",
-   "source": "megaeconomy.co.kr",
-   "published": "2026-09-30T15:10+09:00",
-   "cat": "sev",
-   "id": "6d819dd5f566",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "천안 화재사건 필리핀 유가족 \"죽은 형은 우리가족의 희망이었다\"",
-   "summary": "▲ 대원산업중대재해피해자가족지원 모임은 30일 오전 10시 30분 고용노동부 천안지청 앞에서 기자회견을 열었다. ⓒ 이재환 지난 8월 말 충남 천안시에서 발생한 대원산업 화재 사고와 관련해 화재로 사망한 외국인...",
-   "url": "https://n.news.naver.com/mnews/article/047/0002530766?sid=100",
-   "source": "오마이뉴스",
-   "published": "2026-09-30T15:06+09:00",
-   "cat": "sev",
-   "id": "b9b7307bc188",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": [],
-   "orig": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003271556&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news"
-  },
-  {
-   "title": "\"형은 왜 다른 공장에서 일했나\"…천안 폭발사고 유족 진상규명 촉구",
-   "summary": "30일 고용노동부 천안지청 앞에서는 대원산업 중대재해 진상규명을 촉구하는 기자회견이 열렸다. 피해자 가족 지원모임이 주최한 이날 기자회견에는 조이 씨의 아버지 로만 칸토 씨(66)와 동생 렉시발 씨도 참석했다....",
-   "url": "https://www.news1.kr/local/daejeon-chungnam/6306199",
-   "source": "뉴스1",
-   "published": "2026-09-30T15:04+09:00",
-   "cat": "sev",
-   "id": "4b44d7719803",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "아에르웍스, 겨울철 산재 예방 위한 FW 안전 워크웨어 제품군 공급",
-   "summary": "고용노동부 자료에 따르면 올해 상반기 제조업 사고 사망자는 92명으로 전년 동기 대비 37.3%(25명) 증가했다. 대규모 폭발과 화재 재해가 주된 사망 요인으로 집계됐다. 환경 변화에 발맞춰 기능성 작업복 시장도 겨울철...",
-   "url": "https://www.thepowernews.co.kr/view.php?ud=2026093014022048259aeda69934_7",
-   "source": "thepowernews.co.kr",
-   "published": "2026-09-30T15:00+09:00",
-   "cat": "tech",
-   "id": "bb2f23d33c8d",
-   "related": [
-    {
-     "source": "서울경제TV",
-     "url": "https://www.sentv.co.kr/article/view/sentv202609300193",
-     "title": "아에르웍스, 겨울철 산재 예방 위한 ‘2026 FW 워크웨어’ 라인업 강화"
-    }
-   ],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "‘노사관계 중요’ 한진, 부사장에 노동부 출신 최종석 CSO 발탁",
-   "summary": "2022년 1월 중대재해처벌법이 시행되면서 일터에서 사망사고 등 중대재해가 나면 경영책임자까지 처벌받을 수 있게 됐고, 이를 계기로 안전을 전담하는 임원(CSO)을 따로 선임하는 기업이 늘었다. 최 부사장은 CSO를...",
-   "url": "https://www.fntimes.com/html/view.php?ud=202609301452437411fa6b69a559_18",
-   "source": "한국금융신문",
-   "published": "2026-09-30T14:58+09:00",
-   "cat": "law",
-   "id": "09a344d85bcc",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "[2026 국감 이슈] 도로공사 유지보수 사망사고 4건…안전관리자는 모두...",
-   "summary": "이번 사고 통계는 사고 발생일이 아닌 2021~2025년 산재 승인 기준이다. 사망사고 사례에 2020년 발생 사고가 포함된 이유다. 공사 98.7%가 50억원 미만…금액 기준 안전관리 한계 전체 유지보수공사에서도 안전관리자...",
-   "url": "http://www.newslock.co.kr/news/articleView.html?idxno=137175",
-   "source": "newslock.co.kr",
-   "published": "2026-09-30T14:58+09:00",
-   "cat": "sev",
-   "id": "13fa4d89540c",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "[패트롤] 경북도-경북교육청",
-   "summary": "경북교육청은 30일 본청 행정지원동 화백관에서 '제16회 산업안전보건위원회'를 열고 교육 현장의 안전·보건 개선 방안을 논의했다. 산업안전보건위원회는 산업안전보건법에 따라 사업장의 안전과 근로자 건강에...",
-   "url": "https://www.ekn.kr/web/view.php?key=20260930027550273",
-   "source": "에너지경제",
-   "published": "2026-09-30T14:58+09:00",
-   "cat": "hlt",
-   "id": "a1f08f5ca4f3",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "대원산업 중대재해 한 달 \"철저한 진상규명·재발방지대책 마련해야\"",
-   "summary": "대원산업 중대재해 피해자 가족 지원모임(민주노총 세종충남본부, 아산이주노동자센터, 이주노동법률지원센터 소금꽃나무, 오산이주노동자센터, 대전충청이주인권운동연대, 충남노동건강인권센터 새움터, 노동당...",
-   "url": "http://worknworld.kctu.org/news/articleView.html?idxno=510064",
-   "source": "worknworld.kctu.org",
-   "published": "2026-09-30T14:50+09:00",
-   "cat": "law",
-   "id": "0919fab51175",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "수사지휘 대신 '직권 조언'…'중대재해' 등 특사경에 검사 관여 어디까...",
-   "summary": "중대재해처럼 특사경과 검사의 협업이 잦았던 분야에서는 '지도·조언'이 어느 범위에서 이뤄지느냐에 따라 수사 실무에도 상당한 영향을 미칠 전망이다. 30일 법조계에 따르면 다음달 2일 시행되는 개정 형사소송법은...",
-   "url": "https://n.news.naver.com/mnews/article/014/0005583004?sid=102",
-   "source": "파이낸셜뉴스",
-   "published": "2026-09-30T14:48+09:00",
-   "cat": "sev",
-   "id": "cba29edb92d4",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": [],
-   "orig": "https://www.fnnews.com/news/202609301421598046"
-  },
-  {
-   "title": "[뉴스워커_HJ중공업] 전국 건설현장에 'AI 통번역'…협력사와 안전관리...",
-   "summary": "회사의 안전보건 정책과 중점 추진 방향을 공유하고 협력사와 중대재해 예방체계를 점검하기 위해 마련됐다. 간담회에는 권태성 서울지방고용노동청장이 참석해 정부의 안전보건 정책과 산업안전 동향을 설명했다....",
-   "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=506539",
-   "source": "newsworker.co.kr",
-   "published": "2026-09-30T14:46+09:00",
-   "cat": "tech",
-   "id": "7e23877ca33c",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "경남건단련, 무분별한 관급자재 발주관행 공동대응키로",
-   "summary": "관리법) 개정안의 조속한 통과와 무분별한 관급자재 발주 관행 개선 방안에 대해 집중 논의했다. 강동국... 해당된다”며 “산업안전보건관리비와 산업재해보험료를 반영하지 않아 국민의 안전을 위협하고, 건설업체에...",
-   "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202609301058156870881",
-   "source": "대한경제",
-   "published": "2026-09-30T14:40+09:00",
-   "cat": "law",
-   "id": "40098cb26fa4",
-   "related": [
-    {
-     "source": "gnnews.co.kr",
-     "url": "https://www.gnnews.co.kr/news/articleView.html?idxno=646605",
-     "title": "경남건설단체연합회, 무분별한 관급자재 발주관행 공동대응키로"
-    }
-   ],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "철근 누락에 가덕도신공항·사망사고까지…국감 소환된 현대·대우·포스...",
-   "summary": "신안산선 시공현장에서는 중대재해사고가 잇따랐다. 지난 6월 서울 관악구 현장에서 하청 노동자 1명이 추락해 숨지는 등 신안산선 포스코이앤씨 공사현장에서는 2024년 10월 이후 총 4명의 노동자가 사망했다. 송도...",
-   "url": "https://www.mt.co.kr/estate/2026/09/30/2026093012275557690",
-   "source": "머니투데이",
-   "published": "2026-09-30T14:35+09:00",
-   "cat": "sev",
-   "id": "18956a15b6bb",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "동서발전, 울산혁신도시 공공기관 간 인권경영 협력 강화",
-   "summary": "한국동서발전(사장 권명호)은 30일 울산 중구 본사에서 근로복지공단, 한국산업안전보건공단, 한국산업인력공단, 한국석유공사와 함께 '울산혁신도시 공공기관 인권경영 실무운영회의'를 열었다고 밝혔다. 회의에는 5개...",
-   "url": "https://www.discoverynews.kr/news/articleView.html?idxno=1102947",
-   "source": "discoverynews.kr",
-   "published": "2026-09-30T14:28+09:00",
-   "cat": "tech",
-   "id": "80d1d279b60c",
-   "related": [
-    {
-     "source": "e-platform.net",
-     "url": "http://www.e-platform.net/news/articleView.html?idxno=105805",
-     "title": "동서발전, 울산혁신도시 공공기관과 함께 인권경영 협의체 운영"
-    },
-    {
-     "source": "매일경제",
-     "url": "https://www.mk.co.kr/article/12164837",
-     "title": "“인권경영활동 협력”…동서발전, 울산 공공기관 인권경영 협의체 운영"
-    },
-    {
-     "source": "epj.co.kr",
-     "url": "http://www.epj.co.kr/news/articleView.html?idxno=39492",
-     "title": "동서발전, 울산혁신도시 공공기관 인권경영 협의체 운영"
-    },
-    {
-     "source": "mcnews.co.kr",
-     "url": "http://mcnews.co.kr/86733",
-     "title": "동서발전, 울산혁신도시 공공기관 인권경영 협의체 운영"
-    },
-    {
-     "source": "한국경제",
-     "url": "https://www.hankyung.com/article/202609304924h",
-     "title": "동서발전, \"울산혁신도시 공공기관 인권경영 협의체 운영\""
-    },
-    {
-     "source": "연합뉴스",
-     "url": "https://www.yna.co.kr/view/AKR20260930129100057?input=1195m",
-     "title": "동서발전, 울산혁신도시 공공기관 인권경영 협의체 운영"
-    },
-    {
-     "source": "betanews.net",
-     "url": "https://www.betanews.net/article/view/beta202609300045",
-     "title": "[로컬 게시판/동서발전] '울산혁신도시 공공기관 인권경영 실무운영회의..."
-    },
-    {
-     "source": "이뉴스투데이",
-     "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2475682",
-     "title": "동서발전 등 울산 공공기관 5곳, 인권경영 협력 강화"
-    },
-    {
-     "source": "한국아이닷컴",
-     "url": "https://daily.hankooki.com/news/articleView.html?idxno=1410918",
-     "title": "동서발전 등 울산혁신도시 공공기관, 인권 경영 현황 종합 점검"
-    },
-    {
-     "source": "paxetv.com",
-     "url": "http://www.paxetv.com/news/articleView.html?idxno=283020",
-     "title": "한국동서발전, 울산 공공기관과 인권경영 협력 강화"
-    },
-    {
-     "source": "KPI뉴스",
-     "url": "https://www.kpinews.kr/newsView/1065595366374171",
-     "title": "동서발전, 울산혁신도시 공공기관 인권경영협의체 주관"
-    },
-    {
-     "source": "핀포인트뉴스",
-     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=491553",
-     "title": "동서발전, 울산혁신도시 인권경영 실무회의 개최"
-    },
-    {
-     "source": "cnbnews.com",
-     "url": "https://www.cnbnews.com/news/articleView.html?idxno=1017671",
-     "title": "동서발전, 울산혁신도시 공공기관 인권경영 실무회의 개최"
-    },
-    {
-     "source": "ujeil.com",
-     "url": "http://www.ujeil.com/news/articleView.html?idxno=392882",
-     "title": "울산혁신도시 공공기관, 인권경영 추진 머리 맞대"
-    },
-    {
-     "source": "경상일보",
-     "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1068608",
-     "title": "동서발전 등 5개 기관 '인권경영' 협력 강화"
-    },
-    {
-     "source": "중앙일보",
-     "url": "https://n.news.naver.com/mnews/article/025/0003555067?sid=101",
-     "title": "동서발전 등 울산 공공기관 5곳, 인권경영 협력 강화",
-     "orig": "https://www.joongang.co.kr/article/25466302"
-    }
-   ],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "고속도로 유지보수 산재 10곳 중 8곳 ‘안전관리자 없었다’…도로공사...",
-   "summary": "그러나 산재가 발생한 공사의 79.7%에서 안전관리자가 없었고, 확인된 사망사고 4건도 모두 미선임 현장에서 발생했다는 점은 현행 안전관리 방식의 실효성을 점검할 필요성을 보여준다. 더욱이 한 공사에서 최대 6건의...",
-   "url": "https://www.dailyt.co.kr/newsView/dlt202609300016",
-   "source": "dailyt.co.kr",
-   "published": "2026-09-30T14:26+09:00",
-   "cat": "law",
-   "id": "8de62c2d379c",
-   "related": [
-    {
-     "source": "뉴시스",
-     "url": "https://n.news.naver.com/mnews/article/003/0014224252?sid=102",
-     "title": "고속도로 유지보수 산재 공사 10곳 중 8곳 안전관리자 없이 작업",
-     "orig": "https://www.newsis.com/view/NISX20260930_0003808940"
-    },
-    {
-     "source": "경기신문",
-     "url": "https://www.kgnews.co.kr/news/article.html?no=913556",
-     "title": "강득구 국회의원 \"고속도로 유지보수 산재 10곳 중 8곳, 안전관리자 없..."
-    },
-    {
-     "source": "브레이크뉴스",
-     "url": "http://www.breaknews.com/1240377",
-     "orig": "http://www.breaknews.com/1240377",
-     "title": "고속도로 유지보수공사 산재 10곳 중 8곳 안전관리자 미선임"
-    },
-    {
-     "source": "naeil.com",
-     "url": "https://www.naeil.com/news/read/603977?ref=naver",
-     "orig": "https://www.naeil.com/news/read/603977?ref=naver",
-     "title": "고속도로 유지보수 산재 80% ‘안전관리자 미선임’"
-    }
-   ],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "고용노동부 강원지청, 공공기관 9곳과 산업안전 CEO 포럼 출범",
-   "summary": "고용노동부 강원지청은 지난 29일 춘천세종호텔에서 '강원권역 공공부문 산업안전보건 CEO 포럼' 출범식을 열었다. 이날 권구형 강원지청장을 비롯해 원주지방국토관리청, 북부지방산림청, 한국토지주택공사(LH)...",
-   "url": "https://www.kado.net/news/articleView.html?idxno=2075641",
-   "source": "강원도민일보",
-   "published": "2026-09-30T14:23+09:00",
-   "cat": "law",
-   "id": "983fbede1a3f",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "[이슈] 반포 재건축 현장서 근로자 사망… 고용부 조사",
-   "summary": "서울지방고용노동청 중대재해수사과와 건설산재예방감독과는 사고 직후 현장에 작업중지 명령을 내리고 경위 조사에 들어갔다. 노동 당국은 조사를 통해 안전조치 준수 여부 등을 확인할 방침이다. 이번 사고는...",
-   "url": "https://www.startuptoday.co.kr/news/articleView.html?idxno=814566",
-   "source": "startuptoday.co.kr",
-   "published": "2026-09-30T14:22+09:00",
-   "cat": "sev",
-   "id": "53e528e0651b",
-   "related": [
-    {
-     "source": "아이뉴스24",
-     "url": "https://n.news.naver.com/mnews/article/031/0001062366?sid=101",
-     "title": "반포 재건축 현장서 30대 외노자 사망",
-     "orig": "http://www.inews24.com/view/2010411"
-    }
-   ],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "한화오션 하청노동자 6명 또 고공농성…\"원청교섭 218일째 제자리\"",
-   "summary": "노조는 고용노동부에도 책임 있는 조치를 요구했다. 정부가 개정 노조법 시행을 앞두고 시행령 등을 통해 원... 강씨는 조선소 하청노동자가 원청의 생산계획과 공정, 안전관리, 작업환경 등에 직접적인 영향을 받으면서도...",
-   "url": "http://www.4th.kr/news/articleView.html?idxno=2118928",
-   "source": "포쓰저널",
-   "published": "2026-09-30T14:10+09:00",
-   "cat": "law",
-   "id": "e4f9b94c2a9d",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "\"신약 등재에만 28개월…중증·희귀질환 치료접근성 붕괴위기\"",
-   "summary": "김윤 국회의원이 주최하고 한국희귀난치성질환연합회와 한국환자단체연합회, 한국글로별의약산업협회... 필수적\"이라며 \"이제는 보건 의료 정책이 '보호에서 경쟁으로', '특혜성 우대에서 공정한 성과 기반 보상'으로...",
-   "url": "http://www.medisobizanews.com/news/articleView.html?idxno=142712",
-   "source": "medisobizanews.com",
-   "published": "2026-09-30T14:08+09:00",
-   "cat": "law",
-   "id": "dc600267acba",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "[100세 정보] 일하다 다쳐도 나이 탓?…산재 승인율 73%까지 추락",
-   "summary": "지난해 산재를 신청한 노동자 10명 가운데 4명이 60세 이상이었지만 이들의 산재 승인율은 70%대로... 반면 근골격계 질환이나 심뇌혈관계 질환 등은 오랜 기간 누적된 노동과 노화, 개인 질환 등이 함께 작용할 수 있어...",
-   "url": "https://www.newsquest.co.kr/news/articleView.html?idxno=301805",
-   "source": "newsquest.co.kr",
-   "published": "2026-09-30T14:08+09:00",
-   "cat": "hlt",
-   "id": "448cc1bc1474",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "정전기·화재·동상 동시 차단… 아에르웍스, FW 워크웨어 라인업 선보...",
-   "summary": "고용노동부 통계 조사 결과 올해 상반기 제조업 산재 사고 사망자는 92명으로 전년 동기 대비 37.3%(25명) 늘어났다. 연속 발생한 대규모 화재와 폭발 사고가 사망자 증가에 영향을 미쳤다. 현장 위험 통제 수요가 높아짐에...",
-   "url": "https://www.gokorea.kr/news/articleView.html?idxno=880057",
-   "source": "gokorea.kr",
-   "published": "2026-09-30T14:02+09:00",
-   "cat": "law",
-   "id": "dd73c320349c",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "충주국유림관리소, 안전보건협의체 개최",
-   "summary": "산업안전보건법 제64조에 따라 열린 이번 회의에서는 현장 위험성 평가와 안전사고 재발 방지 대책이 집중 논의됐다. 위급 상황에 대비한 심폐소생술 등 맞춤형 안전보건 교육도 함께 병행됐다. 특히, 관리소는 임업인의...",
-   "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1102477",
-   "source": "ccdn.co.kr",
-   "published": "2026-09-30T14:01+09:00",
-   "cat": "hlt",
-   "id": "1fba9893962a",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "국가재난원, 30일 '지자체장 재난안전관리 교육' 실시",
-   "summary": "특히 산불과 대형화재·중대산업재해 등 발생 시 지자체장의 역할과 책임을 중심으로 실제 재난대응 사례를 공유하고 소통하는 방식을 채택해 눈길을 끌 것으로 보인다.",
-   "url": "https://www.public25.com/news/articleView.html?idxno=55610",
-   "source": "public25.com",
-   "published": "2026-09-30T14:00+09:00",
-   "cat": "tech",
-   "id": "c23e5b410baf",
-   "related": [
-    {
-     "source": "이투데이",
-     "url": "https://www.etoday.co.kr/news/view/2630799",
-     "title": "행안부, 2026년 지자체장 재난안전관리 교육 시행"
-    }
-   ],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "창원시설공단, AI 기반 스마트 안전관리체계 시범 도입",
-   "summary": "AI 기반 스마트 안전관리체계가 실내수영장 탈의실에서 쓰러진 시민을 감지하는 화면. 사진=창원시설공단 제공 창원시설공단이 인공지능(AI) 기술을 활용해 안전관리 위험요인을 사전에 감지하고 신속하게 대응할 수...",
-   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1410832",
-   "source": "한국아이닷컴",
-   "published": "2026-09-30T14:00+09:00",
-   "cat": "tech",
-   "id": "00c13381add3",
-   "related": [
-    {
-     "source": "cnbnews.com",
-     "url": "https://www.cnbnews.com/news/articleView.html?idxno=1017620",
-     "title": "창원시설공단, AI 활용 스마트 안전관리체계 10월 시범 도입"
-    }
-   ],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "전국 지자체장 다시 모아 재난교육…산불·대형화재 대응 집중",
-   "summary": "교육은 김광용 행안부 재난안전관리본부장의 국가재난관리체계 특강을 시작으로 산림청장과 소방청장, 고용노동부 등 주요 재난 대응기관의 교육으로 이어진다. 산불과 대형화재, 중대산업재해가 발생했을 때...",
-   "url": "https://www.news1.kr/local/moi/6305352",
-   "source": "뉴스1",
-   "published": "2026-09-30T14:00+09:00",
-   "cat": "law",
-   "id": "f892bbada825",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "지자체장 재난대응 교육…산불·대형화재 '현장 판단력' 높인다",
-   "summary": "교육은 김광용 행안부 재난안전관리본부장의 국가재난관리체계 특강을 시작으로 산림청장, 소방청장, 고용노동부 등 재난 유형별 대응기관이 참여해 진행됐다. 산불과 대형화재, 중대산업재해가 발생했을 때 지자체장이...",
-   "url": "https://www.fnnews.com/news/202609301318140239",
-   "source": "파이낸셜뉴스",
-   "published": "2026-09-30T14:00+09:00",
-   "cat": "law",
-   "id": "b467e88c1897",
-   "related": [
-    {
-     "source": "뉴스핌",
-     "url": "https://www.newspim.com/news/view/20260930000583",
-     "title": "행안부, 지자체장 재난대응 교육…산불·대형화재 현장 대응력 높인다"
-    }
-   ],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "HJ중공업, 협력사 30곳과 안전관리 강화…AI 통번역 도입",
-   "summary": "이번 간담회는 HJ중공업의 안전보건 정책과 중점 추진 방향을 협력사와 공유하고 현장 중대재해 예방을 위한 협력체계를 강화하기 위해 마련됐다. 간담회에는 권태성 서울지방고용노동청장이 참석해 정부의 안전보건...",
-   "url": "https://n.news.naver.com/mnews/article/018/0006377703?sid=101",
-   "source": "이데일리",
-   "published": "2026-09-30T13:56+09:00",
-   "cat": "tech",
-   "id": "2654304e4be3",
-   "related": [
-    {
-     "source": "뉴시스",
-     "url": "https://n.news.naver.com/mnews/article/003/0014224230?sid=101",
-     "title": "HJ중공업, 협력사 30곳 CEO와 안전간담회…AI 통번역 전 현장 도입",
-     "orig": "https://www.newsis.com/view/NISX20260930_0003808906"
-    }
-   ],
-   "day": "2026-09-30",
-   "watch": [],
-   "orig": "https://www.edaily.co.kr/News/Read?newsId=03965526645585368&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article"
-  },
-  {
-   "title": "천안 대원산업 참사 한 달…유족 \"원인·안전관리 의혹 규명해야\"",
-   "summary": "충남 천안 대원산업 폭발·화재 참사 유족과 지원 단체들이 사고 한 달을 맞아 진상 규명과 재발 방지 대책을 촉구했습니다. 피해자 가족 지원 모임은 오늘(30일) 고용노동부 천안지청 앞에서 기자회견을 열고, 정확한 사고...",
-   "url": "http://www.yonhapnewstv.co.kr/news/AKR20260930134843qR6",
-   "source": "yonhapnewstv.co.kr",
-   "published": "2026-09-30T13:49+09:00",
-   "cat": "sev",
-   "id": "24b2bdc9d53f",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "대전 중구, '중대재해 예방에 AI 접목'... 96명 실무 역량 강화",
-   "summary": "이번 교육은 기술의 급격한 발전에 따른 스마트 행정 수요에 발맞추어 중대재해 예방의 핵심적 뼈대를 이루는 위험성평가 전 과정에 첨단 인공지능(AI) 기술을 접목함으로써 안전보건 행정의 효율성을 극대화하고자...",
-   "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=506510",
-   "source": "newsworker.co.kr",
-   "published": "2026-09-30T13:46+09:00",
-   "cat": "tech",
-   "id": "3bcddc67e386",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "대구 서구, 근로자 유해인자 노출 실태 점검",
-   "summary": "작업환경측정은 '산업안전보건법' 제125조에 따른 것으로, 작업 과정에서 발생하는 소음·분진·화학물질 등... 고용노동부 평가 A등급 이상 전문기관이 주요 유해인자의 노출 수준을 분석할 예정이다.측정 결과에 따라...",
-   "url": "https://www.kbsm.net/news/view.php?idx=536073",
-   "source": "kbsm.net",
-   "published": "2026-09-30T13:44+09:00",
-   "cat": "law",
-   "id": "040504f9f928",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "전기안전공사-한성대 ESG경영참여단, 안전관리 현장견학",
-   "summary": "한국전기안전공사는 '한성대학교 대학생 환경·사회·투명 경영 참여단'에게 에너지 저장장치(ESS·Energy Storage System) 안전관리 현장 견학 활동을 진행했다고 30일 밝혔다. 몇 년 전부터 화두가 되고 있는 기업 경영의...",
-   "url": "https://www.newsis.com/view/NISX20260930_0003808848",
-   "source": "뉴시스",
-   "published": "2026-09-30T13:43+09:00",
-   "cat": "tech",
-   "id": "698bbdfc5f8c",
-   "related": [
-    {
-     "source": "e-platform.net",
-     "url": "http://www.e-platform.net/news/articleView.html?idxno=105803",
-     "title": "전기안전공사, 한성대 학생과 ESS 안전관리 현장 선보여…활동 실적 공..."
-    },
-    {
-     "source": "jeollailbo.com",
-     "url": "http://www.jeollailbo.com/news/articleView.html?idxno=812551",
-     "title": "한국전기안전공사, 한성대 ESG 참여단과 전력설비 안전관리 현장 견학"
-    }
-   ],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "박승흡 근로복지공단 이사장 “산재 노동자 회복 끝까지 지원”",
-   "summary": "박 이사장은 취임사에서 “비정규 노동자와 임금체불 노동자에 대한 보호를 확대할 것”이라며 “업무상질병을 빠르고 공정하게 판정하고, 산재 의료·재활·일터 복귀를 긴밀하게 연결해 산재 노동자의 회복을 끝까지...",
-   "url": "https://n.news.naver.com/mnews/article/009/0005741937?sid=102",
-   "source": "매일경제",
-   "published": "2026-09-30T13:40+09:00",
-   "cat": "hlt",
-   "id": "223dcbffb215",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": [],
-   "orig": "https://www.mk.co.kr/article/12164775"
-  },
-  {
-   "title": "[클린룸을 오가는 사람들: 물류작업자 서안숙 이야기] ② 하다 보니까 ...",
-   "summary": "반도체 직업병 피해자들의 산재를 신청하면서 기록의 필요성을 절감해 생애사 기록을 시작했습니다. 아픔과 고통뿐만 아니라 개인의 꿈과 행복에 대해 인터뷰했고, 재해경위서, 진술서가 아닌 삶을 담은 글을 적었습니다....",
-   "url": "https://newscham.net/articles/117252",
-   "source": "newscham.net",
-   "published": "2026-09-30T13:34+09:00",
-   "cat": "hlt",
-   "id": "dbdbccfb2ebe",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "박승흡 전 전태일재단 이사장, 근로복지공단 이사장 취임",
-   "summary": "산재보험과 관련해서는 업무상 질병을 보다 신속하고 공정하게 판정하고 산재의료·재활·일터복귀를 긴밀하게 연계하겠다는 방침이다. 박 이사장은 “산재노동자의 회복을 끝까지 뒷받침하는 산재보험을 만들어가겠다”...",
-   "url": "https://www.viva100.com/article/20260930500901",
-   "source": "브릿지경제",
-   "published": "2026-09-30T13:32+09:00",
-   "cat": "hlt",
-   "id": "64b0163c6923",
-   "related": [
-    {
-     "source": "bbsi.co.kr",
-     "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4109469",
-     "title": "근로복지공단 '제11대 이사장'에 박승흡... 전 전태일재단 이사장 취임"
-    },
-    {
-     "source": "뉴스핌",
-     "url": "https://www.newspim.com/news/view/20260930000864",
-     "title": "박승흡 신임 근로복지공단 이사장 취임…\"비정규 노동자 사회보험 확대..."
-    },
-    {
-     "source": "강원도민일보",
-     "url": "https://n.news.naver.com/mnews/article/654/0000203185?sid=100",
-     "title": "철원 출신 박승흡 신임 근로복지공단 이사장 취임…노동운동가 출신 첫...",
-     "orig": "https://www.kado.net/news/articleView.html?idxno=2075656"
-    },
-    {
-     "source": "eroun.net",
-     "url": "https://www.eroun.net/news/articleView.html?idxno=91321",
-     "title": "'첫 노동계 출신' 박승흡 근로복지공단 이사장 취임… 양대노총·ESG업계..."
-    }
-   ],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "켐토피아-에코시안, EHS·ESG 디지털 솔루션 공동사업 추진",
-   "summary": "이를 통해 산업안전 및 환경 관련 데이터를 통합 관리할 수 있는 플랫폼의 상용화를 추진한다. 화학안전 분야에서는 켐토피아의 화학물질 규제 데이터베이스 'Dr. ChemDB' 및 물질안전보건자료(MSDS) 솔루션과 에코시안의...",
-   "url": "https://magazine.hankyung.com/money/article/202609304577c",
-   "source": "한국경제",
-   "published": "2026-09-30T13:30+09:00",
-   "cat": "tech",
-   "id": "9898b690b712",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "천안 대원산업 화재 유족·지원단체 \"진상규명과 관련자 처벌\" 촉구",
-   "summary": "민주노총 세종충남본부와 아산이주노동자센터 등 대원산업중대재해피해자가족지원모임은 30일 고용노동부 천안지청 앞에서 기자회견을 열고 \"사고 발생 한달이 넘도록 정확한 화재 원인과 법위반 여부는 확인되지 않고...",
-   "url": "https://www.nocutnews.co.kr/news/6585041?utm_source=naver&utm_medium=article&utm_campaign=20260930010559",
-   "source": "노컷뉴스",
-   "published": "2026-09-30T13:06+09:00",
-   "cat": "sev",
-   "id": "2b2578b0906b",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "화학사고 방지 정부 대책 ‘엇박자’",
-   "summary": "산업통상자원부 표준끼리도 산과 알칼리 표시 색이 다르고, 고용노동부 지침은 또 다른 색 체계를 쓰고... 노동부도 배관 이송물질 표시에 관한 한국산업안전보건공단 지침(KOSHA 가이드)을 개정해 내년 1월 공표할...",
-   "url": "https://www.naeil.com/news/read/603791?ref=naver",
-   "source": "naeil.com",
-   "published": "2026-09-30T13:02+09:00",
-   "cat": "law",
-   "id": "7a40cff1e2e3",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "경북교육청, 현업업무종사자 안전한 근로환경 조성 논의",
-   "summary": "경북교육청은 30일 본청 행정지원동 화백관에서 ‘제16회 산업안전보건위원회’를 열고 현업업무종사자의 산업재해 예방과 안전한 근로환경 조성 방안을 논의했다.산업안전보건위원회는 ‘산업안전보건법’에 따라...",
-   "url": "https://www.kbsm.net/news/view.php?idx=536063",
-   "source": "kbsm.net",
-   "published": "2026-09-30T12:20+09:00",
-   "cat": "hlt",
-   "id": "e0b2462e9ddd",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "민주당, 내일 산안법·도시정비법 처리…\"필리버스터 종결 안 해\"",
-   "summary": "민주당이 내일 처리를 추진하는 산업안전보건법 개정안은 연간 3명 이상 사망사고가 발생한 기업에 영업이익의 최대 5%를 과징금으로 부과하는 내용을, 도시 및 주거환경정비법 개정안은 민간 재건축·재개발 사업의...",
-   "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4109462",
-   "source": "bbsi.co.kr",
-   "published": "2026-09-30T12:10+09:00",
-   "cat": "law",
-   "id": "88f5bf84a91a",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "HJ중공업, 협력사 30곳과 안전보건 간담회…'건설기계 체크리스트'도 전...",
-   "summary": "이번 간담회는 회사의 안전보건 정책과 중점 추진 방향을 협력사와 공유하고 현장 중대재해 예방을 위한 협력체계를 강화하기 위해 마련됐다. 협력사 CEO 안전보건 간담회 사진.[사진=HJ중공업 제공] 행사는 1·2부로 나눠...",
-   "url": "https://www.updownnews.co.kr/news/articleView.html?idxno=318949",
-   "source": "updownnews.co.kr",
-   "published": "2026-09-30T12:02+09:00",
-   "cat": "tech",
-   "id": "25e5cd99282c",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "대구 서구, 근로자 작업환경 유해요인 살핀다",
-   "summary": "산업안전보건법 제125조에 따라 작업환경측정은 소음과 분진, 화학물질 등 유해인자에 대한 근로자 노출... 고용노동부 평가 A등급 이상 전문 기관이 유해인자 노출 수준을 분석한다. 서구는 측정 결과에 따라 작업환경...",
-   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=868951",
-   "source": "한스경제",
-   "published": "2026-09-30T12:02+09:00",
-   "cat": "law",
-   "id": "a34b5c4cb9ae",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "노동자 1명 쓰는 데 월 668만원…기업 규모 간 격차 다시 커졌다",
-   "summary": "식사비용이 9만 2천 원(30.5%)으로 가장 많았고, 교통·통신지원비용 3만 1천 원(10.2%), 건강·보건비용 2만 2천 원(7.4%) 순이었다. 산업별로는 금융 및 보험업의 1인당 노동비용이 1210만 원으로 가장 많았다. 이어...",
-   "url": "https://www.nocutnews.co.kr/news/6584987?utm_source=naver&utm_medium=article&utm_campaign=20260930120059",
-   "source": "노컷뉴스",
-   "published": "2026-09-30T12:01+09:00",
-   "cat": "hlt",
-   "id": "593151f18bba",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "한국청소년활동진흥원, 직원 12명이 AX 도구 12종 개발…AI로 위험성평가...",
-   "summary": "내부 'AX 리더'는 행정안전부와 한국지능정보사회KYWA(NIA)이 추진하는 'AI 챔피언' 블루 인증을 받은 직원 3명으로 구성됐다. 리더 1명이 챌린저 4명을 맡아 기술과 데이터 관련 문제 해결을 돕는다. 지난 8월 사전...",
-   "url": "https://www.newspim.com/news/view/20260930000103",
-   "source": "뉴스핌",
-   "published": "2026-09-30T12:00+09:00",
-   "cat": "tech",
-   "id": "720d68cea96d",
-   "related": [
-    {
-     "source": "국제뉴스",
-     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3709171",
-     "title": "한국청소년활동진흥원, 'AI 기반 위험성평가 시스템' 도입"
-    }
-   ],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "예산군, 2026년 3분기 산업안전보건위원회 정기회의 개최",
-   "summary": "▲ 2026년 3분기 산업안전보건위원회 정기회의 모습 충남 예산군은 지난 9월 29일 군 소속 근로자의 산업재해... 주요 심의안건으로는 △예산군 안전보건관리체계 및 안전보건관리규정 개정안 △관리감독자 지정체계...",
-   "url": "https://www.ccdailynews.com/news/articleView.html?idxno=2443814",
-   "source": "충청일보",
-   "published": "2026-09-30T11:46+09:00",
-   "cat": "law",
-   "id": "dc6410231c95",
-   "related": [
-    {
-     "source": "newsgn.com",
-     "url": "https://www.newsgn.com/news/articleView.html?idxno=576933",
-     "title": "거창군, 2026년 3분기 산업안전보건위원회 정기회의 개최"
-    },
-    {
-     "source": "경남도민신문",
-     "url": "http://www.gndomin.com/news/articleView.html?idxno=491228",
-     "title": "거창군, 2026년 3분기 산업안전보건위원회 정기회의 개최"
-    }
-   ],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "경복대 산업안전보건학과, 자격·실습·디지털 역량으로 취업 성과 잇따...",
-   "summary": "생성형 AI와 디지털 도구를 활용해 산업보건관리 비서와 연간 로드맵 자동화 대시보드를 기획·제작한 경험도 갖췄다. 이번 취업 성과는 안전관리 직무가 현장 점검과 법정 서류 관리에 머물지 않고, 위험을 미리 찾아...",
-   "url": "https://www.newsworks.co.kr/news/articleView.html?idxno=855159",
-   "source": "newsworks.co.kr",
-   "published": "2026-09-30T11:40+09:00",
-   "cat": "hlt",
-   "id": "00e14074d6ef",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "HJ중공업, 협력사와 현장 안전관리 강화…중대재해 예방 총력",
-   "summary": "HJ중공업 건설부문이 주요 협력사와 중대재해 예방을 위한 안전보건 관리 강화에 나섰다. HJ중공업은 서울 남영사옥에서 주요 협력사 30개사 CEO를 초청해 '2026년도 협력사 CEO 안전보건 간담회'를 개최했다고 30일 밝혔다....",
-   "url": "https://www.thepublic.kr/news/articleView.html?idxno=320552",
-   "source": "더퍼블릭",
-   "published": "2026-09-30T11:30+09:00",
-   "cat": "tech",
-   "id": "ca2911b8ad9b",
-   "related": [
-    {
-     "source": "asiatime.co.kr",
-     "url": "https://www.asiatime.co.kr/article/20260930500263",
-     "title": "HJ중공업, 협력사 30곳과 안전관리 강화 방안 공유"
-    },
-    {
-     "source": "joongangenews.com",
-     "url": "https://www.joongangenews.com/news/articleView.html?idxno=551694",
-     "title": "[ESG] HJ중공업, 협력사 30곳과 안전관리 강화...중대재해 예방 총력"
-    },
-    {
-     "source": "thefirstmedia.net",
-     "url": "http://www.thefirstmedia.net/news/articleView.html?idxno=209797",
-     "title": "HJ중공업, 협력사 30곳과 안전관리 강화…AI 통번역으로 현장 예방 체계..."
-    }
-   ],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "2년 새 노동자 4명 숨졌는데 \"인과관계 없다\"…징역 5년 구형받은 세아...",
-   "summary": "중대재해처벌법 위반 혐의다. 법인에는 벌금 5억 5천만 원, 산업안전보건법 위반 등으로 재판에 넘겨진 당시 군산공장장에게는 징역 3년을 구형했다. 선고는 11월 24일 오전 열린다. 2년 사이 세 번의 사고, 4명이 숨졌다...",
-   "url": "https://lawtalknews.co.kr/article/35K1W2A2YGQI",
-   "source": "lawtalknews.co.kr",
-   "published": "2026-09-30T11:22+09:00",
-   "cat": "sev",
-   "id": "da4c3687889a",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "박해철 의원 \"산재 반복 사업장, 작업환경·안전관리 체계 점검해야\"",
-   "summary": "중요한 것은 애초에 노동자가 다치지 않도록 만드는 것\"이라며 \"산재가 반복되는 사업장에 대해서는 원인을 제대로 분석하고 실효성 있는 예방 대책이 작동하고 있는지 국정감사에서 철저히 살펴보겠다\"고 밝혔다.",
-   "url": "https://www.kmaeil.com/news/articleView.html?idxno=653125",
-   "source": "경인매일",
-   "published": "2026-09-30T11:14+09:00",
-   "cat": "law",
-   "id": "3f9c748d68dd",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "HJ중공업, 협력사 CEO와 ‘중대재해 예방’ 머리 맞댔다",
-   "summary": "HJ중공업 건설부문이 주요 협력사 대표들과 안전보건 정책을 공유하고 현장 중대재해 예방을 위한 협력 강화에 나섰다. HJ중공업 건설부문은 서울 남영사옥에서 주요 협력사 30개사 최고경영자(CEO)를 초청해 ‘2026년도...",
-   "url": "https://n.news.naver.com/mnews/article/016/0002703617?sid=101",
-   "source": "헤럴드경제",
-   "published": "2026-09-30T11:08+09:00",
-   "cat": "tech",
-   "id": "97373691f5f9",
-   "related": [
-    {
-     "source": "한국금융신문",
-     "url": "https://www.fntimes.com/html/view.php?ud=202609301445335299b372994c95_18",
-     "title": "HJ중공업, 협력사와 중대재해 예방 협력 강화"
-    }
-   ],
-   "day": "2026-09-30",
-   "watch": [],
-   "orig": "https://biz.heraldcorp.com/article/10888771?ref=naver"
-  },
-  {
-   "title": "현대건설 서초 현장 노동자 사망…작업중지 후 사고 조사",
-   "summary": "노동당국은 천장 콘크리트가 떨어진 경위를 파악하고 중대재해처벌법 위반 여부를 조사하고 있다. 이번 조사는 고용노동부 서울지방고용노동청 중대재해수사과와 건설산재예방감독과가 맡았다. 두 부서는 사고 발생...",
-   "url": "http://www.newslock.co.kr/news/articleView.html?idxno=137159",
-   "source": "newslock.co.kr",
-   "published": "2026-09-30T11:08+09:00",
-   "cat": "sev",
-   "id": "95df14bdc8fa",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "안전인력 2500명인데 \"29일 또 사망\"…현대건설 '비상체제'는 무엇을 막...",
-   "summary": "현대건설과 하청업체의 안전조치 이행 여부, 산업안전보건법과 중대재해처벌법 위반 여부 등이 조사 대상이다. 같은 사업구역에서 세 차례 죽음…반복된 위험 사망사고가 집중된 샤힌프로젝트는 에쓰오일이 약...",
-   "url": "https://www.the-today.com/news/articleView.html?idxno=90984",
-   "source": "the-today.com",
-   "published": "2026-09-30T11:02+09:00",
-   "cat": "sev",
-   "id": "1dc831ea9e77",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "현대건설, 반포 ‘디에이치 클래스트’서 작업자 사망… 이달 두 번째 ...",
-   "summary": "30일 금융감독원 전자공시시스템에 따르면 현대건설은 전날 디에이치 클래스트 현장에서 중대재해가 발생했다고 공시했다. 사고는 세대 내부 천장의 콘크리트 잔재물을 제거하는 과정에서 발생했다. 현대건설에 따르면...",
-   "url": "https://biz.chosun.com/real_estate/real_estate_general/2026/09/30/O5W6BZEENNDLXMM6TTU2EALAHU/?utm_source=naver&utm_medium=original&utm_campaign=biz",
-   "source": "조선일보",
-   "published": "2026-09-30T11:01+09:00",
-   "cat": "sev",
-   "id": "2d75a90d5d84",
-   "related": [
-    {
-     "source": "smarttimes.co.kr",
-     "url": "http://www.smarttimes.co.kr/news/articleView.html?idxno=49341",
-     "title": "현대건설 반포 '디에이치 클래스트'서 노동자 사망…이달 두 번째 중대..."
-    },
-    {
-     "source": "SBS",
-     "url": "https://biz.sbs.co.kr/article_hub/20000337534?division=NAVER",
-     "title": "현대건설 반포디에이치클래스 공사현장서 30대 노동자 사망"
-    },
-    {
-     "source": "시사저널",
-     "url": "https://n.news.naver.com/mnews/article/586/0000139149?sid=101",
-     "title": "반포 '디에이치 클래스트'서 작업자 사망…콘크리트 낙하",
-     "orig": "https://www.sisajournal.com/news/articleView.html?idxno=388730"
-    },
-    {
-     "source": "globale.co.kr",
-     "url": "https://www.globale.co.kr/news/articleView.html?idxno=40715",
-     "title": "[류스픽] 현대건설 '반포 디에이치 클래스트' 공사장서 낙하물 사고··..."
-    }
-   ],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "천안 대원산업 화재 유가족·지원모임 \"원인 규명 제대로 해야\"",
-   "summary": "민주노총 세종충남지역본부, 대전충청이주인권연대, 아산이주노동자센터 등으로 구성된 대원산업 중대재해 피해자 가족 지원모임은 이날 오전 고용노동부 천안지청 앞에서 기자회견을 열고 \"참사 한 달이 지났지만...",
-   "url": "https://www.yna.co.kr/view/AKR20260930077800063?input=1195m",
-   "source": "연합뉴스",
-   "published": "2026-09-30T11:00+09:00",
-   "cat": "sev",
-   "id": "afa1e80e9bb5",
-   "related": [
-    {
-     "source": "대전일보",
-     "url": "https://www.daejonilbo.com/news/articleView.html?idxno=2304391",
-     "title": "천안 대원산업 화재 유족 지원모임 \"법인 분리·안전관리 의혹 규명해야..."
-    }
-   ],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "당진시, 산업전환·AX 대응 본격화…노사 상생·산업안전 강화",
-   "summary": "협의회는 내년도 주요 사업으로 △일터혁신 컨설팅 △공동안전관리자 지원사업 △노사민정협의회 파트너십 강화 △중대재해 ZERO 만들기 △지역 노사민정 상생협력 지원사업 등 5개 안건을 심의하고 구체적인 추진...",
-   "url": "https://www.m-i.kr/news/articleView.html?idxno=2001029",
-   "source": "m-i.kr",
-   "published": "2026-09-30T10:54+09:00",
-   "cat": "law",
-   "id": "0e77b6e42f5d",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "한진, 최종석 정책기획 부사장 선임···노동·안전 경력으로 대외 현안...",
-   "summary": "최 부사장은 행정고시 합격 후 고용노동부 사무관으로 공직을 시작했다. 대통령실 고용노사비서관실... 부사장 선임 후에는 시장과 정책 변화가 회사 경영에 미치는 영향을 분석하고, 안전보건과 노사관계 관련 업무를...",
-   "url": "https://www.smartbizn.com/news/articleView.html?idxno=155181",
-   "source": "smartbizn.com",
-   "published": "2026-09-30T10:52+09:00",
-   "cat": "law",
-   "id": "e9b8216e90cb",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "㈜한진, 부사장식 신설 … 노동부·언론 출신 최종석 정책기획담당 선임",
-   "summary": "행정고시 합격 후 고용노동부 사무관으로 시작해 대통령실 고용노사비서관실 행정관, 서울지방노동위원회... 이후 한국경제신문 편집국 전문위원을 거쳐 한진의 안전보안실장(CSO)으로 재직하며 사내 안전보건 체계를...",
-   "url": "https://biz.newdaily.co.kr/site/data/html/2026/09/30/2026093000118.html",
-   "source": "뉴데일리",
-   "published": "2026-09-30T10:50+09:00",
-   "cat": "law",
-   "id": "fd33a0ad3076",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "삼척시, 산업재해 예방 위한 노사 협력 강화",
-   "summary": "이번 회의에서는 산업재해 재발방지대책을 비롯해 산업안전보건교육 실시 결과, 명예산업안전감독관 위촉 관련 사항 등을 공유하고 현장 안전관리 강화 방안을 논의했다. 특히 산업재해가 반복되지 않도록 예방대책을...",
-   "url": "https://www.ajunews.com/view/20260930104304902",
-   "source": "아주경제",
-   "published": "2026-09-30T10:48+09:00",
-   "cat": "law",
-   "id": "dd446773f285",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "박해철 의원 \"산재 신청 18만 5천 건 '최다'… 고령 노동자 산재 승인율...",
-   "summary": "유형별로는 ‘업무상 질병’의 승인율 하락이 전체적인 승인율 저하를 주도했다. 고령 노동자의 경우 업무상 사고보다 질병에서 업무 관련성을 인정받기가 더욱...",
-   "url": "http://www.breaknews.com/1239929",
-   "source": "브레이크뉴스",
-   "published": "2026-09-30T10:46+09:00",
-   "cat": "hlt",
-   "id": "6754f6104ee9",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "[탐방] 삼천리, 스마트안전관리로 도시가스 안전 강화",
-   "summary": "첨단기술을 접목한 스마트 안전관리 체계 고도화에도 나선다. 통합시설물관리시스템(GIS)을 기반으로 공급권역 내 가스시설을 24시간 모니터링하고 있다. 특히 국내 최초로 구축한 사물인터넷(IoT) 기반...",
-   "url": "https://www.todayenergy.kr/news/articleView.html?idxno=303634",
-   "source": "투데이에너지",
-   "published": "2026-09-30T10:44+09:00",
-   "cat": "tech",
-   "id": "f6aa60bc6ce7",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "한진, 최종석 정책기획 부사장 발탁…대내외 리스크 관리 속도",
-   "summary": "행정고시에 합격한 뒤 고용노동부 사무관을 시작으로 대통령실 고용노사비서관실 행정관... 이후 한국경제신문 편집국 전문위원을 거쳐 한진 안전보안실장(CSO)과 정책기획담당을 맡으며 현장 안전보건 관리와 경영 전략...",
-   "url": "http://www.newsdream.kr/news/articleView.html?idxno=119091",
-   "source": "newsdream.kr",
-   "published": "2026-09-30T10:44+09:00",
-   "cat": "law",
-   "id": "56fdf21fe19e",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "HJ중공업 건설부문, 협력사 CEO 30곳 초청 안전보건 간담회 개최",
-   "summary": "회사의 안전보건 정책과 중점 추진 방향을 협력사와 공유하고, 상생 협력을 바탕으로 현장 중대재해를 근절하기 위해 마련한 자리다. 1부에서는 송경한 HJ중공업 대표이사의 인사말에 이어 권태성...",
-   "url": "http://www.ftoday.co.kr/news/articleView.html?idxno=366332",
-   "source": "ftoday.co.kr",
-   "published": "2026-09-30T10:30+09:00",
-   "cat": "tech",
-   "id": "02a434d9eeb2",
-   "related": [
-    {
-     "source": "betanews.net",
-     "url": "https://www.betanews.net/article/view/beta202609300021",
-     "title": "HJ중공업 건설부문, 협력사 CEO 초청 안전보건 간담회 개최"
-    },
-    {
-     "source": "국토일보",
-     "url": "http://www.ikld.kr/news/articleView.html?idxno=341522",
-     "title": "HJ중공업 건설부문, 30개 협력사 대상 CEO 안전보건 간담회 실시"
-    },
-    {
-     "source": "뉴스1",
-     "url": "https://www.news1.kr/realestate/general/6305789",
-     "title": "HJ중공업, 협력사 CEO와 안전보건 간담회…중대재해 예방 협력"
-    },
-    {
-     "source": "smarttimes.co.kr",
-     "url": "http://www.smarttimes.co.kr/news/articleView.html?idxno=49339",
-     "title": "HJ중공업 건설부문, 협력사 30곳 CEO와 안전보건 간담회 개최"
-    },
-    {
-     "source": "100ssd.co.kr",
-     "url": "https://www.100ssd.co.kr/news/articleView.html?idxno=213125",
-     "title": "HJ중공업 건설부문, 협력사 CEO 초청 '안전보건 간담회' 실시"
-    },
-    {
-     "source": "머니투데이",
-     "url": "https://www.mt.co.kr/estate/2026/09/30/2026093011125546798",
-     "title": "HJ중공업, 협력사 CEO 안전보건 간담회…중대재해 예방 협력"
-    },
-    {
-     "source": "한국경제",
-     "url": "https://www.hankyung.com/article/202609304407i",
-     "title": "HJ중공업, 협력사 30곳 CEO와 안전보건 간담회"
-    },
-    {
-     "source": "gokorea.kr",
-     "url": "https://www.gokorea.kr/news/articleView.html?idxno=880034",
-     "title": "HJ중공업, 협력사 30개사 CEO 초청 안전보건 간담회"
-    },
-    {
-     "source": "mcnews.co.kr",
-     "url": "http://mcnews.co.kr/86727",
-     "title": "HJ중공업 건설부문, ‘협력사 CEO 안전보건 간담회’ 실시"
-    },
-    {
-     "source": "파이낸셜뉴스",
-     "url": "https://n.news.naver.com/mnews/article/014/0005582925?sid=101",
-     "title": "HJ중공업, 협력사 CEO 안전보건 간담회 개최…선제적 예방 활동 나서",
-     "orig": "https://www.fnnews.com/news/202609301249378819"
-    },
-    {
-     "source": "핀포인트뉴스",
-     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=491415",
-     "title": "HJ중공업, 협력사 CEO들과 안전보건 간담회 개최…안전정책 공유·우수사..."
-    },
-    {
-     "source": "smartbizn.com",
-     "url": "https://www.smartbizn.com/news/articleView.html?idxno=155218",
-     "title": "HJ중공업, 협력사 CEO 초청 '안전보건 간담회' 개최"
-    },
-    {
-     "source": "매일경제",
-     "url": "https://www.mk.co.kr/article/12164781",
-     "title": "HJ중공업, 협력사 CEO 30명과 안전보건 간담회"
-    },
-    {
-     "source": "financialreview.co.kr",
-     "url": "http://www.financialreview.co.kr/news/articleView.html?idxno=45190",
-     "title": "HJ중공업, 협력사 CEO 초청 안전보건 간담회…상생 안전관리 강화"
-    },
-    {
-     "source": "onews.tv",
-     "url": "https://www.onews.tv/news/articleView.html?idxno=288183",
-     "title": "HJ중공업, 협력사 CEO 안전보건 간담회 개최…전방위 지원책으로 '상생..."
-    },
-    {
-     "source": "globalepic.co.kr",
-     "url": "http://www.globalepic.co.kr/view.php?ud=20260930144902266148439a4874_29",
-     "title": "HJ중공업, 협력사 CEO 30명과 안전보건 간담회…\"상생과 사전 예방\"이 경..."
-    },
-    {
-     "source": "브릿지경제",
-     "url": "https://www.viva100.com/article/20260930501123",
-     "title": "HJ중공업 건설부문, 2026년도 협력사 CEO 안전보건 간담회 개최"
-    },
-    {
-     "source": "FETV",
-     "url": "https://www.fetv.co.kr/news/articleView.html?idxno=311023",
-     "title": "HJ중공업 건설부문, 협력사 CEO 30명과 '중대재해 제로' 머리 맞대"
-    },
-    {
-     "source": "asiaa.co.kr",
-     "url": "https://www.asiaa.co.kr/news/articleView.html?idxno=264663",
-     "title": "HJ중공업, 협력사 CEO 간담회 개최...현장 안전관리 논의"
-    },
-    {
-     "source": "국제신문",
-     "url": "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20260930.99099009880",
-     "title": "HJ중공업 건설부문, 협력사 CEO와 안전보건 강화"
-    },
-    {
-     "source": "todaykorea.co.kr",
-     "url": "https://www.todaykorea.co.kr/news/articleView.html?idxno=406655",
-     "title": "HJ중공업 건설부문, 협력사 CEO 안전보건 간담회 개최"
-    },
-    {
-     "source": "delighti.co.kr",
-     "url": "https://www.delighti.co.kr/news/articleView.html?idxno=122602",
-     "title": "HJ중공업, 협력사 30곳 CEO 초청 안전보건 간담회 개최"
-    },
-    {
-     "source": "로이슈",
-     "url": "http://www.lawissue.co.kr/view.php?ud=202609301806559365f4ab64559d_12",
-     "title": "HJ중공업 건설부문, 협력사 CEO 안전보건 간담회 개최"
-    },
-    {
-     "source": "wikileaks-kr.org",
-     "url": "http://www.wikileaks-kr.org/news/articleView.html?idxno=192673",
-     "title": "HJ중공업 건설부문, 중대재해 근절위한 협력사 CEO 간담회 개최"
-    },
-    {
-     "source": "한국아이닷컴",
-     "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7186815",
-     "title": "HJ중공업 건설부문, 협력사 CEO 안전 간담회…\"협력사 안전이 곧 경쟁력..."
-    }
-   ],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "위험물 안전, 예방 중심 관리체계로 전환...“안전사회 위한 법안개선”",
-   "summary": "국내 유사 규정인 고용노동부의 ‘산업안전보건법 안전보건관리규정·PSM’이나... 이에 앞서 2024년 6월 전문업자 정기점검 의무화를 담은 위험물안전관리법 개정안...",
-   "url": "http://www.breaknews.com/1239917",
-   "source": "브레이크뉴스",
-   "published": "2026-09-30T10:22+09:00",
-   "cat": "law",
-   "id": "4b47b2f0d609",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "당진 노사민정, 산업전환·중대재해 대응 강화",
-   "summary": "협의회가 심의한 내년도 사업은 일터혁신 컨설팅, 공동안전관리자 지원, 노사민정협의회 파트너십 강화, 중대재해 ZERO 만들기, 지역 노사민정 상생협력 지원 등 5개다. 협의회는 이날 '안전과 쉼이 보장되고 산업전환과...",
-   "url": "http://www.ccnnews.co.kr/news/articleView.html?idxno=415587",
-   "source": "ccnnews.co.kr",
-   "published": "2026-09-30T10:20+09:00",
-   "cat": "law",
-   "id": "0addfc6df759",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "충북도, 10월 산업재해 예방 맞춤교육…위험성평가-안전관리 집중",
-   "summary": "충북도는 10월 6일부터 산업재해 예방과 안전한 근무 환경 조성을 목표로 맞춤형 안전·보건교육을 진행한다고 밝혔다. 이번 교육은 위험성평가 실무 담당자, 도급·용역·위탁사업 담당자, 현업업무 작업을 관리·감독하는...",
-   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3708993",
-   "source": "국제뉴스",
-   "published": "2026-09-30T09:50+09:00",
-   "cat": "law",
-   "id": "714d9a343c24",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "박해철 의원, ‘산재 다발’ 사업장 들여다보니… 배민·쿠팡 계열사 줄...",
-   "summary": "있는지 국정감사에서 철저히 살펴보겠다”고 밝혔다. 산재 승인율이 높다는 사실만으로 개별 기업의 안전관리 부실을 단정하기는 어렵다. 사업장 규모와 고용 형태, 업무 특성, 산재 신청 활성화 정도 등도 함께...",
-   "url": "https://www.dailyt.co.kr/newsView/dlt202609300007",
-   "source": "dailyt.co.kr",
-   "published": "2026-09-30T09:50+09:00",
-   "cat": "law",
-   "id": "d9ba24aef319",
-   "related": [
-    {
-     "source": "goodmorningcc.com",
-     "url": "https://www.goodmorningcc.com/news/articleView.html?idxno=453201",
-     "title": "'산재 다발' 사업장, 배민·쿠팡 계열사 '상위권'"
-    }
-   ],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "박해철 \"고령 노동자 산재신청 7만건 돌파...승인율은 77%대로 급락\"",
-   "summary": "또한, 산재 사망자 대부분이 고령층인 현실을 고려할 때 현행 산재 인정체계가 고령 노동자의 노동환경과 직업성 질환을 제대로 반영하지 못하고 있다고 지적했다.사진=국제뉴스DB 박해철 더불어민주당 의원은 고령...",
-   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3708969",
-   "source": "국제뉴스",
-   "published": "2026-09-30T09:44+09:00",
-   "cat": "law",
-   "id": "38bd3cc7f81d",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "대구시 서구청, 올해 하반기 작업환경측정 실시...근로자 건강 보호 강...",
-   "summary": "작업환경측정은 산업안전보건법 제125조에 따라 소음, 분진, 화학물질 등 작업 중 발생할 수 있는 유해인자에... 고용노동부 평가 A등급 이상 전문 작업환경측정 기관이 주요 유해인자에 대한 노출 수준을 분석할 예정이다....",
-   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3708952",
-   "source": "국제뉴스",
-   "published": "2026-09-30T09:26+09:00",
-   "cat": "hlt",
-   "id": "bdc7fb6c4309",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "울산항 사망재해 작업관리 부실 42.95%... 울산항만공사·울산해수청 항...",
-   "summary": "이번 교육은 항만안전특별법과 중대재해처벌법 시행에 맞춰 항만 현장의 산업재해를 예방하고 안전관리... 사망재해 원인을 분석하고, 2026년 위험성평가 제도 개정 내용과 현장 안전관리 개선 사례를 소개했다. 이...",
-   "url": "http://www.newskr.kr/news/articleView.html?idxno=106766",
-   "source": "newskr.kr",
-   "published": "2026-09-30T09:20+09:00",
-   "cat": "sev",
-   "id": "07c7053bd028",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "그들의 싸움이 우리에게 도착했다… 산재·직업병 알린 원진레이온에서...",
-   "summary": "그동안 ‘중풍’으로 여겼던 병이 이황화탄소 중독에서 비롯된 직업병일 수 있음을 알게 된 것이다. 긴... 누가 직업병 환자인지를 두고 다시 싸워야 했다. ‘비유해부서’에서 일했던 김봉환씨가 산재요양 신청조차 하지...",
-   "url": "https://n.news.naver.com/mnews/article/036/0000054253?sid=102",
-   "source": "한겨레",
-   "published": "2026-09-30T09:20+09:00",
-   "cat": "hlt",
-   "id": "07a9a46ddeaf",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": [],
-   "orig": "https://h21.hani.co.kr/arti/society/society_general/59964.html"
-  },
-  {
-   "title": "[이상홍의 원전 없는 나라] 송영길 의원은 선을 넘지 마시라",
-   "summary": "온 국민이 지켜보는 가운데 대통령이 산재 사망사고를 직접 챙기는 모습이 여러 번 있었고, 민주노총 위원장 출신의 노동부 장관은 직을 걸겠다고 다짐했다. 2025년 한 해에만 605명의 노동자가 산업재해로 사망했으니...",
-   "url": "https://vop.co.kr/A00001696912.html",
-   "source": "vop.co.kr",
-   "published": "2026-09-30T09:16+09:00",
-   "cat": "law",
-   "id": "693bf41d4b8b",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "한진, 정책기획담당 부사장에 최종석 전 안전보안실장",
-   "summary": "행정고시에 합격해 고용노동부 사무관으로 공직을 시작했으며 대통령실 고용노사비서관실 행정관... 정책기획담당도 겸직하며 사내 안전보건 체계 구축과 대내외 경영 전략 기획 업무를 맡아왔다. 한진은 최 부사장이...",
-   "url": "https://www.news1.kr/industry/general-industry/6305464",
-   "source": "뉴스1",
-   "published": "2026-09-30T09:15+09:00",
-   "cat": "law",
-   "id": "425c8c005a9e",
-   "related": [
-    {
-     "source": "아이뉴스24",
-     "url": "http://www.inews24.com/view/2010233",
-     "title": "한진, 정책기획담당 부사장에 최종석 전 안전보안실장"
-    },
-    {
-     "source": "metroseoul.co.kr",
-     "url": "http://www.metroseoul.co.kr/article/20260930500025",
-     "title": "한진, 부사장직 신설…최종석 전 안전보안실장 선임"
-    }
-   ],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "살충제 속 화학물질 수백 종, 유방암 위험 높일 수 있어",
-   "summary": "아울러 이번 데이터가 대기오염이나 살충제 비산으로 유방암 위험 화학물질에 많이 노출되는 노동자나 지역주민을 대상으로 한 후속 연구를 설계하는 데에도 활용될 수 있으며, 여성 인력이 이러한 화학물질에...",
-   "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=616770",
-   "source": "mdtoday.co.kr",
-   "published": "2026-09-30T09:14+09:00",
-   "cat": "hlt",
-   "id": "c974fbff4810",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "[기고-신유림]로봇은 인증받았는데 로봇셀은 안전한가",
-   "summary": "그러나 세계 최고 수준의 로봇 보급이 곧 세계 최고 수준의 안전을 의미하지는 않는다. 2026년 4월 고용노동부의 재해 승인 통계를 인용해 보도한 내용에 따르면 2014년부터 2024년까지 산업용 로봇을 기인물로 한 산업재해...",
-   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=250781",
-   "source": "안전신문",
-   "published": "2026-09-30T09:12+09:00",
-   "cat": "law",
-   "id": "b2b4291711af",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "노동부, 신규화학물질 63종 공개…22종서 급성독성·피부과민성 등 확인",
-   "summary": "산업안전보건법에 따르면 신규화학물질을 제조하거나 수입하려는 사업자는 원칙적으로 제조·수입 30일 전까지 노동부에 유해성·위험성 조사보고서를 내야 한다. 제조·수입량이 1t 미만이면 제출기한은 14일...",
-   "url": "https://www.ajunews.com/view/20260930084704306",
-   "source": "아주경제",
-   "published": "2026-09-30T09:00+09:00",
-   "cat": "law",
-   "id": "2249eadaea1f",
-   "related": [
-    {
-     "source": "조선일보",
-     "url": "https://n.news.naver.com/mnews/article/366/0001195209?sid=102",
-     "title": "노동부, 신규 화학물질 63종 공표…22종 유해·위험성 확인",
-     "orig": "https://biz.chosun.com/topics/topics_social/2026/09/30/AV6AZUSCJJBNNCAXFLA5D7DYEE/?utm_source=naver&utm_medium=original&utm_campaign=biz"
-    },
-    {
-     "source": "뉴스저널리즘",
-     "url": "https://www.ngetnews.com/news/articleView.html?idxno=553863",
-     "title": "노동부, 신규화학물질 63종 유해·위험성 공개"
-    }
-   ],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "신규화학물질 22종서 유해성 확인…노동부, 명칭 공표",
-   "summary": "고용노동부는 2026년 3분기 신규화학물질 63종의 명칭과 유해성·위험성, 노동자 건강장해 예방을 위한 사업장 조치사항 등을 30일 공표했다. 현행 산업안전보건법에 따르면 신규화학물질을 제조하거나 수입하려는...",
-   "url": "https://n.news.naver.com/mnews/article/003/0014222505?sid=102",
-   "source": "뉴시스",
-   "published": "2026-09-30T09:00+09:00",
-   "cat": "law",
-   "id": "3640af1da079",
-   "related": [
-    {
-     "source": "헤럴드경제",
-     "url": "https://n.news.naver.com/mnews/article/016/0002703465?sid=101",
-     "title": "신규화학물질 63종 중 22종 유해성 확인…노동부, 보호조치 통보",
-     "orig": "https://biz.heraldcorp.com/article/10888326?ref=naver"
-    },
-    {
-     "source": "데일리안",
-     "url": "https://n.news.naver.com/mnews/article/119/0003137763?sid=102",
-     "title": "신규화학물질 63종 중 22종서 유해성 확인…환기·보호구 조치",
-     "orig": "https://www.dailian.co.kr/news/view/1696006/?sc=Naver"
-    },
-    {
-     "source": "쿠키뉴스",
-     "url": "https://www.kukinews.com/article/view/kuk202609300027",
-     "title": "신규화학물질 63종 중 22종 유해성 확인…노동부, 사업장 보호조치 통보"
-    }
-   ],
-   "day": "2026-09-30",
-   "watch": [],
-   "orig": "https://www.newsis.com/view/NISX20260930_0003808022"
-  },
-  {
-   "title": "노동부, 신규화학물질 63종 유해·위험성 공표…안전조치 통보",
-   "summary": "오영민 노동부 안전보건감독국장은 \"노동자 건강보호를 위해 신규화학물질의 유해성·위해성 정보에 대한 인지와 선제적 안전보건 조치가 필수적\"이라며 \"사업주는 예방 조치를 준수하고 노동자 역시 기본 수칙을...",
-   "url": "https://n.news.naver.com/mnews/article/001/0016345468?sid=102",
-   "source": "연합뉴스",
-   "published": "2026-09-30T09:00+09:00",
-   "cat": "hlt",
-   "id": "a7183a7b81aa",
-   "related": [
-    {
-     "source": "naeil.com",
-     "url": "https://www.naeil.com/news/read/603730?ref=naver",
-     "title": "신규화학물질 63종 유해성·위험성 공표"
-    },
-    {
-     "source": "TV조선",
-     "url": "https://n.news.naver.com/mnews/article/448/0000642202?sid=102",
-     "title": "노동부, 신규화학물질 63종 유해·위험성 공표…안전조치 통보",
-     "orig": "https://news.tvchosun.com/site/data/html_dir/2026/09/30/2026093090078.html"
-    }
-   ],
-   "day": "2026-09-30",
-   "watch": [],
-   "orig": "https://www.yna.co.kr/view/AKR20260929153100530?input=1195m"
-  },
-  {
-   "title": "서초 현대건설 디에이치 클래스트 건설 현장서 근로자 1명 사망",
-   "summary": "현대건설 계동 사옥[출처: 연합뉴스 자료 사진] 서초구 현대건설[000720] 디에이치 클래스트 현장에서 근로자 1명이 숨지는 중대재해가 발생했다. 현대건설은 디에이치 클래스트 현장에서 근로자 1명이 사망했다고 30일...",
-   "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4437009",
-   "source": "einfomax.co.kr",
-   "published": "2026-09-30T08:38+09:00",
-   "cat": "sev",
-   "id": "cce8c688594d",
-   "related": [
-    {
-     "source": "비즈니스포스트",
-     "url": "https://www.businesspost.co.kr/BP?command=article_view&num=448252",
-     "title": "현대건설 중대재해 발생, 디에이치 클래스트 건설 현장서 노동자 1명 사..."
-    },
-    {
-     "source": "핀포인트뉴스",
-     "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=491388",
-     "title": "현대건설 디에이치 클래스트 현장서 근로자 사망…올해 세 번째 중대재..."
-    },
-    {
-     "source": "뉴시스",
-     "url": "https://www.newsis.com/view/NISX20260930_0003808683",
-     "title": "현대건설, '반포 디에이치 클래스트' 현장서 작업자 1명 사망"
-    },
-    {
-     "source": "디지털데일리",
-     "url": "https://www.ddaily.co.kr/page/view/2026093012422772939",
-     "title": "현대건설 반포 재건축 현장서 근로자 1명 사망"
-    },
-    {
-     "source": "이뉴스투데이",
-     "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2475597",
-     "title": "서울 서초구 '디에이치 클래스트'서 근로자 사망"
-    },
-    {
-     "source": "delighti.co.kr",
-     "url": "https://www.delighti.co.kr/news/articleView.html?idxno=122579",
-     "title": "현대건설의 반포 재건축 '디에이치 클래스트' 공사장서 작업자 1명 사망"
-    },
-    {
-     "source": "shinailbo.co.kr",
-     "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5067356",
-     "title": "현대건설, '디에이치 클래스트' 현장서 작업자 1명 사망"
-    },
-    {
-     "source": "디지털타임스",
-     "url": "https://n.news.naver.com/mnews/article/029/0003050695?sid=101",
-     "title": "현대건설 ‘반포 디에이치 클래스트’ 현장서 근로자 1명 사망",
-     "orig": "https://www.dt.co.kr/article/12086657?ref=naver"
-    },
-    {
-     "source": "mdtoday.co.kr",
-     "url": "https://www.mdtoday.co.kr/news/articleView.html?idxno=616824",
-     "title": "﻿현대건설, 반포 '디에이치 클래스트' 현장서 낙하물 사망사고"
-    },
-    {
-     "source": "뉴데일리",
-     "url": "https://biz.newdaily.co.kr/site/data/html/2026/09/30/2026093000235.html",
-     "title": "반포 '디에이치 클래스트' 공사 근로자 1명 사망 … 현대건설 \"재발방지..."
-    }
-   ],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "서울 공사현장서 중대재해…콘크리트 잔재물 낙하에 1명 사망",
-   "summary": "com 디에이치 클래스트 [사진=현대건설 제공] 현대건설이 시공하는 공사 현장에서 콘크리트 잔재물이 낙하해 근로자 1명이 사망하는 중대재해가 발생했다. 30일 금융감독원 전자공시시스템에 따르면 현대건설은 이날 서울...",
-   "url": "https://www.ajunews.com/view/20260930073754095",
-   "source": "아주경제",
-   "published": "2026-09-30T08:24+09:00",
-   "cat": "sev",
-   "id": "90020275acda",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "산재 신청 60세 이상 최다…승인율은 77.5% ‘하락’",
-   "summary": "유형별로는 ‘업무상 질병’의 승인 문턱이 높아졌다. 60세 이상의 업무상 질병 승인율은 2022년 60.7%에서 지난해 56.7%로 떨어졌고, 불승인 건수만 1만4522건에 달했다. 고령 노동자의 경우 업무상 사고보다...",
-   "url": "https://n.news.naver.com/mnews/article/022/0004162872?sid=102",
-   "source": "세계일보",
-   "published": "2026-09-30T07:52+09:00",
-   "cat": "hlt",
-   "id": "cff4175eff5d",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": [],
-   "orig": "https://www.segye.com/newsView/20260930502915?OutUrl=naver"
-  },
-  {
-   "title": "외국인 노동자 사망, 현대건설 아파트 현장서 발생한 충격적 사고 원인...",
-   "summary": "특히, 업무상 과실치사 혐의나 산업안전보건법 및 중대재해처벌법 위반 여부가 주요 검토 사항이다. 고용노동부 관계자는 \"이번 사고는 중대재해처벌법 적용 대상에 해당된다\"라며, 법 위반 여부를 철저히 조사할...",
-   "url": "https://www.gokorea.kr/news/articleView.html?idxno=879971",
-   "source": "gokorea.kr",
-   "published": "2026-09-30T07:44+09:00",
-   "cat": "sev",
-   "id": "5ff3151c8870",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "디에이치 클래스트서 중대재해..낙하물에 맞아 사망",
-   "summary": "현대건설은 지난 29일 디에이치 클래스트 현장에서 중대재해가 발생했다고 30일 공시했다. 작업자 1명이 사망했다. 작업자가 아래로 떨어뜨린 콘크리트 잔재물에 다른 작업자가 맞아 사망했다. 할석 작업자가 세대 내부...",
-   "url": "https://www.smarttoday.co.kr/ko-kr/articles/112086",
-   "source": "스마트투데이",
-   "published": "2026-09-30T07:44+09:00",
-   "cat": "sev",
-   "id": "fd717d5e8b32",
-   "related": [
-    {
-     "source": "이데일리",
-     "url": "https://www.edaily.co.kr/News/Read?newsId=03086486645585368&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-     "title": "‘디에이치 클래스트’ 현장서 중대재해…낙하물에 노동자 사망"
-    },
-    {
-     "source": "tf.co.kr",
-     "url": "https://news.tf.co.kr/read/economy/2371123.htm",
-     "title": "현대건설, '디에이치 클래스트' 현장서 중대재해 발생"
-    },
-    {
-     "source": "seoulfn.com",
-     "url": "https://www.seoulfn.com/news/articleView.html?idxno=638994",
-     "title": "서초 '디에이치 클래스트' 현장서 중대재해 발생··· 노동자 1명 사망"
-    },
-    {
-     "source": "asiatime.co.kr",
-     "url": "https://www.asiatime.co.kr/article/20260930500065",
-     "title": "현대건설, 올해 세 번째 중대재해…'디에이치 클래스트'서 사망자 발생"
-    },
-    {
-     "source": "fntoday.co.kr",
-     "url": "https://www.fntoday.co.kr/news/articleView.html?idxno=394174",
-     "title": "현대건설, '디에이치 클래스트' 현장서 중대재해 발생… 1명 사망"
-    },
-    {
-     "source": "seoultimes.news",
-     "url": "https://www.seoultimes.news/news/article.html?no=2000100403",
-     "title": "현대건설 ‘디에이치 클래스트’서 중대재해…근로자 1명 숨져"
-    }
-   ],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "임미애 의원, 산재 사각지대 농업인 안전·재해 예방체계 마련...첫 제정...",
-   "summary": "매년 약 300명의 농업인이 작업 중 사망하고, 5만여 명이 부상을 입는다\"며 \"그러나 대다수 농업인이 1인 자영농으로 산재보험 가입 대상자가 아니기 때문에 국가 산재 통계에 포함되지 못하고 산업안전보건 체계 바깥에...",
-   "url": "https://www.newspim.com/news/view/20260930000052",
-   "source": "뉴스핌",
-   "published": "2026-09-30T07:36+09:00",
-   "cat": "law",
-   "id": "6ba9889ac9fc",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "[오늘의 주요일정·30일] 한성숙 총리 범부처 주택신속공급 점검회의",
-   "summary": "여수 고용위기 선제대응지역 현장 방문 및 간담회(13:30 여수) ▲ 류현철 노동부 산업안전보건본부장, 전국 기관장회의(09:30 서울청) ▲ 류현철 노동부 산업안전보건본부장, 지방정부 재난안전특강(16:10 공주)...",
-   "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=246108",
-   "source": "세이프타임즈",
-   "published": "2026-09-30T07:06+09:00",
-   "cat": "law",
-   "id": "5065a3be632b",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "[미리보는 국감] 식품업계 첫 타깃은 ‘담합’…CJ제일제당·삼양사·롯...",
-   "summary": "등 산재 현안도…추가 증인 채택 여부 촉각 국회 재정경제기획위 2026년도 국정감사 증인 채택 [사진... 올해 식품 사업장에서 잇따라 발생한 사망사고에 따른 산업재해와 안전관리 문제가 대표적이다. 아워홈과...",
-   "url": "https://www.news2day.co.kr/article/20260929500287",
-   "source": "뉴스투데이",
-   "published": "2026-09-30T06:52+09:00",
-   "cat": "law",
-   "id": "4a6965590fd3",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "산재 신청 10건 중 4건 고령층…승인율은 70%대로 하락",
-   "summary": "고령층은 특히 업무상 질병에서 낮은 승인율을 보였다. 60세 이상 노동자의 업무상 질병 승인율은 2022년 60.7%에서 지난해 56.7%로 4.0%포인트 떨어졌다. 지난해 이 연령대의 업무상 질병 불승인 건수는 1만4522건에...",
-   "url": "https://n.news.naver.com/mnews/article/016/0002703385?sid=101",
-   "source": "헤럴드경제",
-   "published": "2026-09-30T06:38+09:00",
-   "cat": "hlt",
-   "id": "0358035b45e0",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": [],
-   "orig": "https://biz.heraldcorp.com/article/10888185?ref=naver"
-  },
-  {
-   "title": "형식적 의무 이행임에도, 중대재해처벌법 열네 번째 무죄 판결",
-   "summary": "않음으로써 중대재해 처벌 등에 관한 법률(중대재해처벌법)상 평가기준에 따라 반기 1회 이상 평가·관리하지 않았다. 2. 대상 판결의 요지 가. 원청 경영책임자의 중대재해처벌법 위반(산업재해치사) 혐의: 무죄 검찰은...",
-   "url": "https://www.labortoday.co.kr/news/articleView.html?idxno=237004",
-   "source": "매일노동뉴스",
-   "published": "2026-09-30T06:34+09:00",
-   "cat": "sev",
-   "id": "35f9bc57f099",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "2cm 자석·땜질 청테이프… 7명의 사망은 부주의가 아니었다 [양종곤의...",
-   "summary": "중대재해 발생 초기 작성되는 수사 기록과 통계에는 ‘작업자 부주의’, ‘발 헛딤’, ‘조작 미숙’ 등 개인의 과실을 지목하는 문구가 빈번하게 쓰인다. 그러나 일반에 드러난 한국산업안전보건공단 직원의...",
-   "url": "https://n.news.naver.com/mnews/article/011/0004666639?sid=102",
-   "source": "서울경제",
-   "published": "2026-09-30T06:31+09:00",
-   "cat": "sev",
-   "id": "58b82a70bd19",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": [],
-   "orig": "https://www.sedaily.com/article/20096206?ref=naver"
-  },
-  {
-   "title": "[데스크 칼럼] 5명의 죽음 앞 \"최선 다했다\"는 궤변… 세아베스틸의 기...",
-   "summary": "중대재해처벌법 시행 이후 무려 5명의 노동자가 목숨을 잃은 세아베스틸 군산공장 참사와 관련해, 검찰이... 세아베스틸에서는 지게차 사고 이후에도 2022년 9월(끼임 사망), 2023년 3월(분진 화상 2명 사망), 심지어 올해 4월...",
-   "url": "https://www.nbntv.co.kr/news/articleView.html?idxno=4025416",
-   "source": "nbntv.co.kr",
-   "published": "2026-09-30T06:10+09:00",
-   "cat": "sev",
-   "id": "589bca6822f1",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "[ESG HOW]중대재해 HL만도, 안전 손놓은 정몽원",
-   "summary": "구체적으로 안전보건 규칙 위반 78건, 중대재해 예방 규칙 위반 52건, 하청 노동자 산재 예방 조치 소홀 3건 등이 적발됐다. 이번 감독은 7월 22일 평택공장에서 설비 정비를 위한 사전 확인 중 협력업체 소속 작업자가...",
-   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=868608",
-   "source": "한스경제",
-   "published": "2026-09-30T06:02+09:00",
-   "cat": "tech",
-   "id": "89018572056f",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "[논현논단] ‘중처법’ 예측가능성 높인 양형기준안",
-   "summary": "이투데이=김동현 법무법인 율촌 파트너변호사 | 구속력 없지만 형량판단 기준 제시 사망 시 징역 10월~15년형 폭넓어 재발방지 위한 조치땐 감경 주목돼 대법원 양형위원회가 9월 21일 개최된 제148차 회의에서 ‘중대재해...",
-   "url": "https://www.etoday.co.kr/news/view/2630580",
-   "source": "이투데이",
-   "published": "2026-09-30T06:02+09:00",
-   "cat": "law",
-   "id": "bc0bee999d55",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "고소 점검·철거 작업도 로봇이 ‘척척’… 인간 작업자 사고 위험 노출...",
-   "summary": "기준, 안전·성능 인증체계 마련이 필요하다”고 말했다. 김민주 한국건설산업연구원 연구원은 “날씨와 지형, 장애물 등 다양한 현장 조건을 가상환경에서 구현해 AI를 학습시키고 실제로 확보하기 어려운 작업 데이터를...",
-   "url": "https://www.viva100.com/article/20260916500698",
-   "source": "브릿지경제",
-   "published": "2026-09-30T06:02+09:00",
-   "cat": "tech",
-   "id": "68ccc2e855bb",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "(포스코 장인화 3년)“안전 최우선” 외쳤지만…작업관리체계 ‘구멍투...",
-   "summary": "지난해 1월 김해 신문1지구 공동주택 현장에서 갱폼간 이동 중이던 노동자가 추락해 사망했고, 4월에는 신안산선 5-2공구 터널 붕괴 매몰로 1명이 숨지고 1명이 다쳤습니다. 같은 4월 대구 사일동 주상복합 현장에서...",
-   "url": "http://www.newstomato.com/ReadNews.aspx?no=1315037&inflow=N",
-   "source": "뉴스토마토",
-   "published": "2026-09-30T06:02+09:00",
-   "cat": "law",
-   "id": "1389be76b10c",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "(포스코 장인화 3년)(단독)전문가로 꾸린다던 안전자회사…전문인력 ‘...",
-   "summary": "김영훈 고용노동부 장관은 8월 포스코이앤씨의 반복되는 중대재해를 두고 “근본적 결함의 징표”라며 “기본 중의 기본을 안 지킨 것”이라고 공개 비판하기도 했습니다. 정부의 강한 경고와 대책 요구 직후, 안전...",
-   "url": "http://www.newstomato.com/ReadNews.aspx?no=1314913&inflow=N",
-   "source": "뉴스토마토",
-   "published": "2026-09-30T06:02+09:00",
-   "cat": "law",
-   "id": "01d94837cec5",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "중대재해법 시행 후 잇단 노동자 사망 세아베스틸...검찰, 전 대표에 징...",
-   "summary": "세아베스틸 군산공장 전경(사진=세아베스틸 제공) 2022년 중대재해처벌법 시행 이후 공장에서 일하던 노동자 5명이 숨지는 등 안전사고가 잇따라 발생한 세아베스틸 전 대표에게 징역 5년이 구형됐다. 검찰은 29일...",
-   "url": "http://www.jbsori.com/news/articleView.html?idxno=17964",
-   "source": "jbsori.com",
-   "published": "2026-09-30T05:18+09:00",
-   "cat": "sev",
-   "id": "a715a000d3b0",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "작년 산재 신청 18만5천건 역대최다…60세이상 승인율 70%대 그쳐",
-   "summary": "유형별로는 '업무상 질병'의 승인 문턱이 높아졌다. 60세 이상의 업무상 질병 승인율은 2022년 60.7%에서 지난해 56.7%로 떨어졌고, 불승인 건수만 1만4천522건에 달했다. 이는 고령 노동자의 경우 업무상 사고보다...",
-   "url": "https://n.news.naver.com/mnews/article/001/0016345165?sid=102",
-   "source": "연합뉴스",
-   "published": "2026-09-30T05:00+09:00",
-   "cat": "hlt",
-   "id": "d9c933f5e580",
-   "related": [
-    {
-     "source": "joongangenews.com",
-     "url": "https://www.joongangenews.com/news/articleView.html?idxno=551450",
-     "title": "작년 산재 신청 18만5000건 '역대 최다'…60세 이상 승인율은 77%로 하락"
-    },
-    {
-     "source": "kbsm.net",
-     "url": "https://www.kbsm.net/news/view.php?idx=536015",
-     "title": "작년 산재 신청 18만5천건 역대최다…60세이상 승인율 70%대 머물러"
-    }
-   ],
-   "day": "2026-09-30",
-   "watch": [],
-   "orig": "https://www.yna.co.kr/view/AKR20260929169000001?input=1195m"
-  },
-  {
-   "title": "울산항만공사·울산해수청, 울산항 산재예방 합동 안전교육",
-   "summary": "이번 교육은 '항만안전특별법' 및 '중대재해처벌법' 시행 등 강화된 법적 기준에 맞춰 항만 현장의 안전관리를 더욱 강화하고, 현장 근로자의 산업재해 예방을 위해 마련됐다. 이날 강의는 이홍원 한국항만연수원 교수가...",
-   "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1068530",
-   "source": "경상일보",
-   "published": "2026-09-30T00:02+09:00",
-   "cat": "tech",
-   "id": "0d8950b7baa0",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
-  },
-  {
-   "title": "HD현대중공업, 고용부·산안공과 울산 본사서 '안전캠페인'",
-   "summary": "▲ HD현대중공업은 29일 울산 본사에서 고용노동부 울산동부지청, 한국산업안전보건공단 울산지역본부와 함께 '민관 합동 안전캠페인'을 실시했다. HD현대중공업 제공HD현대중공업은 29일 울산 본사에서 고용노동부...",
-   "url": "https://www.ksilbo.co.kr/news/articleView.html?idxno=1068528",
-   "source": "경상일보",
-   "published": "2026-09-30T00:02+09:00",
-   "cat": "law",
-   "id": "5c7af52ce2ca",
-   "related": [],
-   "day": "2026-09-30",
-   "watch": []
   }
  ]
 }
