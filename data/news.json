@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T10:53+09:00",
+ "updatedAt": "2026-12-29T11:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,34 @@
    "source": "연합뉴스",
    "cat": "tech",
    "day": "2026-12-29",
-   "count": 8
+   "count": 9
+  },
+  {
+   "id": "1945321a428f",
+   "title": "대전TP, 안전보건경영시스템 국제표준 'ISO45001' 획득",
+   "url": "https://www.wikitree.co.kr/articles/1187252",
+   "source": "위키트리",
+   "cat": "tech",
+   "day": "2026-12-29",
+   "count": 3
+  },
+  {
+   "id": "39276e6108d8",
+   "title": "[속보] 충남 예산 화학물질 제조업체서 불…1명 사망·2명 부상",
+   "url": "https://n.news.naver.com/mnews/article/079/0004224806?sid=102",
+   "source": "노컷뉴스",
+   "cat": "sev",
+   "day": "2026-12-29",
+   "count": 2
+  },
+  {
+   "id": "5978f0a111b8",
+   "title": "제주도, 내년 1월 소규모 사업장 25곳 노동감독",
+   "url": "https://n.news.naver.com/mnews/article/001/0016524764?sid=102",
+   "source": "연합뉴스",
+   "cat": "law",
+   "day": "2026-12-29",
+   "count": 2
   },
   {
    "id": "2ede6db11aa9",
@@ -41,36 +68,289 @@
    "cat": "law",
    "day": "2026-12-29",
    "count": 2
-  },
-  {
-   "id": "865814ddf666",
-   "title": "안전펜스 없이 사람과 일하는 휴머노이드…정부, 안전기준 마련",
-   "url": "https://n.news.naver.com/mnews/article/016/0002742559?sid=101",
-   "source": "헤럴드경제",
-   "cat": "law",
-   "day": "2026-12-29",
-   "count": 2
-  },
-  {
-   "id": "ca5be5ceddba",
-   "title": "휴머노이드 로봇, 안전 확보 땐 펜스 없이 노동자 협업 허용",
-   "url": "https://www.etoday.co.kr/news/view/2666006",
-   "source": "이투데이",
-   "cat": "tech",
-   "day": "2026-12-29",
-   "count": 2
-  },
-  {
-   "id": "254ecbc42a64",
-   "title": "포스코 포항제철소, 한파 대비 안전관리 강화…난방 쉼터 마련",
-   "url": "http://www.ferrotimes.com/news/articleView.html?idxno=52287",
-   "source": "ferrotimes.com",
-   "cat": "tech",
-   "day": "2026-12-29",
-   "count": 2
   }
  ],
  "articles": [
+  {
+   "title": "포항제철소, 근로자 건강 위한 데일리 요가·필라테스 강좌 운영",
+   "summary": "위해 산업보건센터에서 ‘데일리 요가 프로그램’을 운영하고 있다. 지난 1일부터 본격적으로 시작된 이번 프로그램은 제철소 특유의 다양한 근무 형태와 현장 피로를 고려해 기획됐다. 직원들이 업무 시간 외에 부담 없이...",
+   "url": "https://www.etoday.co.kr/news/view/2666321",
+   "orig": "https://www.etoday.co.kr/news/view/2666321",
+   "source": "이투데이",
+   "published": "2026-12-29T11:52+09:00",
+   "cat": "hlt",
+   "id": "00642ae61e8b",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "휴머노이드 안전기준 공백 메운다…정부, 위험성평가 중심 가이드 마련",
+   "summary": "우선 로봇의 보행·주행 및 작업 과정에서 발생할 수 있는 전도, 충돌·끼임, 배터리·전기 사고 등에 대한 안전조치를 제시했다. 로봇이 넘어지지 않도록 자세 제어와 안정성을 확보하고, 노동자와의 충돌·끼임을 방지하기...",
+   "url": "https://www.kdpress.co.kr/news/articleView.html?idxno=210540",
+   "orig": "https://www.kdpress.co.kr/news/articleView.html?idxno=210540",
+   "source": "kdpress.co.kr",
+   "published": "2026-12-29T11:50+09:00",
+   "cat": "tech",
+   "id": "27d0bc06371a",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "[단독]오뚜기, 안전점검 실적엔 자회사 빠져…친족기업서 2543억 매입",
+   "summary": "노동자 사망사고가 발생한 오뚜기에스에프를 비롯한 종속회사 사업장은 포함되지 않은 것으로 본지 취재... 중대재해처벌법 시행 이후 함영준 회장과 이사회가 종속회사 및 협력업체 노동자의 산업재해 예방과 관련해...",
+   "url": "https://www.kfenews.co.kr/news/articleView.html?idxno=670845",
+   "orig": "https://www.kfenews.co.kr/news/articleView.html?idxno=670845",
+   "source": "kfenews.co.kr",
+   "published": "2026-12-29T11:48+09:00",
+   "cat": "tech",
+   "id": "0d2f8b788b4b",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "아이의 질문에서 시작한 창업…보행자 안전 사각지대 해소 나선 ‘아이...",
+   "summary": "아이놀라는 이 같은 문제에 주목해 보행자 안전 센서 ‘세이프라이트(Safe-Lite)’를 개발하는 기업이다.... 품질경영시스템(ISO 9001)과 환경경영시스템(ISO 14001) 인증, 벤처기업 확인도 확보했다. 인천대학교 창업지원단은...",
+   "url": "https://it.donga.com/110267/",
+   "orig": "https://it.donga.com/110267/",
+   "source": "동아일보",
+   "published": "2026-12-29T11:46+09:00",
+   "cat": "tech",
+   "id": "eb48961859ab",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "[속보] 충남 예산 화학 공장서 폭발과 함께 불…1명 사망·2명 중상",
+   "summary": "화재 현장에 출동한 소방대원 자료 사진 / 뉴스1충남소방본부에 따르면 29일 오전 10시 46분쯤 예산군 고덕면 오추리에 있는 화학물질 제조 공장에서 폭발과 함께 불길이 일었다.이 사고로 외주업체 소속 노동자 1명이...",
+   "url": "https://www.wikitree.co.kr/articles/1187282",
+   "orig": "https://www.wikitree.co.kr/articles/1187282",
+   "source": "위키트리",
+   "published": "2026-12-29T11:44+09:00",
+   "cat": "sev",
+   "id": "87eb7e646561",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "산업부·노동부, 사람과 로봇사이 '안전울타리' 없앤다…휴머노이드 안...",
+   "summary": "주요 내용은 △넘어짐(전도) 방지를 위한 자세 제어 및 안정성 확보 △노동자와의 충돌·끼임 방지를 위한 접근 탐지와 이격거리 감시 △로봇의 속도·힘 제한 및 보호정지 △배터리·전기 사고 예방을 위한 충전설비...",
+   "url": "https://www.newsian.co.kr/news/articleView.html?idxno=104061",
+   "orig": "https://www.newsian.co.kr/news/articleView.html?idxno=104061",
+   "source": "뉴시안",
+   "published": "2026-12-29T11:42+09:00",
+   "cat": "tech",
+   "id": "cfbfda6c77c4",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "대전TP, 연구개발·기업지원 현장 안전관리 강화",
+   "summary": "ISO 45001은 조직 내 유해·위험요인을 사전에 파악하고 관리해 산업재해를 예방하는 한편 안전보건 수준을 지속적으로 개선하기 위한 국제표준이다. 이번 인증은 과학기술 분야 연구개발과 지원 서비스를 포함한...",
+   "url": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=929434",
+   "orig": "http://www.chungnamilbo.co.kr/news/articleView.html?idxno=929434",
+   "source": "chungnamilbo.co.kr",
+   "published": "2026-12-29T11:42+09:00",
+   "cat": "tech",
+   "id": "18a6e49591d1",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "휴랜, 팀그릿과 로봇 기반 건설현장 안전관리 서비스 공동개발 업무협약...",
+   "summary": "건설현장에서는 산업재해를 예방하고 고위험 작업을 지원하기 위해 로봇과 인공지능(AI)을 활용한 자동화 기술이 도입되고 있다. 휴랜은 스마트 안전관리 플랫폼 ‘iMOS’를 기반으로 건설현장을 비롯한 다양한...",
+   "url": "https://n.news.naver.com/mnews/article/029/0003066776?sid=101",
+   "orig": "https://www.dt.co.kr/article/12102926?ref=naver",
+   "source": "디지털타임스",
+   "published": "2026-12-29T11:35+09:00",
+   "cat": "tech",
+   "id": "4517e6740e2e",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "동국제강, 이치광 대표이사 선임…현장·안전 경영 강화",
+   "summary": "이 대표는 \"경영책임자로서 안전을 모든 경영활동의 최우선 가치로 삼고, 현장 안정과 운영 효율을 높여 전 사업장이 시장 수요에 맞춰 '풀(full)가동' 체제를 구축하는 데 모든 역량을 집중할 것\"이라고 말했다.",
+   "url": "https://n.news.naver.com/mnews/article/629/0000566033?sid=101",
+   "orig": "https://news.tf.co.kr/read/economy/2406450.htm",
+   "source": "tf.co.kr",
+   "published": "2026-12-29T11:32+09:00",
+   "cat": "tech",
+   "id": "3fe234b0007b",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "야외 일터 휴게공간, 거리는 왕복 이동시간으로 따져야",
+   "summary": "산업안전보건법 시행규칙 별표 21의2는 휴게시설을 근로자가 이용하기 편리하고 가까운 곳에 두도록 정한다.... 고용노동부의 휴게시설 설치 안내는 작업장소에서 휴게시설까지 실제 이동하는 데 걸리는 시간과 사업장의...",
+   "url": "https://www.vegannews.co.kr/news/article.html?no=432862",
+   "orig": "https://www.vegannews.co.kr/news/article.html?no=432862",
+   "source": "vegannews.co.kr",
+   "published": "2026-12-29T11:30+09:00",
+   "cat": "law",
+   "id": "de51d7e8c2d1",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "[속보] 충남 예산 화학물질 제조업체서 불…1명 사망·2명 부상",
+   "summary": "29일 오전 10시 46분쯤 충남 예산군 고덕면의 한 화학물질 제조업체에서 불이 났다. 이 불로 외주업체 노동자 1명이 숨지고 2명이 다쳤다. 불은 신고를 받고 출동한 소방당국에 의해 25분 만인 오전 11시 11분쯤 모두...",
+   "url": "https://n.news.naver.com/mnews/article/079/0004224806?sid=102",
+   "orig": "https://www.nocutnews.co.kr/news/6628372?utm_source=naver&utm_medium=article&utm_campaign=20261229112614",
+   "source": "노컷뉴스",
+   "published": "2026-12-29T11:27+09:00",
+   "cat": "sev",
+   "id": "39276e6108d8",
+   "related": [
+    {
+     "source": "연합뉴스",
+     "url": "https://n.news.naver.com/mnews/article/001/0016525299?sid=102",
+     "orig": "https://www.yna.co.kr/view/AKR20261229084800063?input=1195m",
+     "title": "예산군 화학물질 제조 업체서 불…1명 사망·2명 부상"
+    }
+   ],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "전기안전공사, 국민연금·LX와 난방 취약계층 지원",
+   "summary": "한국전기안전공사, 국민연금공단, LX 등 지역 공공기관 세 곳 공동으로 열린 탄소매트 전달식에 참석, 다른... 한편 전기안전공사는 보건복지부와 한국사회복지협의회가 시행하는 '지역사회공헌 인정제' 평가에서 4년...",
+   "url": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518707",
+   "orig": "https://www.pinpointnews.co.kr/news/articleView.html?idxno=518707",
+   "source": "핀포인트뉴스",
+   "published": "2026-12-29T11:26+09:00",
+   "cat": "tech",
+   "id": "59c433a2dd55",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "주휴수당 안 주고 근로계약서도 안 써…제주 노동감독 11곳서 49건 적발",
+   "summary": "산업안전 분야에서는 사업장 8곳을 점검해 안전보건표지 설치 의무 위반과 근로자 안전보건교육 미실시 등... 산업안전 분야는 감전·추락·충돌 등 산업재해가 많이 발생하는 건설자재임대업과 제조업 등을 중심으로...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009369809?sid=102",
+   "orig": "https://www.news1.kr/local/jeju/6401456",
+   "source": "뉴스1",
+   "published": "2026-12-29T11:23+09:00",
+   "cat": "law",
+   "id": "7af12559f7f6",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "동국제강, 이치광 대표 선임…\"안전 최우선, 전 사업장 풀가동 체제 구...",
+   "summary": "이 대표는 \"안전을 모든 경영활동의 최우선 가치로 삼고 현장 안정과 운영 효율을 높여 전 사업장이 수요에 맞춰 풀가동하는 체제를 만드는 데 역량을 집중하겠다\"며 \"디지털·AI 전환으로 제조 경쟁력을 한 단계...",
+   "url": "https://n.news.naver.com/mnews/article/277/0005861962?sid=101",
+   "orig": "https://view.asiae.co.kr/article/2026122911201234228",
+   "source": "아시아경제",
+   "published": "2026-12-29T11:20+09:00",
+   "cat": "tech",
+   "id": "c16a978b5277",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "인천기계공고 공무원·공기업 합격자 14명 배출… 꿈을 현실로 만들다",
+   "summary": "국가고시반 운영을 통해 공무원 및 공기업 최종 합격자 14명을 배출했다고 밝혔다. 이번 합격자는 한국철도공사(코레일) 7명, 인천시교육청 지방공무원 4명, 인천시 지방공무원 2명, 한국산업안전보건공단 1명이다. 학생들이...",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088959",
+   "orig": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3088959",
+   "source": "뉴스클레임",
+   "published": "2026-12-29T11:18+09:00",
+   "cat": "tech",
+   "id": "f3ccd6e792f4",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "\"AI 기업도 제품 안전성에 책임져야\"…인도, 생성 콘텐츠 표시·추적 의...",
+   "summary": "인도의 정책 방향은 AI 안전 문제를 최종 이용자의 윤리적 사용이나 정부의 사후 감독에만 의존하지 않고... 안전성 확보가 중요한 규제 대응 과제로 부상할 전망이다. 한편, 인도 정부는 2027년 1월 31일까지 산업계...",
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43466",
+   "orig": "https://www.aitimes.kr/news/articleView.html?idxno=43466",
+   "source": "aitimes.kr",
+   "published": "2026-12-29T11:14+09:00",
+   "cat": "law",
+   "id": "6e413c5a631f",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "논산농협, 중대재해배상책임보험 가입… ‘안전 최우선’ 책임경영 시동",
+   "summary": "논산농협(조합장 윤판수)이 조합원과 임직원의 생명과 안전을 지키는 ‘안전경영’ 실천에 두 팔을 걷어붙였다. 논산농협은 지난 28일 본점 조합장실에서 NH농협손해보험 충남총국(총국장 이동원)과 함께...",
+   "url": "https://www.joongdo.co.kr/web/view.php?key=20261229010009743",
+   "orig": "https://www.joongdo.co.kr/web/view.php?key=20261229010009743",
+   "source": "중도일보",
+   "published": "2026-12-29T11:14+09:00",
+   "cat": "tech",
+   "id": "953afc15fb51",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "완주군, 농작물 재해· 농업인안전보험 농림부장관 표창",
+   "summary": "전북 완주군이 농가를 위해 지원하는 농작물재해보험과 농업인안전보험 정책이 정부로부터 인정을 받았다. 28일 군에 따르면 해당 보험 정책이 농가의 경영 안정을 높인 점을 인정받아 농림축산식품부 장관 표창을...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014411837?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261229_0003927334",
+   "source": "뉴시스",
+   "published": "2026-12-29T11:08+09:00",
+   "cat": "law",
+   "id": "0bb9d6be104c",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "'근로자 2명 사망' 파운드리더블유…대표 입건 이어 본사 압수수색",
+   "summary": "산업재해로 사망자가 1명 이상 발생하면 중대산업재해에 해당한다. 수사 결과 안전보건 확보 의무 위반으로 사망사고가 발생한 사실이 인정될 경우 사업주 또는 경영책임자는 1년 이상의 징역이나 10억원 이하의 벌금에...",
+   "url": "https://www.thepublic.kr/news/articleView.html?idxno=333599",
+   "orig": "https://www.thepublic.kr/news/articleView.html?idxno=333599",
+   "source": "더퍼블릭",
+   "published": "2026-12-29T11:06+09:00",
+   "cat": "sev",
+   "id": "5e9399c77cf5",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "中, 인공지능 기본법 제정 본격화…81개 조항에 산업 육성부터 안전관리...",
+   "summary": "연구개발과 산업적 활용을 지원한다. 셋째, AI 거버넌스 강화다. 등급별·유형별 관리체계를 도입하고 기술 변화에 유연하게 대응할 수 있는 감독체계를 마련한다. AI 윤리와 안전관리의 일반 원칙뿐 아니라 '핵심...",
+   "url": "https://www.aitimes.kr/news/articleView.html?idxno=43465",
+   "orig": "https://www.aitimes.kr/news/articleView.html?idxno=43465",
+   "source": "aitimes.kr",
+   "published": "2026-12-29T11:06+09:00",
+   "cat": "tech",
+   "id": "021ea01e0353",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "부산의대, 일본 산업의과대학과 교육·연구 협력 강화",
+   "summary": "특히 산업현장과 긴밀히 연계해 근로자 건강 보호와 직업병 예방 등을 통해 산업보건 분야의 발전을 선도하고 있다. 양 대학은 이번 협약을 계기로 상호 소통과 적극적인 협력 강화에 나선다. 또한 최신 정보...",
+   "url": "https://www.bosa.co.kr/news/articleView.html?idxno=3019961",
+   "orig": "https://www.bosa.co.kr/news/articleView.html?idxno=3019961",
+   "source": "bosa.co.kr",
+   "published": "2026-12-29T11:04+09:00",
+   "cat": "hlt",
+   "id": "f20669d0b1d2",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
   {
    "title": "[기고-최명기]2년이 지나도 멈춰 선 진상규명, 제주항공 참사와 책임 회...",
    "summary": "이제 쟁점은 단순히 왜 비행기가 추락했는가를 넘어 비상착륙이 왜 179명 사망으로 이어졌는가 그리고... 활주로 말단에서 항행안전시설을 지지하던 콘크리트 둔턱은 중대재해처벌법상 제조물로 보기에는 어려운 구조적...",
@@ -106,7 +386,20 @@
    "published": "2026-12-29T10:44+09:00",
    "cat": "tech",
    "id": "1945321a428f",
-   "related": [],
+   "related": [
+    {
+     "source": "newstnt.com",
+     "url": "https://www.newstnt.com/news/articleView.html?idxno=736171",
+     "orig": "https://www.newstnt.com/news/articleView.html?idxno=736171",
+     "title": "대전TP, 안전보건경영 국제표준 'ISO 45001' 인증 취득"
+    },
+    {
+     "source": "뉴스핌",
+     "url": "https://www.newspim.com/news/view/20261229000498",
+     "orig": "https://www.newspim.com/news/view/20261229000498",
+     "title": "대전테크노파크, 안전보건경영시스템 국제인증 획득"
+    }
+   ],
    "day": "2026-12-29",
    "watch": []
   },
@@ -275,7 +568,14 @@
    "published": "2026-12-29T09:29+09:00",
    "cat": "law",
    "id": "5978f0a111b8",
-   "related": [],
+   "related": [
+    {
+     "source": "jejudomin.co.kr",
+     "url": "https://www.jejudomin.co.kr/news/articleView.html?idxno=403784",
+     "orig": "https://www.jejudomin.co.kr/news/articleView.html?idxno=403784",
+     "title": "제주 소규모 사업장 25곳 노동감독 추진"
+    }
+   ],
    "day": "2026-12-29",
    "watch": []
   },
@@ -760,6 +1060,12 @@
      "url": "https://www.m-i.kr/news/articleView.html?idxno=2036187",
      "orig": "https://www.m-i.kr/news/articleView.html?idxno=2036187",
      "title": "정부, 휴머노이드 로봇 안전 가이드 마련…사람·로봇 협업 기준 제시"
+    },
+    {
+     "source": "hellot.net",
+     "url": "https://www.hellot.net/news/article.html?no=117447",
+     "orig": "https://www.hellot.net/news/article.html?no=117447",
+     "title": "산업부·노동부, 국제표준 제정 앞서 「휴머노이드 로봇 안전 가이드」..."
     }
    ],
    "day": "2026-12-29",
@@ -807,7 +1113,14 @@
    "published": "2026-12-29T06:00+09:00",
    "cat": "law",
    "id": "290d6545c22b",
-   "related": [],
+   "related": [
+    {
+     "source": "JTBC",
+     "url": "https://n.news.naver.com/mnews/article/437/0000527822?sid=102",
+     "orig": "https://news.jtbc.co.kr/article/NB12335268?influxDiv=NAVER",
+     "title": "8m 깊이 맨홀서 작업자 2명 구한 소방관들…포상금 통째로 기부"
+    }
+   ],
    "day": "2026-12-29",
    "watch": []
   },
@@ -2581,7 +2894,14 @@
    "published": "2026-12-28T15:26+09:00",
    "cat": "law",
    "id": "de08e13fa0bf",
-   "related": [],
+   "related": [
+    {
+     "source": "안전신문",
+     "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=252349",
+     "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=252349",
+     "title": "AI로 산업안전지도사 시험 부정 행위, 응시자격정지 10년 추진"
+    }
+   ],
    "day": "2026-12-28",
    "watch": []
   },
@@ -2607,7 +2927,14 @@
    "published": "2026-12-28T15:22+09:00",
    "cat": "tech",
    "id": "461d54e58fd5",
-   "related": [],
+   "related": [
+    {
+     "source": "한국일보",
+     "url": "https://n.news.naver.com/mnews/article/469/0000974190?sid=102",
+     "orig": "https://www.hankookilbo.com/news/article/A2026122909040005811?did=NA",
+     "title": "한국교통안전공단, 38년 연속 무분규… 기간제 근로자 처우 개선"
+    }
+   ],
    "day": "2026-12-28",
    "watch": []
   },
