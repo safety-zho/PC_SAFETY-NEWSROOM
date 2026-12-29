@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T12:52+09:00",
+ "updatedAt": "2026-12-29T13:39+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "연합뉴스",
    "cat": "tech",
    "day": "2026-12-29",
-   "count": 9
+   "count": 12
   },
   {
    "id": "87eb7e646561",
@@ -40,7 +40,7 @@
    "source": "위키트리",
    "cat": "sev",
    "day": "2026-12-29",
-   "count": 3
+   "count": 5
   },
   {
    "id": "39276e6108d8",
@@ -49,7 +49,7 @@
    "source": "노컷뉴스",
    "cat": "sev",
    "day": "2026-12-29",
-   "count": 3
+   "count": 5
   },
   {
    "id": "c16a978b5277",
@@ -58,19 +58,136 @@
    "source": "아시아경제",
    "cat": "tech",
    "day": "2026-12-29",
-   "count": 3
+   "count": 4
   },
   {
-   "id": "1945321a428f",
-   "title": "대전TP, 안전보건경영시스템 국제표준 'ISO45001' 획득",
-   "url": "https://www.wikitree.co.kr/articles/1187252",
-   "source": "위키트리",
+   "id": "3fe234b0007b",
+   "title": "동국제강, 이치광 대표이사 선임…현장·안전 경영 강화",
+   "url": "https://n.news.naver.com/mnews/article/629/0000566033?sid=101",
+   "source": "tf.co.kr",
    "cat": "tech",
    "day": "2026-12-29",
    "count": 3
   }
  ],
  "articles": [
+  {
+   "title": "전남경총, 중소사업장 위험요인 2700여건 발굴…안전 개선사례 51건 공유",
+   "summary": "전남경영자총협회가 50인 미만 중소사업장의 산업재해 예방을 위해 올해 발굴한 현장 위험요인 2700여건의... 적합한 안전관리체계 구축 방안을 논의했다. 전남경총은 올해 고용노동부의 '지역 중대재해 예방 사각지대...",
+   "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000100301",
+   "orig": "https://www.jnilbo.com/news/articleView.html?idxno=90000100301",
+   "source": "전남일보",
+   "published": "2026-12-29T13:31+09:00",
+   "cat": "law",
+   "id": "f529b378d42c",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "속초시,'어린이 안전체험관' 내달 개관 어린이 눈높이 맞춤 안전교육 제...",
+   "summary": "가운데 '스마트 생활안전체험관 구축사업' 준공 보고회를 열고 주요 체험시설을 시연했다. 체험관은 국비... 교통안전체험관을 새롭게 단장했다. 내부에는 증강현실(AR)과 가상현실(VR) 기술을 접목해 교통안전, 응급의료...",
+   "url": "https://n.news.naver.com/mnews/article/654/0000219596?sid=102",
+   "orig": "https://www.kado.net/news/articleView.html?idxno=2094364",
+   "source": "강원도민일보",
+   "published": "2026-12-29T13:28+09:00",
+   "cat": "tech",
+   "id": "31d1fd42e8c0",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "창가 책상 화면 눈부심, 블라인드로 줄인다",
+   "summary": "한국산업안전보건공단의 ‘영상표시단말기를 사용하는 사무환경 관리에 관한 기술지원규정’은 창문에 블라인드나 커튼을 설치해 빛의 양을 조절할 수 있는지, 채광으로 눈부심이 생기지 않는지를 점검 항목으로 둔다....",
+   "url": "https://www.vegannews.co.kr/news/article.html?no=432927",
+   "orig": "https://www.vegannews.co.kr/news/article.html?no=432927",
+   "source": "vegannews.co.kr",
+   "published": "2026-12-29T13:24+09:00",
+   "cat": "tech",
+   "id": "142af8955656",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "김제시, AI 통합관제로 안전 사각지대 해소",
+   "summary": "중심 스마트 안전도시' 구현에 속도를 내고 있다. 김제시는 CCTV 통합관제센터에서 목적별 CCTV 2104대와... 관제요원 1인당 평균 452대 화면을 살피는 업무 부담을 덜기 위해 AI 기술 접목도 확대하고 있다. 현재 806대에...",
+   "url": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99248",
+   "orig": "https://www.thefairnews.co.kr/news/articleView.html?idxno=99248",
+   "source": "더페어",
+   "published": "2026-12-29T13:16+09:00",
+   "cat": "tech",
+   "id": "4e41116efb1f",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "대전과기대, 건설안전기사 국가기술자격 과정 2년 연속 지정",
+   "summary": "건설안전기사 과정 2년 연속 지정…실무·자격 동시 지원 29일 대전과기대에 따르면 고용노동부는 최근... 과정평가형 자격은 한국산업인력공단 서류 심사, 종목별 전문가 현장 심사, 국가기술자격정책심의위원회 심의를...",
+   "url": "http://www.ccnnews.co.kr/news/articleView.html?idxno=420176",
+   "orig": "http://www.ccnnews.co.kr/news/articleView.html?idxno=420176",
+   "source": "ccnnews.co.kr",
+   "published": "2026-12-29T13:14+09:00",
+   "cat": "law",
+   "id": "da49b1fee907",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "고용보험 적용 기준, 내년부터 월 60시간이상 근로자에서 '월 보수 80만...",
+   "summary": "및 산업재해보상보험의 보험료징수 등에 관한 법률 시행령' 등 6개 개정안이 의결됐다고 밝혔다. 시행령... 산재 예방을 위한 산업안전보건교육도 확대된다. 외국인노동자 채용 시 기초안전보건교육 의무가 신설됨에...",
+   "url": "http://www.beyondpost.co.kr/view.php?ud=202612291307178012aaae0046f_30",
+   "orig": "http://www.beyondpost.co.kr/view.php?ud=202612291307178012aaae0046f_30",
+   "source": "비욘드포스트",
+   "published": "2026-12-29T13:12+09:00",
+   "cat": "law",
+   "id": "b63db592bc3a",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "2026 건설사 경영 성적표···안전·상생·준법 역량 엇갈려",
+   "summary": "올해 건설산업에서는 공사실적이나 경영 규모 못지않게 안전관리와 협력업체와의 상생, 공정거래 자율준수 역량이 기업의 경쟁력을 좌우하는 주요 요소로 부각됐다. 정부의 2026년 안전관리 수준평가와...",
+   "url": "https://www.koscaj.com/news/articleView.html?idxno=328250",
+   "orig": "https://www.koscaj.com/news/articleView.html?idxno=328250",
+   "source": "대한전문건설신문",
+   "published": "2026-12-29T13:02+09:00",
+   "cat": "tech",
+   "id": "984e2435ddd7",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "남동구, 겨울철 위험 간판 22곳 철거…낙하 사고 예방",
+   "summary": "안전사고 우려가 있는 간판 22곳을 철거했다고 밝혔다. 이번 정비에는 인천광역시 옥외광고협회 남동구지부가 참여했다. 협회는 현장 경험과 전문성을 바탕으로 정비가 시급한 대상지를 구와 함께 선정하고 철거 작업을...",
+   "url": "http://www.newstown.co.kr/news/articleView.html?idxno=727018",
+   "orig": "http://www.newstown.co.kr/news/articleView.html?idxno=727018",
+   "source": "newstown.co.kr",
+   "published": "2026-12-29T12:57+09:00",
+   "cat": "tech",
+   "id": "bb9aaa57cb53",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "충남 예산 예당산단 화학공장 폭발 사고로 1명 사망",
+   "summary": "화재 발생 직후 예산군은 '공장 화재 발생, 공장 인근 안에 있는 근로자 및 인근 주민은 신속히 대피하고 연기 흡입에 주의하라'는 내용을 담은 '안전 문자'를 발송했다. 주변 주민들도 놀란 상태다. 예당 산단 인근에...",
+   "url": "https://n.news.naver.com/mnews/article/047/0002541022?sid=102",
+   "orig": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003298322&CMPT_CD=P0010&utm_source=naver&utm_medium=newsearch&utm_campaign=naver_news",
+   "source": "오마이뉴스",
+   "published": "2026-12-29T12:52+09:00",
+   "cat": "sev",
+   "id": "7a059e8ce55e",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
   {
    "title": "고용보험 가입 기준, 월 '60시간'→월 '80만원'…N잡러는 합산 신청",
    "summary": "고용노동부는 이 같은 내용을 담은 고용보험법 시행령 등 개정 시행령 6건을 내년 1월부터 차례로... 같은 날부터 외국인노동자를 채용할 때 기초안전보건교육 의무도 새로 생긴다. 이에 앞서 1월 1일부터는 산업재해...",
@@ -80,7 +197,14 @@
    "published": "2026-12-29T12:36+09:00",
    "cat": "law",
    "id": "0d5a6e5a1f1e",
-   "related": [],
+   "related": [
+    {
+     "source": "뉴스1",
+     "url": "https://n.news.naver.com/mnews/article/421/0009370039?sid=101",
+     "orig": "https://www.news1.kr/economy/employment-labor/6401284",
+     "title": "고용보험 가입 기준 월 60시간에서 월 80만 원으로…내년 1월 시행"
+    }
+   ],
    "day": "2026-12-29",
    "watch": []
   },
@@ -165,7 +289,14 @@
    "published": "2026-12-29T12:06+09:00",
    "cat": "sev",
    "id": "97014b4fa459",
-   "related": [],
+   "related": [
+    {
+     "source": "topstarnews.net",
+     "url": "https://www.topstarnews.net/news/articleView.html?idxno=16312752",
+     "orig": "https://www.topstarnews.net/news/articleView.html?idxno=16312752",
+     "title": "예산 화학공장 폭발 화재…외주 노동자 1명 사망·직원 2명 중상"
+    }
+   ],
    "day": "2026-12-29",
    "watch": []
   },
@@ -255,6 +386,18 @@
      "url": "https://n.news.naver.com/mnews/article/052/0002453383?sid=102",
      "orig": "https://www.ytn.co.kr/_ln/0115_202612291228117907",
      "title": "충남 예산 화학공장 폭발 화재...1명 사망·2명 중상, 추가 수색 중"
+    },
+    {
+     "source": "뉴스프리존",
+     "url": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726405",
+     "orig": "https://www.newsfreezone.co.kr/news/articleView.html?idxno=726405",
+     "title": "충남 예산 예당산단 화학공장서 폭발 화재…1명 사망·2명 중태"
+    },
+    {
+     "source": "fpn119.co.kr",
+     "url": "http://fpn119.co.kr/261529",
+     "orig": "http://fpn119.co.kr/261529",
+     "title": "충남 예산군 화학공장서 폭발ㆍ화재… 1명 사망ㆍ2명 중상"
     }
    ],
    "day": "2026-12-29",
@@ -314,6 +457,12 @@
      "url": "http://kor.theasian.asia/archives/427782",
      "orig": "http://kor.theasian.asia/archives/427782",
      "title": "동국제강, 이치광 대표이사 선임…생산·안전 중심 경영 강화"
+    },
+    {
+     "source": "seoulfn.com",
+     "url": "https://www.seoulfn.com/news/articleView.html?idxno=647109",
+     "orig": "https://www.seoulfn.com/news/articleView.html?idxno=647109",
+     "title": "동국제강, 이치광 대표이사 선임···'현장 안정화·안전 관리' 공백 최..."
     }
    ],
    "day": "2026-12-29",
@@ -353,6 +502,18 @@
      "url": "https://n.news.naver.com/mnews/article/032/0003491880?sid=102",
      "orig": "https://www.khan.co.kr/article/202612291159001",
      "title": "충남 예산 화학물질 제조공장서 화재···1명 사망·2명 부상"
+    },
+    {
+     "source": "한겨레",
+     "url": "https://n.news.naver.com/mnews/article/028/0002839015?sid=102",
+     "orig": "https://www.hani.co.kr/arti/area/chungcheong/1294143.html",
+     "title": "충남 예산 화학물질 공장서 불…노동자 1명 사망·2명 부상"
+    },
+    {
+     "source": "대전일보",
+     "url": "https://n.news.naver.com/mnews/article/656/0000196898?sid=102",
+     "orig": "https://www.daejonilbo.com/news/articleView.html?idxno=2323853",
+     "title": "충남 예산 화학물질 제조공장서 폭발·화재… 1명 사망·2명 부상"
     }
    ],
    "day": "2026-12-29",
@@ -412,6 +573,12 @@
      "url": "https://n.news.naver.com/mnews/article/011/0004697522?sid=101",
      "orig": "https://www.sedaily.com/article/20132058?ref=naver",
      "title": "동국제강, 이치광 대표이사 선임…“안전 최우선 가치로”"
+    },
+    {
+     "source": "womentimes.co.kr",
+     "url": "https://www.womentimes.co.kr/news/articleView.html?idxno=109212",
+     "orig": "https://www.womentimes.co.kr/news/articleView.html?idxno=109212",
+     "title": "동국제강, 이치광 대표이사 선임...'안전' 최우선 안정적 생산체계 구축"
     }
    ],
    "day": "2026-12-29",
@@ -731,6 +898,12 @@
      "url": "https://www.jejudomin.co.kr/news/articleView.html?idxno=403784",
      "orig": "https://www.jejudomin.co.kr/news/articleView.html?idxno=403784",
      "title": "제주 소규모 사업장 25곳 노동감독 추진"
+    },
+    {
+     "source": "jejumaeil.net",
+     "url": "https://www.jejumaeil.net/news/articleView.html?idxno=408196",
+     "orig": "https://www.jejumaeil.net/news/articleView.html?idxno=408196",
+     "title": "제주도, 소규모 사업장 25곳 노동감독 추진"
     }
    ],
    "day": "2026-12-29",
@@ -1223,6 +1396,24 @@
      "url": "https://www.hellot.net/news/article.html?no=117447",
      "orig": "https://www.hellot.net/news/article.html?no=117447",
      "title": "산업부·노동부, 국제표준 제정 앞서 「휴머노이드 로봇 안전 가이드」..."
+    },
+    {
+     "source": "boannews.com",
+     "url": "https://www.boannews.com/news/articleView.html?idxno=148310",
+     "orig": "https://www.boannews.com/news/articleView.html?idxno=148310",
+     "title": "산업부·노동부, '휴머노이드 로봇 안전 가이드' 배포"
+    },
+    {
+     "source": "투데이에너지",
+     "url": "https://www.todayenergy.kr/news/articleView.html?idxno=307621",
+     "orig": "https://www.todayenergy.kr/news/articleView.html?idxno=307621",
+     "title": "산업부·노동부, 국제표준 앞서 '휴머노이드 로봇 안전가이드' 선제 마..."
+    },
+    {
+     "source": "newsroad.co.kr",
+     "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=70424",
+     "orig": "http://www.newsroad.co.kr/news/articleView.html?idxno=70424",
+     "title": "산업부·노동부, 휴머노이드 로봇 안전가이드 마련…사람과 협업 길 열..."
     }
    ],
    "day": "2026-12-29",
