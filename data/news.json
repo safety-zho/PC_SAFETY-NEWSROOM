@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-29T15:44+09:00",
+ "updatedAt": "2026-12-29T15:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -61,16 +61,55 @@
    "count": 6
   },
   {
-   "id": "0d5a6e5a1f1e",
-   "title": "고용보험 가입 기준, 월 '60시간'→월 '80만원'…N잡러는 합산 신청",
-   "url": "https://n.news.naver.com/mnews/article/030/0003501827?sid=100",
-   "source": "전자신문",
-   "cat": "law",
+   "id": "59cbabe34d4b",
+   "title": "전기안전공사, 현장 중심 안전경영 결실… 중대재해처벌법 준수 인증 A...",
+   "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206640",
+   "source": "energydaily.co.kr",
+   "cat": "tech",
    "day": "2026-12-29",
    "count": 4
   }
  ],
  "articles": [
+  {
+   "title": "외벽 작업 중 추락한 시공자, 도급 업체에 손배소…법원 “사업자 독립...",
+   "summary": "건물 외벽에서 공사하던 중 추락해 다친 시공업자가 공사를 맡긴 업체 대표를 상대로 손해배상 청구 소송을... 만큼 근로자로 볼 수 없다고 본 것이다. 법원은 또 도급 관계에 해당하더라도 B씨가 보호 의무를 위반한...",
+   "url": "https://n.news.naver.com/mnews/article/081/0003713192?sid=102",
+   "orig": "https://www.seoul.co.kr/news/society/2026/12/29/20261229500155?wlog_tag3=naver",
+   "source": "서울신문",
+   "published": "2026-12-29T15:44+09:00",
+   "cat": "acc",
+   "id": "899981805600",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "제주항공 다시 날았지만…하늘길 안전 과제는 여전 [12·29 여객기 참사...",
+   "summary": "12·29 여객기 참사 이후 2년간 제주항공은 경영 정상화와 안전운항 역량 강화에 힘써왔다. 참사 직후 위축됐던 여객 수요가 회복되고 실적도 반등하면서 기단 현대화와 정비 인력 확충에 나서는 모습이다. 다만 항공사...",
+   "url": "https://n.news.naver.com/mnews/article/138/0002253648?sid=101",
+   "orig": "https://www.ddaily.co.kr/page/view/2026122816275587712",
+   "source": "디지털데일리",
+   "published": "2026-12-29T15:44+09:00",
+   "cat": "sev",
+   "id": "7400cf7ed2bb",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
+  {
+   "title": "‘안전한 AI’ 내세우더니…앤스로픽, 이용자 PC 정보 몰래 수집",
+   "summary": "다리오 아모데이 최고경영자(CEO)가 내부 문서에 안전 기준을 임시방편이라는 의미에서 “머리핀과 덕트테이프로 붙여 놓은 상태”라고 썼다는 내용도 진술서에 담겼다. 앤스로픽은 이 표현에는 언급을 거부했고...",
+   "url": "https://n.news.naver.com/mnews/article/020/0003773188?sid=105",
+   "orig": "https://www.donga.com/news/Economy/article/all/20261229/135283078/1",
+   "source": "동아일보",
+   "published": "2026-12-29T15:43+09:00",
+   "cat": "tech",
+   "id": "c311084c819d",
+   "related": [],
+   "day": "2026-12-29",
+   "watch": []
+  },
   {
    "title": "“안전 최우선 문화 정착”…남부발전, 노사합동 안전보건경영방침 서...",
    "summary": "남부발전은 29일 부산 본사 대회의실에서 노사합동 안전보건경영방침 서명식을 개최했다고 밝혔다. 이날 행사에는 남부발전 경영진과 노조 위원장 등 노사 대표자들이 참석해 ‘안전·보건 최우선’이라는 핵심 가치를...",
@@ -80,7 +119,14 @@
    "published": "2026-12-29T15:40+09:00",
    "cat": "tech",
    "id": "afb59f67bacc",
-   "related": [],
+   "related": [
+    {
+     "source": "energydaily.co.kr",
+     "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206657",
+     "orig": "https://www.energydaily.co.kr/news/articleView.html?idxno=206657",
+     "title": "남부발전 노사, 안전 최우선 문화 정착 의지를 재천명하다"
+    }
+   ],
    "day": "2026-12-29",
    "watch": []
   },
@@ -171,7 +217,20 @@
    "published": "2026-12-29T15:22+09:00",
    "cat": "law",
    "id": "82d2c7f59487",
-   "related": [],
+   "related": [
+    {
+     "source": "대한경제",
+     "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612291448051250177",
+     "orig": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612291448051250177",
+     "title": "쌍용C&E, ‘2026년 해사안전 우수사업자’ 선정"
+    },
+    {
+     "source": "뉴시스",
+     "url": "https://n.news.naver.com/mnews/article/003/0014412826?sid=101",
+     "orig": "https://www.newsis.com/view/NISX20261229_0003927949",
+     "title": "쌍용C&E, 해사안전 우수사업 인증…시멘트 제조사 최초"
+    }
+   ],
    "day": "2026-12-29",
    "watch": []
   },
@@ -521,6 +580,12 @@
      "url": "https://www.etoday.co.kr/news/view/2666435",
      "orig": "https://www.etoday.co.kr/news/view/2666435",
      "title": "전기안전공사, 중대재해처벌법 준수 인증 ‘A등급’ 획득"
+    },
+    {
+     "source": "데일리안",
+     "url": "https://n.news.naver.com/mnews/article/119/0003171843?sid=101",
+     "orig": "https://www.dailian.co.kr/news/view/1733313/?sc=Naver",
+     "title": "전기안전공사, 중대재해처벌법 준수 인증 'A등급' 획득"
     }
    ],
    "day": "2026-12-29",
@@ -692,6 +757,12 @@
      "url": "http://www.segyebiz.com/newsView/20261229511504?OutUrl=naver",
      "orig": "http://www.segyebiz.com/newsView/20261229511504?OutUrl=naver",
      "title": "서소문고가 붕괴, 노후화·부실 대응 겹쳐... 사고 12시간 전 사실상 붕..."
+    },
+    {
+     "source": "gokorea.kr",
+     "url": "https://www.gokorea.kr/news/articleView.html?idxno=890872",
+     "orig": "https://www.gokorea.kr/news/articleView.html?idxno=890872",
+     "title": "서소문고가 붕괴 12시간 전 '단차'…이미 사실상 붕괴 상태였다"
     }
    ],
    "day": "2026-12-29",
