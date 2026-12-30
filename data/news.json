@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T10:53+09:00",
+ "updatedAt": "2026-12-30T11:55+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,6 +25,24 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
+   "id": "6fbb4b264a1c",
+   "title": "인천경제청, 6대 과제 담은 '안전보건 경영 방침' 선포",
+   "url": "https://n.news.naver.com/mnews/article/003/0014414122?sid=102",
+   "source": "뉴시스",
+   "cat": "tech",
+   "day": "2026-12-30",
+   "count": 3
+  },
+  {
+   "id": "f6b1433267e4",
+   "title": "\"AI 도입해도 주요 의사결정은 사람이\"…노동부, AI 윤리원칙 발표",
+   "url": "https://n.news.naver.com/mnews/article/003/0014413959?sid=102",
+   "source": "뉴시스",
+   "cat": "law",
+   "day": "2026-12-30",
+   "count": 3
+  },
+  {
    "id": "9baa2d2ac702",
    "title": "성심당 직원 손가락 절단 사고…연말 특수 속 '18시간 근무' 논란",
    "url": "https://n.news.naver.com/mnews/article/053/0000064246?sid=102",
@@ -34,34 +52,476 @@
    "count": 3
   },
   {
-   "id": "6fbb4b264a1c",
-   "title": "인천경제청, 6대 과제 담은 '안전보건 경영 방침' 선포",
-   "url": "https://n.news.naver.com/mnews/article/003/0014414122?sid=102",
+   "id": "85e94187ba1c",
+   "title": "방사청, 방산물자 '낙찰하한율' 상향 조정…적격심사 기준 6종도 개정",
+   "url": "https://n.news.naver.com/mnews/article/003/0014414502?sid=100",
    "source": "뉴시스",
    "cat": "tech",
    "day": "2026-12-30",
    "count": 2
   },
   {
-   "id": "2bdcc62e09ca",
-   "title": "방사청, 연구개발 기술평가 배점 80→90점…저가 경쟁 막는다",
-   "url": "https://n.news.naver.com/mnews/article/001/0016527084?sid=100",
-   "source": "연합뉴스",
-   "cat": "tech",
-   "day": "2026-12-30",
-   "count": 2
-  },
-  {
-   "id": "ae11cdd4807c",
-   "title": "CLS 노사, 공동선언문 채택…안전·경쟁력 강화 협력",
-   "url": "https://n.news.naver.com/mnews/article/119/0003172083?sid=101",
-   "source": "데일리안",
-   "cat": "tech",
+   "id": "22f819b8fbe1",
+   "title": "\"1년만 일해도 퇴행성 관절염 산재 인정?\"…경총, 인정기준 확대 반발",
+   "url": "https://n.news.naver.com/mnews/article/018/0006432688?sid=103",
+   "source": "이데일리",
+   "cat": "law",
    "day": "2026-12-30",
    "count": 2
   }
  ],
  "articles": [
+  {
+   "title": "군포·의왕 학교에 중대재해 위험 제로(ZERO) 프로젝트 가동",
+   "summary": "교육지원청은 공립 유치원과 초·중·고교, 특수학교의 위험성평가 결과를 분석해 시설 개선의 시급성과... 차량 출입을 관리하는 주차차단기와 현수막 설치·교체 작업에 따른 안전사고 위험을 줄이기 위한 반자동...",
+   "url": "https://www.joongboo.com/news/articleView.html?idxno=363746561",
+   "orig": "https://www.joongboo.com/news/articleView.html?idxno=363746561",
+   "source": "중부일보",
+   "published": "2026-12-30T11:52+09:00",
+   "cat": "tech",
+   "id": "1083165da2d6",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "산업단지공단, 노사 공동 안전경영체계 강화… 산업단지 안전문화 확산",
+   "summary": "한국산업단지공단(이사장 김대자)은 지난 29일 대구 본사에서 제30회 산업안전보건위원회를 개최하고, 노사 공동 서명을 통해 새로운 안전보건경영방침을 확정했다고 30일 밝혔다. 이번 개정은 이사장의 안전경영 의지를...",
+   "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206691",
+   "orig": "https://www.energydaily.co.kr/news/articleView.html?idxno=206691",
+   "source": "energydaily.co.kr",
+   "published": "2026-12-30T11:44+09:00",
+   "cat": "tech",
+   "id": "2999a6001e65",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "[한승혁 칼럼] 안전보건공시제, 2027년부터 어기면 과태료 1천만 원",
+   "summary": "여섯째는 시행령으로 추가된 항목으로, 원청이라면 자기 사업장에서 발생한 협력업체 근로자의 사망사고 현황을 적는다. 완전히 새로운 일은 아니다. 공시 항목은 중대재해처벌법 대응을 위해 갖추어야 할 자료와 상당...",
+   "url": "http://www.financialreview.co.kr/news/articleView.html?idxno=47629",
+   "orig": "http://www.financialreview.co.kr/news/articleView.html?idxno=47629",
+   "source": "financialreview.co.kr",
+   "published": "2026-12-30T11:40+09:00",
+   "cat": "acc",
+   "id": "6ae1ea48288a",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "HD현대중공업 노사, '산업전환 특별협약' 체결…기술 혁신·고용안정 협...",
+   "summary": "조선소는 대형 구조물과 중장비, 운송 차량이 동시에 이동하는 작업환경 특성상 충돌이나 끼임 등 안전사고 위험이 존재한다. AI 기반 위험 감지 시스템과 로봇 기술을 활용하면 근로자가 위험한 작업환경에 직접 노출되는...",
+   "url": "http://www.econonews.co.kr/news/articleView.html?idxno=449443",
+   "orig": "http://www.econonews.co.kr/news/articleView.html?idxno=449443",
+   "source": "econonews.co.kr",
+   "published": "2026-12-30T11:38+09:00",
+   "cat": "tech",
+   "id": "46d1ceea1919",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "산단공, 노사 공동 서명으로 새 안전보건경영방침 확정",
+   "summary": "산단공은 29일 대구 본사에서 제30회 산업안전보건위원회를 열고 새 방침을 확정했다고 30일 밝혔다. 이번 개정은 이사장의 안전경영 의지를 반영하고 변화하는 산업현장의 안전보건 환경에 선제적으로 대응하기 위한...",
+   "url": "https://n.news.naver.com/mnews/article/119/0003172246?sid=101",
+   "orig": "https://www.dailian.co.kr/news/view/1733766/?sc=Naver",
+   "source": "데일리안",
+   "published": "2026-12-30T11:30+09:00",
+   "cat": "tech",
+   "id": "7daba82c5bbd",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "청주시, 가축분뇨처리시설 등 겨울철 한파 대비 안전관리 실시",
+   "summary": "［충북일보］ 청주시는 겨울철 근로자 안전 확보와 안정적인 시설 운영을 위해 하·폐수 및... 결빙으로 인한 넘어짐·추락사고를 막기 위해 작업장 통로와 계단, 침사지·침전지 주변의 제설·제빙 작업도 실시한다. 옥외...",
+   "url": "https://www.inews365.com/news/article.html?no=949961",
+   "orig": "https://www.inews365.com/news/article.html?no=949961",
+   "source": "충북일보",
+   "published": "2026-12-30T11:24+09:00",
+   "cat": "law",
+   "id": "22997d9bc09a",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "비대면진료 면죄부 아닌 '조건부 선처'…고의 위반 계도 제외",
+   "summary": "정부가 비대면진료 제도화에 따른 현장 혼선을 줄이려 6개월 계도기간을 운영하지만, 환자 안전과 직결된... 30일 보건복지부에 따르면 내년 6월 30일까지 비대면진료 계도기간을 운영한다. 시행 초기 현장 적응과 전산...",
+   "url": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172791&ref=naverpc",
+   "orig": "https://www.medicaltimes.com/Main/News/NewsView.html?ID=1172791&ref=naverpc",
+   "source": "메디칼타임즈",
+   "published": "2026-12-30T11:20+09:00",
+   "cat": "acc",
+   "id": "6cb693655a14",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "KTL, 스마트센서로 '작업자 맞춤형 안전관리' 기술 개발",
+   "summary": "KTL은 휴엔릭스, 대양롤랜트와 함께 중소벤처기업부의 스마트제조혁신 기술개발사업인 '스마트센서 기반 사용자 맞춤형 인체위험 예측·안전관리 시스템 개발 및 실증' 과제를 추진 중이라고 30일 밝혔다. KTL은 이...",
+   "url": "https://n.news.naver.com/mnews/article/119/0003172237?sid=101",
+   "orig": "https://www.dailian.co.kr/news/view/1733752/?sc=Naver",
+   "source": "데일리안",
+   "published": "2026-12-30T11:15+09:00",
+   "cat": "tech",
+   "id": "0e11ffc0f00d",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "케이크 사려 4시간 줄 섰는데…성심당 직원 손가락 절단 사고",
+   "summary": "30일 업계에 따르면 지난 18일 대전 중구 성심당 케익부띠끄 본점 작업장에서 직원 A씨가 타르트 틀 성형기를 조작하던 중 오른손 약지가 절단되는 사고를 당했다. A씨는 사고 직후 병원에서 봉합 수술을 받고 현재 회복...",
+   "url": "https://www.jasm.co.kr/news/view/329506/?sc=Naver",
+   "orig": "https://www.jasm.co.kr/news/view/329506/?sc=Naver",
+   "source": "jasm.co.kr",
+   "published": "2026-12-30T11:12+09:00",
+   "cat": "acc",
+   "id": "7aa209b66d43",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "동절기 화재 근본대책 시급하다",
+   "summary": "이에 따라 화재폭발 우려가 있는 사업장에서는 인화성물질 취급 작업에 대한 점화원 관리 및 정전기 발생방지 조치 등 화재 및 폭발사고 예방을 위한 안전관리를 철저히 해야 한다. 대구 서문시장의 대형화재는 누전...",
+   "url": "https://www.dkilbo.com/news/articleView.html?idxno=566391",
+   "orig": "https://www.dkilbo.com/news/articleView.html?idxno=566391",
+   "source": "dkilbo.com",
+   "published": "2026-12-30T11:10+09:00",
+   "cat": "acc",
+   "id": "d65448ffc85b",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "방사청, 방산물자 '낙찰하한율' 상향 조정…적격심사 기준 6종도 개정",
+   "summary": "방사청은 국방조달 현장의 안전사고·중대재해 예방을 위해 산업안전 관련 신인도 심사항목을 신설했다. KOSHA-MS 등의 안전보건경영시스템 인증을 받은 기업에는 가점(0.1~0.5점)을 부여하고 산업재해나 중대재해 발생...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014414502?sid=100",
+   "orig": "https://www.newsis.com/view/NISX20261230_0003929189",
+   "source": "뉴시스",
+   "published": "2026-12-30T11:10+09:00",
+   "cat": "tech",
+   "id": "85e94187ba1c",
+   "related": [
+    {
+     "source": "문화일보",
+     "url": "https://n.news.naver.com/mnews/article/021/0002843509?sid=100",
+     "orig": "https://www.munhwa.com/article/11642259?ref=naver",
+     "title": "방사청, 방산물자 ‘낙찰하한율’ 상향 조정…적격심사 기준 6종도 개정"
+    }
+   ],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "우리관리, 전사적 안전·리스크 관리 역량 강화",
+   "summary": "홈스웰사업부 사업부장(신임) ▲서정운 크린서비스사업부 사업부장 ▲한재철 임대관리사업부 사업부장 ▲김정인 주생활연구소 소장 ▲유재길 안전보건실 실장(CSO) ▲김종호 경영지원부문 법무실 실장 등이다.",
+   "url": "https://www.aptn.co.kr/news/articleView.html?idxno=113651",
+   "orig": "https://www.aptn.co.kr/news/articleView.html?idxno=113651",
+   "source": "aptn.co.kr",
+   "published": "2026-12-30T11:08+09:00",
+   "cat": "tech",
+   "id": "50e1244cbd07",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "인천경제청, AI 행정혁신·안전경영으로 새해 도약 준비",
+   "summary": "인천경제청은 30일 G타워 대강당에서 전 직원이 참석한 가운데 ‘2026년 송년행사 및 안전보건 경영방침 선포식’을 열고 올해 주요 성과를 공유하는 한편, 미래 행정 역량 강화와 산업재해 예방을 위한 실천 의지를...",
+   "url": "https://www.viva100.com/article/20261230500438",
+   "orig": "https://www.viva100.com/article/20261230500438",
+   "source": "브릿지경제",
+   "published": "2026-12-30T11:06+09:00",
+   "cat": "tech",
+   "id": "52fde62fa4f7",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "\"1년만 일해도 퇴행성 관절염 산재 인정?\"…경총, 인정기준 확대 반발",
+   "summary": "퇴행성 질환까지 산재로 인정될 수 있다는 우려에서다. 한국경영자총협회 전경(사진=이데일리 DB) 30일 경총은 고용노동부가 행정예고한 근골격계 질병의 업무상 질병 인정기준 고시 개정안에 대해 경영계의 반대 의견을...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006432688?sid=103",
+   "orig": "https://www.edaily.co.kr/News/Read?newsId=03152086645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "source": "이데일리",
+   "published": "2026-12-30T11:02+09:00",
+   "cat": "law",
+   "id": "22f819b8fbe1",
+   "related": [
+    {
+     "source": "서울경제",
+     "url": "https://n.news.naver.com/mnews/article/011/0004697915?sid=101",
+     "orig": "https://www.sedaily.com/article/20132516?ref=naver",
+     "title": "“1년만 일해도 퇴행성 관절염 승인…산재 추정기준 개정안 전면 재검토..."
+    }
+   ],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "내년 건설공사비 산정 기준 바뀐다…타워크레인·스마트 장비 새롭게",
+   "summary": "주요 개정 내용은 작업 안전과 스마트 건설기술 적용에 초점을 맞췄다. 먼저 지하 벽체를 타설할 때 거푸집이 넘어지지 않도록 지지하는 합벽지지대의 설치·해체 기준을 새로 마련했다. 높이 3.6m와 7.0m를 기준으로...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006432691?sid=101",
+   "orig": "https://www.edaily.co.kr/News/Read?newsId=03161926645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "source": "이데일리",
+   "published": "2026-12-30T11:02+09:00",
+   "cat": "tech",
+   "id": "83ecc78fcd6d",
+   "related": [
+    {
+     "source": "이투데이",
+     "url": "https://www.etoday.co.kr/news/view/2666689",
+     "orig": "https://www.etoday.co.kr/news/view/2666689",
+     "title": "건설공사비 산정 기준 바뀐다…안전·스마트건설 반영"
+    }
+   ],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "인천공항공사, 4개 자회사와 공동협약… 안전·운영 혁신 협력 강화",
+   "summary": "안전과 청렴, 동반성장, 창의·혁신을 공동 경영과제로 설정해 공항 운영의 효율성과 서비스 경쟁력을 높인다는 구상이다. 인천공항공사는 지난 29일 인천공항시설관리, 인천공항운영서비스, 인천국제공항보안...",
+   "url": "https://www.viva100.com/article/20261230500427",
+   "orig": "https://www.viva100.com/article/20261230500427",
+   "source": "브릿지경제",
+   "published": "2026-12-30T11:02+09:00",
+   "cat": "tech",
+   "id": "36a4d0216eb0",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "“퇴행성 관절염, 음식점 1년 일하면 100% 보상? 산재 판정체계 공정성...",
+   "summary": "및 근골격계 질병의 업무상 질병 인정 여부 결정에 필요한 사항’ 고시 개정안에 대해 경영계 반대 의견을... 퇴행성 질환인 ‘관절염’도 포함시켜 불합리한 산재 승인이 불가피하다. 40~50대 이상 중년 근로자가 1년만...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002743288?sid=101",
+   "orig": "https://biz.heraldcorp.com/article/10983572?ref=naver",
+   "source": "헤럴드경제",
+   "published": "2026-12-30T11:01+09:00",
+   "cat": "hlt",
+   "id": "a4c404944e98",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "음식점 1년 근무에 팔꿈치 관절염까지 산재?… 경총 \"추정 확대 재검토...",
+   "summary": "근골격계 질병의 산재 '추정의 원칙'을 동반상병까지 넓히려 하자 경영계가 제동을 걸었다. 개정안대로라면 음식점에서 1년 일한 근로자가 팔꿈치 상과염과 함께 신청한 관절염처럼, 퇴행성 성격이 강한 질환도 추정...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005626519?sid=101",
+   "orig": "https://www.fnnews.com/news/202612300913498535",
+   "source": "파이낸셜뉴스",
+   "published": "2026-12-30T11:01+09:00",
+   "cat": "hlt",
+   "id": "248c55d15b8a",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "내년 건설공사비 기준, 안전·스마트기술 반영 확대…표준품셈 개정",
+   "summary": "정부가 내년 건설공사비 산정기준에 근로자 안전과 스마트건설 기술 관련 항목을 확대한다. 가설시설 설치·해체와 타워크레인 작업 기준을 구체화하고, 현장에서 사용하는 장비와 시공 여건을 반영한다....",
+   "url": "https://n.news.naver.com/mnews/article/014/0005626517?sid=101",
+   "orig": "https://www.fnnews.com/news/202612300845398320",
+   "source": "파이낸셜뉴스",
+   "published": "2026-12-30T11:01+09:00",
+   "cat": "tech",
+   "id": "8dca3d6b534a",
+   "related": [
+    {
+     "source": "아주경제",
+     "url": "https://www.ajunews.com/view/20261230081652713",
+     "orig": "https://www.ajunews.com/view/20261230081652713",
+     "title": "내년 건설공사비 산정기준 개정…안전·스마트 건설기술 반영"
+    }
+   ],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "타워크레인 설치·해체부터 안전시설까지…건설공사비 기준 손질",
+   "summary": "이번 개정에는 5년 단위로 정비하는 분야 외에도 근로자 안전과 스마트 건설기술 관련 내용이 반영됐다. 우선 지하 벽체 콘크리트 타설 시 거푸집이 넘어지는 것을 방지하는 합벽지지대의 설치·해체 기준을 신설했다....",
+   "url": "https://n.news.naver.com/mnews/article/119/0003172208?sid=101",
+   "orig": "https://www.dailian.co.kr/news/view/1733604/?sc=Naver",
+   "source": "데일리안",
+   "published": "2026-12-30T11:01+09:00",
+   "cat": "tech",
+   "id": "c609049d1da8",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "제천시, 새해부터 청소차 후면 발판 없앤다… 환경미화원 안전 강화",
+   "summary": "▲ 청소차 발판 모습, 제천시 제공 충북 제천시가 환경미화원의 작업 중 추락·추돌 사고를 예방하기 위해 2027년 새해부터 생활폐기물 수거차량의 후면 발판을 전면 제거한다. 시는 오는 1월 1일부터 지역내 생활폐기물...",
+   "url": "http://www.cctimes.kr/news/articleView.html?idxno=944764",
+   "orig": "http://www.cctimes.kr/news/articleView.html?idxno=944764",
+   "source": "cctimes.kr",
+   "published": "2026-12-30T11:00+09:00",
+   "cat": "tech",
+   "id": "d7c1fc0830df",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "경총 \"퇴행성 동반상병 산재 추정 확대 불합리\"…고시 개정안 반대 의견...",
+   "summary": "사항' 고시 개정안에 대해 반대 의견을 제출했다고 30일 밝혔다. 퇴행성 동반상병은 업무상 질병으로... 앞서 경총은 지난 9월 안전보건 현황 공시 가이드에 대한 경영계 의견에서도 \"산재로 인정되는 '업무상 질병' 건이...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014414449?sid=101",
+   "orig": "https://www.newsis.com/view/NISX20261230_0003928718",
+   "source": "뉴시스",
+   "published": "2026-12-30T11:00+09:00",
+   "cat": "law",
+   "id": "df5e445b539e",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "\"1년 일한 근로자, 퇴행성 관절염도 산재?\"..재계 '추정기준 개정' 반대",
+   "summary": "한국경영자총협회는 최근 고용노동부의 '뇌혈관 질병 또는 심장 질병 및 근골격계 질병의 업무상 질병 인정... 퇴행성 질환인 '관절염'도 포함해 불합리한 산재 승인이 불가피하다는 것이다. 경총 관계자는 \"40~50대 이상...",
+   "url": "https://n.news.naver.com/mnews/article/008/0005461839?sid=101",
+   "orig": "https://www.mt.co.kr/industry/2026/12/30/2026123010092621381",
+   "source": "머니투데이",
+   "published": "2026-12-30T11:00+09:00",
+   "cat": "law",
+   "id": "2a4569cc0d63",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "경총, 근골격계질병 산재 인정기준 고시 개정안 반대 의견 제출",
+   "summary": "및 근골격계 질병의 업무상 질병 인정 여부 결정에 필요한 사항 고시 개정을 놓고 산재 판정체계의 공정성을... 퇴행성 질환인 '관절염'도 포함시켜 불합리한 산재 승인이 불가피하는 점을 짚었다. 40~50대 이상 중년...",
+   "url": "http://www.srtimes.kr/news/articleView.html?idxno=221605",
+   "orig": "http://www.srtimes.kr/news/articleView.html?idxno=221605",
+   "source": "srtimes.kr",
+   "published": "2026-12-30T11:00+09:00",
+   "cat": "hlt",
+   "id": "d3b06ec2db65",
+   "related": [
+    {
+     "source": "연합뉴스",
+     "url": "https://n.news.naver.com/mnews/article/001/0016527475?sid=101",
+     "orig": "https://www.yna.co.kr/view/AKR20261230071200003?input=1195m",
+     "title": "경총, 근골격계 질병 산재 인정범위 확대 추진에 '반대' 의견"
+    }
+   ],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "\"1년 일하면 관절염도 산재?\"…경총, '추정의 원칙' 확대 반대",
+   "summary": "1년 이상 근무할 경우 대표적 퇴행성 질환인 관절염까지 산재로 인정받게 되는 등 산재 인정 사례가 급증할 것이란 이유에서다. 30일 경총에 따르면 지난 28일 행정예고된 고시 개정안은 현행 근골격계 질병 '추정의 원칙'이...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009372240?sid=101",
+   "orig": "https://www.news1.kr/industry/general-industry/6402637",
+   "source": "뉴스1",
+   "published": "2026-12-30T11:00+09:00",
+   "cat": "law",
+   "id": "e35a4f0a42ea",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "경총, 근골격계 산재 인정기준 확대 반대…“의학적·통계적 검증조차 ...",
+   "summary": "정부의 근골격계 질병 산업재해 인정기준 확대에 반대하고 나섰다. 의학적·통계적 검증이 충분하지 않은 상황에서 퇴행성 질환까지 산재 추정 대상을 확대하면 판정의 공정성이 훼손될 수 있다는 지적이다. 경총은...",
+   "url": "https://www.etoday.co.kr/news/view/2666677",
+   "orig": "https://www.etoday.co.kr/news/view/2666677",
+   "source": "이투데이",
+   "published": "2026-12-30T11:00+09:00",
+   "cat": "hlt",
+   "id": "7df70ca56970",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "건설현장 안전시설 공사비 기준 신설…내년 표준품셈·시장단가 31일 공...",
+   "summary": "건설 현장 안전시설과 스마트 장비, 도심형 타워크레인 작업 비용을 현장 실태에 맞게 새로 반영했다. 실제... 운전자에게 작업 위치를 안내하거나 장비를 자동 조종해 정밀 작업을 돕는 '머신가이던스(MG)' 기술이...",
+   "url": "https://n.news.naver.com/mnews/article/277/0005862506?sid=101",
+   "orig": "https://view.asiae.co.kr/article/2026123010060548106",
+   "source": "아시아경제",
+   "published": "2026-12-30T11:00+09:00",
+   "cat": "tech",
+   "id": "786a2927d8b0",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "타워크레인 설치·해체 공사비 기준 현실화…L형 규격 추가",
+   "summary": "교통안전 유도로봇의 설치·해체 기준도 마련했다. 건설장비 운전자에게 작업 위치를 안내하는 스마트 건설기술인 '머신 가이던스'(MG)를 활용한 토공사 기준도 마련했다. MG 크롤러드릴(암반 천공 장비)의 조립·해체 및...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016527484?sid=101",
+   "orig": "https://www.yna.co.kr/view/AKR20261230048100003?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-30T11:00+09:00",
+   "cat": "tech",
+   "id": "f8cd424e4771",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "국토부, 내년 공사비 기준 개편… 안전장비 반영·50억 공사까지 적용",
+   "summary": "현장 안전과 스마트 건설장비 기준을 새로 담고, 표준시장단가 적용 대상을 중소규모 공사까지 넓히는... 세부 기준은 국토부 누리집과 한국건설기술연구원 공사비원가관리센터 누리집에서 확인할 수 있다.",
+   "url": "https://n.news.naver.com/mnews/article/366/0001214839?sid=101",
+   "orig": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/30/MPGAA6GSV5BCDOZ3XQNWQ26ZWQ/?utm_source=naver&utm_medium=original&utm_campaign=biz",
+   "source": "조선일보",
+   "published": "2026-12-30T10:59+09:00",
+   "cat": "tech",
+   "id": "f784d51aceca",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "[경남은 오늘] 경상남도의회·창원시·김해시",
+   "summary": "아울러 상임위원회별 현장 방문을 통해 지역 주민들의 애로사항을 청취하고 이를 조례 제·개정과 정책... 아울러 보건·위생 분야에서는 식중독 예방관리 평가 식품의약품안전처장 기관 표창과 식품안전관리 평가...",
+   "url": "http://www.iminju.net/news/articleView.html?idxno=174841",
+   "orig": "http://www.iminju.net/news/articleView.html?idxno=174841",
+   "source": "iminju.net",
+   "published": "2026-12-30T10:58+09:00",
+   "cat": "law",
+   "id": "b9af3aef3253",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "인천 부평구시설관리공단, 내년 조직개편...책임경영·시설안전 강화",
+   "summary": "동시에 시설 간 서비스 편차를 줄이는 데에도 도움이 될 전망이다. 윤낙영 공단 이사장은 \"이번 조직개편은 책임경영과 현장 안전을 강화하기 위한 것\"이라며 \"그 효과를 구민이 체감할 수 있도록 최선을 다하겠다\"고 말했다.",
+   "url": "https://www.kmaeil.com/news/articleView.html?idxno=663818",
+   "orig": "https://www.kmaeil.com/news/articleView.html?idxno=663818",
+   "source": "경인매일",
+   "published": "2026-12-30T10:58+09:00",
+   "cat": "tech",
+   "id": "229464f808c2",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "가스안전교육 평가시험 부정행위 단속 강화",
+   "summary": "행위, 감독관의 정당한 지시에 불응하거나 시험장 질서를 현저히 어지럽히는 행위 등으로 구체화됐다. 또한... 가스산업 현장에 필요한 전문 안전인력 양성에 주력한다는 방침이다. 1년간 교육 신청·시험 응시 제한...",
+   "url": "https://www.gasnews.com/news/articleView.html?idxno=128426",
+   "orig": "https://www.gasnews.com/news/articleView.html?idxno=128426",
+   "source": "가스신문",
+   "published": "2026-12-30T10:54+09:00",
+   "cat": "law",
+   "id": "13d8e2c741d9",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
   {
    "title": "산업현장 파고드는 '휴머노이드' 안전가이드 나왔다",
    "summary": "로봇의 넘어짐을 방지하기 위한 자세 제어와 안정성 확보, 노동자와의 충돌·끼임을 예방하기 위한 접근 탐지, 이동속도와 힘 제한 등의 기준이 담겼다. 배터리와 전기 관련 사고를 예방하기 위한 충전설비 안전기준과...",
@@ -84,7 +544,14 @@
    "published": "2026-12-30T10:42+09:00",
    "cat": "acc",
    "id": "0f9c34978d3b",
-   "related": [],
+   "related": [
+    {
+     "source": "경향신문",
+     "url": "https://n.news.naver.com/mnews/article/032/0003492130?sid=102",
+     "orig": "https://www.khan.co.kr/article/202612301132001",
+     "title": "성심당 직원 손가락 절단 사고에···민주노총 “특별노동감독 해야”"
+    }
+   ],
    "day": "2026-12-30",
    "watch": []
   },
@@ -163,6 +630,26 @@
    "cat": "tech",
    "id": "85ce1611c243",
    "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "웰크론그룹, 2027년 정기 임원 인사 단행…핵심 사업 경쟁력 강화",
+   "summary": "아울러 환경ㆍ에너지 분야 신규 사업 발굴과 건설 부문의 현장 관리 및 수익성 개선도 병행한다. 웰크론은... 그룹 차원의 안전관리와 경영지원 기능도 한층 강화된다. 안전보건본부 담당 임원을 전무로 승진시켜 산업재해...",
+   "url": "https://www.etoday.co.kr/news/view/2666787",
+   "orig": "https://www.etoday.co.kr/news/view/2666787",
+   "source": "이투데이",
+   "published": "2026-12-30T10:16+09:00",
+   "cat": "tech",
+   "id": "2e6ae06124a3",
+   "related": [
+    {
+     "source": "머니투데이",
+     "url": "https://n.news.naver.com/mnews/article/008/0005461819?sid=101",
+     "orig": "https://www.mt.co.kr/stock/2026/12/30/2026123010123140100",
+     "title": "웰크론그룹, 2027년 정기 임원 인사 단행…핵심 사업 경쟁력 강화"
+    }
+   ],
    "day": "2026-12-30",
    "watch": []
   },
@@ -246,6 +733,12 @@
      "url": "https://www.kgnews.co.kr/news/article.html?no=925688",
      "orig": "https://www.kgnews.co.kr/news/article.html?no=925688",
      "title": "인천경제청, 안전보건 경영 강화…6대 실천 과제 선포"
+    },
+    {
+     "source": "ifm.kr",
+     "url": "https://news.ifm.kr/news/articleView.html?idxno=488726",
+     "orig": "https://news.ifm.kr/news/articleView.html?idxno=488726",
+     "title": "인천경제청, 올해 성과 돌아보고 안전 보건 경영 방침 선포"
     }
    ],
    "day": "2026-12-30",
@@ -265,6 +758,19 @@
    "watch": []
   },
   {
+   "title": "I",
+   "summary": "차현주 앵커> 올해 3분기까지 산업재해 사고사망자 수가 전년 동기 대비 19.9% 감소하면서, 역대 최저치를... 중대재해 없는 대한민국을 만들기 위한 정부의 각오, 지금 이 순간에도 산업현장에서 일하고 계신 노동자분들께 한...",
+   "url": "https://www.ktv.go.kr/content/view?content_id=",
+   "orig": "https://www.ktv.go.kr/content/view?content_id=",
+   "source": "ktv.go.kr",
+   "published": "2026-12-30T09:50+09:00",
+   "cat": "law",
+   "id": "e56da151e652",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
    "title": "웰크론그룹, 2027년 임원 인사…이만수·최원일 부사장 승진",
    "summary": "안전보건본부를 중심으로 중대재해처벌법 등 관련 법령의 요구 사항을 현장에 반영하고 산업재해 예방을 위한 안전 관리 체계를 강화할 계획이다. 아울러 미래전략실 산하 전략기획팀 김인수 이사를 상무보로 승진시켜...",
    "url": "https://n.news.naver.com/mnews/article/018/0006432634?sid=101",
@@ -273,7 +779,14 @@
    "published": "2026-12-30T09:49+09:00",
    "cat": "tech",
    "id": "db7f035b54ac",
-   "related": [],
+   "related": [
+    {
+     "source": "popcornnews.net",
+     "url": "http://www.popcornnews.net/news/articleView.html?idxno=145940",
+     "orig": "http://www.popcornnews.net/news/articleView.html?idxno=145940",
+     "title": "웰크론그룹, 이만수·최원일 부사장 승진 등 11명 임원인사…현장·성과..."
+    }
+   ],
    "day": "2026-12-30",
    "watch": []
   },
@@ -573,7 +1086,20 @@
    "published": "2026-12-30T09:00+09:00",
    "cat": "law",
    "id": "f6b1433267e4",
-   "related": [],
+   "related": [
+    {
+     "source": "widedaily.com",
+     "url": "https://www.widedaily.com/news/articleView.html?idxno=307063",
+     "orig": "https://www.widedaily.com/news/articleView.html?idxno=307063",
+     "title": "고용노동부, '노동분야 AI 윤리원칙' 발표…\"주요 의사결정은 사람이 주..."
+    },
+    {
+     "source": "smartbizn.com",
+     "url": "https://www.smartbizn.com/news/articleView.html?idxno=163881",
+     "orig": "https://www.smartbizn.com/news/articleView.html?idxno=163881",
+     "title": "\"AI 도입해도 주요 의사결정은 사람이\"···노동부, 노동분야 AI 윤리원..."
+    }
+   ],
    "day": "2026-12-30",
    "watch": []
   },
@@ -690,7 +1216,14 @@
    "published": "2026-12-30T07:10+09:00",
    "cat": "tech",
    "id": "2afaf9892157",
-   "related": [],
+   "related": [
+    {
+     "source": "knpnews.com",
+     "url": "http://www.knpnews.com/news/articleView.html?idxno=35108",
+     "orig": "http://www.knpnews.com/news/articleView.html?idxno=35108",
+     "title": "한수원, 2026년 신입사원 입사식 개최…'안전 실천' 엄숙히 다짐"
+    }
+   ],
    "day": "2026-12-30",
    "watch": []
   },
@@ -1254,6 +1787,12 @@
      "url": "http://www.ikld.kr/news/articleView.html?idxno=346546",
      "orig": "http://www.ikld.kr/news/articleView.html?idxno=346546",
      "title": "남부발전, 노사 한뜻으로 중대재해 예방 총력"
+    },
+    {
+     "source": "투데이에너지",
+     "url": "https://www.todayenergy.kr/news/articleView.html?idxno=307709",
+     "orig": "https://www.todayenergy.kr/news/articleView.html?idxno=307709",
+     "title": "산단공, 新안전보건경영방침 개편… 노사 공동 서명"
     }
    ],
    "day": "2026-12-29",
@@ -2480,7 +3019,14 @@
    "published": "2026-12-29T15:02+09:00",
    "cat": "tech",
    "id": "bb29b84e7cec",
-   "related": [],
+   "related": [
+    {
+     "source": "지디넷코리아",
+     "url": "https://n.news.naver.com/mnews/article/092/0002451402?sid=105",
+     "orig": "https://zdnet.co.kr/view/?no=20261230110236",
+     "title": "오픈AI·앤트로픽, 출시 일정 맞추려 AI 안전 기준 완화 의혹"
+    }
+   ],
    "day": "2026-12-29",
    "watch": []
   },
@@ -2807,6 +3353,12 @@
      "url": "https://www.lawissue.co.kr/view.php?ud=202612291728309618f34b3b3f63_12",
      "orig": "https://www.lawissue.co.kr/view.php?ud=202612291728309618f34b3b3f63_12",
      "title": "한국전기안전공사, 중대재해처벌법 준수 인증 A등급 획득"
+    },
+    {
+     "source": "한스경제",
+     "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899664",
+     "orig": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899664",
+     "title": "전기안전공사, 중대재해처벌법 준수 인증 'A등급' 획득"
     }
    ],
    "day": "2026-12-29",
