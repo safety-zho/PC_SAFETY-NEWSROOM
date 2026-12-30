@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T11:55+09:00",
+ "updatedAt": "2026-12-30T12:32+09:00",
  "categories": [
   {
    "id": "sev",
@@ -24,6 +24,15 @@
  ],
  "watchLabel": "SPC그룹",
  "highlights": [
+  {
+   "id": "0f9c34978d3b",
+   "title": "민주노총 \"성심당 노동자 손가락 절단 사고, 특별노동감독해야\"",
+   "url": "https://n.news.naver.com/mnews/article/001/0016527381?sid=102",
+   "source": "연합뉴스",
+   "cat": "acc",
+   "day": "2026-12-30",
+   "count": 4
+  },
   {
    "id": "6fbb4b264a1c",
    "title": "인천경제청, 6대 과제 담은 '안전보건 경영 방침' 선포",
@@ -59,18 +68,152 @@
    "cat": "tech",
    "day": "2026-12-30",
    "count": 2
-  },
-  {
-   "id": "22f819b8fbe1",
-   "title": "\"1년만 일해도 퇴행성 관절염 산재 인정?\"…경총, 인정기준 확대 반발",
-   "url": "https://n.news.naver.com/mnews/article/018/0006432688?sid=103",
-   "source": "이데일리",
-   "cat": "law",
-   "day": "2026-12-30",
-   "count": 2
   }
  ],
  "articles": [
+  {
+   "title": "조원태 \"안전에 타협 없다\"…통합 대한항공, 안전 경영 최우선",
+   "summary": "것으로 '절대적인 안전'을 꼽았다. 조 회장은 30일 공개된 한국경제인협회(한경협) 매거진 인터뷰에서... 경영 판단과 관련해서는 \"불확실성이 높을수록 단기적인 재무 성과보다 지속가능성을 염두에 둔다\"고 했다....",
+   "url": "https://n.news.naver.com/mnews/article/015/0005371374?sid=101",
+   "orig": "https://www.hankyung.com/article/202612300891g",
+   "source": "한국경제",
+   "published": "2026-12-30T12:30+09:00",
+   "cat": "tech",
+   "id": "499018d47928",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "'재해 제로' 도전하는 SM상선… 해운조합 첫 안전대상 영예",
+   "summary": "이런 상황에서 SM상선은 국제표준 안전보건경영시스템(ISO 45001) 인증을 확보하고 전문 안전관리 인력을 투입해 매년 전체 자사 선박을 대상으로 안전점검을 실시해 왔다. 지난 2024년에는 6655TEU급 컨테이너선 '에스엠...",
+   "url": "http://www.the-biz.co.kr/news/articleView.html?idxno=734347",
+   "orig": "http://www.the-biz.co.kr/news/articleView.html?idxno=734347",
+   "source": "the-biz.co.kr",
+   "published": "2026-12-30T12:14+09:00",
+   "cat": "tech",
+   "id": "43abbbcd2109",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "안전보건공단, 외국인 안전리더 모집…참여 사업장 고용허가제 가점",
+   "summary": "고용노동부와 한국산업안전보건공단은 30일 외국인 노동자의 언어·문화적 장벽을 해소하고 산업재해를 예방하기 위해 ‘2027년 외국인 안전리더’ 모집에 나선다고 밝혔다. 외국인 안전리더는 한국어와 모국어에 모두...",
+   "url": "https://n.news.naver.com/mnews/article/119/0003172274?sid=102",
+   "orig": "https://www.dailian.co.kr/news/view/1733771/?sc=Naver",
+   "source": "데일리안",
+   "published": "2026-12-30T12:03+09:00",
+   "cat": "tech",
+   "id": "5f95cb969f44",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "AI 전화상담, 두달만에 이용자 50배↑…반복·장시간 통화시 종료 가능",
+   "summary": "정부는 30일 행정안전부와 고용노동부 등 관계부처 합동으로 이 같은 내용을 담은 '공공분야 AI 에이전트... 현행 산업안전보건법은 고객의 폭언 등으로 인한 고객응대근로자의 건강장해를 예방하고 피해 발생 시 업무의...",
+   "url": "https://www.ajunews.com/view/20261230104611475",
+   "orig": "https://www.ajunews.com/view/20261230104611475",
+   "source": "아주경제",
+   "published": "2026-12-30T12:02+09:00",
+   "cat": "law",
+   "id": "490d0b5b9c97",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "마리벨 아기침대, 전동 흔들림 기능 안전기준 위반…자발적 리콜",
+   "summary": "침대 사이에 틈이 벌어지면 유아가 끼이는 사고가 발생할 우려가 있다. 마리벨 제품은 225N의 힘으로 당겼다가 놓았을 때 부모 침대와의 간격이 최대 5.5㎝까지 벌어져 소비자원이 준용한 기준치(2.54㎝)의 2배를 넘었다....",
+   "url": "https://www.newspim.com/news/view/20261230000552",
+   "orig": "https://www.newspim.com/news/view/20261230000552",
+   "source": "뉴스핌",
+   "published": "2026-12-30T12:00+09:00",
+   "cat": "acc",
+   "id": "de237ebcad41",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "美 공항서 F-16 전투기 2대 '쾅'…충돌 후 화재 발생",
+   "summary": "이동 중 충돌했다. 사고 항공기는 애리조나주 공군 주방위군 소속 제162비행단에 배치된 전투기들로... 사고 현장 영상에는 전투기 주변으로 불길이 번지고 소방대원들이 출동해 진화 작업을 벌이는 모습이 담겼다. 두...",
+   "url": "https://n.news.naver.com/mnews/article/076/0004479538?sid=102",
+   "orig": "https://www.sportschosun.com/life/2026-12-30/202612300100172840012849",
+   "source": "sportschosun.com",
+   "published": "2026-12-30T12:00+09:00",
+   "cat": "acc",
+   "id": "1db350d4062f",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "모국어로 산재 막는 '외국인 안전리더' 모집…사업장도 신청 가능",
+   "summary": "고용노동부와 한국산업안전보건공단은 외국인 노동자의 산업재해를 예방하기 위해 '2027년 외국인 안전리더'를 모집한다고 30일 밝혔다. 한국어와 모국어에 모두 능숙한 외국인 안전리더는 산업현장과 지역사회에서...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014414736?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261230_0003928784",
+   "source": "뉴시스",
+   "published": "2026-12-30T12:00+09:00",
+   "cat": "law",
+   "id": "7da9077bf236",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "노동부, '외국인 안전리더' 모집…한국어·모국어 소통 가능자",
+   "summary": "안전교육 통역·수칙 전파 역할…E-9·조선업 수준평가 가점 혜택 고용노동부와 한국산업안전보건공단은 외국인 노동자의 언어·문화적 장벽을 해소하고 산업재해를 예방하기 위해 '외국인 안전리더'를 모집한다고 30일...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016527712?sid=102",
+   "orig": "https://www.yna.co.kr/view/AKR20261230086100530?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-30T12:00+09:00",
+   "cat": "law",
+   "id": "93b0f4625360",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "젖병 워머·온열 시트 전자파 괜찮을까…\"모두 안전기준 충족\"",
+   "summary": "모두 안전 기준을 충족한 것으로 나타났다. 과학기술정보통신부는 30일 국내 주요 생활 제품과 교육... 정보통신기술(ICT) 설비가 있어 전자파 노출 우려가 높은 공간을 대상으로 측정했다. 충북 청주에 위치한 스마트...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016527720?sid=102",
+   "orig": "https://www.yna.co.kr/view/AKR20261230079000017?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-30T12:00+09:00",
+   "cat": "tech",
+   "id": "130e52ee2c50",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "웰크론그룹, 임원 11명 승진…현장 중심 책임경영 강화",
+   "summary": "안전보건본부 담당 임원도 전무로 승진시켜 중대재해처벌법 등 관련 법령 요구사항을 현장에 반영하고 산업재해 예방과 현장 안전관리 체계를 강화할 계획이다. [신아일보]",
+   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100908",
+   "orig": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5100908",
+   "source": "shinailbo.co.kr",
+   "published": "2026-12-30T11:58+09:00",
+   "cat": "tech",
+   "id": "8ba97195f565",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "한진 조원태 \"안전에 타협 없다…절대적 안전이 경영 출발점\"",
+   "summary": "경제인협회 매거진 인터뷰…\"기업 통합 원칙은 고용 안전성\" 조원태 한진그룹 회장이 통합 대한항공의 중요한 경쟁력으로 '절대적인 안전'을 꼽으며 안전을 모든 경영 판단의 출발점으로 삼겠다고 강조했다. 조원태...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016527693?sid=101",
+   "orig": "https://www.yna.co.kr/view/AKR20261230091400003?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-30T11:54+09:00",
+   "cat": "tech",
+   "id": "f4acc3245caf",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
   {
    "title": "군포·의왕 학교에 중대재해 위험 제로(ZERO) 프로젝트 가동",
    "summary": "교육지원청은 공립 유치원과 초·중·고교, 특수학교의 위험성평가 결과를 분석해 시설 개선의 시급성과... 차량 출입을 관리하는 주차차단기와 현수막 설치·교체 작업에 따른 안전사고 위험을 줄이기 위한 반자동...",
@@ -243,7 +386,14 @@
    "published": "2026-12-30T11:06+09:00",
    "cat": "tech",
    "id": "52fde62fa4f7",
-   "related": [],
+   "related": [
+    {
+     "source": "discoverynews.kr",
+     "url": "https://www.discoverynews.kr/news/articleView.html?idxno=1111216",
+     "orig": "https://www.discoverynews.kr/news/articleView.html?idxno=1111216",
+     "title": "인천경제청, 연말 성과 점검…AI 행정혁신·안전경영 강화"
+    }
+   ],
    "day": "2026-12-30",
    "watch": []
   },
@@ -394,7 +544,14 @@
    "published": "2026-12-30T11:00+09:00",
    "cat": "law",
    "id": "2a4569cc0d63",
-   "related": [],
+   "related": [
+    {
+     "source": "문화일보",
+     "url": "https://n.news.naver.com/mnews/article/021/0002843545?sid=101",
+     "orig": "https://www.munhwa.com/article/11642297?ref=naver",
+     "title": "“퇴행성 관절염이 산재?”… 경총, 기준개정 반발"
+    }
+   ],
    "day": "2026-12-30",
    "watch": []
   },
@@ -550,6 +707,18 @@
      "url": "https://n.news.naver.com/mnews/article/032/0003492130?sid=102",
      "orig": "https://www.khan.co.kr/article/202612301132001",
      "title": "성심당 직원 손가락 절단 사고에···민주노총 “특별노동감독 해야”"
+    },
+    {
+     "source": "이데일리",
+     "url": "https://n.news.naver.com/mnews/article/018/0006432751?sid=102",
+     "orig": "https://www.edaily.co.kr/News/Read?newsId=03424326645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+     "title": "성심당 직원 '손가락 절단' 사고에…민주노총 \"특별노동감독 해야\""
+    },
+    {
+     "source": "SBS",
+     "url": "https://n.news.naver.com/mnews/article/055/0001414159?sid=101",
+     "orig": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008916270&plink=ORI&cooper=NAVER",
+     "title": "성심당 직원 '손가락 절단 사고'…민주노총 \"특별노동감독\" 촉구"
     }
    ],
    "day": "2026-12-30",
