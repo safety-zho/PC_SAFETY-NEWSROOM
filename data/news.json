@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T09:53+09:00",
+ "updatedAt": "2026-12-30T10:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,6 +25,33 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
+   "id": "9baa2d2ac702",
+   "title": "성심당 직원 손가락 절단 사고…연말 특수 속 '18시간 근무' 논란",
+   "url": "https://n.news.naver.com/mnews/article/053/0000064246?sid=102",
+   "source": "조선일보",
+   "cat": "acc",
+   "day": "2026-12-30",
+   "count": 3
+  },
+  {
+   "id": "6fbb4b264a1c",
+   "title": "인천경제청, 6대 과제 담은 '안전보건 경영 방침' 선포",
+   "url": "https://n.news.naver.com/mnews/article/003/0014414122?sid=102",
+   "source": "뉴시스",
+   "cat": "tech",
+   "day": "2026-12-30",
+   "count": 2
+  },
+  {
+   "id": "2bdcc62e09ca",
+   "title": "방사청, 연구개발 기술평가 배점 80→90점…저가 경쟁 막는다",
+   "url": "https://n.news.naver.com/mnews/article/001/0016527084?sid=100",
+   "source": "연합뉴스",
+   "cat": "tech",
+   "day": "2026-12-30",
+   "count": 2
+  },
+  {
    "id": "ae11cdd4807c",
    "title": "CLS 노사, 공동선언문 채택…안전·경쟁력 강화 협력",
    "url": "https://n.news.naver.com/mnews/article/119/0003172083?sid=101",
@@ -32,45 +59,198 @@
    "cat": "tech",
    "day": "2026-12-30",
    "count": 2
-  },
-  {
-   "id": "9baa2d2ac702",
-   "title": "성심당 직원 손가락 절단 사고…연말 특수 속 '18시간 근무' 논란",
-   "url": "https://n.news.naver.com/mnews/article/053/0000064246?sid=102",
-   "source": "조선일보",
-   "cat": "acc",
-   "day": "2026-12-30",
-   "count": 2
-  },
-  {
-   "id": "a503cdc2b56d",
-   "title": "【데일리 ESG 정책 브리핑】임원 보수·성과 및 육아휴직 공시 개편·재...",
-   "url": "https://www.impacton.net/news/articleView.html?idxno=31287",
-   "source": "impacton.net",
-   "cat": "law",
-   "day": "2026-12-30",
-   "count": 1
-  },
-  {
-   "id": "7982dd3d9711",
-   "title": "한화오션 추락 사망사고 규탄… 안전대책 마련 촉구",
-   "url": "https://mbcgn.kr/01_new/new01_view.asp?idx=413263",
-   "source": "mbcgn.kr",
-   "cat": "sev",
-   "day": "2026-12-30",
-   "count": 1
-  },
-  {
-   "id": "b4a181c3b5f1",
-   "title": "청주시, 하·폐수처리시설 한파 안전관리 강화…한랭질환 예방",
-   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3796118",
-   "source": "국제뉴스",
-   "cat": "hlt",
-   "day": "2026-12-30",
-   "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "산업현장 파고드는 '휴머노이드' 안전가이드 나왔다",
+   "summary": "로봇의 넘어짐을 방지하기 위한 자세 제어와 안정성 확보, 노동자와의 충돌·끼임을 예방하기 위한 접근 탐지, 이동속도와 힘 제한 등의 기준이 담겼다. 배터리와 전기 관련 사고를 예방하기 위한 충전설비 안전기준과...",
+   "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=249090",
+   "orig": "https://www.safetimes.co.kr/news/articleView.html?idxno=249090",
+   "source": "세이프타임즈",
+   "published": "2026-12-30T10:42+09:00",
+   "cat": "law",
+   "id": "68c5cc995227",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "민주노총 \"성심당 노동자 손가락 절단 사고, 특별노동감독해야\"",
+   "summary": "민주노총은 이날 성명을 내고 \"일하다 몸을 잃는 사고를 개인의 부주의로 돌려서는 안 된다\"며 성심당에 노동자가 참여하는 사고 원인 조사와 재발 방지 대책 공개, 전 작업장의 유해·위험 설비 점검을 요구했다. 이어...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016527381?sid=102",
+   "orig": "https://www.yna.co.kr/view/AKR20261230071000063?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-30T10:42+09:00",
+   "cat": "acc",
+   "id": "0f9c34978d3b",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "네이버, 산업보건 정책·현장점검 담당 경력직 채용",
+   "summary": "네이버가 사업장 산업보건을 담당할 정규직 경력사원을 1월 5일 오후 6시까지 모집한다. 담당자는 사업장 보건 정책을 설계하고 실행 상황을 점검한다. 사업장별 보건관리자의 법정 업무 이행 여부도 살핀다....",
+   "url": "https://www.job-post.co.kr/news/articleView.html?idxno=248510",
+   "orig": "https://www.job-post.co.kr/news/articleView.html?idxno=248510",
+   "source": "job-post.co.kr",
+   "published": "2026-12-30T10:42+09:00",
+   "cat": "hlt",
+   "id": "251dff3bc85a",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "부평구시설관리공단, 새해 조직 전면 재정비…안전관리 강화하고 체육시...",
+   "summary": "윤낙영 부평구시설관리공단 이사장은 “이번 조직개편은 책임경영 체계를 확립하고 현장 안전관리 역량을 강화하기 위한 조치”라며 “조직 변화가 내부 운영 개선에 그치지 않고 구민들이 일상에서 체감할 수 있는...",
+   "url": "https://www.viva100.com/article/20261230500376",
+   "orig": "https://www.viva100.com/article/20261230500376",
+   "source": "브릿지경제",
+   "published": "2026-12-30T10:28+09:00",
+   "cat": "tech",
+   "id": "b6b2b05562db",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "'진도 해상 기름 유출사고' 동림탱커·그린에스엠은 어떤 기업?",
+   "summary": "동림탱커, 지난 4년간 선박 신규 취득 없어…내부 자금거래 활발 금융감독원 전자공시시스템에 따르면... 에이티엠마리타임, 산업플랜트·원자력 발전설비업체인 제이에스플랜트 등이 있다. 동림탱커는 최근 3년간...",
+   "url": "http://www.newsdream.kr/news/articleView.html?idxno=125387",
+   "orig": "http://www.newsdream.kr/news/articleView.html?idxno=125387",
+   "source": "newsdream.kr",
+   "published": "2026-12-30T10:26+09:00",
+   "cat": "acc",
+   "id": "333431cc7c37",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "방산 입찰 '최저가 출혈경쟁' 제동, 낙찰하한율 올리고 기술 배점 90점으...",
+   "summary": "물품(고시금액 이상 82.995%→84.995%, 미만 87.995%→89.995%), 중소기업자간 경쟁제품(87.995%→89.995%), 용역 전... 안전보건경영시스템(KOSHA-MS 등) 인증 기업에는 0.1~0.5점 가점을 주고, 산업재해나 중대재해 발생 사실이...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005626490?sid=100",
+   "orig": "https://www.fnnews.com/news/202612301003069735",
+   "source": "파이낸셜뉴스",
+   "published": "2026-12-30T10:24+09:00",
+   "cat": "tech",
+   "id": "64f19672c509",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "인천시 화학사고 예방·대응체계 전국서 인정...올해 장관상·표창 3차례",
+   "summary": "다양한 산업시설이 자리한 인천은 화학물질 취급 과정에서 발생하는 사고가 사업장 내부뿐 아니라 주변... 이는 인천지역에서 2016년 인천시 보건환경연구원과 2018년 부평구의 한국지방행정연구원장상 수상 이후 8년 만의...",
+   "url": "https://www.kmaeil.com/news/articleView.html?idxno=663796",
+   "orig": "https://www.kmaeil.com/news/articleView.html?idxno=663796",
+   "source": "경인매일",
+   "published": "2026-12-30T10:22+09:00",
+   "cat": "tech",
+   "id": "4cf4eaa90f87",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "방산 입찰, 기술평가 90점으로… 양산 실적도 다음 수주에 반영",
+   "summary": "적격심사의 신인도 평가에서는 안전보건경영시스템(KOSHA-MS 등) 인증 기업에 0.1~0.5점의 가점을 부여한다. 산업재해 또는 중대재해 발생 사실이 공표된 사업장에는 1점을 감점한다. 감점 폭이 안전보건경영시스템...",
+   "url": "http://www.newsroad.co.kr/news/articleView.html?idxno=70483",
+   "orig": "http://www.newsroad.co.kr/news/articleView.html?idxno=70483",
+   "source": "newsroad.co.kr",
+   "published": "2026-12-30T10:20+09:00",
+   "cat": "tech",
+   "id": "85ce1611c243",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "웰크론그룹, 임원 11명 승진…플랜트·에너지 앞세워 신사업 확대",
+   "summary": "산업재해 예방을 위한 안전관리 조직에도 힘을 실었다. 안전보건본부 담당 임원을 전무로 승진시키고 경영지원과 인사 분야에서도 전문 인력을 발탁해 그룹 전반의 조직 운영 효율을 높이기로 했다. 그룹의 중장기 성장...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005626477?sid=101",
+   "orig": "https://www.fnnews.com/news/202612301011155208",
+   "source": "파이낸셜뉴스",
+   "published": "2026-12-30T10:14+09:00",
+   "cat": "tech",
+   "id": "8d62ebe94132",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "화요 여주사업장, 제조·연구개발 안전보건 국제표준 인증",
+   "summary": "화요는 경기 여주사업장의 주류 제조 및 연구개발 부문이 한국경영인증원(KMR)의 안전보건경영시스템 ‘ISO 45001’ 인증을 획득했다고 30일 밝혔다. 지난 16일 인증서를 받은 화요는 문서 및 현장 심사를 통해...",
+   "url": "https://siminilbo.co.kr/news/newsview.php?ncode=1160269569289721",
+   "orig": "https://siminilbo.co.kr/news/newsview.php?ncode=1160269569289721",
+   "source": "siminilbo.co.kr",
+   "published": "2026-12-30T10:14+09:00",
+   "cat": "tech",
+   "id": "bcc35a14f779",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "재해 없는 일터 만든다… 산업계 안전관리 고도화",
+   "summary": "발전·에너지·해운업계가 산업현장의 안전관리 체계를 강화하고 있다. 동절기 발전설비 점검과 디지털... 남부발전 노사 대표는 지난 29일 본사에서 안전과 보건을 최우선 가치로 삼고 중대재해 예방을 추진한다는...",
+   "url": "https://www.pressman.kr/news/articleView.html?idxno=105173",
+   "orig": "https://www.pressman.kr/news/articleView.html?idxno=105173",
+   "source": "pressman.kr",
+   "published": "2026-12-30T10:12+09:00",
+   "cat": "tech",
+   "id": "895e7ff6c73f",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "씨에스아이엠 예산공장서 '폭발 사고' 노동자 1명 사망",
+   "summary": "사고 사업장은 중대재해처벌법 적용 대상인 것으로 파악됐다. 경찰과 노동당국은 회사 관계자 등을 상대로... 중 사망자를 발견했다\"고 설명했다. 씨에스아이엠은 2018년 설립된 화학소재 전문기업이다. 충남 예산군...",
+   "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=249081",
+   "orig": "https://www.safetimes.co.kr/news/articleView.html?idxno=249081",
+   "source": "세이프타임즈",
+   "published": "2026-12-30T10:10+09:00",
+   "cat": "sev",
+   "id": "93ec91da6ac1",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "[인터뷰노용호]대한산업안전문화원 대표이사",
+   "summary": "그래서 사업장 담당자와 안전관리 책임자를 직접 만나 어느 작업에서 왜 사고가 날 수 있는지, 무엇을 바꿔야 하는지 설명한다. 그다음에는 개선을 가로막는 사정이 무엇인지 함께 살핀다. 가령 설비를 개선할 자금이...",
+   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=252364",
+   "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=252364",
+   "source": "안전신문",
+   "published": "2026-12-30T10:08+09:00",
+   "cat": "law",
+   "id": "68b37e86b0d2",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "인천경제청, 6대 과제 담은 '안전보건 경영 방침' 선포",
+   "summary": "정착 ▲도급·용역·위탁사업 산업재해 예방 강화 ▲안전보건 교육을 통한 역량 강화 등 6대 핵심 실천 과제가 담겼다. 인천경제청은 이번 선포식을 시작으로 전 부서와 사업장 대상 정기 위험성 평가를 실시하고, 찾아가는...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014414122?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261230_0003928696",
+   "source": "뉴시스",
+   "published": "2026-12-30T10:00+09:00",
+   "cat": "tech",
+   "id": "6fbb4b264a1c",
+   "related": [
+    {
+     "source": "경기신문",
+     "url": "https://www.kgnews.co.kr/news/article.html?no=925688",
+     "orig": "https://www.kgnews.co.kr/news/article.html?no=925688",
+     "title": "인천경제청, 안전보건 경영 강화…6대 실천 과제 선포"
+    }
+   ],
+   "day": "2026-12-30",
+   "watch": []
+  },
   {
    "title": "GH, 왕숙2지구 관통도로 내년 상반기 착공 추진...기존 도심 연결 강화",
    "summary": "이번 도로 확장사업에는 공사 현장의 안전관리와 시민의 교통 편의를 높이기 위한 스마트 기술도 도입된다. 공사 기간에는 인공지능(AI) 건설안전시스템을 가동해 현장 위험 요소를 실시간으로 파악하고 안전사고를...",
@@ -132,7 +312,14 @@
    "published": "2026-12-30T09:42+09:00",
    "cat": "tech",
    "id": "2bdcc62e09ca",
-   "related": [],
+   "related": [
+    {
+     "source": "문화일보",
+     "url": "https://n.news.naver.com/mnews/article/021/0002843475?sid=100",
+     "orig": "https://www.munhwa.com/article/11642225?ref=naver",
+     "title": "방사청, 연구개발 기술평가 배점 80→90점…저가 경쟁 막는다"
+    }
+   ],
    "day": "2026-12-30",
    "watch": []
   },
@@ -665,6 +852,12 @@
      "url": "https://n.news.naver.com/mnews/article/422/0000941089?sid=102",
      "orig": "http://www.yonhapnewstv.co.kr/news/AKR20261230094054ojg",
      "title": "성심당 직원 손가락 절단 사고…연말 성수기 안전 우려"
+    },
+    {
+     "source": "부산일보",
+     "url": "https://n.news.naver.com/mnews/article/082/0001414088?sid=102",
+     "orig": "https://www.busan.com/view/busan/view.php?code=2026123009475737585",
+     "title": "연말 대기 행렬 이어지는 성심당…직원 손가락 절단 사고"
     }
    ],
    "day": "2026-12-30",
