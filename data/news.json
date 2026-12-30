@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T12:32+09:00",
+ "updatedAt": "2026-12-30T12:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -61,16 +61,42 @@
    "count": 3
   },
   {
-   "id": "85e94187ba1c",
-   "title": "방사청, 방산물자 '낙찰하한율' 상향 조정…적격심사 기준 6종도 개정",
-   "url": "https://n.news.naver.com/mnews/article/003/0014414502?sid=100",
+   "id": "7da9077bf236",
+   "title": "모국어로 산재 막는 '외국인 안전리더' 모집…사업장도 신청 가능",
+   "url": "https://n.news.naver.com/mnews/article/003/0014414736?sid=102",
    "source": "뉴시스",
-   "cat": "tech",
+   "cat": "law",
    "day": "2026-12-30",
    "count": 2
   }
  ],
  "articles": [
+  {
+   "title": "영덕군, 공무원노조·공무직과 '2026년 단체·임금협약' 잇단 체결",
+   "summary": "협약에는 ▲병가 및 질병휴직 관련 처우 개선 ▲\"장기재직휴가\" 신설 ▲유연근무제 도입 및 특별휴가제도 개선 ▲일·가정 양립 지원 확대 ▲산업안전보건 분야 제도적 보완 등이 담겨 공무직 근로자의 권익 증진과...",
+   "url": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2510120",
+   "orig": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2510120",
+   "source": "이뉴스투데이",
+   "published": "2026-12-30T12:50+09:00",
+   "cat": "hlt",
+   "id": "9f43054f6534",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "내년 표준품셈 1497개 항목으로 확대…안전·현장 실태 반영",
+   "summary": "안전 분야에서는 지하 벽체 타설 중 거푸집 전도를 막는 합벽지지대와 교통안전 유도로봇의 설치·해체 기준을 신설했다. 가설방호벽·펜스 작업 장비도 실제 사용하는 양중장비 기준으로 조정했다. 스마트건설은...",
+   "url": "https://www.bizwork.co.kr/news/articleView.html?idxno=422264",
+   "orig": "https://www.bizwork.co.kr/news/articleView.html?idxno=422264",
+   "source": "bizwork.co.kr",
+   "published": "2026-12-30T12:50+09:00",
+   "cat": "tech",
+   "id": "36d3178a3d47",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
   {
    "title": "조원태 \"안전에 타협 없다\"…통합 대한항공, 안전 경영 최우선",
    "summary": "것으로 '절대적인 안전'을 꼽았다. 조 회장은 30일 공개된 한국경제인협회(한경협) 매거진 인터뷰에서... 경영 판단과 관련해서는 \"불확실성이 높을수록 단기적인 재무 성과보다 지속가능성을 염두에 둔다\"고 했다....",
@@ -158,7 +184,14 @@
    "published": "2026-12-30T12:00+09:00",
    "cat": "law",
    "id": "7da9077bf236",
-   "related": [],
+   "related": [
+    {
+     "source": "안전신문",
+     "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=252370",
+     "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=252370",
+     "title": "동료 산재 막는 외국인 안전리더 역할 커진다"
+    }
+   ],
    "day": "2026-12-30",
    "watch": []
   },
