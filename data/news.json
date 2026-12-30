@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T16:54+09:00",
+ "updatedAt": "2026-12-30T17:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,6 +25,15 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
+   "id": "0f9c34978d3b",
+   "title": "민주노총 \"성심당 노동자 손가락 절단 사고, 특별노동감독해야\"",
+   "url": "https://n.news.naver.com/mnews/article/001/0016527381?sid=102",
+   "source": "연합뉴스",
+   "cat": "acc",
+   "day": "2026-12-30",
+   "count": 11
+  },
+  {
    "id": "6fbb4b264a1c",
    "title": "인천경제청, 6대 과제 담은 '안전보건 경영 방침' 선포",
    "url": "https://n.news.naver.com/mnews/article/003/0014414122?sid=102",
@@ -32,15 +41,6 @@
    "cat": "tech",
    "day": "2026-12-30",
    "count": 10
-  },
-  {
-   "id": "0f9c34978d3b",
-   "title": "민주노총 \"성심당 노동자 손가락 절단 사고, 특별노동감독해야\"",
-   "url": "https://n.news.naver.com/mnews/article/001/0016527381?sid=102",
-   "source": "연합뉴스",
-   "cat": "acc",
-   "day": "2026-12-30",
-   "count": 9
   },
   {
    "id": "e8804a3f9ba8",
@@ -52,25 +52,395 @@
    "count": 8
   },
   {
-   "id": "9733aa438384",
-   "title": "이랜드건설, 전 건설현장 합동 안전점검·새해 재정비 휴무 시행",
-   "url": "http://www.ttlnews.com/news/articleView.html?idxno=3176793",
-   "source": "ttlnews.com",
-   "cat": "tech",
+   "id": "86455633b4ea",
+   "title": "노동자 추락사하자 바지사장에게 처벌 떠넘긴 건설사회장 재판행",
+   "url": "https://n.news.naver.com/mnews/article/001/0016528704?sid=102",
+   "source": "연합뉴스",
+   "cat": "acc",
    "day": "2026-12-30",
    "count": 4
   },
   {
-   "id": "ec6dd74f7aa3",
-   "title": "인천시, 화학사고 예방·대응 체계 구축 유공 기관표창... 화학안전 3관...",
-   "url": "https://www.tournews21.com/news/articleView.html?idxno=151372",
-   "source": "tournews21.com",
+   "id": "f1acecef8acc",
+   "title": "현대건설, '2027 안전품질 전략회의'…현장공사 하루 중단",
+   "url": "https://n.news.naver.com/mnews/article/001/0016528647?sid=101",
+   "source": "연합뉴스",
    "cat": "tech",
    "day": "2026-12-30",
-   "count": 3
+   "count": 4
   }
  ],
  "articles": [
+  {
+   "title": "[단독] CJ대한통운, 평택 포승야적장서 사망 사고 발생…\"고용노동부 보...",
+   "summary": "선적 대기 차량 내 심정지 발견…119 신고·병원 이송했으나 1명 사망 공시일 현재 산안법상 중대재해 여부 불분명…조사 결과 따라 정정 CJ대한통운은 30일 경기 평택시 포승읍 소재 연육교 포승야적장에서 중대재해가...",
+   "url": "https://www.youthdaily.co.kr/news/article.html?no=231834",
+   "orig": "https://www.youthdaily.co.kr/news/article.html?no=231834",
+   "source": "youthdaily.co.kr",
+   "published": "2026-12-30T17:48+09:00",
+   "cat": "sev",
+   "id": "911918e2a15d",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "폭염·겨울장마·골프공 우박…기후재난 '폭탄' 맞은 제주섬",
+   "summary": "행정안전부 조사 결과 피해가 집중된 서귀포시에서만 감귤 1212㏊와 겨울무 2213㏊가 타격을 입은 것으로... 규모의 경영안정 특별종합대책을 내놨지만 농민들은 실효성에 의문을 제기했다. 농민단체들은 같은날...",
+   "url": "https://www.jejumaeil.net/news/articleView.html?idxno=408266",
+   "orig": "https://www.jejumaeil.net/news/articleView.html?idxno=408266",
+   "source": "jejumaeil.net",
+   "published": "2026-12-30T17:48+09:00",
+   "cat": "hlt",
+   "id": "973797410265",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "'대전 명물' 성심당에 무슨 일이…직원 손가락 절단에 노동계 발칵, 8시...",
+   "summary": "민주노총은 \"지난 18일 성심당 본점 작업장에서 타르트 성형기를 다루던 노동자의 손가락이 절단되는 사고가... 특히 기계 끼임과 절단·베임·찔림 사고를 합하면 1382명으로, 전체 식료품 제조업 재해자의 약 39.7%를...",
+   "url": "http://www.queen.co.kr/news/articleView.html?idxno=468791",
+   "orig": "http://www.queen.co.kr/news/articleView.html?idxno=468791",
+   "source": "queen.co.kr",
+   "published": "2026-12-30T17:46+09:00",
+   "cat": "acc",
+   "id": "93688cf09242",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "HD현대重, 노사 합의로 AI 기반 안전·직무 전환 체계 구축",
+   "summary": "HD현대중공업 노사가 인공지능(AI)·로봇 도입 등 산업환경 변화에 발맞춰 고용 안정과 현장 안전 강화에... 김상중 고용노동부 울산동부지청장, 황기돈 나은내일연구원 이사장 등이 참석했다. 지난 2월 출범한...",
+   "url": "http://www.koreastocknews.com/news/articleView.html?idxno=123165",
+   "orig": "http://www.koreastocknews.com/news/articleView.html?idxno=123165",
+   "source": "koreastocknews.com",
+   "published": "2026-12-30T17:46+09:00",
+   "cat": "law",
+   "id": "56018b30b6ac",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "부산교육청, 건설안전 평가 2년 연속 최하 등급 탈출",
+   "summary": "국토부 평가 '매우 미흡'서 '보통'으로 두 등급 상승 전국 11개 시도교육청 중 공동 2위...평가 기간 사망사고... 특히 사고 위험이 큰 작업에 앞서 시공사와 감리단이 마련한 안전대책을 사전에 검토하고 현장점검 이후의...",
+   "url": "https://www.ajunews.com/view/20261230173251119",
+   "orig": "https://www.ajunews.com/view/20261230173251119",
+   "source": "아주경제",
+   "published": "2026-12-30T17:44+09:00",
+   "cat": "tech",
+   "id": "cf9df04c1960",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "직업건강협회 전북·대전·대구 근로자건강센터, 전국 운영 평가서 최우...",
+   "summary": "협회는 이번 평가 성과를 바탕으로 내년에도 산업보건 사각지대에 놓인 근로자들의 건강관리 접근성을 높이고 지역·사업장 특성을 반영한 맞춤형 건강관리 지원을 강화해 안전하고 건강한 일터 조성에 앞장설...",
+   "url": "http://www.beyondpost.co.kr/view.php?ud=202612301736048868be44c0aacd_30",
+   "orig": "http://www.beyondpost.co.kr/view.php?ud=202612301736048868be44c0aacd_30",
+   "source": "비욘드포스트",
+   "published": "2026-12-30T17:42+09:00",
+   "cat": "hlt",
+   "id": "37172a20b755",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "강릉서 해조류 배합기계에 끼인 50대 작업자, 사망",
+   "summary": "이 사고로 작업자 A(57)씨가 숨져 소방당국은 A씨를 경찰에 인계했다. A씨가 작업중 배합기계에 빨려 들어간 정확한 경위는 알려지지 않았다. 경찰은 공장 관계자 등을 상대로 정확한 사고 경위를 조사할 방침이다",
+   "url": "https://n.news.naver.com/mnews/article/003/0014415903?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261230_0003930102",
+   "source": "뉴시스",
+   "published": "2026-12-30T17:39+09:00",
+   "cat": "sev",
+   "id": "f973346f4f35",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "“이제 ‘지키는 안전’으로”…현대건설, 신년 앞두고 ‘일시 멈춤’",
+   "summary": "(사진=현대건설) 현대건설은 30일 서울 종로구 계동 본사 대강당에서 ‘2027 안전품질 전략회의’를 개최했다고 밝혔다. 이날 회의에는 이한우 현대건설 대표이사를 비롯한 주요 경영진과 현장소장, 현장 관리자 등...",
+   "url": "https://n.news.naver.com/mnews/article/018/0006432959?sid=101",
+   "orig": "https://www.edaily.co.kr/News/Read?newsId=04874086645683768&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
+   "source": "이데일리",
+   "published": "2026-12-30T17:38+09:00",
+   "cat": "tech",
+   "id": "b25566139af3",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "전기안전공사, AI 활용 법령 검색·반복작업 자동화 통해 업무량 단축한...",
+   "summary": "지식·규정 검색, 문서·사무 생산성, 개인 AI 비서, 경영지원 업무 자동화, 현장 안전·재난 대응, 민원·대국민 서비스 등 6개 분야에서 직원용 21개, 국민용 3개 등 총 24개 서비스를 마련했다. 직원용 서비스는 법령과...",
+   "url": "http://www.e-platform.net/news/articleView.html?idxno=108344",
+   "orig": "http://www.e-platform.net/news/articleView.html?idxno=108344",
+   "source": "e-platform.net",
+   "published": "2026-12-30T17:36+09:00",
+   "cat": "tech",
+   "id": "ab9b46581b07",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "공소청, 울산 아파트 현장 하청노동자 추락사 원청 회장 기소",
+   "summary": "울산지방공소청 중대범죄기소부(오진세 부장검사)는 원청 최대주주인 그룹 회장 A 씨(50대)와 하청업체 대표이사 B 씨(50대)를 중대재해처벌법 위반 혐의로 불구속 기소했다고 30일 밝혔다. 공소청은 또 원청 현장소장 C 씨...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009373378?sid=102",
+   "orig": "https://www.news1.kr/local/ulsan/6403555",
+   "source": "뉴스1",
+   "published": "2026-12-30T17:33+09:00",
+   "cat": "acc",
+   "id": "cc0ace82f481",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "(인사) 한국전기안전공사",
+   "summary": "◆1(가)급 승진·이동 ▲인사노무처장 박중윤 ▲AI디지털처장 정용욱 ▲감사실장 조성현 ◆1(가)급 이동 ▲홍보실장 서영환 ▲경영지원처장 박지영 ▲법령기준처장 박찬영 ▲전기안전인재개발원장 황광수 ▲서울본부장...",
+   "url": "https://www.electimes.com/news/articleView.html?idxno=376810",
+   "orig": "https://www.electimes.com/news/articleView.html?idxno=376810",
+   "source": "electimes.com",
+   "published": "2026-12-30T17:30+09:00",
+   "cat": "tech",
+   "id": "b3e9c4f4eb7c",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "현대건설, 전 현장 안전·품질 쇄신…무재해 실천 의지 다져",
+   "summary": "현장 중심의 안전관리 체계를 강화하고 조직 개편을 통해 사고 예방과 품질 개선을 위한 실행력을 높인다는... 특히 예정된 작업 중 위험도가 높은 작업을 선정하고 중대재해 예방을 위한 실천 과제를 현장 구성원들이...",
+   "url": "https://www.ezyeconomy.com/news/articleView.html?idxno=243411",
+   "orig": "https://www.ezyeconomy.com/news/articleView.html?idxno=243411",
+   "source": "ezyeconomy.com",
+   "published": "2026-12-30T17:28+09:00",
+   "cat": "tech",
+   "id": "23e087037a89",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "강릉 수산물 가공공장서 해조류 배합 작업 중 50대 숨져",
+   "summary": "30일 오후 2시 8분쯤 강원 강릉 주문진읍의 한 수산물 가공공장에서 작업자 A 씨(57)가 해조류 배합 기계에... 당시 A 씨는 작업 중 기계 안으로 빨려 들어간 것으로 알려졌다. 경찰은 정확한 사고 경위를 조사 중이다.",
+   "url": "https://n.news.naver.com/mnews/article/421/0009373353?sid=102",
+   "orig": "https://www.news1.kr/local/kangwon/6403560",
+   "source": "뉴스1",
+   "published": "2026-12-30T17:22+09:00",
+   "cat": "sev",
+   "id": "8b53d9d81261",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "강릉 수산물 가공 공장서 작업 도중 기계에 빨려 들어가…50대 남성 사망",
+   "summary": "30일 오후 2시 8분쯤 강릉시 주문진읍 주문진리의 한 수산물 가공 공장에서 50대 남성 작업자 A씨가 배합 기계에 빨려 들어갔다. 이 사고로 A씨가 심정지 상태에서 병원으로 옮겨졌으나 숨졌다. 경찰은 정확한 사고...",
+   "url": "https://n.news.naver.com/mnews/article/654/0000219892?sid=102",
+   "orig": "https://www.kado.net/news/articleView.html?idxno=2094763",
+   "source": "강원도민일보",
+   "published": "2026-12-30T17:21+09:00",
+   "cat": "sev",
+   "id": "7b6fb6f9ae26",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "김태완 전 경북동부지사장, 산업안전보건공단 경북지역본부장 취임",
+   "summary": "한국산업안전보건공단 경북지역본부장에 김태완 전 경북동부지사장이 취임한다. 김 본부장은 2027년 1월 1일자로 취임해 구미·김천을 비롯해 영주·봉화·문경·상주·안동·예천·의성·영양·청송 등 경북 북부권 11개 시...",
+   "url": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096134",
+   "orig": "https://www.kyongbuk.co.kr/news/articleView.html?idxno=4096134",
+   "source": "경북일보",
+   "published": "2026-12-30T17:20+09:00",
+   "cat": "tech",
+   "id": "3d7f8e34a6c3",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "현대건설, 건설업계 최초 여성 안전최고책임자(CSO) 선임…'안전품질 전...",
+   "summary": "사진=현대건설 현대건설은 이한우 대표이사를 비롯한 주요 경영진과 현장 소장, 현장 관리자 등 400여 명이 참석한 가운데, '2027 안전품질 전략회의'를 개최했다고 30일 밝혔다. 이날 행사는 현장 맞춤형 안전·품질 대응...",
+   "url": "http://www.sisacast.kr/news/articleView.html?idxno=103848",
+   "orig": "http://www.sisacast.kr/news/articleView.html?idxno=103848",
+   "source": "sisacast.kr",
+   "published": "2026-12-30T17:20+09:00",
+   "cat": "tech",
+   "id": "d31b6d945fd1",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "업계 첫 여성 CSO 발탁한 현대건설, 전 현장 공사 멈추고 안전 점검",
+   "summary": "현대건설은 서울 종로구 계동 본사에서 이한우 대표이사를 비롯한 주요 경영진과 현장소장, 현장 관리자 등 400여 명이 참석한 가운데 '2027 안전품질 전략회의'를 열었다고 30일 밝혔다. 현대건설은 이날 또 국내 전...",
+   "url": "https://n.news.naver.com/mnews/article/008/0005462117?sid=101",
+   "orig": "https://www.mt.co.kr/estate/2026/12/30/2026123017110386606",
+   "source": "머니투데이",
+   "published": "2026-12-30T17:17+09:00",
+   "cat": "tech",
+   "id": "97363f8e44da",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "현대건설, 안전·품질 전략회의 개최…새해 무재해 다짐",
+   "summary": "국내 현장은 필수 작업을 제외한 공사를 멈추고 워크숍을 진행했다고 30일 밝혔다. 이날 종로구 계동... 앞으로 맡을 공정 중 위험이 가장 큰 항목은 직접 선정했다. 큰 사고를 막기 위한 행동 목표도 정해 이행 상황을...",
+   "url": "https://www.cstimes.com/news/articleView.html?idxno=733879",
+   "orig": "https://www.cstimes.com/news/articleView.html?idxno=733879",
+   "source": "컨슈머타임스",
+   "published": "2026-12-30T17:16+09:00",
+   "cat": "tech",
+   "id": "ad0700095584",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "식당서 1년 일 하고 퇴행성 관절염 걸려도 산재? 경영계 뿔났다",
+   "summary": "건설업에 10년 넘게 일한 근로자가 어깨 회전근개(힘줄) 파열과 관절염을 함께 산업재해로 신청하면 둘 다 ‘직업병’으로 추정하는 방안을 정부가 추진한다. 경영계는 “대표적 만성질환인 퇴행성 관절염까지 100% 산재로...",
+   "url": "https://n.news.naver.com/mnews/article/025/0003576281?sid=101",
+   "orig": "https://www.joongang.co.kr/article/25492136",
+   "source": "중앙일보",
+   "published": "2026-12-30T17:10+09:00",
+   "cat": "hlt",
+   "id": "515d898779ff",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "현대건설, 안전·품질 조직개편 이어 국내 전 현장 재해 예방대책 마련",
+   "summary": "현대건설은 이날 서울 종로구 계동 본사에서 이한우 대표이사와 경영진, 현장소장 및 관리자 등 400여 명이 참석한 가운데 '2027 안전품질 전략회의'를 열었다. 본사에서는 사업본부별 사전 워크숍을 열었으며 국내...",
+   "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=309622",
+   "orig": "https://www.financialpost.co.kr/news/articleView.html?idxno=309622",
+   "source": "financialpost.co.kr",
+   "published": "2026-12-30T17:10+09:00",
+   "cat": "tech",
+   "id": "3ca47b1bebf0",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "현대건설, 모든 현장 멈추고 안전·품질 점검…무재해 달성 총력",
+   "summary": "중단하고 안전·품질 점검을 진행한다고 30일 밝혔다. 임직원들은 내년 무재해 달성을 위한 대책을 논의했다. 현대건설은 이날 서울 종로구 본사 대강당에서 '2027 안전품질 전략회의'를 열었다. 같은 날 국내 전...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009373333?sid=101",
+   "orig": "https://www.news1.kr/realestate/general/6403487",
+   "source": "뉴스1",
+   "published": "2026-12-30T17:10+09:00",
+   "cat": "tech",
+   "id": "b9eaf453407d",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "폭염 땐 수분, 평소엔 하천 보전…동아오츠카 '물 ESG'",
+   "summary": "산업 현장에서도 캠페인을 벌였다. 7~9월 생산한 포카리스웨트에 고용노동부·안전보건공단 로고와 폭염 안전 문구를 넣었다. 2024년부터 3년째 이어온 민관 협력이다. 경기 안양·의왕의 이동노동자 쉼터 두 곳에는 제품...",
+   "url": "https://n.news.naver.com/mnews/article/015/0005371498?sid=103",
+   "orig": "https://www.hankyung.com/article/202612301705i",
+   "source": "한국경제",
+   "published": "2026-12-30T17:04+09:00",
+   "cat": "tech",
+   "id": "c40bf443d58b",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "현대건설, 안전·품질 조직 전면 쇄신… 이한우 \"무재해·무결점 달성하...",
+   "summary": "현대건설은 30일 서울 종로구 계동 본사에서 '2027 안전품질 전략회의'를 열었다고 밝혔다. 이한우 대표이사를 비롯해 경영진과 현장 소장, 관리자 등 400여명이 참석했다. 이날 현대건설은 국내 전 현장에서 필수 작업을...",
+   "url": "https://www.newscj.com/news/articleView.html?idxno=3462093",
+   "orig": "https://www.newscj.com/news/articleView.html?idxno=3462093",
+   "source": "천지일보",
+   "published": "2026-12-30T17:04+09:00",
+   "cat": "tech",
+   "id": "148f466a7617",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "노동자 추락사하자 바지사장에게 처벌 떠넘긴 건설사회장 재판행",
+   "summary": "추락해 사망하자 부하 직원을 속칭 '바지사장'으로 내세워 처벌을 피하려 한 건설사 그룹 회장이 재판에 넘겨졌다. 울산지방공소청 중대범죄기소부(오진세 부장검사)는 30일 중대재해처벌법 위반 혐의로 모 건설사...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016528704?sid=102",
+   "orig": "https://www.yna.co.kr/view/AKR20261230148000057?input=1195m",
+   "source": "연합뉴스",
+   "published": "2026-12-30T17:03+09:00",
+   "cat": "acc",
+   "id": "86455633b4ea",
+   "related": [
+    {
+     "source": "SBS",
+     "url": "https://n.news.naver.com/mnews/article/374/0000552165?sid=103",
+     "orig": "https://biz.sbs.co.kr/article_hub/20000355938?division=NAVER",
+     "title": "노동자 추락사하자 바지사장에게 처벌 떠넘긴 건설사회장 재판행"
+    },
+    {
+     "source": "yonhapnewstv.co.kr",
+     "url": "https://n.news.naver.com/mnews/article/422/0000941255?sid=102",
+     "orig": "http://www.yonhapnewstv.co.kr/news/AKR20261230171240dU3",
+     "title": "노동자 추락사하자 바지사장에 처벌 떠넘긴 건설사회장 재판행"
+    },
+    {
+     "source": "뉴시스",
+     "url": "https://n.news.naver.com/mnews/article/003/0014415921?sid=102",
+     "orig": "https://www.newsis.com/view/NISX20261230_0003930104",
+     "title": "하청노동자 추락 사망에 바지사장 내세운 건설사 회장, 재판행"
+    }
+   ],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "'바지 사장' 내세웠던 건설사 오너 결국 기소...하청근로자 추락사 중대...",
+   "summary": "추락 사망 사고와 관련해, 총무부 부장을 '바지 사장'으로 내세워 처벌을 피하려던 원청 건설사 회장이 결국 재판에 넘겨졌다. 울산지방공소청 중대범죄기소부(부장검사 오진세)는 중대재해처벌법 위반 등의 혐의로...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005626779?sid=102",
+   "orig": "https://www.fnnews.com/news/202612301650166054",
+   "source": "파이낸셜뉴스",
+   "published": "2026-12-30T17:01+09:00",
+   "cat": "acc",
+   "id": "fe8cfcef9f8c",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "부산시 차량등록사업소·교통정보서비스센터, 10년만에 종합감사 받는다",
+   "summary": "세출예산의 목적 외 사용과 수의계약 사유 타당성, 설계변경·시공·준공검사 적정성을 비롯해 중대재해처벌법·산업안전보건법상 안전보건의무 이행 여부, 버스정보시스템(BIMS) 운영 실태 등을 들여다본다. 자동차 신규...",
+   "url": "https://n.news.naver.com/mnews/article/421/0009373305?sid=102",
+   "orig": "https://www.news1.kr/local/busan-gyeongnam/6403496",
+   "source": "뉴스1",
+   "published": "2026-12-30T16:55+09:00",
+   "cat": "hlt",
+   "id": "d9890124961c",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "2조6천억 감세, 면세 노동자 684만 명은 0원",
+   "summary": "1명 사망」 세이프타임즈 · 12/30 함께 볼 기사 「예산 화학물질 제조업체서 화재로 1명 사망…중처법... 중대재해처벌법 적용 대상이어서 경찰이 안전수칙을 지켰는지 조사하고 있다. 5년 전 경고는 어디로 갔나...",
+   "url": "https://newscham.net/130370/",
+   "orig": "https://newscham.net/130370/",
+   "source": "newscham.net",
+   "published": "2026-12-30T16:54+09:00",
+   "cat": "hlt",
+   "id": "62d5dddbed64",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
   {
    "title": "전기안전공사, AI 서비스 24종 구축…전기안전 혁신 속도",
    "summary": "지식·규정 검색, 문서·사무 생산성, 개인 AI 비서, 경영지원 업무 자동화, 현장 안전·재난 대응, 민원·대국민 서비스 등 6개 분야에 적용된다. 직원용 서비스는 법령과 업무지침 검색부터 보고서 작성, 회의록 요약...",
@@ -132,7 +502,14 @@
    "published": "2026-12-30T16:46+09:00",
    "cat": "tech",
    "id": "2a30b453a70e",
-   "related": [],
+   "related": [
+    {
+     "source": "catchnews.kr",
+     "url": "https://www.catchnews.kr/news/articleView.html?idxno=132274",
+     "orig": "https://www.catchnews.kr/news/articleView.html?idxno=132274",
+     "title": "이한우 현대건설 대표 \"새해 만드는 안전서 지키는 안전으로, 무재해 달..."
+    }
+   ],
    "day": "2026-12-30",
    "watch": []
   },
@@ -184,7 +561,26 @@
    "published": "2026-12-30T16:43+09:00",
    "cat": "tech",
    "id": "f1acecef8acc",
-   "related": [],
+   "related": [
+    {
+     "source": "wsobi.com",
+     "url": "https://www.wsobi.com/news/articleView.html?idxno=401032",
+     "orig": "https://www.wsobi.com/news/articleView.html?idxno=401032",
+     "title": "현대건설 '2027 안전품질 전략회의' 개최·지역사회 위한 사회공헌 활동..."
+    },
+    {
+     "source": "datanews.co.kr",
+     "url": "http://www.datanews.co.kr/news/article.html?no=148432",
+     "orig": "http://www.datanews.co.kr/news/article.html?no=148432",
+     "title": "현대건설, ‘2027 안전품질 전략회의’ 개최"
+    },
+    {
+     "source": "seoultimes.news",
+     "url": "https://www.seoultimes.news/news/article.html?no=2000104210",
+     "orig": "https://www.seoultimes.news/news/article.html?no=2000104210",
+     "title": "현대건설, '2027 안전품질 전략회의' 개최…중대재해·하자 근절 결의"
+    }
+   ],
    "day": "2026-12-30",
    "watch": []
   },
@@ -210,7 +606,26 @@
    "published": "2026-12-30T16:42+09:00",
    "cat": "tech",
    "id": "8a41c4496bab",
-   "related": [],
+   "related": [
+    {
+     "source": "로이슈",
+     "url": "https://www.lawissue.co.kr/view.php?ud=20261230170301822267191f6c6e_12",
+     "orig": "https://www.lawissue.co.kr/view.php?ud=20261230170301822267191f6c6e_12",
+     "title": "현대건설, 안전·품질 관리체계 개편…현장 실행력 강화"
+    },
+    {
+     "source": "inthenews.co.kr",
+     "url": "https://www.inthenews.co.kr/news/article.html?no=96591",
+     "orig": "https://www.inthenews.co.kr/news/article.html?no=96591",
+     "title": "현대건설, 안전·품질 쇄신 본격화…전 현장 무재해 실천체계 강화"
+    },
+    {
+     "source": "newspost.kr",
+     "url": "https://www.newspost.kr/news/articleView.html?idxno=228969",
+     "orig": "https://www.newspost.kr/news/articleView.html?idxno=228969",
+     "title": "현대건설, 안전·품질 관리체계 강화…현장 실효성에 방점"
+    }
+   ],
    "day": "2026-12-30",
    "watch": []
   },
@@ -249,7 +664,20 @@
    "published": "2026-12-30T16:38+09:00",
    "cat": "tech",
    "id": "92ee9b0e6798",
-   "related": [],
+   "related": [
+    {
+     "source": "한스경제",
+     "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899980",
+     "orig": "http://www.hansbiz.co.kr/news/articleView.html?idxno=899980",
+     "title": "현대건설, 안전·품질 관리체계 쇄신…전 현장 점검"
+    },
+    {
+     "source": "cnbnews.com",
+     "url": "https://www.cnbnews.com/news/articleView.html?idxno=1030882",
+     "orig": "https://www.cnbnews.com/news/articleView.html?idxno=1030882",
+     "title": "현대건설, 안전·품질 전략회의 개최···관리 체계 전면 쇄신"
+    }
+   ],
    "day": "2026-12-30",
    "watch": []
   },
@@ -301,7 +729,14 @@
    "published": "2026-12-30T16:32+09:00",
    "cat": "tech",
    "id": "fd01d4dc3aab",
-   "related": [],
+   "related": [
+    {
+     "source": "미디어펜",
+     "url": "https://www.mediapen.com/news/view/1148119",
+     "orig": "https://www.mediapen.com/news/view/1148119",
+     "title": "현대건설, 새해 앞두고 안전·품질 쇄신…전 현장 공사 멈추고 예방책 ..."
+    }
+   ],
    "day": "2026-12-30",
    "watch": []
   },
@@ -320,6 +755,12 @@
      "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089254",
      "orig": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089254",
      "title": "현대건설 안전·품질 전방위 쇄신… 전 현장 작업 일시 중지"
+    },
+    {
+     "source": "gokorea.kr",
+     "url": "https://www.gokorea.kr/news/articleView.html?idxno=891038",
+     "orig": "https://www.gokorea.kr/news/articleView.html?idxno=891038",
+     "title": "현대건설, 안전·품질 전방위 쇄신…\"현장 기준부터 실천까지 다시 세운..."
     }
    ],
    "day": "2026-12-30",
@@ -620,6 +1061,18 @@
      "url": "https://www.todayenergy.kr/news/articleView.html?idxno=307746",
      "orig": "https://www.todayenergy.kr/news/articleView.html?idxno=307746",
      "title": "가스공사, 현장 소통·안전 중심 현장 경영 박차"
+    },
+    {
+     "source": "포인트데일리",
+     "url": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331861",
+     "orig": "https://www.pointdaily.co.kr/news/articleView.html?idxno=331861",
+     "title": "가스공사, 현장 소통·안전경영 강화…내년 상반기 전 사업장 방문"
+    },
+    {
+     "source": "데일리안",
+     "url": "https://n.news.naver.com/mnews/article/119/0003172491?sid=101",
+     "orig": "https://www.dailian.co.kr/news/view/1734030/?sc=Naver",
+     "title": "가스공사, 현장소통·안전 중심 현장경영 박차"
     }
    ],
    "day": "2026-12-30",
@@ -835,7 +1288,14 @@
    "published": "2026-12-30T15:10+09:00",
    "cat": "tech",
    "id": "e103738e3c69",
-   "related": [],
+   "related": [
+    {
+     "source": "ccreview.co.kr",
+     "url": "https://www.ccreview.co.kr/news/articleView.html?idxno=366331",
+     "orig": "https://www.ccreview.co.kr/news/articleView.html?idxno=366331",
+     "title": "충북개발공사, \"산업재해 0건\" 대한건설협회 충북도회 공로패 수상"
+    }
+   ],
    "day": "2026-12-30",
    "watch": []
   },
@@ -1214,7 +1674,14 @@
    "published": "2026-12-30T14:25+09:00",
    "cat": "acc",
    "id": "0c2f0bcf68fb",
-   "related": [],
+   "related": [
+    {
+     "source": "kyeonggi.com",
+     "url": "https://n.news.naver.com/mnews/article/666/0000138888?sid=102",
+     "orig": "https://www.kyeonggi.com/article/20261230580355",
+     "title": "성심당 직원, 타르트 만들다 손가락 절단…‘하루 18시간 근무’ 의혹도"
+    }
+   ],
    "day": "2026-12-30",
    "watch": []
   },
@@ -2359,6 +2826,18 @@
      "url": "https://n.news.naver.com/mnews/article/421/0009373254?sid=102",
      "orig": "https://www.news1.kr/local/daejeon-chungnam/6403457",
      "title": "민주노총 \"성심당 본점서 손가락 절단사고…특별노동감독 해야\""
+    },
+    {
+     "source": "한국일보",
+     "url": "https://n.news.naver.com/mnews/article/469/0000974577?sid=102",
+     "orig": "https://www.hankookilbo.com/news/article/A2026123016300005031?did=NA",
+     "title": "연말 대목 성심당서 손가락 절단 사고…민주노총 \"특별노동감독 촉구\""
+    },
+    {
+     "source": "중도일보",
+     "url": "https://www.joongdo.co.kr/web/view.php?key=20261230010010427",
+     "orig": "https://www.joongdo.co.kr/web/view.php?key=20261230010010427",
+     "title": "민주노총 “성심당 노동자 손가락 절단 사고 철저히 규명해야”"
     }
    ],
    "day": "2026-12-30",
@@ -3055,7 +3534,14 @@
    "published": "2026-12-30T08:23+09:00",
    "cat": "tech",
    "id": "64e1be40e55f",
-   "related": [],
+   "related": [
+    {
+     "source": "한국경제",
+     "url": "https://n.news.naver.com/mnews/article/015/0005371513?sid=100",
+     "orig": "https://www.hankyung.com/article/202612301156i",
+     "title": "방사청, 물자 낙찰하한율 83%→90%…\"방산업체 경영 지원\""
+    }
+   ],
    "day": "2026-12-30",
    "watch": []
   },
@@ -3945,7 +4431,14 @@
    "published": "2026-12-29T17:33+09:00",
    "cat": "sev",
    "id": "a168cf44af2e",
-   "related": [],
+   "related": [
+    {
+     "source": "강원도민일보",
+     "url": "https://n.news.naver.com/mnews/article/654/0000219905?sid=102",
+     "orig": "https://www.kado.net/news/articleView.html?idxno=2094779",
+     "title": "강릉 레미콘 공장서 추락한 60대 노동자 끝내 사망"
+    }
+   ],
    "day": "2026-12-29",
    "watch": []
   },
