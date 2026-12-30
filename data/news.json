@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-30T12:53+09:00",
+ "updatedAt": "2026-12-30T13:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -43,6 +43,15 @@
    "count": 3
   },
   {
+   "id": "ae11cdd4807c",
+   "title": "CLS 노사, 공동선언문 채택…안전·경쟁력 강화 협력",
+   "url": "https://n.news.naver.com/mnews/article/119/0003172083?sid=101",
+   "source": "데일리안",
+   "cat": "tech",
+   "day": "2026-12-30",
+   "count": 3
+  },
+  {
    "id": "f6b1433267e4",
    "title": "\"AI 도입해도 주요 의사결정은 사람이\"…노동부, AI 윤리원칙 발표",
    "url": "https://n.news.naver.com/mnews/article/003/0014413959?sid=102",
@@ -59,18 +68,152 @@
    "cat": "acc",
    "day": "2026-12-30",
    "count": 3
-  },
-  {
-   "id": "7da9077bf236",
-   "title": "모국어로 산재 막는 '외국인 안전리더' 모집…사업장도 신청 가능",
-   "url": "https://n.news.naver.com/mnews/article/003/0014414736?sid=102",
-   "source": "뉴시스",
-   "cat": "law",
-   "day": "2026-12-30",
-   "count": 2
   }
  ],
  "articles": [
+  {
+   "title": "중랑구 우진분 기획경제국장·이영진 안전건설교통국장 발령",
+   "summary": "최창윤 보건행정과장, 조철 보건지소장이 임명됐다. 동장 인사에서는 김선자 면목본동장, 임정득... (중랑구시설관리공단 이사장 겸임) 우진분 ▷생활복지국장 이영민 ▷안전건설교통국장 이영진 <5급 공무원 인사발령...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002743442?sid=102",
+   "orig": "https://biz.heraldcorp.com/article/10984190?ref=naver",
+   "source": "헤럴드경제",
+   "published": "2026-12-30T13:45+09:00",
+   "cat": "tech",
+   "id": "5d2d4ad8e5b7",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "이랜드건설, 연말연시 현장 안전관리 강화",
+   "summary": "이랜드건설은 지난 21일부터 오는 31일까지 본사와 현장 임직원, 협력업체 근로자가 모두 참여하는 합동... 작업장과 창고, 사무실 등 현장 전 구역에서 넘어짐과 추락, 화재 예방을 위한 정리정돈과 점검이 이뤄진다....",
+   "url": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284983",
+   "orig": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284983",
+   "source": "businesskorea.co.kr",
+   "published": "2026-12-30T13:40+09:00",
+   "cat": "tech",
+   "id": "e8804a3f9ba8",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "청주 아파트 공사장 화재에 신용한 지사 \"인명 수색·구조 최우선으로\"",
+   "summary": "안전사고가 절대 발생하지 않도록 철저히 대비해달라\"고 당부했다. 청주시에는 통합지원본부를 즉각 설치하도록 했다. 지하에서 올라온 연기가 5개 동으로 퍼지면서 작업자 15명이 옥상과 각 층에 고립됐다. 소방대원이...",
+   "url": "https://cc.newdaily.co.kr/site/data/html/2026/12/30/2026123050182.html",
+   "orig": "https://cc.newdaily.co.kr/site/data/html/2026/12/30/2026123050182.html",
+   "source": "뉴데일리",
+   "published": "2026-12-30T13:40+09:00",
+   "cat": "acc",
+   "id": "d5f648bf2d40",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "성심당 '안전문화' 최우수상 23일 만에 산업재해 사고",
+   "summary": "30일 성심당과 고용노동부 등에 따르면 지난 18일 대전 중구 성심당 케익부띠끄 본점 작업장에서 타르트 틀... 하지만 화상 사고의 발생 시점과 부상 정도 등 구체적인 경위는 아직 확인되지 않았다. 민주노총...",
+   "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=249095",
+   "orig": "https://www.safetimes.co.kr/news/articleView.html?idxno=249095",
+   "source": "세이프타임즈",
+   "published": "2026-12-30T13:38+09:00",
+   "cat": "acc",
+   "id": "29f82057c488",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "청주 아파트 신축 공사현장서 불… 작업자 15명 구조",
+   "summary": "청주 상당구 한 아파트 신축 공사현장에서 불이 나는 사고가 발생했다. 30일 충북소방본부에 따르면 이날... 이 중 13명은 소방당국에 의해 구조됐고, 나머지 작업자 2명은 자력으로 아파트를 빠져 나온 것으로 전해졌다....",
+   "url": "https://n.news.naver.com/mnews/article/656/0000197006?sid=102",
+   "orig": "https://www.daejonilbo.com/news/articleView.html?idxno=2324136",
+   "source": "대전일보",
+   "published": "2026-12-30T13:33+09:00",
+   "cat": "law",
+   "id": "bfa907e67608",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "한솔로지스틱스, 항만·물류 안전관리 공로로 해양수산부 장관상",
+   "summary": "이번 수상은 현장 중심의 안전관리와 유관기관 협력을 바탕으로 한 안전보건 활동, 작업환경 개선 등을 꾸준히 추진한 결과다. 회사는 올해 안전 분야에서 연이어 상을 받았다. 지난 7월 한국철도공사 ‘산업안전 영상...",
+   "url": "https://n.news.naver.com/mnews/article/081/0003713503?sid=101",
+   "orig": "https://www.seoul.co.kr/news/economy/2026/12/30/20261230500055?wlog_tag3=naver",
+   "source": "서울신문",
+   "published": "2026-12-30T13:32+09:00",
+   "cat": "tech",
+   "id": "d297fd66804c",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "원림, 첫 지속가능경영보고서 발간… ESG 경영 체계화",
+   "summary": "사회 부문에서는 임직원의 안전한 근무환경 조성을 주요 경영 과제로 설정하고 산업재해 예방 활동을 강화하고 있다. 정기적인 안전보건교육과 위험성 평가를 실시하는 한편 작업환경 개선을 지속적으로 추진한...",
+   "url": "https://www.newsmap.co.kr/news/articleView.html?idxno=7521",
+   "orig": "https://www.newsmap.co.kr/news/articleView.html?idxno=7521",
+   "source": "newsmap.co.kr",
+   "published": "2026-12-30T13:22+09:00",
+   "cat": "tech",
+   "id": "7b4130f3b47e",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "작년 사망자 3.9%↓… 내년부턴 지자체 '산재·예방' 평가 커진다",
+   "summary": "지난해 교통사고·화재·자살 등 7대 안전 분야 사망자가 1년 만에 줄었다. 정부는 올해 일터 안전인... 이번 지수의 기준이 된 2025년 7개 분야 총사망자는 2만2698명으로 2024년 2만3630명보다 3.9%인 932명 감소했다. 자살이...",
+   "url": "https://n.news.naver.com/mnews/article/014/0005626595?sid=100",
+   "orig": "https://www.fnnews.com/news/202612301318341034",
+   "source": "파이낸셜뉴스",
+   "published": "2026-12-30T13:20+09:00",
+   "cat": "sev",
+   "id": "5d1ea0edeb39",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "대전 선화동 화재, 요양병원 환자 180명 대피",
+   "summary": "안전사고 발생에 유의 바랍니다\"라고 당부했다. 화재가 발생한 건물은 중촌네거리 인근에 위치한 것으로 알려졌다. 현장에서는 검은 연기가 치솟았으며, 소방당국은 진화 작업을 마친 뒤 정확한 화재 원인과 재산...",
+   "url": "https://www.topstarnews.net/news/articleView.html?idxno=16313634",
+   "orig": "https://www.topstarnews.net/news/articleView.html?idxno=16313634",
+   "source": "topstarnews.net",
+   "published": "2026-12-30T13:18+09:00",
+   "cat": "acc",
+   "id": "949820fe74ca",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "동료에게 모국어로 안전수칙 알린다…‘외국인 안전리더’ 이웃 사업장...",
+   "summary": "고용노동부와 한국산업안전보건공단은 내년 1월 2일부터 17일까지 ‘2027년 외국인 안전리더’를 모집한다고 30일 밝혔다. 노동부와 공단은 언어와 문화 차이로 인한 산업재해를 예방하기 위해 이 사업을 도입했다. 지난해...",
+   "url": "https://n.news.naver.com/mnews/article/016/0002743417?sid=101",
+   "orig": "https://biz.heraldcorp.com/article/10984133?ref=naver",
+   "source": "헤럴드경제",
+   "published": "2026-12-30T13:06+09:00",
+   "cat": "law",
+   "id": "8d9b58f2d17c",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
+  {
+   "title": "조상호 세종시장, 행정수도특별법 제정 및 5대 핵심과제 발표",
+   "summary": "재난과 산업현장 안전관리도 강화한다. 재난상황관리과와 노동안전감독과를 신설해 재난 대응체계를 정비하고, 소규모 사업장 근로자들의 안전을 확보하기 위한 현장 중심의 관리·감독 기능을 강화할 계획이다. 특히...",
+   "url": "https://www.ccreview.co.kr/news/articleView.html?idxno=366302",
+   "orig": "https://www.ccreview.co.kr/news/articleView.html?idxno=366302",
+   "source": "ccreview.co.kr",
+   "published": "2026-12-30T13:06+09:00",
+   "cat": "law",
+   "id": "036e55787355",
+   "related": [],
+   "day": "2026-12-30",
+   "watch": []
+  },
   {
    "title": "영덕군, 공무원노조·공무직과 '2026년 단체·임금협약' 잇단 체결",
    "summary": "협약에는 ▲병가 및 질병휴직 관련 처우 개선 ▲\"장기재직휴가\" 신설 ▲유연근무제 도입 및 특별휴가제도 개선 ▲일·가정 양립 지원 확대 ▲산업안전보건 분야 제도적 보완 등이 담겨 공무직 근로자의 권익 증진과...",
@@ -360,7 +503,14 @@
    "published": "2026-12-30T11:12+09:00",
    "cat": "acc",
    "id": "7aa209b66d43",
-   "related": [],
+   "related": [
+    {
+     "source": "서울신문",
+     "url": "https://n.news.naver.com/mnews/article/081/0003713495?sid=102",
+     "orig": "https://www.seoul.co.kr/news/society/2026/12/30/20261230500126?wlog_tag3=naver",
+     "title": "케이크 사려 4시간 줄 서는 성심당…직원 손가락 절단 사고"
+    }
+   ],
    "day": "2026-12-30",
    "watch": []
   },
@@ -1014,7 +1164,14 @@
    "published": "2026-12-30T09:42+09:00",
    "cat": "tech",
    "id": "02c37d0aed7c",
-   "related": [],
+   "related": [
+    {
+     "source": "로이슈",
+     "url": "https://www.lawissue.co.kr/view.php?ud=202612301305267318204ead0791_12",
+     "orig": "https://www.lawissue.co.kr/view.php?ud=202612301305267318204ead0791_12",
+     "title": "화요, 여주사업장 안전보건경영 국제표준 인증 획득"
+    }
+   ],
    "day": "2026-12-30",
    "watch": []
   },
@@ -1073,7 +1230,14 @@
    "published": "2026-12-30T09:36+09:00",
    "cat": "tech",
    "id": "ec6dd74f7aa3",
-   "related": [],
+   "related": [
+    {
+     "source": "국제뉴스",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3796598",
+     "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3796598",
+     "title": "인천시, 화학사고 대비체계 유공 기관표창…올해 화학안전 3관왕"
+    }
+   ],
    "day": "2026-12-30",
    "watch": []
   },
@@ -1183,6 +1347,12 @@
      "url": "https://www.koreaittimes.com/news/articleView.html?idxno=160647",
      "orig": "https://www.koreaittimes.com/news/articleView.html?idxno=160647",
      "title": "쿠팡CLS 노사, 경영 위기 공동 대응 선언… 안전·경쟁력 강화 협력"
+    },
+    {
+     "source": "job-post.co.kr",
+     "url": "https://www.job-post.co.kr/news/articleView.html?idxno=248604",
+     "orig": "https://www.job-post.co.kr/news/articleView.html?idxno=248604",
+     "title": "쿠팡로지스틱스, 노조와 공동선언문 서명...안전·경쟁력 강화 협력"
     }
    ],
    "day": "2026-12-30",
@@ -1210,7 +1380,14 @@
    "published": "2026-12-30T09:12+09:00",
    "cat": "hlt",
    "id": "b4a181c3b5f1",
-   "related": [],
+   "related": [
+    {
+     "source": "금강일보",
+     "url": "https://www.ggilbo.com/news/articleView.html?idxno=1202520",
+     "orig": "https://www.ggilbo.com/news/articleView.html?idxno=1202520",
+     "title": "청주시, 동절기 하·폐수처리시설 안전관리 강화"
+    }
+   ],
    "day": "2026-12-30",
    "watch": []
   },
