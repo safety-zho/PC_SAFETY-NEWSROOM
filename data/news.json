@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-31T12:40+09:00",
+ "updatedAt": "2026-12-31T12:54+09:00",
  "categories": [
   {
    "id": "sev",
@@ -43,6 +43,15 @@
    "count": 5
   },
   {
+   "id": "54db5202d1ae",
+   "title": "남부발전, 고양창릉복합 건설 현장 안전경영… 수도권 에너지 전환 거점...",
+   "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206731",
+   "source": "energydaily.co.kr",
+   "cat": "tech",
+   "day": "2026-12-31",
+   "count": 3
+  },
+  {
    "id": "72847144c8c1",
    "title": "[신년사2027] HD현대 정기선, 정미년 경영키워드 '시장·AI·안전' 제시",
    "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7201438",
@@ -59,18 +68,61 @@
    "cat": "tech",
    "day": "2026-12-31",
    "count": 3
-  },
-  {
-   "id": "6d8f56c3fb67",
-   "title": "국가철도공단, 안전·현장 중심 조직개편… 미래 성장동력 확보",
-   "url": "http://www.ikld.kr/news/articleView.html?idxno=346660",
-   "source": "국토일보",
-   "cat": "tech",
-   "day": "2026-12-31",
-   "count": 2
   }
  ],
  "articles": [
+  {
+   "title": "[뉴스워커_한국지역난방공사] 사장, 화성지사 노동자 휴게시설 현장점검",
+   "summary": "휴게시설 이용 중 불편한 점과 개선이 필요한 사항을 논의했다. 공사는 사업장별 안전근로협의체에서 나온 의견을 사장이 직접 주관하는 본사 산업안전보건위원회 실무위원회에서 논의하는 절차도 체계화할 계획이다.",
+   "url": "https://www.newsworker.co.kr/news/articleView.html?idxno=522845",
+   "orig": "https://www.newsworker.co.kr/news/articleView.html?idxno=522845",
+   "source": "newsworker.co.kr",
+   "published": "2026-12-31T12:50+09:00",
+   "cat": "tech",
+   "id": "18001b48157d",
+   "related": [],
+   "day": "2026-12-31",
+   "watch": []
+  },
+  {
+   "title": "충남 당진 변전소 공사장서 흙덩이 맞은 40대 숨져",
+   "summary": "사고가 난 곳은 변전소 건설 공사장으로, 대형 천공기로 땅파기 작업 중 장비에 끼인 흙덩이가 바닥으로 낙하하며 노동자를 덮친 것으로 알려졌습니다. 경찰과 노동 당국은 목격자 등을 상대로 정확한 사고 원인을...",
+   "url": "https://n.news.naver.com/mnews/article/052/0002454365?sid=102",
+   "orig": "https://www.ytn.co.kr/_ln/0115_202612311249219054",
+   "source": "YTN",
+   "published": "2026-12-31T12:49+09:00",
+   "cat": "sev",
+   "id": "ac99567efe06",
+   "related": [],
+   "day": "2026-12-31",
+   "watch": []
+  },
+  {
+   "title": "당진 석문 변전소 공사 현장서 40대 흙덩어리 맞아 숨져",
+   "summary": "사고는 항타 작업 중 항타기 나선형 부분에서 떨어진 단단한 흙덩어리가 A씨 머리에 떨어지면서 발생한 것으로 파악됐다. 당진경찰 관계자는 \"충남도경찰청 중대재해수사팀이 현장에 내려와 정확한 사고 경위를 조사할...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014417238?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261231_0003931148",
+   "source": "뉴시스",
+   "published": "2026-12-31T12:47+09:00",
+   "cat": "sev",
+   "id": "d867c0127275",
+   "related": [],
+   "day": "2026-12-31",
+   "watch": []
+  },
+  {
+   "title": "\"안전 최우선에\"…철도공단, 미래 대응 '조직 개편' 마무리",
+   "summary": "이를 통해 설계 심의부터 현장 점검과 후속 조치까지 철도사업 전 과정에 있어 안전관리 기능을 일원화하고 안전 최우선 책임 경영과 예방 중심 안전관리 체계를 확립할 방침이다. 또 현장 중심 사업관리를 위해 기존...",
+   "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5101395",
+   "orig": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5101395",
+   "source": "shinailbo.co.kr",
+   "published": "2026-12-31T12:40+09:00",
+   "cat": "tech",
+   "id": "48a1e710c478",
+   "related": [],
+   "day": "2026-12-31",
+   "watch": []
+  },
   {
    "title": "해수부, 제주도 해안 덮친 기름 대응 강화...합동 방제팀 가동",
    "summary": "황 장관은 \"제주도와 해경, 해양수산부, 군이 함께 현장 상황을 계속 살피며 필요한 부분을 채워 나가겠다\"며 \"소방, 해경과 함께 현장 안전관리를 철저히 해 방제 작업 중 안전사고가 발생하지 않도록 하겠다\"고 말했다....",
@@ -204,7 +256,14 @@
    "published": "2026-12-31T11:48+09:00",
    "cat": "law",
    "id": "e3db2c98f3f0",
-   "related": [],
+   "related": [
+    {
+     "source": "shinailbo.co.kr",
+     "url": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5101402",
+     "orig": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5101402",
+     "title": "iH, 동절기 대비 건설 현장 '특별 안전 점검'"
+    }
+   ],
    "day": "2026-12-31",
    "watch": []
   },
@@ -529,6 +588,12 @@
      "url": "https://www.newscj.com/news/articleView.html?idxno=3462328",
      "orig": "https://www.newscj.com/news/articleView.html?idxno=3462328",
      "title": "남부발전, 고양창릉복합 건설현장 안전관리 강화"
+    },
+    {
+     "source": "국제뉴스",
+     "url": "https://www.gukjenews.com/news/articleView.html?idxno=3797721",
+     "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3797721",
+     "title": "남부발전, 착공 앞둔 고양창릉복합 건설현장 안전관리 현황 점검"
     }
    ],
    "day": "2026-12-31",
