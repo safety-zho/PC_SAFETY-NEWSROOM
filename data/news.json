@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T15:09+09:00",
+ "updatedAt": "2027-01-01T15:54+09:00",
  "categories": [
   {
    "id": "sev",
@@ -53,6 +53,32 @@
   }
  ],
  "articles": [
+  {
+   "title": "“발에 걸리지 않게”…이동식 서랍은 책상 한쪽 끝에",
+   "summary": "한국산업안전보건공단의 ‘영상표시단말기를 사용하는 사무환경 관리에 관한 기술지원규정(E-G-3-2025)’은 작업대 아래에 다리를 자유롭게 움직일 공간을 확보하고, 앉았다 일어서기 편하도록 공간을 둘 것을 제시한다....",
+   "url": "https://www.vegannews.co.kr/news/article.html?no=434998",
+   "orig": "https://www.vegannews.co.kr/news/article.html?no=434998",
+   "source": "vegannews.co.kr",
+   "published": "2027-01-01T15:48+09:00",
+   "cat": "tech",
+   "id": "c6a1c9af05d7",
+   "related": [],
+   "day": "2027-01-01",
+   "watch": []
+  },
+  {
+   "title": "국가철도공단, 안전 '상임이사급', 현장 '국민 체감형'",
+   "summary": "사후 수습이 아닌 예방 중심의 안전관리 체계를 확립해 '안전 최우선 책임경영'을 현장에 뿌리내리겠다는 의지다. 일하는 방식도 사업별 조직에서 '권역별 사업단' 체계로 과감히 전환한다. 분야별 전문조직이 특정 권역...",
+   "url": "http://www.ccnnews.co.kr/news/articleView.html?idxno=420398",
+   "orig": "http://www.ccnnews.co.kr/news/articleView.html?idxno=420398",
+   "source": "ccnnews.co.kr",
+   "published": "2027-01-01T15:36+09:00",
+   "cat": "tech",
+   "id": "5cf8e8eefbf8",
+   "related": [],
+   "day": "2027-01-01",
+   "watch": []
+  },
   {
    "title": "이원택 전북지사, 정미년 첫 행보는 '민생·미래산업·도민 안전' 현장으...",
    "summary": "도민 안전을 챙기는 현장 행보로 새해 도정의 문을 열었다. 이 지사는 1일 군산역전종합시장과... 상황과 경영 애로사항을 청취했다. 또 지역경제의 근간인 전통시장과 소상공인에 대한 지속적인 지원 의지를 밝히고 지역...",
@@ -700,7 +726,14 @@
    "published": "2026-12-31T20:27+09:00",
    "cat": "tech",
    "id": "d18f5e6115c6",
-   "related": [],
+   "related": [
+    {
+     "source": "아주경제",
+     "url": "https://www.ajunews.com/view/20270101153310253",
+     "orig": "https://www.ajunews.com/view/20270101153310253",
+     "title": "동해시시설관리공단 \"무재해 365\" 선포…예방 중심 안전경영"
+    }
+   ],
    "day": "2026-12-31",
    "watch": []
   },
