@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T13:53+09:00",
+ "updatedAt": "2027-01-01T14:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -34,6 +34,15 @@
    "count": 3
   },
   {
+   "id": "fae9b97a0851",
+   "title": "최저임금 1만700원 시대…구직·산재·출산급여 줄줄이 인상",
+   "url": "https://n.news.naver.com/mnews/article/003/0014418925?sid=102",
+   "source": "뉴시스",
+   "cat": "hlt",
+   "day": "2027-01-01",
+   "count": 2
+  },
+  {
    "id": "09c5817c7e71",
    "title": "부산시설공단, 안전파수꾼 경진대회…위험요인 개선사례 154건 발굴",
    "url": "https://n.news.naver.com/mnews/article/031/0001088745?sid=102",
@@ -41,36 +50,35 @@
    "cat": "tech",
    "day": "2027-01-01",
    "count": 2
-  },
-  {
-   "id": "2e92ef7ae96b",
-   "title": "정명근 화성시장, 사상 첫 예산 6조원 시대...울산시 넘어 전국 기초지...",
-   "url": "https://www.ajunews.com/view/20270101122127156",
-   "source": "아주경제",
-   "cat": "sev",
-   "day": "2027-01-01",
-   "count": 1
-  },
-  {
-   "id": "52855ecd633d",
-   "title": "제주 한림항 어선 화재… 32톤·31톤 연승어선 2척 불에 타 대응 1단계",
-   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089616",
-   "source": "뉴스클레임",
-   "cat": "acc",
-   "day": "2027-01-01",
-   "count": 1
-  },
-  {
-   "id": "fae9b97a0851",
-   "title": "최저임금 1만700원 시대…구직·산재·출산급여 줄줄이 인상",
-   "url": "https://n.news.naver.com/mnews/article/003/0014418925?sid=102",
-   "source": "뉴시스",
-   "cat": "hlt",
-   "day": "2027-01-01",
-   "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "이원택 전북지사, 정미년 첫 행보는 '민생·미래산업·도민 안전' 현장으...",
+   "summary": "도민 안전을 챙기는 현장 행보로 새해 도정의 문을 열었다. 이 지사는 1일 군산역전종합시장과... 상황과 경영 애로사항을 청취했다. 또 지역경제의 근간인 전통시장과 소상공인에 대한 지속적인 지원 의지를 밝히고 지역...",
+   "url": "https://n.news.naver.com/mnews/article/002/0002473028?sid=102",
+   "orig": "https://www.pressian.com/pages/articles/2027010114034997732?utm_source=naver&utm_medium=search",
+   "source": "프레시안",
+   "published": "2027-01-01T14:45+09:00",
+   "cat": "tech",
+   "id": "7b0576d67698",
+   "related": [],
+   "day": "2027-01-01",
+   "watch": []
+  },
+  {
+   "title": "새해 첫날 제주에 강풍·폭설…항공편 결항·어선 화재도(종합)",
+   "summary": "작은 사고가 잇따랐다. 1일 한국공항공사 제주공항에 따르면 이날 오후 1시 기준 제주공항 국내선 51편... 소방당국은 오전 10시 27분께 대응 1단계를 발령하고 해경과 합동으로 진화 작업을 벌였다. 강풍을 타고 검은...",
+   "url": "https://n.news.naver.com/mnews/article/001/0016531614?sid=102",
+   "orig": "https://www.yna.co.kr/view/AKR20270101038451056?input=1195m",
+   "source": "연합뉴스",
+   "published": "2027-01-01T13:57+09:00",
+   "cat": "acc",
+   "id": "40eb78c2758d",
+   "related": [],
+   "day": "2027-01-01",
+   "watch": []
+  },
   {
    "title": "한난 하동근 사장, 시설관리 근로자 휴게시설 현장 점검 및 의견 수렴",
    "summary": "사업장별 안전근로협의체에서 제기된 의견은 사장이 주관하는 본사 산업안전보건위원회 실무위원회에서 논의하도록 해 개선 조치의 실효성을 높이기로 했다. 하동근 한난 사장은 \"충분한 휴식이 안전한 근무의 출발점...",
@@ -301,7 +309,14 @@
    "published": "2027-01-01T09:01+09:00",
    "cat": "hlt",
    "id": "fae9b97a0851",
-   "related": [],
+   "related": [
+    {
+     "source": "세계일보",
+     "url": "https://n.news.naver.com/mnews/article/022/0004187500?sid=102",
+     "orig": "https://www.segye.com/newsView/20270101506465?OutUrl=naver",
+     "title": "2027년 최저임금 1만700원…구직·산재·출산급여도 인상"
+    }
+   ],
    "day": "2027-01-01",
    "watch": []
   },
