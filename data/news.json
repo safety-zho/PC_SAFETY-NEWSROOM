@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T15:54+09:00",
+ "updatedAt": "2027-01-01T16:55+09:00",
  "categories": [
   {
    "id": "sev",
@@ -31,7 +31,7 @@
    "source": "뉴스1",
    "cat": "law",
    "day": "2027-01-01",
-   "count": 3
+   "count": 4
   },
   {
    "id": "fae9b97a0851",
@@ -53,6 +53,32 @@
   }
  ],
  "articles": [
+  {
+   "title": "2600억 원대 관광단지 랜드마크의 수난…공사 중 붕괴에 개장 직전 화재...",
+   "summary": "설치 작업 도중 외곽 구조물이 무너지는 대형사고 “와, 저기 무너졌어!” 다행히 고립됐던 작업자 4명은 무사히 구조 이후 재건 작업을 거쳐 2023년 객실 설치를 마치고 2025년엔 시험 운행까지 진행 지난달 새해 첫날...",
+   "url": "https://n.news.naver.com/mnews/article/437/0000528412?sid=104",
+   "orig": "https://news.jtbc.co.kr/article/NB12335866?influxDiv=NAVER",
+   "source": "JTBC",
+   "published": "2027-01-01T16:38+09:00",
+   "cat": "acc",
+   "id": "db63812e5ea6",
+   "related": [],
+   "day": "2027-01-01",
+   "watch": []
+  },
+  {
+   "title": "평창 영동고속도로서 교통사고 2건 잇따라⋯6명 부상",
+   "summary": "소방당국은 인력 20명과 장비 8대를 투입해 구조 작업에 나섰다. 현장에는 임시 의료소도 설치됐다. 현장 안전조치는 사고 신고 접수 1시간 만인 오후 3시27분께 마무리됐다. 경찰은 정확한 사고 원인을 조사 중이다.",
+   "url": "https://n.news.naver.com/mnews/article/087/0001241957?sid=102",
+   "orig": "https://www.kwnews.co.kr/article/20270101500183",
+   "source": "강원일보",
+   "published": "2027-01-01T16:15+09:00",
+   "cat": "acc",
+   "id": "4b3b1b772995",
+   "related": [],
+   "day": "2027-01-01",
+   "watch": []
+  },
   {
    "title": "“발에 걸리지 않게”…이동식 서랍은 책상 한쪽 끝에",
    "summary": "한국산업안전보건공단의 ‘영상표시단말기를 사용하는 사무환경 관리에 관한 기술지원규정(E-G-3-2025)’은 작업대 아래에 다리를 자유롭게 움직일 공간을 확보하고, 앉았다 일어서기 편하도록 공간을 둘 것을 제시한다....",
@@ -634,6 +660,12 @@
      "url": "https://n.news.naver.com/mnews/article/277/0005863238?sid=101",
      "orig": "https://view.asiae.co.kr/article/2026123114413506720",
      "title": "[신년사]김영훈 노동장관 \"정년연장 더는 미룰 수 없어…세대 상생 고용..."
+    },
+    {
+     "source": "세계일보",
+     "url": "https://n.news.naver.com/mnews/article/022/0004187517?sid=102",
+     "orig": "https://www.segye.com/newsView/20270101507185?OutUrl=naver",
+     "title": "김영훈 노동장관 “정년 연장 미룰 수 없다…산재 사망 계속 줄일 것”"
     }
    ],
    "day": "2027-01-01",
@@ -1278,7 +1310,14 @@
    "published": "2026-12-31T16:32+09:00",
    "cat": "tech",
    "id": "58b5bc06320d",
-   "related": [],
+   "related": [
+    {
+     "source": "투데이에너지",
+     "url": "https://www.todayenergy.kr/news/articleView.html?idxno=307800",
+     "orig": "https://www.todayenergy.kr/news/articleView.html?idxno=307800",
+     "title": "가스안전공사, 연말연시 가스 사고 예방 전념"
+    }
+   ],
    "day": "2026-12-31",
    "watch": []
   },
