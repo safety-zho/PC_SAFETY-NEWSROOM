@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T08:54+09:00",
+ "updatedAt": "2027-01-01T09:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -34,11 +34,29 @@
    "count": 3
   },
   {
-   "id": "f69873a1feb2",
-   "title": "[기획] 가스안전 AX 성패…'안전 사각지대' 해소에 달렸다",
-   "url": "https://www.energydaily.co.kr/news/articleView.html?idxno=206600",
-   "source": "energydaily.co.kr",
+   "id": "3cbb776b0c2e",
+   "title": "부산시교육청, 건설공사 안전관리 수준 평가 2등급 수직 상승",
+   "url": "https://www.getnews.co.kr/news/articleView.html?idxno=892662",
+   "source": "getnews.co.kr",
    "cat": "tech",
+   "day": "2027-01-01",
+   "count": 1
+  },
+  {
+   "id": "16ea692b270b",
+   "title": "2027년부터 달라지는 건설현장…공사대금 직접 지급, 안전평가 위반 땐...",
+   "url": "https://www.greened.kr/news/articleView.html?idxno=359261",
+   "source": "greened.kr",
+   "cat": "acc",
+   "day": "2027-01-01",
+   "count": 1
+  },
+  {
+   "id": "fae9b97a0851",
+   "title": "최저임금 1만700원 시대…구직·산재·출산급여 줄줄이 인상",
+   "url": "https://n.news.naver.com/mnews/article/003/0014418925?sid=102",
+   "source": "뉴시스",
+   "cat": "hlt",
    "day": "2027-01-01",
    "count": 1
   },
@@ -50,27 +68,100 @@
    "cat": "sev",
    "day": "2027-01-01",
    "count": 1
-  },
-  {
-   "id": "334c0e318eb8",
-   "title": "[단독] 현대차 아이오닉5, 튀르키예 아파트 지하 2층서 화재…정기점검...",
-   "url": "https://www.the-today.com/news/articleView.html?idxno=96025",
-   "source": "the-today.com",
-   "cat": "acc",
-   "day": "2027-01-01",
-   "count": 1
-  },
-  {
-   "id": "9ac886512077",
-   "title": "방염복 구입비용은 보호구 항목으로 사용 가능한가?",
-   "url": "https://www.koscaj.com/news/articleView.html?idxno=328323",
-   "source": "대한전문건설신문",
-   "cat": "hlt",
-   "day": "2027-01-01",
-   "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "부산시교육청, 건설공사 안전관리 수준 평가 2등급 수직 상승",
+   "summary": "이는 평가 대상인 전국 11개 시도교육청 가운데 공동 2위에 해당하는 성과로, 특히 평가 기간 중 발주... 사고 위험이 큰 작업을 앞두고는 시공사와 감리단이 마련한 안전대책을 꼼꼼히 확인하고 개선이 필요한 곳은 조치 후...",
+   "url": "https://www.getnews.co.kr/news/articleView.html?idxno=892662",
+   "orig": "https://www.getnews.co.kr/news/articleView.html?idxno=892662",
+   "source": "getnews.co.kr",
+   "published": "2027-01-01T09:48+09:00",
+   "cat": "tech",
+   "id": "3cbb776b0c2e",
+   "related": [],
+   "day": "2027-01-01",
+   "watch": []
+  },
+  {
+   "title": "2027년부터 달라지는 건설현장…공사대금 직접 지급, 안전평가 위반 땐...",
+   "summary": "1일 국토교통부와 고용노동부에 따르면 개정 건설산업기본법과 산업안전보건법상 위험성평가 과태료 규정이 이날부터 시행된다. ■ 원청 계좌 거치지 않고 하청업체·근로자에게 직접 지급 우선 도급금액 50억원 이상...",
+   "url": "https://www.greened.kr/news/articleView.html?idxno=359261",
+   "orig": "https://www.greened.kr/news/articleView.html?idxno=359261",
+   "source": "greened.kr",
+   "published": "2027-01-01T09:27+09:00",
+   "cat": "acc",
+   "id": "16ea692b270b",
+   "related": [],
+   "day": "2027-01-01",
+   "watch": []
+  },
+  {
+   "title": "[2027 보안전망] 정상 계정으로 빠져나가는 데이터, 어디서 멈출 수 있나",
+   "summary": "사고 조사에 쓸 기록도 달라져야 한다. 작업을 요청한 직원, 실제 실행한 에이전트 계정, 읽어 간 파일, 결과를 보낸 곳이 서로 연결돼야 한다. 여러 에이전트가 인증키 하나를 공유하면 이 연결고리부터 흐려진다....",
+   "url": "https://www.dailysecu.com/news/articleView.html?idxno=210639",
+   "orig": "https://www.dailysecu.com/news/articleView.html?idxno=210639",
+   "source": "dailysecu.com",
+   "published": "2027-01-01T09:12+09:00",
+   "cat": "tech",
+   "id": "a2b3cf463d5c",
+   "related": [],
+   "day": "2027-01-01",
+   "watch": []
+  },
+  {
+   "title": "김영훈 노동부 장관 \"산재 감축 기조 이어가겠다\"",
+   "summary": "김영훈 장관은 1일 신년사를 통해 \"산재 사고 사망자와 임금체불은 계속 줄여나가겠다\"며 \"중대재해 예방을 위한 노동자 작업중지권을 확대하고 안전일터 포상금을 시행해 노·사부터 국민까지 함께 안전한 일터를 만들겠다...",
+   "url": "https://www.safetimes.co.kr/news/articleView.html?idxno=249145",
+   "orig": "https://www.safetimes.co.kr/news/articleView.html?idxno=249145",
+   "source": "세이프타임즈",
+   "published": "2027-01-01T09:06+09:00",
+   "cat": "law",
+   "id": "6a8dfac50d7f",
+   "related": [],
+   "day": "2027-01-01",
+   "watch": []
+  },
+  {
+   "title": "[신년특집] 이상기후가 삼킨 농촌…논·밭·하우스 '안전지대'가 없다",
+   "summary": "정부는 농업재해보험 가입기간을 지난해 12월 15일까지, 농업경영체 등록 기한은 지난해 12월 31일까지로... 이와 같은 피해로 농민들이 입을 경영 손실은 이루 말할 수 없다. 가축 사료로 가공해 팔았던 볏짚은 팔 수가...",
+   "url": "http://www.ikpnews.net/news/articleView.html?idxno=72440",
+   "orig": "http://www.ikpnews.net/news/articleView.html?idxno=72440",
+   "source": "ikpnews.net",
+   "published": "2027-01-01T09:04+09:00",
+   "cat": "tech",
+   "id": "4d2993b71eda",
+   "related": [],
+   "day": "2027-01-01",
+   "watch": []
+  },
+  {
+   "title": "최저임금 1만700원 시대…구직·산재·출산급여 줄줄이 인상",
+   "summary": "업무상 재해로 부상을 당하거나 질병에 걸려 일하지 못하는 기간에 지급하는 휴업급여도 영향을 받는다. 휴업급여는 일반적으로 하루 평균임금의 70%를 지급하는데, 임금 수준이 낮은 노동자를 보호하기 위한...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014418925?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261231_0003931357",
+   "source": "뉴시스",
+   "published": "2027-01-01T09:01+09:00",
+   "cat": "hlt",
+   "id": "fae9b97a0851",
+   "related": [],
+   "day": "2027-01-01",
+   "watch": []
+  },
+  {
+   "title": "[2027 달라지는 노동] 자영업자·특고·프리랜서에 육아수당 150만원",
+   "summary": "3월 30일부터는 월평균 보수나 소득이 300만 원 미만인 노동자가 업무상 질병으로 산재보험급여를 신청하거나 이의를 제기할 때 변호사나 공인노무사의 법률서비스를 무료로 받을 수 있는 '산재보상 대리인 제도'가...",
+   "url": "https://www.eroun.net/news/articleView.html?idxno=101286",
+   "orig": "https://www.eroun.net/news/articleView.html?idxno=101286",
+   "source": "eroun.net",
+   "published": "2027-01-01T09:00+09:00",
+   "cat": "hlt",
+   "id": "756666d905f8",
+   "related": [],
+   "day": "2027-01-01",
+   "watch": []
+  },
   {
    "title": "[기획] 가스안전 AX 성패…'안전 사각지대' 해소에 달렸다",
    "summary": "본지는 가스안전 분야의 디지털 투자를 공공 안전서비스의 관점에서 살펴보고 검사 사각지대 해소와 기술검증, 산업적 활용 및 책임경영을 위한 제도적 대안을 조명한다. 검사를 받지 않은 시설부터…안전관리의 대상과...",
