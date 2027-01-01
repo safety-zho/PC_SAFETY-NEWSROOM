@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-01T23:54+09:00",
+ "updatedAt": "2027-01-02T08:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,43 +25,147 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
-   "id": "02c8eb04d78d",
-   "title": "김영훈 노동장관 \"정년연장, 더 이상 미룰 수 없는 과제\"",
-   "url": "https://n.news.naver.com/mnews/article/421/0009375665?sid=101",
-   "source": "뉴스1",
-   "cat": "law",
-   "day": "2027-01-01",
-   "count": 4
-  },
-  {
-   "id": "07b9fdc8ef24",
-   "title": "김회천 한수원 사장, 세밑 포천 건설현장서 \"안전 최우선\"",
-   "url": "https://n.news.naver.com/mnews/article/277/0005863335?sid=101",
-   "source": "아시아경제",
+   "id": "d14ddcf33712",
+   "title": "교실로 들어온 '딥페이크' 범죄…'청소년 보호망은 안전한가'",
+   "url": "https://www.ngonews.kr/news/articleView.html?idxno=247788",
+   "source": "ngonews.kr",
    "cat": "tech",
-   "day": "2027-01-01",
-   "count": 2
+   "day": "2027-01-02",
+   "count": 1
   },
   {
-   "id": "fae9b97a0851",
-   "title": "최저임금 1만700원 시대…구직·산재·출산급여 줄줄이 인상",
-   "url": "https://n.news.naver.com/mnews/article/003/0014418925?sid=102",
+   "id": "5797263afdd4",
+   "title": "[2027 달라지는 산업] 車세금부터 최저임금까지…정미년에 새롭게 바뀌...",
+   "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=323086",
+   "source": "wolyo.co.kr",
+   "cat": "law",
+   "day": "2027-01-02",
+   "count": 1
+  },
+  {
+   "id": "2610faca3487",
+   "title": "\"눈? 우린 지옥이야\"…휴게시간에도 제설 부담 떠안는 경비노동자[새해...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014419876?sid=102",
    "source": "뉴시스",
    "cat": "hlt",
-   "day": "2027-01-01",
-   "count": 2
+   "day": "2027-01-02",
+   "count": 1
   },
   {
-   "id": "09c5817c7e71",
-   "title": "부산시설공단, 안전파수꾼 경진대회…위험요인 개선사례 154건 발굴",
-   "url": "https://n.news.naver.com/mnews/article/031/0001088745?sid=102",
-   "source": "아이뉴스24",
-   "cat": "tech",
-   "day": "2027-01-01",
-   "count": 2
+   "id": "2e90227ae203",
+   "title": "서울역 KTX 충돌·서울역 선로 무단진입 20대 남성 중상… 승객 800명 1시...",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089673",
+   "source": "뉴스클레임",
+   "cat": "acc",
+   "day": "2027-01-02",
+   "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "교실로 들어온 '딥페이크' 범죄…'청소년 보호망은 안전한가'",
+   "summary": "인공지능(AI) 기술의 확산과 스마트폰 이용의 일상화가 청소년 디지털 성범죄의 새로운 위험 요인으로 떠오르고 있다. 특히 타인의 얼굴을 성적 이미지에 합성하는 딥페이크 범죄가 또래 집단을 중심으로 확산하면서...",
+   "url": "https://www.ngonews.kr/news/articleView.html?idxno=247788",
+   "orig": "https://www.ngonews.kr/news/articleView.html?idxno=247788",
+   "source": "ngonews.kr",
+   "published": "2027-01-02T08:42+09:00",
+   "cat": "tech",
+   "id": "d14ddcf33712",
+   "related": [],
+   "day": "2027-01-02",
+   "watch": []
+  },
+  {
+   "title": "[2027 달라지는 산업] 車세금부터 최저임금까지…정미년에 새롭게 바뀌...",
+   "summary": "지난해 말 국회를 통과한 조세특례제한법과 지방세특례제한법 개정안에 따라 전기차 개별소비세 감면... 산업재해 발생 현황과 안전보건 투자 규모, 재발방지 대책 및 이행계획 등이 공개 대상이다. 기업의 안전관리...",
+   "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=323086",
+   "orig": "https://www.wolyo.co.kr/news/articleView.html?idxno=323086",
+   "source": "wolyo.co.kr",
+   "published": "2027-01-02T08:16+09:00",
+   "cat": "law",
+   "id": "5797263afdd4",
+   "related": [],
+   "day": "2027-01-02",
+   "watch": []
+  },
+  {
+   "title": "\"눈? 우린 지옥이야\"…휴게시간에도 제설 부담 떠안는 경비노동자[새해...",
+   "summary": "특히 근골격계 질환으로 산재를 인정받은 건수는 2021년 135건에서 2025년 243건으로 80% 늘었다. 2026년에는 8월까지 257건으로 이미 전년도 전체 승인 건수를 넘어섰다. 서울시가 추진하는 경비노동자 권익보호 대책은...",
+   "url": "https://n.news.naver.com/mnews/article/003/0014419876?sid=102",
+   "orig": "https://www.newsis.com/view/NISX20261231_0003930707",
+   "source": "뉴시스",
+   "published": "2027-01-02T07:00+09:00",
+   "cat": "hlt",
+   "id": "2610faca3487",
+   "related": [],
+   "day": "2027-01-02",
+   "watch": []
+  },
+  {
+   "title": "서울역 KTX 충돌·서울역 선로 무단진입 20대 남성 중상… 승객 800명 1시...",
+   "summary": "초기대응팀이 사고 직후 현장에 나가 수습했습니다. 소방 당국과 경찰은 남성의 상태를 살피며 구조 작업... 첫 방송은 열차가 서울역으로 들어오던 중 선로 사상사고가 나 119가 도착했고, 고객 상태를 파악하고 있다는...",
+   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089673",
+   "orig": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089673",
+   "source": "뉴스클레임",
+   "published": "2027-01-02T06:46+09:00",
+   "cat": "acc",
+   "id": "2e90227ae203",
+   "related": [],
+   "day": "2027-01-02",
+   "watch": []
+  },
+  {
+   "title": "[AI 프리즘] 중국, '폭주 AI' 강제 폐기법 꺼내들었다…미·중 AI 안전 협...",
+   "summary": "영국 일간 가디언은 1일(현지시간) 중국이 총 81개 조항의 AI 법 초안을 공개하면서 미국과 중국 간 AI 안전... 다리오 아모데이 앤트로픽 최고경영자(CEO)는 국제 표준 기구의 미·중 모델 출시 전 검증을 제안했고, 오픈AI도...",
+   "url": "https://www.newsian.co.kr/news/articleView.html?idxno=104298",
+   "orig": "https://www.newsian.co.kr/news/articleView.html?idxno=104298",
+   "source": "뉴시안",
+   "published": "2027-01-02T06:42+09:00",
+   "cat": "tech",
+   "id": "d800ae0bc9cb",
+   "related": [],
+   "day": "2027-01-02",
+   "watch": []
+  },
+  {
+   "title": "강추위 속 온수관 파열로 1,600세대 ‘불편’…KTX 선로 진입 20대 중상",
+   "summary": "난방공사는 온수관 시설 일부가 손상된 것으로 보고 한파 속에 낮부터 밤늦게까지 복구 작업을... 사고 당시 열차엔 약 800명이 타고 있었는데, 승객 중 다친 사람은 없었습니다. 경찰은 정확한 사고 경위를 파악하고...",
+   "url": "https://n.news.naver.com/mnews/article/056/0012324703?sid=102",
+   "orig": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8754332&ref=A",
+   "source": "KBS",
+   "published": "2027-01-02T06:07+09:00",
+   "cat": "acc",
+   "id": "0ca7a9d76845",
+   "related": [],
+   "day": "2027-01-02",
+   "watch": []
+  },
+  {
+   "title": "[글로벌 건설현장을 가다] 품질·안전 깐깐한 싱가포르…삼성물산의 35...",
+   "summary": "2026.12.23 chulsoofriend@newspim.com 땅속 작업도 까다로웠다. 굴착면의 흙과 지하수를 막는 지하연속벽은 평균 35m... 위로는 차가 다니고 가까이에는 열차가 달리는 현장이어서 작은 사고도 도심 교통에 영향을 줄 수...",
+   "url": "https://www.newspim.com/news/view/20261230000689",
+   "orig": "https://www.newspim.com/news/view/20261230000689",
+   "source": "뉴스핌",
+   "published": "2027-01-02T06:00+09:00",
+   "cat": "law",
+   "id": "2b33916e0cbe",
+   "related": [],
+   "day": "2027-01-02",
+   "watch": []
+  },
+  {
+   "title": "[AI, 모두의 기술]③AI로 언어 장벽 낮춘다…다문화 사회의 공존 조건",
+   "summary": "고용노동부는 다국어상담원 외에 통역원 134명으로 구성된 인력풀을 운영하고 있으며 외국인력상담센터와 외국인노동자지원센터에서도 다국어 상담을 제공하고 있다고 설명했다. 임금체불이나 산업재해를 겪은...",
+   "url": "http://www.4th.kr/news/articleView.html?idxno=2124944",
+   "orig": "http://www.4th.kr/news/articleView.html?idxno=2124944",
+   "source": "포쓰저널",
+   "published": "2027-01-02T06:00+09:00",
+   "cat": "tech",
+   "id": "f06db2a49d6c",
+   "related": [],
+   "day": "2027-01-02",
+   "watch": []
+  },
   {
    "title": "인천도시공사, 겨울철 건설 현장 특별 안전점검…우수 현장 3곳 포상",
    "summary": "미끄럼·추락 방지 대책 △화재·질식사고 예방 조치 등이다. 류윤기 iH 사장은 주요 건설 현장을 직접 방문해 위험요인 관리 실태를 살피고 근로자들의 애로사항을 청취했다. 앞서 iH는 지난해 12월29일 '2026년 안전관리...",
@@ -246799,169 +246903,6 @@
    "id": "74a8f73bf9e4",
    "related": [],
    "day": "2026-10-04",
-   "watch": []
-  },
-  {
-   "title": "포천 플라스틱 재활용 공장 불…근로자 15명 대피(종합)",
-   "summary": "당시 공장 내부에 있던 근로자 15명은 스스로 대피해 인명 피해는 없었다. 불이 나자 포천시는 \"공장... 소방 당국은 건물 2층에서 불이 시작됐다는 목격자 진술을 토대로 구체적인 화재 경위를 조사 중이다.",
-   "url": "https://n.news.naver.com/mnews/article/421/0009208276?sid=102",
-   "orig": "https://www.news1.kr/local/gyeonggi/6309911",
-   "source": "뉴스1",
-   "published": "2026-10-03T18:32+09:00",
-   "cat": "law",
-   "id": "19f2f708dab4",
-   "related": [],
-   "day": "2026-10-03",
-   "watch": []
-  },
-  {
-   "title": "경남교육청, 산재조사표 안내 만화 23편 배포…교직원 실무 활용 기대",
-   "summary": "03 자료는 학교 현장에서 자주 묻는 산업재해 해당 여부, 휴업 일수 계산, 산재 신청과 산업재해 발생 보고의 차이 등을 사례 중심으로 구성했다. 산업재해조사표는 산업재해로 사망자가 발생하거나 3일 이상의 휴업이...",
-   "url": "https://www.newspim.com/news/view/20261003000032",
-   "orig": "https://www.newspim.com/news/view/20261003000032",
-   "source": "뉴스핌",
-   "published": "2026-10-03T17:02+09:00",
-   "cat": "tech",
-   "id": "daaafe2f3fd5",
-   "related": [],
-   "day": "2026-10-03",
-   "watch": []
-  },
-  {
-   "title": "윤석열 정부 2년 만에 산안법 기소 '급감'…이건태 \"노동자 안전 후퇴 확...",
-   "summary": "사업장의 법 위반이 절반 가까이 줄어서 그렇게 나타난 것인지, 아니면 산업안전 감독과 수사·기소 과정이... 제시하면서 중대재해를 줄이기 위해 기존의 '규제와 처벌 중심' 산업안전 정책을 '자기규율 예방체계...",
-   "url": "https://n.news.naver.com/mnews/article/437/0000513955?sid=100",
-   "orig": "https://news.jtbc.co.kr/article/NB12321225?influxDiv=NAVER",
-   "source": "JTBC",
-   "published": "2026-10-03T14:49+09:00",
-   "cat": "law",
-   "id": "3b9ec89be1d2",
-   "related": [],
-   "day": "2026-10-03",
-   "watch": []
-  },
-  {
-   "title": "컴퓨터 작업 중 목 통증, 화면 높이·자세 점검",
-   "summary": "한국산업안전보건공단의 KOSHA GUIDE E-G-4-2025는 은행 출납 사무 작업 개선 항목으로 모니터를 정면에 두고, 의자·모니터·키보드 높이를 신체에 맞게 조정하도록 안내한다. 등받이에 기대 앉고 발이 바닥에 닿지 않으면...",
-   "url": "https://www.vegannews.co.kr/news/article.html?no=391034",
-   "orig": "https://www.vegannews.co.kr/news/article.html?no=391034",
-   "source": "vegannews.co.kr",
-   "published": "2026-10-03T14:48+09:00",
-   "cat": "tech",
-   "id": "5dd8aa12f202",
-   "related": [],
-   "day": "2026-10-03",
-   "watch": []
-  },
-  {
-   "title": "눈물·콧물 쏟아지고 구토까지… 염소가스 흡입했을 때 대처법은?",
-   "summary": "한국산업안전보건공단의 화학물질 응급조치 지침도 흡입 시 신선한 공기가 있는 곳으로 이동시키고, 호흡이 어려우면 의료기관의 진료를 받도록 안내한다. 눈이나 피부에 염소가 묻었다면 물로 충분히 씻어내야 한다....",
-   "url": "https://n.news.naver.com/mnews/article/346/0000116886?sid=004",
-   "orig": "https://health.chosun.com/site/data/html_dir/2026/10/02/2026100202611.html",
-   "source": "조선일보",
-   "published": "2026-10-03T13:01+09:00",
-   "cat": "tech",
-   "id": "ac477212c569",
-   "related": [],
-   "day": "2026-10-03",
-   "watch": []
-  },
-  {
-   "title": "[기획] 포스코이앤씨, 반복되는 중대재해…실효성 있는 대책은",
-   "summary": "5건의 사망사고가 발생했다. 중대재해처벌법 시행 이후 포스코이앤씨에서 발생한 중대재해는 모두 9건에 달하는 것으로 집계됐다. 13일 오후 여의도 국회 국토위 국정감사에 출석한 송치영 포스코이앤씨 대표가...",
-   "url": "http://www.rightknow.co.kr/news/articleView.html?idxno=34884",
-   "orig": "http://www.rightknow.co.kr/news/articleView.html?idxno=34884",
-   "source": "rightknow.co.kr",
-   "published": "2026-10-03T11:08+09:00",
-   "cat": "law",
-   "id": "7783237e1e71",
-   "related": [],
-   "day": "2026-10-03",
-   "watch": []
-  },
-  {
-   "title": "경남교육청, 헷갈리는 산업재해 보고 기준 '4컷 만화'로 알린다",
-   "summary": "산업재해조사표는 산업재해로 사망자가 발생하거나 3일 이상의 휴업이 필요한 부상 또는 질병이 발생한 경우 이를 보고하기 위해 작성하는 서식이다. 이번 자료는 산업재해 해당 여부부터 휴업 일수 계산, 산재 신청과...",
-   "url": "https://www.mhns.co.kr/news/articleView.html?idxno=762693",
-   "orig": "https://www.mhns.co.kr/news/articleView.html?idxno=762693",
-   "source": "더쎈뉴스",
-   "published": "2026-10-03T11:06+09:00",
-   "cat": "tech",
-   "id": "9faa61738cfe",
-   "related": [
-    {
-     "source": "연합뉴스",
-     "url": "https://n.news.naver.com/mnews/article/001/0016356287?sid=102",
-     "orig": "https://www.yna.co.kr/view/AKR20261002117100052?input=1195m",
-     "title": "경남교육청, 헷갈리는 학교 산재 보고 기준 '4컷 만화' 배포"
-    }
-   ],
-   "day": "2026-10-03",
-   "watch": []
-  },
-  {
-   "title": "경기도 산업재해 상반기 10.59% 증가…수원시 지원 신청도 늘어",
-   "summary": "산업재해로 사망자 수도 올해 상반기 203명으로 지난해 198명 보다 5명(2.53%) 증가했다. 늘어나는 도내 산업재해 건수에 수원시 노무제공자 산재보험료지원 지급 건수도 늘었다. 시는 지난해 상반기 모두 48명...",
-   "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3036532",
-   "orig": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3036532",
-   "source": "기호일보",
-   "published": "2026-10-03T10:10+09:00",
-   "cat": "law",
-   "id": "d1319fdb4635",
-   "related": [],
-   "day": "2026-10-03",
-   "watch": []
-  },
-  {
-   "title": "\"산재 발생 보고 어떻게? 4컷 만화로 알기 쉽게\"",
-   "summary": "자료는 △사고·산재 판단 △휴업 일수 판단 △특수한 근무 상황 △산업재해조사표 제출 실무 등 4개 분야 23개 사례로 구성됐다. '산업재해조사표'는 산업재해로 사망자가 발생하거나 3일 이상 휴업이 필요한 부상을...",
-   "url": "https://www.idomin.com/news/articleView.html?idxno=2016191",
-   "orig": "https://www.idomin.com/news/articleView.html?idxno=2016191",
-   "source": "경남도민일보",
-   "published": "2026-10-03T09:46+09:00",
-   "cat": "acc",
-   "id": "c53dac210736",
-   "related": [],
-   "day": "2026-10-03",
-   "watch": []
-  },
-  {
-   "title": "서울교통공사 노동자 산재 5년간 366명…감전 사망 이후에도 안전관리 ...",
-   "summary": "산재 재해자 4년 새 77.6% 증가…안전검사 시정조치 72.2%는 차량·시설·전기 유지관리 분야 서울교통공사에서 최근 5년간 노동자 366명이 산업재해를 입었고, 이 가운데 8명이 숨졌다. 감전 사망사고 이후 안전관리...",
-   "url": "https://www.cfnews.kr/news/article.html?no=112520",
-   "orig": "https://www.cfnews.kr/news/article.html?no=112520",
-   "source": "cfnews.kr",
-   "published": "2026-10-03T09:32+09:00",
-   "cat": "sev",
-   "id": "4564883b40b8",
-   "related": [],
-   "day": "2026-10-03",
-   "watch": []
-  },
-  {
-   "title": "경남교육청 \"헷갈리는 산재 만화로 푼다\" 교직원들 대상",
-   "summary": "산업재해조사표는 산업재해로 사망자가 나오거나 3일 이상 휴업이 필요한 부상·질병자가 생기면 제출해야 하는 서식이다. 기준 자체는 명확하지만 실제 학교 현장에서는 이 사고가 산재에 해당하는지, 휴업 일수는 어떻게...",
-   "url": "http://www.hansbiz.co.kr/news/articleView.html?idxno=869897",
-   "orig": "http://www.hansbiz.co.kr/news/articleView.html?idxno=869897",
-   "source": "한스경제",
-   "published": "2026-10-03T09:22+09:00",
-   "cat": "tech",
-   "id": "1e5d3137cb05",
-   "related": [],
-   "day": "2026-10-03",
-   "watch": []
-  },
-  {
-   "title": "건설안전·서울 집값·LH 개편…국토위 국감 '3대 쟁점'",
-   "summary": "사망한 기업에 영업이익의 최대 5%까지 과징금을 부과할 수 있도록 하는 산업안전보건법(산안법) 개정안이 지난 1일 국회 본회의 문턱을 넘은 것이다. 인명 사고 기업에 대한 경제적 제재를 담은 해당 개정안은 중대재해...",
-   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1411928",
-   "orig": "https://daily.hankooki.com/news/articleView.html?idxno=1411928",
-   "source": "한국아이닷컴",
-   "published": "2026-10-03T08:30+09:00",
-   "cat": "law",
-   "id": "e383ba325b58",
-   "related": [],
-   "day": "2026-10-03",
    "watch": []
   }
  ]
