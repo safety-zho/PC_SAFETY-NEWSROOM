@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T13:53+09:00",
+ "updatedAt": "2027-01-02T14:52+09:00",
  "categories": [
   {
    "id": "sev",
@@ -24,6 +24,15 @@
  ],
  "watchLabel": "SPC그룹",
  "highlights": [
+  {
+   "id": "182773a2d110",
+   "title": "인천 벽돌공장서 80대 노동자 끼임 사고로 숨져…컨베이어 안전관리 조...",
+   "url": "https://www.viva100.com/article/20270102500126",
+   "source": "브릿지경제",
+   "cat": "sev",
+   "day": "2027-01-02",
+   "count": 1
+  },
   {
    "id": "f2a402edd778",
    "title": "김준동 남부발전 사장, 새해 맞아 현장 안전경영 시행",
@@ -52,15 +61,6 @@
    "count": 1
   },
   {
-   "id": "a4ed8d42351f",
-   "title": "[손연호의 경동나비엔①] 배기관 이탈해도 작동…美 사망사고에 한국 본...",
-   "url": "https://thetracker.co.kr/View.aspx?No=4382148",
-   "source": "thetracker.co.kr",
-   "cat": "sev",
-   "day": "2027-01-02",
-   "count": 1
-  },
-  {
    "id": "45a0504377ae",
    "title": "대구 서구, 2년 6개월 만에 조직개편…\"안전·복지 강화\"",
    "url": "https://daily.hankooki.com/news/articleView.html?idxno=1440877",
@@ -71,6 +71,19 @@
   }
  ],
  "articles": [
+  {
+   "title": "인천 벽돌공장서 80대 노동자 끼임 사고로 숨져…컨베이어 안전관리 조...",
+   "summary": "A씨는 해당 사업장에서 일용직 노동자로 근무했던 것으로 확인됐다. 경찰은 사고 당시 작업 환경과 설비 운영 실태를 비롯해 현장 안전수칙 준수 여부 등을 집중적으로 살펴볼 방침이다. 경찰 관계자는 “현장에서...",
+   "url": "https://www.viva100.com/article/20270102500126",
+   "orig": "https://www.viva100.com/article/20270102500126",
+   "source": "브릿지경제",
+   "published": "2027-01-02T14:30+09:00",
+   "cat": "sev",
+   "id": "182773a2d110",
+   "related": [],
+   "day": "2027-01-02",
+   "watch": []
+  },
   {
    "title": "김준동 남부발전 사장, 새해 맞아 현장 안전경영 시행",
    "summary": "매일일보 = 김채은 기자 | 김준동 한국남부발전 사장이 새해 첫날 발전소 현장을 찾아 겨울철 전력수급 비상대응체계와 안전관리 현황을 점검했다. 남부발전은 지난 1일 김 사장이 수도권 전력공급을 담당하는...",
@@ -581,6 +594,19 @@
    "published": "2027-01-01T16:15+09:00",
    "cat": "acc",
    "id": "4b3b1b772995",
+   "related": [],
+   "day": "2027-01-01",
+   "watch": []
+  },
+  {
+   "title": "얼어 단단한 굴착면도 해빙기엔 무너질 수 있다",
+   "summary": "안전보건공단의 ‘해빙기 건설 현장 안전보건 길잡이’는 동결과 융해가 반복되는 지반, 눈 녹은 물과 빗물의 침투를 굴착면 붕괴 위험 요인으로 꼽는다. 물이 지반 안으로 스며들면 굴착면의 활동력이 커지고 토사의...",
+   "url": "https://www.vegannews.co.kr/news/article.html?no=435003",
+   "orig": "https://www.vegannews.co.kr/news/article.html?no=435003",
+   "source": "vegannews.co.kr",
+   "published": "2027-01-01T15:54+09:00",
+   "cat": "tech",
+   "id": "36dd555f5733",
    "related": [],
    "day": "2027-01-01",
    "watch": []
