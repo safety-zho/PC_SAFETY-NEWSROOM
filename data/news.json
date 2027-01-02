@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T10:53+09:00",
+ "updatedAt": "2027-01-02T11:54+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,10 +25,19 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
-   "id": "0d5fa14685d2",
-   "title": "1월 2일 오늘의 안전 상황",
-   "url": "http://fpn119.co.kr/261657",
-   "source": "fpn119.co.kr",
+   "id": "70ca86aee961",
+   "title": "[사건사고] KTX 열차 충돌로 1명 중상…한파로 온수관 파열도",
+   "url": "https://n.news.naver.com/mnews/article/422/0000942051?sid=102",
+   "source": "yonhapnewstv.co.kr",
+   "cat": "acc",
+   "day": "2027-01-02",
+   "count": 1
+  },
+  {
+   "id": "1dbe818ef538",
+   "title": "공사장 안전난간 미설치·안전모 미착용 신고했더니 포상금이?",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3798936",
+   "source": "국제뉴스",
    "cat": "law",
    "day": "2027-01-02",
    "count": 1
@@ -59,18 +68,35 @@
    "cat": "hlt",
    "day": "2027-01-02",
    "count": 1
-  },
-  {
-   "id": "2e90227ae203",
-   "title": "서울역 KTX 충돌·서울역 선로 무단진입 20대 남성 중상… 승객 800명 1시...",
-   "url": "https://www.newsclaim.co.kr/news/articleView.html?idxno=3089673",
-   "source": "뉴스클레임",
-   "cat": "acc",
-   "day": "2027-01-02",
-   "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "[사건사고] KTX 열차 충돌로 1명 중상…한파로 온수관 파열도",
+   "summary": "사고 열차는 부산에서 출발해 서울로 향하던 KTX로, 승객 800여 명이 타고 있었습니다. 다행히 승객 중 다친... 난방공사는 밤 10시쯤 열수송관 복구 작업을 마쳤다며, 정확한 사고 원인을 조사하고 재발 방지 대책을...",
+   "url": "https://n.news.naver.com/mnews/article/422/0000942051?sid=102",
+   "orig": "http://www.yonhapnewstv.co.kr/news/MYH20270102113654CHl",
+   "source": "yonhapnewstv.co.kr",
+   "published": "2027-01-02T11:37+09:00",
+   "cat": "acc",
+   "id": "70ca86aee961",
+   "related": [],
+   "day": "2027-01-02",
+   "watch": []
+  },
+  {
+   "title": "공사장 안전난간 미설치·안전모 미착용 신고했더니 포상금이?",
+   "summary": "안전모와 안전대를 갖춘 채 작업하는 근로자들 [자료사진 = 픽셀스(Pexels)] 일상에서 마주치는 산업 현장의... 추락 방지 조치 없는 고소 작업, 기계 끼임 위험 부위 덮개 미설치, 지게차 포크나 이삿짐 사다리차에 사람을...",
+   "url": "https://www.gukjenews.com/news/articleView.html?idxno=3798936",
+   "orig": "https://www.gukjenews.com/news/articleView.html?idxno=3798936",
+   "source": "국제뉴스",
+   "published": "2027-01-02T11:24+09:00",
+   "cat": "law",
+   "id": "1dbe818ef538",
+   "related": [],
+   "day": "2027-01-02",
+   "watch": []
+  },
   {
    "title": "1월 2일 오늘의 안전 상황",
    "summary": "(국토부·도로공사)고속도로‧국도등제설작업*(예비살포 등)실시*제설작업 현황(1.1.18시∼1.2.05시)... (안전사고) 1.1 07:44경 / 경기 남양주시 화도읍 / 천마산 해맞이 산행 중 실족 추정 / 사망 1명 - (산불)...",
