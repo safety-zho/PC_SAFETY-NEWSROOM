@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T12:53+09:00",
+ "updatedAt": "2027-01-02T13:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,6 +25,15 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
+   "id": "f2a402edd778",
+   "title": "김준동 남부발전 사장, 새해 맞아 현장 안전경영 시행",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2037581",
+   "source": "m-i.kr",
+   "cat": "tech",
+   "day": "2027-01-02",
+   "count": 1
+  },
+  {
    "id": "70ca86aee961",
    "title": "[사건사고] KTX 열차 충돌로 1명 중상…한파로 온수관 파열도",
    "url": "https://n.news.naver.com/mnews/article/422/0000942051?sid=102",
@@ -39,15 +48,6 @@
    "url": "https://www.gukjenews.com/news/articleView.html?idxno=3798936",
    "source": "국제뉴스",
    "cat": "law",
-   "day": "2027-01-02",
-   "count": 1
-  },
-  {
-   "id": "aa3911f1c5ff",
-   "title": "홍의락 가스공사 사장, 서울본부 찾아 '소통·안전' 현장 행보",
-   "url": "https://www.gasnews.com/news/articleView.html?idxno=128445",
-   "source": "가스신문",
-   "cat": "tech",
    "day": "2027-01-02",
    "count": 1
   },
@@ -71,6 +71,32 @@
   }
  ],
  "articles": [
+  {
+   "title": "김준동 남부발전 사장, 새해 맞아 현장 안전경영 시행",
+   "summary": "매일일보 = 김채은 기자 | 김준동 한국남부발전 사장이 새해 첫날 발전소 현장을 찾아 겨울철 전력수급 비상대응체계와 안전관리 현황을 점검했다. 남부발전은 지난 1일 김 사장이 수도권 전력공급을 담당하는...",
+   "url": "https://www.m-i.kr/news/articleView.html?idxno=2037581",
+   "orig": "https://www.m-i.kr/news/articleView.html?idxno=2037581",
+   "source": "m-i.kr",
+   "published": "2027-01-02T13:24+09:00",
+   "cat": "tech",
+   "id": "f2a402edd778",
+   "related": [],
+   "day": "2027-01-02",
+   "watch": []
+  },
+  {
+   "title": "현대건설, 2027 안전품질 전략회의 개최…중대재해·하자 근절 총력",
+   "summary": "이날 행사에는 이한우 현대건설 대표이사를 비롯해 주요 경영진과 현장 소장, 현장 관리자 등 400여명이 참석해 안전과 품질을 현장 운영의 최우선 기준으로 삼기로 했다. 현대건설은 본사에서 사업본부별 사전...",
+   "url": "https://www.thepublic.kr/news/articleView.html?idxno=333946",
+   "orig": "https://www.thepublic.kr/news/articleView.html?idxno=333946",
+   "source": "더퍼블릭",
+   "published": "2027-01-02T12:52+09:00",
+   "cat": "tech",
+   "id": "6bc6a0a87d21",
+   "related": [],
+   "day": "2027-01-02",
+   "watch": []
+  },
   {
    "title": "[사건사고] KTX 열차 충돌로 1명 중상…한파로 온수관 파열도",
    "summary": "사고 열차는 부산에서 출발해 서울로 향하던 KTX로, 승객 800여 명이 타고 있었습니다. 다행히 승객 중 다친... 난방공사는 밤 10시쯤 열수송관 복구 작업을 마쳤다며, 정확한 사고 원인을 조사하고 재발 방지 대책을...",
