@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T15:53+09:00",
+ "updatedAt": "2027-01-02T16:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,11 +25,29 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
-   "id": "79149539bf27",
-   "title": "유재석, 지예은♥바타 결혼식서 못 말리는 직업병…김종국이 목격했다...",
-   "url": "https://www.mydaily.co.kr/page/view/2027010215491598337",
-   "source": "마이데일리",
+   "id": "260456c52f3b",
+   "title": "[제주 해안 유류 유출사고] 제주도, 정부에 특별재난지역 선포 건의...행...",
+   "url": "https://www.newsjeju.net/news/articleView.html?idxno=430644",
+   "source": "newsjeju.net",
+   "cat": "tech",
+   "day": "2027-01-02",
+   "count": 1
+  },
+  {
+   "id": "e60808bf0e7a",
+   "title": "야간근무 특수건강진단 기준은 월 4회 또는 60시간",
+   "url": "https://www.vegannews.co.kr/news/article.html?no=435747",
+   "source": "vegannews.co.kr",
    "cat": "hlt",
+   "day": "2027-01-02",
+   "count": 1
+  },
+  {
+   "id": "504fec5451cf",
+   "title": "김영훈 노동장관 \"노·사부터 국민까지 함께 안전한 일터 만들 것\"",
+   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=252402",
+   "source": "안전신문",
+   "cat": "law",
    "day": "2027-01-02",
    "count": 1
   },
@@ -43,15 +61,6 @@
    "count": 1
   },
   {
-   "id": "d57b4c804069",
-   "title": "산재보험료율 4년 연속 1.47%…퀵서비스·설치기사 등 인상",
-   "url": "https://www.newswhoplus.com/news/articleView.html?idxno=78657",
-   "source": "newswhoplus.com",
-   "cat": "law",
-   "day": "2027-01-02",
-   "count": 1
-  },
-  {
    "id": "8f60db38319d",
    "title": "새해 벽두부터 대설·한파 엄습…전국 곳곳서 안전사고 속출",
    "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1328051",
@@ -59,18 +68,48 @@
    "cat": "acc",
    "day": "2027-01-02",
    "count": 1
-  },
-  {
-   "id": "498f0072e496",
-   "title": "가스안전공사, 연말연시 경영진 현장 안전관리 강화",
-   "url": "http://www.e-platform.net/news/articleView.html?idxno=108416",
-   "source": "e-platform.net",
-   "cat": "tech",
-   "day": "2027-01-02",
-   "count": 1
   }
  ],
  "articles": [
+  {
+   "title": "[제주 해안 유류 유출사고] 제주도, 정부에 특별재난지역 선포 건의...행...",
+   "summary": "해수부는 선주 측 배상 전 재난지원금 지급 가능 여부를 행정안전부, 제주도와 협의하고 긴급경영안정자금 지원도 검토한다. 남재헌 해양수산부 차관은 내일(3일)부터 제주 현장지원반을 운영해 방제작업과 어업 피해 조사...",
+   "url": "https://www.newsjeju.net/news/articleView.html?idxno=430644",
+   "orig": "https://www.newsjeju.net/news/articleView.html?idxno=430644",
+   "source": "newsjeju.net",
+   "published": "2027-01-02T16:38+09:00",
+   "cat": "tech",
+   "id": "260456c52f3b",
+   "related": [],
+   "day": "2027-01-02",
+   "watch": []
+  },
+  {
+   "title": "야간근무 특수건강진단 기준은 월 4회 또는 60시간",
+   "summary": "기준은 산업안전보건법 시행규칙 제201조 관련 별표 22에 담겨 있다. 첫 번째 기준은 밤 12시부터 오전... 고용노동부 상담 사례는 이를 6개월 누적 360시간 이상으로 설명한다. 이 기준은 첫 번째 기준과 별도로 적용된다....",
+   "url": "https://www.vegannews.co.kr/news/article.html?no=435747",
+   "orig": "https://www.vegannews.co.kr/news/article.html?no=435747",
+   "source": "vegannews.co.kr",
+   "published": "2027-01-02T16:28+09:00",
+   "cat": "hlt",
+   "id": "e60808bf0e7a",
+   "related": [],
+   "day": "2027-01-02",
+   "watch": []
+  },
+  {
+   "title": "김영훈 노동장관 \"노·사부터 국민까지 함께 안전한 일터 만들 것\"",
+   "summary": "산재 사고 사망자와 임금체불은 계속 줄여나가겠다\"고 밝혔다. 그는 \"중대재해 예방을 위한 노동자 작업중지권을 확대하고 안전일터 포상금을 시행해 노·사부터 국민까지 함께 안전한 일터를 만들겠다\"고 밝혔다. 김...",
+   "url": "https://www.safetynews.co.kr/news/articleView.html?idxno=252402",
+   "orig": "https://www.safetynews.co.kr/news/articleView.html?idxno=252402",
+   "source": "안전신문",
+   "published": "2027-01-02T15:56+09:00",
+   "cat": "law",
+   "id": "504fec5451cf",
+   "related": [],
+   "day": "2027-01-02",
+   "watch": []
+  },
   {
    "title": "유재석, 지예은♥바타 결혼식서 못 말리는 직업병…김종국이 목격했다...",
    "summary": "코미디언 유재석이 배우 지예은의 결혼식 비하인드를 공개한다. 오는 3일 방송되는 SBS '런닝맨'에서는 새해부터 핑크빛 기류가 감도는 멤버들의 모습이 그려진다. 최근 진행된 녹화에서 멤버들은 새해 첫 방송을 맞아...",
