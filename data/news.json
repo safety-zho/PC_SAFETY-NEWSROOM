@@ -1,5 +1,5 @@
 {
- "updatedAt": "2027-01-02T08:53+09:00",
+ "updatedAt": "2027-01-02T09:53+09:00",
  "categories": [
   {
    "id": "sev",
@@ -25,29 +25,29 @@
  "watchLabel": "SPC그룹",
  "highlights": [
   {
-   "id": "d14ddcf33712",
-   "title": "교실로 들어온 '딥페이크' 범죄…'청소년 보호망은 안전한가'",
-   "url": "https://www.ngonews.kr/news/articleView.html?idxno=247788",
-   "source": "ngonews.kr",
+   "id": "45a0504377ae",
+   "title": "대구 서구, 2년 6개월 만에 조직개편…\"안전·복지 강화\"",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1440877",
+   "source": "한국아이닷컴",
+   "cat": "hlt",
+   "day": "2027-01-02",
+   "count": 1
+  },
+  {
+   "id": "bf5243d1c052",
+   "title": "[신년사] 정기선 HD현대 회장 \"시장 재설계·AI 네이티브·안전 최우선이...",
+   "url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=149151",
+   "source": "opinionnews.co.kr",
    "cat": "tech",
    "day": "2027-01-02",
    "count": 1
   },
   {
-   "id": "5797263afdd4",
-   "title": "[2027 달라지는 산업] 車세금부터 최저임금까지…정미년에 새롭게 바뀌...",
-   "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=323086",
-   "source": "wolyo.co.kr",
+   "id": "aaaf8e117f92",
+   "title": "[신년기획 / 2027 산업계 키맨 ④] 이부환 한화에어로 대표, 해외 방산시...",
+   "url": "https://www.seoulfn.com/news/articleView.html?idxno=647147",
+   "source": "seoulfn.com",
    "cat": "law",
-   "day": "2027-01-02",
-   "count": 1
-  },
-  {
-   "id": "2610faca3487",
-   "title": "\"눈? 우린 지옥이야\"…휴게시간에도 제설 부담 떠안는 경비노동자[새해...",
-   "url": "https://n.news.naver.com/mnews/article/003/0014419876?sid=102",
-   "source": "뉴시스",
-   "cat": "hlt",
    "day": "2027-01-02",
    "count": 1
   },
@@ -62,6 +62,45 @@
   }
  ],
  "articles": [
+  {
+   "title": "대구 서구, 2년 6개월 만에 조직개편…\"안전·복지 강화\"",
+   "summary": "보건소도 기존 2과 8팀에서 2과 9팀으로 확대한다. 이번 개편으로 교육문화국은 미래성장국으로 바뀐다. 교육과 산업·일자리, 환경, 교통 등 미래 성장 관련 업무를 통합해 정책 추진의 효율성을 높이기로 했다. 재난 대응...",
+   "url": "https://daily.hankooki.com/news/articleView.html?idxno=1440877",
+   "orig": "https://daily.hankooki.com/news/articleView.html?idxno=1440877",
+   "source": "한국아이닷컴",
+   "published": "2027-01-02T09:30+09:00",
+   "cat": "hlt",
+   "id": "45a0504377ae",
+   "related": [],
+   "day": "2027-01-02",
+   "watch": []
+  },
+  {
+   "title": "[신년사] 정기선 HD현대 회장 \"시장 재설계·AI 네이티브·안전 최우선이...",
+   "summary": "사진 제공= HD현대 정기선 HD현대 회장이 1일 발표한 2027년 신년사에서 '시장·AI·안전'을 올해의 3대 핵심 경영 키워드로 제시했다. 급변하는 글로벌 경쟁 환경과 산업 패러다임 전환 속에서 기존의 성공 방식에 안주하지...",
+   "url": "http://www.opinionnews.co.kr/news/articleView.html?idxno=149151",
+   "orig": "http://www.opinionnews.co.kr/news/articleView.html?idxno=149151",
+   "source": "opinionnews.co.kr",
+   "published": "2027-01-02T09:08+09:00",
+   "cat": "tech",
+   "id": "bf5243d1c052",
+   "related": [],
+   "day": "2027-01-02",
+   "watch": []
+  },
+  {
+   "title": "[신년기획 / 2027 산업계 키맨 ④] 이부환 한화에어로 대표, 해외 방산시...",
+   "summary": "본 연재에서는 2027년 수출 1조 달러와 우리 산업의 성장에 기여할 각 기업의 '키맨'들을 정리해본다. /편집자... 한화에어로스페이스의 안전관리가 도마위에 올랐다. 10월 1일 고용노동부가 대전사업장에 대해 특별감독을...",
+   "url": "https://www.seoulfn.com/news/articleView.html?idxno=647147",
+   "orig": "https://www.seoulfn.com/news/articleView.html?idxno=647147",
+   "source": "seoulfn.com",
+   "published": "2027-01-02T09:00+09:00",
+   "cat": "law",
+   "id": "aaaf8e117f92",
+   "related": [],
+   "day": "2027-01-02",
+   "watch": []
+  },
   {
    "title": "교실로 들어온 '딥페이크' 범죄…'청소년 보호망은 안전한가'",
    "summary": "인공지능(AI) 기술의 확산과 스마트폰 이용의 일상화가 청소년 디지털 성범죄의 새로운 위험 요인으로 떠오르고 있다. 특히 타인의 얼굴을 성적 이미지에 합성하는 딥페이크 범죄가 또래 집단을 중심으로 확산하면서...",
